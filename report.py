@@ -182,7 +182,7 @@ def build(signals, fetch, horizon_h, now, exits=None):
         t = dt.datetime.fromisoformat(r["ts"]).astimezone().strftime("%d.%m %H:%M")
         mv = f"{r['move'] * 100:+.2f}%" if r["move"] is not None else "-"
         lv = f"{r['leverage']}x" if r.get("leverage") else "-"
-        L.append(f"| {t} | {r["symbol"]} | {r["action"]} | {lv} | {r["price"]:.6g} | {r['stage']} | {r['result']} | {mv} |")
+        L.append(f"| {t} | {r['symbol']} | {r['action']} | {lv} | {r['price']:.6g} | {r['stage']} | {r['result']} | {mv} |")
     L += ["", "_Not: Bir günlük sonuç istatistiksel olarak çok küçük bir örnektir; şansla da yüksek/düşük çıkabilir._"]
     return "\n".join(L)
 
