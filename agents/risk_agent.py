@@ -56,6 +56,23 @@ class RiskAgent:
         if conf < c.min_confidence:
             return False, f"güven düşük ({conf:.2f})", d
         d = dict(d, entry=price, size_pct=min(max(size, 0), c.max_position_pct))
+        if getattr(c, "signal_mode", False):
+            # Kaldıraç: stop'a değince teminat kaybı en fazla max_margin_loss_pct olacak şekilde sınırla
+            stop_pct = abs(price - sl) / price
+            cap = max(1, min(c.max_leverage, int(c.max_margin_loss_pct / stop_pct)))
+            try:
+                want = int(d.get("leverage") or cap)
+            except (TypeError, ValueError):
+                want = cap
+            lev = max(1, min(want, cap))
+            # Tasfiye fiyatı (yaklaşık, %0.5 bakım teminatıyla); stop her zaman tasfiyeden önce gelmeli
+            liq_dist = 1 / lev - 0.005
+            if stop_pct >= liq_dist * 0.8:
+                return False, f"{lev}x kaldıraçta stop tasfiyeye çok yakın", d
+            liq = price * (1 - liq_dist) if a == "BUY" else price * (1 + liq_dist)
+            d = dict(d, leverage=lev, liquidation=round(liq, 6),
+                     margin_loss_at_stop_pct=round(stop_pct * lev * 100, 1))
+            return True, f"geçti (R/R {rr:.2f}, {lev}x, stopta teminat kaybı %{stop_pct*lev*100:.0f})", d
         return True, f"geçti (R/R {rr:.2f})", d
 
     def run(self, decisions, market, positions, day_pnl_pct):

@@ -26,17 +26,17 @@ def binance_fetch(symbol, since_ms, limit):
 def grade(sig, candles, horizon_h, now):
     t0 = dt.datetime.fromisoformat(sig["ts"])
     if now < t0 + dt.timedelta(hours=horizon_h):
-        return "BEKLİYOR", None
+        return "BEKLİYOR", None, None
     n = int(horizon_h * 4)
     cs = candles[:n]
     if not cs:
-        return "VERİ YOK", None
+        return "VERİ YOK", None, None
     p, act = sig["price"], sig["action"]
     end_move = cs[-1][4] / p - 1
     if act == "HOLD":
         hi = max(c[2] for c in cs) / p - 1
         lo = min(c[3] for c in cs) / p - 1
-        return ("DOĞRU" if hi < HOLD_BAND and lo > -HOLD_BAND else "YANLIŞ"), end_move
+        return ("DOĞRU" if hi < HOLD_BAND and lo > -HOLD_BAND else "YANLIŞ"), end_move, None
     sl, tp = sig.get("stop_loss"), sig.get("take_profit")
     try:
         sl, tp = float(sl), float(tp)
@@ -50,11 +50,43 @@ def grade(sig, candles, horizon_h, now):
         else:
             hit_sl, hit_tp = h >= sl, l <= tp
         if hit_sl:
-            return "YANLIŞ", end_move
+            return "YANLIŞ", end_move, -abs(sl / p - 1)
         if hit_tp:
-            return "DOĞRU", end_move
+            return "DOĞRU", end_move, abs(tp / p - 1)
     good = end_move > 0 if act == "BUY" else end_move < 0
-    return ("DOĞRU" if good else "YANLIŞ"), end_move
+    return ("DOĞRU" if good else "YANLIŞ"), end_move, (end_move if act == "BUY" else -end_move)
+
+
+FEE = 0.0005      # vadeli taker komisyonu (giriş + çıkış ayrı ayrı), nominal tutar üzerinden
+ACCOUNT = 100.0   # sanal hesap
+
+
+def leverage_section(done):
+    """Onaylanan AL/SAT sinyallerini kaldıraçla sanal olarak işletir."""
+    trades = [r for r in done if r["action"] in ("BUY", "SELL") and r.get("exit_move") is not None]
+    if not trades:
+        return []
+    L = ["", "## Kaldıraçlı sanal sonuç (gerçek işlem yok)",
+         f"Her sinyal, sanal {ACCOUNT:.0f}$ hesabın `size_pct` kadarı teminat olarak kullanılıp önerilen kaldıraçla "
+         "açılmış gibi hesaplanır. Komisyon dahil, fonlama ücreti hariç. Fiyatlar spot piyasadan alınır.",
+         "| Aşama | İşlem | Kârlı | Toplam K/Z ($) |", "|---|---|---|---|"]
+    def pnl(r):
+        lev = r.get("leverage") or 1
+        margin = ACCOUNT * (r.get("size_pct") or 0.1)
+        return margin * lev * (r["exit_move"] - 2 * FEE)
+    for st in ("ONAYLANDI", "risk reddetti", "kırmızı takım veto", "yönetici iptal"):
+        rs = [r for r in trades if r["stage"] == st]
+        if rs:
+            tot = sum(pnl(r) for r in rs)
+            L.append(f"| {st} | {len(rs)} | {sum(pnl(r) > 0 for r in rs)} | {tot:+.2f} |")
+    ok = [r for r in trades if r["stage"] == "ONAYLANDI"]
+    if ok:
+        tot = sum(pnl(r) for r in ok)
+        best = max(ok, key=pnl); worst = min(ok, key=pnl)
+        L += ["", f"**Sadece onaylanan sinyaller uygulansaydı: {ACCOUNT:.0f}$ → {ACCOUNT + tot:.2f}$ ({tot / ACCOUNT:+.1%})**",
+              f"En iyi işlem: {best['symbol']} {best['action']} {best.get('leverage') or 1}x → {pnl(best):+.2f}$ · "
+              f"En kötü işlem: {worst['symbol']} {worst['action']} {worst.get('leverage') or 1}x → {pnl(worst):+.2f}$"]
+    return L
 
 
 def pct(a, b):
@@ -70,8 +102,8 @@ def build(signals, fetch, horizon_h, now):
         except Exception as e:
             candles = []
             print(f"{s['symbol']} verisi alınamadı: {e}")
-        res, move = grade(s, candles, horizon_h, now)
-        rows.append(dict(s, result=res, move=move))
+        res, move, exit_move = grade(s, candles, horizon_h, now)
+        rows.append(dict(s, result=res, move=move, exit_move=exit_move))
 
     done = [r for r in rows if r["result"] in ("DOĞRU", "YANLIŞ")]
     ok = lambda rs: sum(r["result"] == "DOĞRU" for r in rs)
@@ -109,12 +141,14 @@ def build(signals, fetch, horizon_h, now):
         for sym, rs in sorted(by.items()):
             L.append(f"| {sym} | {ok(rs)} | {len(rs) - ok(rs)} | {pct(ok(rs), len(rs))} |")
 
-    L += ["", "## Tüm sinyaller", "| Zaman | Coin | Sinyal | Fiyat | Aşama | Sonuç | Süre sonu hareket |",
-          "|---|---|---|---|---|---|---|"]
+    L += leverage_section(done)
+    L += ["", "## Tüm sinyaller", "| Zaman | Coin | Sinyal | Kaldıraç | Fiyat | Aşama | Sonuç | Süre sonu hareket |",
+          "|---|---|---|---|---|---|---|---|"]
     for r in rows:
         t = dt.datetime.fromisoformat(r["ts"]).astimezone().strftime("%d.%m %H:%M")
         mv = f"{r['move'] * 100:+.2f}%" if r["move"] is not None else "-"
-        L.append(f"| {t} | {r['symbol']} | {r['action']} | {r['price']} | {r['stage']} | {r['result']} | {mv} |")
+        lv = f"{r['leverage']}x" if r.get("leverage") else "-"
+        L.append(f"| {t} | {r['symbol']} | {r['action']} | {lv} | {r['price']} | {r['stage']} | {r['result']} | {mv} |")
     L += ["", "_Not: Bir günlük sonuç istatistiksel olarak çok küçük bir örnektir; şansla da yüksek/düşük çıkabilir._"]
     return "\n".join(L)
 

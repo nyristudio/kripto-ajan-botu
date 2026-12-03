@@ -59,6 +59,7 @@ def signal_cycle(mkt, agents):
 
     approved = {d["symbol"] for d in final["execute"]}
     risk_rej = {d.get("symbol"): d.get("risk_note") for d in risk["rejected"]}
+    lev_info = {d.get("symbol"): d for d in risk["approved"] + risk["rejected"] if d.get("leverage")}
     for d in decisions:
         sym = d.get("symbol")
         if sym not in market:
@@ -77,10 +78,13 @@ def signal_cycle(mkt, agents):
         rec = {"ts": now.isoformat(), "symbol": sym, "action": act,
                "price": market[sym]["price"], "stop_loss": d.get("stop_loss"),
                "take_profit": d.get("take_profit"), "confidence": d.get("confidence"),
-               "size_pct": d.get("size_pct"), "stage": stage,
-               "note": risk_rej.get(sym, ""), "reasoning": d.get("reasoning", "")}
+               "size_pct": lev_info.get(sym, d).get("size_pct"), "stage": stage,
+               "note": risk_rej.get(sym, ""), "reasoning": d.get("reasoning", ""),
+               "leverage": lev_info.get(sym, {}).get("leverage"),
+               "liquidation": lev_info.get(sym, {}).get("liquidation")}
         record(rec)
-        print(f"  {sym:<10} {act:<5} @ {rec['price']:<12} -> {stage}  {rec['note']}")
+        lev = f"{rec['leverage']}x" if rec["leverage"] else ""
+        print(f"  {sym:<10} {act:<5} {lev:<4} @ {rec['price']:<12} -> {stage}  {rec['note']}")
     print(f"  Yönetici: {final['report']}")
 
 

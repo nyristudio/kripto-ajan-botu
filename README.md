@@ -50,6 +50,10 @@ Bu modun hiçbir maliyeti yoktur. Daha sonra anahtar eklenirse bot kendiliğinde
 ## Bulutta çalıştırma (bilgisayar gerekmez)
 `.github/workflows/sinyal.yml` dosyası, GitHub Actions üzerinde botu her saat başı çalıştırır. Her turun sonunda `signals.jsonl` ve `rapor.md` dosyaları depoya kaydedilir. İlk sinyalden 24 saat sonra yeni sinyal üretimi durur, rapor ise son sinyaller de puanlanana kadar güncellenmeye devam eder.
 
+## Kaldıraçlı sanal sinyaller
+Sinyal modunda her AL/SAT sinyaline bir kaldıraç değeri eklenir. Trader bir kaldıraç önerir, Risk Ajanı ise bunu şu kurala göre sınırlar: stop'a değildiğinde **teminatın en fazla %20'si** kaybedilebilir (`MAX_MARGIN_LOSS_PCT`). Kaldıraç hiçbir durumda 10x'i geçemez (`MAX_LEVERAGE`). Ayrıca stop'un her zaman tasfiye fiyatından önce gelmesi zorunludur.
+Raporda, onaylanan sinyaller sanal 100$'lık bir hesapla kaldıraçlı açılmış gibi hesaplanır. Bu hesaba komisyon dahildir, fonlama ücreti dahil değildir. **Gerçek işlem açılmaz.**
+
 ## Sinyal modu: 24 saat izle, işlem açma, sonunda doğruluk raporu ver
 Bu modda bot gerçek Binance fiyatlarını salt okunur şekilde izler. Binance anahtarı gerekmez, sadece `ANTHROPIC_API_KEY` yeterlidir. Saatte bir AL / SAT / BEKLE sinyali üretir ama **hiçbir işlem açmaz**. Pozisyon boyutu en fazla %20 olabilir (`SIGNAL_MAX_POSITION_PCT`).
 

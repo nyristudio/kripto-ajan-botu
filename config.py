@@ -38,6 +38,10 @@ class Config:
     min_confidence: float = _f("MIN_CONFIDENCE", 0.6)
     max_news_age_hours: float = _f("MAX_NEWS_AGE_HOURS", 12)
 
+    # --- Kaldıraç (sadece sinyal/sanal) ---
+    max_leverage: int = int(os.getenv("MAX_LEVERAGE", "10"))
+    max_margin_loss_pct: float = _f("MAX_MARGIN_LOSS_PCT", 0.20)  # stop'ta teminatın en fazla %20'si gider
+
     # --- Güvenlik ---
     # Bu bot SADECE testnet ile çalışır. Canlı hesabı açmak için kodu bilerek değiştirmen gerekir.
     testnet: bool = True

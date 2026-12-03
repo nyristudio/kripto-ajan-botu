@@ -115,13 +115,14 @@ class RuleBrain:
             conf = round(0.5 + min(abs(score), 5) / 10, 2)
             size = round(min(0.08 + 0.03 * abs(score), 0.20), 3)
             reason = ", ".join(why) + f". Puan {score:+.1f}."
+            lev = 10 if conf >= 0.75 else 5  # Risk Ajanı %20 kurala göre düşürür
             if score >= 2:
                 decisions.append({"symbol": sym, "action": "BUY", "entry": p, "stop_loss": p - dist,
-                                  "take_profit": p + 2 * dist, "size_pct": size,
+                                  "take_profit": p + 2 * dist, "size_pct": size, "leverage": lev,
                                   "confidence": conf, "reasoning": reason})
             elif score <= -2:
                 decisions.append({"symbol": sym, "action": "SELL", "entry": p, "stop_loss": p + dist,
-                                  "take_profit": p - 2 * dist, "size_pct": size,
+                                  "take_profit": p - 2 * dist, "size_pct": size, "leverage": lev,
                                   "confidence": conf, "reasoning": reason})
             else:
                 decisions.append({"symbol": sym, "action": "HOLD", "confidence": conf, "reasoning": reason})
