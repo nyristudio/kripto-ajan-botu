@@ -37,6 +37,19 @@ python main.py                 # Testnet'te 15 dakikada bir sürekli çalışır
 ```
 Bütün kararlar `logs/` klasörüne JSONL formatında kaydedilir. Açık pozisyonlar `state.json` dosyasında tutulur.
 
+## Ücretsiz mod (API anahtarı gerekmez)
+`ANTHROPIC_API_KEY` tanımlı değilse ajanlar yapay zekâ yerine `rules.py` içindeki kurallarla çalışır:
+- Haber ajanı başlıklardaki olumlu ve olumsuz kelimeleri sayar.
+- Trader ortalamalara, RSI değerine ve haber puanına bakar.
+- Risk ajanı RSI'ın uç değerlerde olduğu durumları reddeder.
+- Kırmızı takım haberlerle çelişen kararları veto eder.
+- Yönetici piyasanın genel havasına bakar.
+
+Bu modun hiçbir maliyeti yoktur. Daha sonra anahtar eklenirse bot kendiliğinden Claude ile çalışmaya geçer.
+
+## Bulutta çalıştırma (bilgisayar gerekmez)
+`.github/workflows/sinyal.yml` dosyası, GitHub Actions üzerinde botu her saat başı çalıştırır. Her turun sonunda `signals.jsonl` ve `rapor.md` dosyaları depoya kaydedilir. İlk sinyalden 24 saat sonra yeni sinyal üretimi durur, rapor ise son sinyaller de puanlanana kadar güncellenmeye devam eder.
+
 ## Sinyal modu: 24 saat izle, işlem açma, sonunda doğruluk raporu ver
 Bu modda bot gerçek Binance fiyatlarını salt okunur şekilde izler. Binance anahtarı gerekmez, sadece `ANTHROPIC_API_KEY` yeterlidir. Saatte bir AL / SAT / BEKLE sinyali üretir ama **hiçbir işlem açmaz**. Pozisyon boyutu en fazla %20 olabilir (`SIGNAL_MAX_POSITION_PCT`).
 

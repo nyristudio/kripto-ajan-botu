@@ -106,10 +106,12 @@ def main():
         from mocks import MockExchange, MockLLM
         mkt = MockExchange()
         llm = MockLLM(mkt)
+    elif not CONFIG.anthropic_api_key:
+        from rules import RuleBrain
+        print("API anahtarı yok: ÜCRETSİZ kural tabanlı modda çalışılıyor.")
+        mkt, llm = PublicMarket(), RuleBrain()
     else:
         from llm import LLM
-        if not CONFIG.anthropic_api_key:
-            raise SystemExit(".env dosyasında ANTHROPIC_API_KEY eksik.")
         mkt, llm = PublicMarket(), LLM(CONFIG.anthropic_api_key, CONFIG.model)
 
     agents = (NewsAgent(llm, CONFIG.max_news_age_hours), TraderAgent(llm, signal_mode=True),
