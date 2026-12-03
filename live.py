@@ -142,7 +142,7 @@ def scan(mkt, agents, positions, recent):
 def git_save(msg):
     if os.getenv("GIT_AUTOCOMMIT") != "1":
         return
-    files = [f for f in (S.SIGNALS_FILE, "rapor.md") if os.path.exists(f)]
+    files = [f for f in (S.SIGNALS_FILE, "rapor.md", "coins.txt") if os.path.exists(f)]
     subprocess.run(["git", "add", *files])
     if subprocess.run(["git", "diff", "--cached", "--quiet"]).returncode != 0:
         subprocess.run(["git", "commit", "-qm", msg])
@@ -173,6 +173,9 @@ def main():
     except Exception as e:
         print(f"Coin listesi alınamadı, varsayılan liste: {e}")
     print("Takip edilen 20 coin:", ", ".join(s.split("/")[0] for s in CONFIG.symbols))
+    with open("coins.txt", "w", encoding="utf-8") as f:
+        f.write(", ".join(s.split("/")[0] for s in CONFIG.symbols) + "\n")
+    git_save("Takip edilen coin listesi")
 
     if CONFIG.anthropic_api_key:
         from llm import LLM

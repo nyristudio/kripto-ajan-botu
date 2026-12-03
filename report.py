@@ -11,6 +11,7 @@ Kurallar (her sinyal için --horizon saat içinde, 15 dakikalık mumlarla):
 Kullanım: python report.py [--horizon 4]
 """
 import argparse
+import os
 import datetime as dt
 import json
 from collections import defaultdict
@@ -143,6 +144,7 @@ def build(signals, fetch, horizon_h, now, exits=None):
 
     L = [f"# Sinyal Doğruluk Raporu",
          f"Oluşturulma: {now.astimezone():%Y-%m-%d %H:%M}  |  Değerlendirme süresi: {horizon_h} saat",
+         ("Takip edilen coinler: " + open("coins.txt", encoding="utf-8").read().strip()) if os.path.exists("coins.txt") else "",
          f"Toplam sinyal: {len(rows)}  |  Puanlanan: {len(done)}  |  Bekleyen/açık: "
          f"{sum(r['result'] in ('BEKLİYOR', 'AÇIK') for r in rows)}", ""]
 
