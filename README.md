@@ -1,0 +1,60 @@
+# Kripto Ajan Botu (Binance Testnet + Claude)
+
+Beş ajandan oluşan bir kripto işlem botu. **Yalnızca Binance Testnet'te çalışır.** Sahte bakiye kullanır, gerçek para riske girmez.
+
+## Ajanlar ve görevleri
+
+| # | Ajan | Görevi |
+|---|------|--------|
+| 1 | **Haber Ajanı** | CoinDesk, Cointelegraph, Decrypt, Bitcoin Magazine, The Block ve CryptoSlate RSS akışlarını okur. Her coin için duygu puanı çıkarır ve şüpheli başlıkları işaretler. |
+| 2 | **Trader Ajanı** | Fiyat göstergeleri (SMA, RSI, ATR) ve haber özetine bakarak AL / SAT / BEKLE önerir. Her alımda stop ve hedef vermek zorundadır. |
+| 3 | **Risk Ajanı** | Önce koddaki sert kurallarla kontrol eder, ardından Claude ile ikinci bir görüş alır. İşlem boyutunu yalnızca küçültebilir. |
+| 4 | **Yönetici** | Ajanları sırayla çalıştırır ve son kararı verir. Yalnızca işlem iptal edebilir, yeni işlem ekleyemez. |
+| 5 | **Kırmızı Takım** | Diğer ajanların açıklarını arar: haberlere gizlenmiş talimatlar (prompt injection), uydurma fiyatlar, sorgulamadan verilen onaylar, aynı yöne yığılma. Ciddi bir açık bulursa işlemi **veto eder**. |
+
+Her tur şu sırayla ilerler: Haber → Trader → Risk → Kırmızı Takım → Yönetici → İşlem.
+
+## Değiştirilemeyen güvenlik kuralları (kodda)
+- Kaldıraç ve açığa satış yoktur, yalnızca spot işlem yapılır.
+- Tek bir işlem bakiyenin en fazla %10'unu kullanır. En fazla 3 pozisyon açık olabilir.
+- Günlük kayıp %5'e ulaşırsa bot o gün yeni alım yapmaz.
+- Stop-loss en fazla %3 uzakta olabilir. Risk/ödül oranı en az 1.5 olmalıdır.
+- Stop-loss ve kâr-al seviyelerini yapay zekâ değil, kod kontrol eder.
+- Proje klasöründe `STOP` adlı bir dosya oluşturursan bot anında durur.
+
+## Kurulum
+1. Python 3.10 veya daha yeni bir sürüm kur.
+2. `pip install -r requirements.txt`
+3. Testnet anahtarı almak için https://testnet.binance.vision adresine gir, GitHub ile giriş yap ve "Generate HMAC_SHA256 Key" seçeneğine tıkla.
+4. Claude API anahtarını https://console.anthropic.com adresinden al. Bu anahtarın kullanımı ücretlidir.
+5. `.env.example` dosyasını `.env` adıyla kopyala ve anahtarlarını içine yaz.
+
+## Çalıştırma
+```bash
+python main.py --mock --once   # Anahtar gerekmez, sahte verilerle bir tur dener
+python main.py --once          # Testnet'te tek bir tur çalışır
+python main.py                 # Testnet'te 15 dakikada bir sürekli çalışır
+```
+Bütün kararlar `logs/` klasörüne JSONL formatında kaydedilir. Açık pozisyonlar `state.json` dosyasında tutulur.
+
+## Sinyal modu: 24 saat izle, işlem açma, sonunda doğruluk raporu ver
+Bu modda bot gerçek Binance fiyatlarını salt okunur şekilde izler. Binance anahtarı gerekmez, sadece `ANTHROPIC_API_KEY` yeterlidir. Saatte bir AL / SAT / BEKLE sinyali üretir ama **hiçbir işlem açmaz**. Pozisyon boyutu en fazla %20 olabilir (`SIGNAL_MAX_POSITION_PCT`).
+
+```bash
+python signals.py                 # 24 saat, saatte bir sinyal; süre dolunca rapor.md hazırlanır
+python signals.py --every 30      # 30 dakikada bir sinyal
+python report.py                  # Raporu istediğin zaman güncel haliyle tekrar üretir
+python report.py --horizon 2      # Sinyalleri 2 saatlik pencereyle puanlar
+```
+
+Sinyaller şu kurallarla puanlanır (varsayılan pencere 4 saattir):
+- **AL:** Fiyat önce hedefe ulaşırsa doğru, önce stop'a değerse yanlış sayılır. İkisi de olmazsa pencere sonunda fiyat yükseldiyse doğru kabul edilir.
+- **SAT:** AL'ın tam tersi.
+- **BEKLE:** Fiyat pencere boyunca ±%2'nin dışına çıkmadıysa doğru sayılır.
+
+Rapor; genel isabet oranını, sinyal türüne ve coine göre isabeti, ayrıca **Risk Ajanı ile Kırmızı Takım'ın engellediği sinyallerin kaçının gerçekten yanlış çıktığını** gösterir.
+
+Bilgisayar uyursa bot da durur. 24 saat boyunca bilgisayarı açık bırak ya da botu bir sunucuda çalıştır.
+
+## Dürüst not
+Bu bot bir öğrenme ve deneme aracıdır, para kazanacağını garanti etmez. Yapay zekâ ajanları da yanılabilir. Gerçek hesaba geçmeden önce testnet'te en az birkaç hafta çalıştır ve kayıtları incele. Bu yazılım yatırım tavsiyesi değildir.
