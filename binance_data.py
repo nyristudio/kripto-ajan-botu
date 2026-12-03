@@ -43,6 +43,9 @@ def top_usdt_symbols(n=20):
         hi, lo = float(r["highPrice"]), float(r["lowPrice"])
         if base in STABLES or base.endswith(("UP", "DOWN", "BULL", "BEAR", "USD")) or price <= 0:
             continue
+        # Tokenize hisse senetleri (ör. NVDAB, SOXLB) kripto değil: ele
+        if len(base) >= 5 and base.endswith("B"):
+            continue
         # Stabil coin tespiti: fiyat 1$ civarında ve gün içi aralık çok dar ise ele
         if 0.95 <= price <= 1.05 and (hi - lo) / price < 0.01:
             continue
