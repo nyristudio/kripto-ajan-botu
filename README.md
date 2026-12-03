@@ -50,6 +50,16 @@ Bu modun hiçbir maliyeti yoktur. Daha sonra anahtar eklenirse bot kendiliğinde
 ## Bulutta çalıştırma (bilgisayar gerekmez)
 `.github/workflows/sinyal.yml` dosyası, GitHub Actions üzerinde botu her saat başı çalıştırır. Her turun sonunda `signals.jsonl` ve `rapor.md` dosyaları depoya kaydedilir. İlk sinyalden 24 saat sonra yeni sinyal üretimi durur, rapor ise son sinyaller de puanlanana kadar güncellenmeye devam eder.
 
+## Canlı takip modu (bulutta varsayılan)
+`live.py` dosyası ajanları kesintisiz çalıştırır:
+- Binance'te son 24 saatin işlem hacmine göre en likit **20 coini** kendisi seçer.
+- **5 dakikada bir** bu 20 coini tarar. Fırsat görürse sanal kaldıraçlı pozisyonu hemen açar. Aynı anda en fazla 5 pozisyon açık olabilir.
+- Açık pozisyonları **her dakika** 1 dakikalık gerçek mumlarla izler. Pozisyonu hedefte, stop'ta ya da 4 saat dolunca kapatır.
+- Giriş ve çıkış saatleriyle fiyatlarını raporun "Canlı işlem günlüğü" bölümüne yazar. Bu kayıtları Binance grafiğinde aynı saate bakarak kontrol edebilirsin.
+
+GitHub Actions'ta her çalışma 57 dakika sürer ve bir sonraki çalışma sırada bekler. Sonuçlar 10 dakikada bir depoya kaydedilir. **Gerçek işlem açılmaz.**
+Not: Gizli depolarda GitHub Actions ayda 2000 dakika ücretsizdir ve kesintisiz bir gün yaklaşık 1450 dakika harcar.
+
 ## Kaldıraçlı sanal sinyaller
 Sinyal modunda her AL/SAT sinyaline bir kaldıraç değeri eklenir. Trader bir kaldıraç önerir, Risk Ajanı ise bunu şu kurala göre sınırlar: stop'a değildiğinde **teminatın en fazla %20'si** kaybedilebilir (`MAX_MARGIN_LOSS_PCT`). Kaldıraç hiçbir durumda 10x'i geçemez (`MAX_LEVERAGE`). Ayrıca stop'un her zaman tasfiye fiyatından önce gelmesi zorunludur.
 Raporda, onaylanan sinyaller sanal 100$'lık bir hesapla kaldıraçlı açılmış gibi hesaplanır. Bu hesaba komisyon dahildir, fonlama ücreti dahil değildir. **Gerçek işlem açılmaz.**

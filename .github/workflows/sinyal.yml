@@ -1,38 +1,36 @@
-name: Saatlik kripto sinyali
+name: Canlı kripto takip (durmadan)
 
 on:
   schedule:
-    - cron: "7 * * * *"   # her saat başı (+7 dk)
-  workflow_dispatch:       # telefondan "Run workflow" ile elle de başlatılabilir
+    - cron: "*/30 * * * *"   # sıradaki çalıştırma hep hazırda beklesin -> kesintisiz takip
+  workflow_dispatch:
 
 permissions:
   contents: write
 
 concurrency:
-  group: sinyal
+  group: canli-takip
   cancel-in-progress: false
 
 jobs:
-  sinyal:
+  takip:
     runs-on: ubuntu-latest
+    timeout-minutes: 75
     env:
-      TZ: Europe/Istanbul   # rapordaki saatler Türkiye saatiyle
-    timeout-minutes: 15
+      TZ: Europe/Istanbul
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install anthropic feedparser python-dotenv  # anahtar yoksa ücretsiz kural modu çalışır
-      - name: Ajanları çalıştır (işlem yok, sadece sinyal) ve raporu güncelle
+      - run: pip install anthropic feedparser python-dotenv
+      - name: Ajanlar canlı takipte (gerçek işlem yok, sanal kaldıraçlı pozisyonlar)
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}  # boşsa ücretsiz mod
+          GIT_AUTOCOMMIT: "1"
           SIGNAL_MAX_POSITION_PCT: "0.20"
-        run: python signals.py --hours 0 --end-after 24
-      - name: Sonuçları kaydet
+          SIGNAL_MAX_OPEN: "5"
         run: |
           git config user.name "sinyal-botu"
           git config user.email "sinyal-botu@users.noreply.github.com"
-          git add signals.jsonl rapor.md 2>/dev/null || true
-          git diff --cached --quiet || git commit -m "Sinyal turu $(date -u +%Y-%m-%dT%H:%MZ)"
-          git pull --rebase && git push
+          python live.py --minutes 57 --end-after 24

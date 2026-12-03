@@ -16,3 +16,30 @@ def fetch_klines(symbol, interval="1h", limit=100, since_ms=None):
     with urllib.request.urlopen(url, timeout=20) as r:
         rows = json.load(r)
     return [[int(k[0]), float(k[1]), float(k[2]), float(k[3]), float(k[4]), float(k[5])] for k in rows]
+
+
+STABLES = {"USDC", "FDUSD", "TUSD", "USDP", "DAI", "BUSD", "EUR", "AEUR", "USD1", "PYUSD",
+           "RLUSD", "XUSD", "USDE", "EURI", "PAXG", "WBTC", "WBETH", "BFUSD"}
+
+
+def _get(path, params=None):
+    url = "https://data-api.binance.vision/api/v3/" + path
+    if params:
+        url += "?" + urllib.parse.urlencode(params)
+    with urllib.request.urlopen(url, timeout=20) as r:
+        return json.load(r)
+
+
+def top_usdt_symbols(n=20):
+    """24 saatlik işlem hacmine göre en likit n USDT paritesi (stabil coin ve kaldıraçlı tokenlar hariç)."""
+    rows = _get("ticker/24hr")
+    out = []
+    for r in rows:
+        s = r["symbol"]
+        if not s.endswith("USDT"):
+            continue
+        base = s[:-4]
+        if base in STABLES or base.endswith(("UP", "DOWN", "BULL", "BEAR")) or float(r["lastPrice"]) <= 0:
+            continue
+        out.append((float(r["quoteVolume"]), base))
+    return [f"{b}/USDT" for _, b in sorted(out, reverse=True)[:n]]

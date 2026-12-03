@@ -10,6 +10,12 @@ COIN_WORDS = {
     "BNB": ["bnb", "binance coin"],
     "XRP": ["xrp", "ripple"],
     "DOGE": ["doge", "dogecoin"],
+    "ADA": ["ada", "cardano"], "AVAX": ["avax", "avalanche"], "LINK": ["chainlink"],
+    "DOT": ["polkadot"], "TRX": ["trx", "tron"], "LTC": ["ltc", "litecoin"], "SUI": ["sui"],
+    "PEPE": ["pepe"], "SHIB": ["shib", "shiba"], "TON": ["toncoin"], "NEAR": ["near protocol"],
+    "APT": ["aptos"], "ARB": ["arbitrum"], "OP": ["optimism"], "UNI": ["uniswap"],
+    "BCH": ["bch", "bitcoin cash"], "WIF": ["dogwifhat"], "FET": ["fetch.ai"], "ENA": ["ethena"],
+    "TAO": ["bittensor"], "HBAR": ["hbar", "hedera"], "XLM": ["stellar", "xlm"],
 }
 MARKET_WORDS = ["crypto", "kripto", "market", "altcoin", "fed", "etf", "stablecoin"]
 POSITIVE = ["surge", "soar", "rally", "jump", "gain", "record", "all-time high", "ath", "bullish",
@@ -67,7 +73,10 @@ class RuleBrain:
             moods.append(pos - neg)
             general = _has(low, MARKET_WORDS) > 0
             for c in coins:
-                own = _has(low, COIN_WORDS.get(c, [c.lower()])) > 0
+                words = COIN_WORDS.get(c, []) + [c.lower()]
+                own = any(re.search(r"\b" + re.escape(w) + r"\b", low) for w in words)
+                if c == "BTC" and "bitcoin cash" in low:
+                    own = False
                 w = 1.0 if own else 0.4 if general else 0
                 if w:
                     stats[c][0] += pos * w

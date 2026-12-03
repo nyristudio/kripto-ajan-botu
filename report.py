@@ -89,13 +89,46 @@ def leverage_section(done):
     return L
 
 
+def live_log(rows):
+    """Canlı takipte açılan sanal pozisyonların giriş/çıkış saatleri: Binance grafiğinden kontrol için."""
+    live = [r for r in rows if r.get("type") == "signal" and r["stage"] == "ONAYLANDI"]
+    if not live:
+        return []
+    fmt = lambda ts: dt.datetime.fromisoformat(ts).astimezone().strftime("%d.%m %H:%M")
+    L = ["", "## Canlı işlem günlüğü (Binance'ten saatine bakarak kontrol et)",
+         "| Giriş | Coin | Yön | Kaldıraç | Giriş fiyatı | Stop | Hedef | Çıkış | Çıkış fiyatı | Sebep | Teminat getirisi |",
+         "|---|---|---|---|---|---|---|---|---|---|---|"]
+    for r in live:
+        ex = r.get("exit")
+        yon = "LONG (AL)" if r["action"] == "BUY" else "SHORT (SAT)"
+        sl = f"{float(r['stop_loss']):.6g}" if r.get("stop_loss") else "-"
+        tp = f"{float(r['take_profit']):.6g}" if r.get("take_profit") else "-"
+        if ex:
+            L.append(f"| {fmt(r['ts'])} | {r['symbol']} | {yon} | {r.get('leverage') or 1}x | {r['price']:.6g} | {sl} | {tp} | "
+                     f"{fmt(ex['ts'])} | {ex['exit_price']:.6g} | {ex['reason']} | {ex['margin_return_pct']:+.1f}% |")
+        else:
+            L.append(f"| {fmt(r['ts'])} | {r['symbol']} | {yon} | {r.get('leverage') or 1}x | {r['price']:.6g} | {sl} | {tp} | "
+                     f"açık | - | - | - |")
+    return L
+
+
 def pct(a, b):
     return f"%{100 * a / b:.0f}" if b else "-"
 
 
-def build(signals, fetch, horizon_h, now):
+def build(signals, fetch, horizon_h, now, exits=None):
+    exits = exits or {}
     rows = []
     for s in signals:
+        ex = exits.get(s.get("id"))
+        if ex:  # canlı takipte kapanmış pozisyon: gerçek çıkış kaydını kullan
+            m = ex["price_move_pct"] / 100
+            rows.append(dict(s, result="DOĞRU" if m > 0 else "YANLIŞ", move=m, exit_move=m, exit=ex))
+            continue
+        if s.get("type") == "signal" and s["stage"] == "ONAYLANDI" and \
+                now - dt.datetime.fromisoformat(s["ts"]) < dt.timedelta(hours=horizon_h):
+            rows.append(dict(s, result="AÇIK", move=None, exit_move=None))
+            continue
         since = int(dt.datetime.fromisoformat(s["ts"]).timestamp() * 1000)
         try:
             candles = fetch(s["symbol"], since, int(horizon_h * 4) + 1)
@@ -110,8 +143,8 @@ def build(signals, fetch, horizon_h, now):
 
     L = [f"# Sinyal Doğruluk Raporu",
          f"Oluşturulma: {now.astimezone():%Y-%m-%d %H:%M}  |  Değerlendirme süresi: {horizon_h} saat",
-         f"Toplam sinyal: {len(rows)}  |  Puanlanan: {len(done)}  |  Bekleyen: "
-         f"{sum(r['result'] == 'BEKLİYOR' for r in rows)}", ""]
+         f"Toplam sinyal: {len(rows)}  |  Puanlanan: {len(done)}  |  Bekleyen/açık: "
+         f"{sum(r['result'] in ('BEKLİYOR', 'AÇIK') for r in rows)}", ""]
 
     if done:
         L += [f"**Genel isabet: {ok(done)}/{len(done)} ({pct(ok(done), len(done))})**", ""]
@@ -142,13 +175,14 @@ def build(signals, fetch, horizon_h, now):
             L.append(f"| {sym} | {ok(rs)} | {len(rs) - ok(rs)} | {pct(ok(rs), len(rs))} |")
 
     L += leverage_section(done)
+    L += live_log(rows)
     L += ["", "## Tüm sinyaller", "| Zaman | Coin | Sinyal | Kaldıraç | Fiyat | Aşama | Sonuç | Süre sonu hareket |",
           "|---|---|---|---|---|---|---|---|"]
     for r in rows:
         t = dt.datetime.fromisoformat(r["ts"]).astimezone().strftime("%d.%m %H:%M")
         mv = f"{r['move'] * 100:+.2f}%" if r["move"] is not None else "-"
         lv = f"{r['leverage']}x" if r.get("leverage") else "-"
-        L.append(f"| {t} | {r['symbol']} | {r['action']} | {lv} | {r['price']} | {r['stage']} | {r['result']} | {mv} |")
+        L.append(f"| {t} | {r["symbol"]} | {r["action"]} | {lv} | {r["price"]:.6g} | {r['stage']} | {r['result']} | {mv} |")
     L += ["", "_Not: Bir günlük sonuç istatistiksel olarak çok küçük bir örnektir; şansla da yüksek/düşük çıkabilir._"]
     return "\n".join(L)
 
@@ -159,8 +193,10 @@ def main(argv=None):
     ap.add_argument("--file", default="signals.jsonl")
     args = ap.parse_args(argv)
     with open(args.file, encoding="utf-8") as f:
-        signals = [json.loads(l) for l in f if l.strip()]
-    text = build(signals, binance_fetch, args.horizon, dt.datetime.now(dt.timezone.utc))
+        records = [json.loads(l) for l in f if l.strip()]
+    signals = [r for r in records if r.get("type") != "exit"]
+    exits = {r["id"]: r for r in records if r.get("type") == "exit"}
+    text = build(signals, binance_fetch, args.horizon, dt.datetime.now(dt.timezone.utc), exits)
     with open("rapor.md", "w", encoding="utf-8") as f:
         f.write(text)
     print(text)
