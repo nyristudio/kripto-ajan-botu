@@ -39,7 +39,14 @@ def top_usdt_symbols(n=20):
         if not s.endswith("USDT"):
             continue
         base = s[:-4]
-        if base in STABLES or base.endswith(("UP", "DOWN", "BULL", "BEAR")) or float(r["lastPrice"]) <= 0:
+        price, chg = float(r["lastPrice"]), abs(float(r["priceChangePercent"]))
+        hi, lo = float(r["highPrice"]), float(r["lowPrice"])
+        if base in STABLES or base.endswith(("UP", "DOWN", "BULL", "BEAR", "USD")) or price <= 0:
+            continue
+        # Stabil coin tespiti: fiyat 1$ civarında ve gün içi aralık çok dar ise ele
+        if 0.95 <= price <= 1.05 and (hi - lo) / price < 0.01:
+            continue
+        if lo <= 0 or (hi - lo) / lo < 0.005:  # hiç hareket etmeyen parite
             continue
         out.append((float(r["quoteVolume"]), base))
     return [f"{b}/USDT" for _, b in sorted(out, reverse=True)[:n]]
