@@ -2,6 +2,30 @@
 
 Açık pozisyonlar her dakika tartışılır. Burada en az bir ajanın 'kapat' dediği ya da kapatılan pozisyonlar var (en yeni üstte).
 
+### 17:57 · LTC SHORT 15x · teminat %-8.0 · KAPATILDI
+- **Trader:** Son 5 ve 15 dakika aleyhimize (-0.23% / -0.10%), kısa ortalamalar da döndü. Bu hareket devam eder gibi: kapatalım.
+- **Risk Ajanı:** Teminat getirisi %-8.0 (zirve %-3.4). Sınırlar içinde.
+- **Kırmızı Takım:** Geri çekilme (%4.6) normal oynamanın (~%2.0) çok üstünde. Gürültü değil, katılıyorum.
+- **Yönetici:** 2/3 kapat oyu. KAPATIYORUZ (zarar kes).
+
+### 17:57 · ADA SHORT 15x · teminat %-12.4 · KAPATILDI
+- **Trader:** Karışık sinyal (5 dk -0.36%, 15 dk +0.07%). Şimdilik devam.
+- **Risk Ajanı:** Teminatta %-12.4 zarar var ve trend aleyhte. Stop'u beklemeden zararı keselim.
+- **Kırmızı Takım:** Geri çekilme (%9.8) normal oynamanın (~%3.0) çok üstünde. Gürültü değil, katılıyorum.
+- **Yönetici:** 2/3 kapat oyu. KAPATIYORUZ (zarar kes).
+
+### 17:57 · NEAR SHORT 15x · teminat %-20.7 · KAPATILDI
+- **Trader:** Karışık sinyal (5 dk -0.55%, 15 dk -0.00%). Şimdilik devam.
+- **Risk Ajanı:** Teminatta %-20.7 zarar var ve trend aleyhte. Stop'u beklemeden zararı keselim.
+- **Kırmızı Takım:** Geri çekilme (%20.6) normal oynamanın (~%4.4) çok üstünde. Gürültü değil, katılıyorum.
+- **Yönetici:** 2/3 kapat oyu. KAPATIYORUZ (zarar kes).
+
+### 17:55 · UNI SHORT 15x · teminat %-5.4 · KAPATILDI
+- **Trader:** Son 5 ve 15 dakika aleyhimize (-0.19% / -0.07%), kısa ortalamalar da döndü. Bu hareket devam eder gibi: kapatalım.
+- **Risk Ajanı:** Teminat getirisi %-5.4 (zirve %+2.8). Sınırlar içinde.
+- **Kırmızı Takım:** Geri çekilme (%8.2) normal oynamanın (~%3.2) çok üstünde. Gürültü değil, katılıyorum.
+- **Yönetici:** 2/3 kapat oyu. KAPATIYORUZ (zarar kes).
+
 ### 17:52 · LINK SHORT 15x · teminat %+2.9 · KAPATILDI
 - **Trader:** Karışık sinyal (5 dk -0.48%, 15 dk +0.28%). Şimdilik devam.
 - **Risk Ajanı:** Zirvede teminat getirisi %+10.4 idi, şimdi %+2.9. Zirve kârın %72 kadarı geri gitti; kalanı cebe koyalım.
