@@ -1,7 +1,7 @@
 # Sinyal Doğruluk Raporu
-Oluşturulma: 2026-12-04 11:38  |  Değerlendirme süresi: 4 saat
+Oluşturulma: 2026-12-04 12:08  |  Değerlendirme süresi: 4 saat
 Takip edilen coinler: BTC, ETH, SOL, ZEC, XRP, NEAR, BNB, HYPE, PEPE, DOGE, STRK, UNI, SUI, ENA, TRX, ADA, ALGO, LINK, LTC, TAO
-Toplam sinyal: 77  |  Puanlanan: 14  |  Bekleyen/açık: 63
+Toplam sinyal: 80  |  Puanlanan: 14  |  Bekleyen/açık: 66
 
 **Genel isabet: 9/14 (%64)**
 
@@ -54,6 +54,7 @@ En iyi işlem: ZEC/USDT SELL 9x → +6.11$ · En kötü işlem: BTC/USDT SELL 11
 | 04.12 11:37 | BTC/USDT | SHORT (SAT) | 10x | 51033.8 | 52053.3 | 48994.9 | açık | - | - | - |
 | 04.12 11:37 | XRP/USDT | SHORT (SAT) | 11x | 0.8263 | 0.84055 | 0.7978 | açık | - | - | - |
 | 04.12 11:37 | NEAR/USDT | SHORT (SAT) | 10x | 3.29 | 3.3558 | 3.1584 | açık | - | - | - |
+| 04.12 11:43 | SOL/USDT | SHORT (SAT) | 12x | 66.73 | 67.7844 | 64.6213 | açık | - | - | - |
 
 ## Tüm sinyaller
 | Zaman | Coin | Sinyal | Kaldıraç | Fiyat | Aşama | Sonuç | Süre sonu hareket |
@@ -135,5 +136,8 @@ En iyi işlem: ZEC/USDT SELL 9x → +6.11$ · En kötü işlem: BTC/USDT SELL 11
 | 04.12 11:37 | LINK/USDT | SELL | 20x | 8.458 | risk reddetti | BEKLİYOR | - |
 | 04.12 11:37 | LTC/USDT | SELL | 20x | 39.4 | risk reddetti | BEKLİYOR | - |
 | 04.12 11:37 | TAO/USDT | SELL | 20x | 168.2 | risk reddetti | BEKLİYOR | - |
+| 04.12 11:43 | SOL/USDT | SELL | 12x | 66.73 | ONAYLANDI | AÇIK | - |
+| 04.12 11:43 | HYPE/USDT | SELL | 20x | 61.56 | risk reddetti | BEKLİYOR | - |
+| 04.12 11:43 | TRX/USDT | SELL | 20x | 0.2801 | risk reddetti | BEKLİYOR | - |
 
 _Not: Bir günlük sonuç istatistiksel olarak çok küçük bir örnektir; şansla da yüksek/düşük çıkabilir._
