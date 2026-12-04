@@ -2,6 +2,30 @@
 
 Açık pozisyonlar her dakika tartışılır. Burada en az bir ajanın 'kapat' dediği ya da kapatılan pozisyonlar var (en yeni üstte).
 
+### 14:46 · TRX SHORT 15x · teminat %+1.2 · KAPATILDI
+- **Trader:** Son 5 ve 15 dakika aleyhimize (-0.07% / -0.18%), kısa ortalamalar da döndü. Bu hareket devam eder gibi: kapatalım.
+- **Risk Ajanı:** Teminat getirisi %+1.2 (zirve %+3.8). Sınırlar içinde.
+- **Kırmızı Takım:** Geri çekilme (%2.7) normal oynamanın (~%0.5) çok üstünde. Gürültü değil, katılıyorum.
+- **Yönetici:** 2/3 kapat oyu. KAPATIYORUZ (kâr koruma).
+
+### 14:45 · ADA SHORT 15x · teminat %-1.5 · KAPATILDI
+- **Trader:** Son 5 ve 15 dakika aleyhimize (-0.07% / -0.44%), kısa ortalamalar da döndü. Bu hareket devam eder gibi: kapatalım.
+- **Risk Ajanı:** Teminat getirisi %-1.5 (zirve %+0.7). Sınırlar içinde.
+- **Kırmızı Takım:** Geri çekilme (%2.2) normal oynamanın (~%1.0) çok üstünde. Gürültü değil, katılıyorum.
+- **Yönetici:** 2/3 kapat oyu. KAPATIYORUZ (zarar kes).
+
+### 14:45 · BTC SHORT 17x · teminat %-8.3 · KAPATILDI
+- **Trader:** Son 5 ve 15 dakika aleyhimize (-0.18% / -0.50%), kısa ortalamalar da döndü. Bu hareket devam eder gibi: kapatalım.
+- **Risk Ajanı:** Teminat getirisi %-8.3 (zirve %+0.2). Sınırlar içinde.
+- **Kırmızı Takım:** Geri çekilme (%8.5) normal oynamanın (~%0.9) çok üstünde. Gürültü değil, katılıyorum.
+- **Yönetici:** 2/3 kapat oyu. KAPATIYORUZ (zarar kes).
+
+### 14:45 · LTC SHORT 15x · teminat %+3.8 · KAPATILDI
+- **Trader:** Karışık sinyal (5 dk -0.15%, 15 dk -0.13%). Şimdilik devam.
+- **Risk Ajanı:** Zirvede teminat getirisi %+7.3 idi, şimdi %+3.8. Zirve kârın %47 kadarı geri gitti; kalanı cebe koyalım.
+- **Kırmızı Takım:** Geri çekilme (%3.4) normal oynamanın (~%0.6) çok üstünde. Gürültü değil, katılıyorum.
+- **Yönetici:** 2/3 kapat oyu. KAPATIYORUZ (kâr koruma).
+
 ### 14:44 · BNB SHORT 15x · teminat %-3.1 · KAPATILDI
 - **Trader:** Son 5 ve 15 dakika aleyhimize (-0.10% / -0.41%), kısa ortalamalar da döndü. Bu hareket devam eder gibi: kapatalım.
 - **Risk Ajanı:** Teminat getirisi %-3.1 (zirve %-1.3). Sınırlar içinde.
