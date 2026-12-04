@@ -1,21 +1,23 @@
-# Anlık durum — 04.12.2026 13:34
+# Anlık durum — 04.12.2026 13:38
 
-## 💰 100$ → 95.61$ (-4.39$)
+## 💰 100$ → 98.33$ (-1.67$)
 
-- Kapanan işlemler (15 adet): **-2.57$**
-- Açık pozisyonlar (3 adet, şu an kapatılsa): **-1.82$**
-- Kasa: 97.43$ · pozisyonlarda teminat: 52.30$ · boş: 45.13$
+- Kapanan işlemler (18 adet): **-3.45$**
+- Açık pozisyonlar (2 adet, şu an kapatılsa): **+1.78$**
+- Kasa: 96.55$ · pozisyonlarda teminat: 56.27$ · boş: 40.28$
 
 ## Açık pozisyonlar
-| Coin | Yön | Giriş saati | Giriş | Şu an | Stop | Hedef | K/Z |
+| Coin | Yön | Giriş saati | Giriş | Şu an | Stop | İlk hedef | K/Z |
 |---|---|---|---|---|---|---|---|
-| BTC | SHORT 10x | 11:37 | 51033.8 | 51602.6 | 52053.3 | 48994.9 | -2.16$ |
-| XRP | SHORT 11x | 11:37 | 0.8263 | 0.8223 | 0.84055 | 0.7978 | +0.72$ |
-| NEAR | SHORT 10x | 11:37 | 3.29 | 3.294 | 3.3558 | 3.1584 | -0.39$ |
+| XRP | SHORT 19x | 13:35 | 0.8204 | 0.8189 | 0.83315 | 0.7949 | +0.55$ |
+| NEAR | SHORT 15x | 13:35 | 3.287 | 3.271 | 3.35274 | 3.15552 | +1.23$ |
 
 ## Son kapanan işlemler
 | Çıkış saati | Coin | Yön | Sebep | Çıkış fiyatı | K/Z |
 |---|---|---|---|---|---|
+| 04.12 13:35 | BTC | SHORT | AJAN KARARI (zarar kes) | 51520.1 | -1.87$ |
+| 04.12 13:35 | XRP | SHORT | AJAN KARARI (kâr koruma) | 0.8208 | +1.06$ |
+| 04.12 13:35 | NEAR | SHORT | AJAN KARARI (zarar kes) | 3.288 | -0.07$ |
 | 04.12 13:26 | BNB | SHORT | STOP | 504.402 | -2.71$ |
 | 04.12 13:26 | SUI | SHORT | STOP | 0.642 | -0.46$ |
 | 04.12 13:24 | HYPE | SHORT | STOP | 62.9952 | -1.79$ |
@@ -23,8 +25,7 @@
 | 04.12 13:22 | DOGE | SHORT | STOP | 0.05576 | -1.17$ |
 | 04.12 13:21 | ETH | SHORT | STOP | 1569.68 | -3.62$ |
 | 04.12 13:21 | SOL | SHORT | STOP | 67.7844 | -3.39$ |
-| 04.12 11:33 | BTC | SHORT | STOP | 51214.8 | -3.58$ |
-| 04.12 11:26 | XRP | SHORT | HEDEF | 0.8213 | +4.41$ |
-| 04.12 11:26 | BNB | SHORT | HEDEF | 498.952 | +3.38$ |
+
+Komitenin son tartışmaları: tartisma.md
 
 _Bot bu dosyayı her dakika günceller. Gerçek işlem yoktur, sanal 100$ hesaptır._
