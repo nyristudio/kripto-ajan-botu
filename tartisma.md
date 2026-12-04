@@ -2,6 +2,12 @@
 
 Açık pozisyonlar her dakika tartışılır. Burada en az bir ajanın 'kapat' dediği ya da kapatılan pozisyonlar var (en yeni üstte).
 
+### 20:42 · ADA SHORT 15x · teminat %+13.8 · KAPATILDI
+- **Trader:** Karışık sinyal (5 dk -0.07%, 15 dk +0.80%). Şimdilik devam.
+- **Risk Ajanı:** Zirvede teminat getirisi %+19.3 idi, şimdi %+13.8. Zirve kârın %28 kadarı geri gitti; kalanı cebe koyalım.
+- **Kırmızı Takım:** Geri çekilme (%5.5) normal oynamanın (~%1.7) çok üstünde. Gürültü değil, katılıyorum.
+- **Yönetici:** 2/3 kapat oyu. KAPATIYORUZ (kâr koruma).
+
 ### 20:41 · LTC SHORT 15x · teminat %+9.7 · KAPATILDI
 - **Trader:** Momentum hâlâ bizden yana (5 dk +0.16%). Devam.
 - **Risk Ajanı:** Zirvede teminat getirisi %+13.2 idi, şimdi %+9.7. Zirve kârın %26 kadarı geri gitti; kalanı cebe koyalım.
