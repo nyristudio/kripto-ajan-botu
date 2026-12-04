@@ -35,6 +35,7 @@ jobs:
           MIN_LEVERAGE: "15"
           MAX_LEVERAGE: "30"
           MAX_MARGIN_LOSS_PCT: "0.30"
+          COMMITTEE: "0"   # kâr koruma / zarar kes kapalı: pozisyonlar hedef, stop ya da 4 saatte kapanır
         run: |
           git config user.name "sinyal-botu"
           git config user.email "sinyal-botu@users.noreply.github.com"

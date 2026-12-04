@@ -21,6 +21,7 @@ import signals as S
 import committee
 from collections import deque
 
+COMMITTEE = os.getenv("COMMITTEE", "1") == "1"  # kâr koruma / zarar kes komitesi
 LAST_SENT = {}                 # son taramadaki haber duygu puanları
 DEBATES = deque(maxlen=40)     # son komite tartışmaları (tartisma.md)
 
@@ -95,6 +96,7 @@ def track(positions):
             print(f"  {p['symbol']} izlenemedi: {e}")
             continue
         sl, buy = float(p["stop_loss"]), p["action"] == "BUY"
+        tp = float(p["take_profit"])
         done = False
         for ts, o, h, l, c, v in cs:
             if ts < int(t0.timestamp() * 1000):
@@ -104,6 +106,8 @@ def track(positions):
                 close(p, o, f"SÜRE DOLDU ({MAX_HOLD_H}s)", when); done = True; break
             if (l <= sl if buy else h >= sl):  # sert stop güvenlik için yerinde
                 close(p, sl, "STOP", when); done = True; break
+            if not COMMITTEE and (h >= tp if buy else l <= tp):  # komite kapalıyken hedefte kapat
+                close(p, tp, "HEDEF", when); done = True; break
             p["_peak"] = max(p.get("_peak", -999.0), committee.margin_ret(p, c))
         if done:
             del positions[pid]
@@ -112,6 +116,8 @@ def track(positions):
         if cs:
             p["_checked"] = cs[-1][0]  # son tamamlanmamış mumu bir sonraki kontrolde tekrar okur
             p["_last"] = cs[-1][4]     # anlık fiyat
+        if not COMMITTEE:
+            continue
         try:
             recent = fetch_klines(p["symbol"], "1m", limit=30)
         except Exception:
