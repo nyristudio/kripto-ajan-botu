@@ -1,18 +1,18 @@
-# Anlık durum — 04.12.2026 16:48
+# Anlık durum — 04.12.2026 16:50
 
-## 💰 100$ → 57.19$ (-42.81$)
+## 💰 100$ → 58.80$ (-41.20$)
 
 - Kapanan işlemler (139 adet): **-44.96$**
-- Açık pozisyonlar (4 adet, şu an kapatılsa): **+2.15$**
+- Açık pozisyonlar (4 adet, şu an kapatılsa): **+3.76$**
 - Kasa: 55.04$ · pozisyonlarda teminat: 55.05$ · boş: 0.00$
 
 ## Açık pozisyonlar
 | Coin | Yön | Giriş saati | Giriş | Şu an | Stop | İlk hedef | K/Z |
 |---|---|---|---|---|---|---|---|
-| BTC | SHORT 15x | 16:39 | 52457.7 | 52358.6 | 53326.8 | 50719.3 | +0.19$ |
-| SOL | SHORT 15x | 16:39 | 66.4 | 66.14 | 67.4757 | 64.2487 | +0.65$ |
-| BNB | SHORT 15x | 16:41 | 512.05 | 510.27 | 518.444 | 499.261 | +0.48$ |
-| HYPE | SHORT 15x | 16:41 | 64.54 | 64.2 | 65.7519 | 62.1163 | +0.83$ |
+| BTC | SHORT 15x | 16:39 | 52457.7 | 52309.4 | 53326.8 | 50719.3 | +0.39$ |
+| SOL | SHORT 15x | 16:39 | 66.4 | 65.99 | 67.4757 | 64.2487 | +1.16$ |
+| BNB | SHORT 15x | 16:41 | 512.05 | 509.55 | 518.444 | 499.261 | +0.75$ |
+| HYPE | SHORT 15x | 16:41 | 64.54 | 63.99 | 65.7519 | 62.1163 | +1.45$ |
 
 ## Son kapanan işlemler
 | Çıkış saati | Coin | Yön | Sebep | Çıkış fiyatı | K/Z |
