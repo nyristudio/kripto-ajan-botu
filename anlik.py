@@ -1,27 +1,52 @@
-"""Anlık durum: kapanan işlemlerin kârı + açık pozisyonların şu anki (gerçekleşmemiş) kârı."""
+"""Anlık durum: kapanan işlemlerin kârı + açık pozisyonların şu anki (gerçekleşmemiş) kârı.
+Canlı takip botu bu dosyayı her dakika günceller. Elle: python anlik.py"""
 import datetime as dt
 import json
 
-from binance_data import _get
-
 FEE = 0.0005
-R = [json.loads(l) for l in open("signals.jsonl", encoding="utf-8")]
-ex = {r["id"]: r for r in R if r.get("type") == "exit"}
-open_ = [r for r in R if r.get("type") == "signal" and r["stage"] == "ONAYLANDI" and r["id"] not in ex]
-realized = sum(e["pnl_usd_on_100"] for e in ex.values())
-now = dt.datetime.now().strftime("%d.%m %H:%M")
-L = [f"# Anlık durum ({now})", "", "| Coin | Yön | Kaldıraç | Giriş | Şu an | Teminat getirisi | K/Z ($) |", "|---|---|---|---|---|---|---|"]
-unreal = 0.0
-for p in open_:
-    price = float(_get("ticker/price", {"symbol": p["symbol"].replace("/", "")})["price"])
-    m = price / p["price"] - 1
-    d = m if p["action"] == "BUY" else -m
-    lev = p.get("leverage") or 1
-    pnl = 100 * (p.get("size_pct") or 0.1) * lev * (d - 2 * FEE)
-    unreal += pnl
-    L.append(f"| {p['symbol']} | {'LONG' if p['action'] == 'BUY' else 'SHORT'} | {lev}x | {p['price']:.6g} | {price:.6g} | {(d - 2*FEE)*lev*100:+.1f}% | {pnl:+.2f} |")
-L += ["", f"Kapanan işlemler: {len(ex)} adet, {realized:+.2f}$",
-      f"Açık pozisyonlar (şu an kapatılsa): {unreal:+.2f}$",
-      f"**Toplam: 100$ → {100 + realized + unreal:.2f}$ ({(realized + unreal):+.2f}$)**"]
-open("anlik.md", "w", encoding="utf-8").write("\n".join(L) + "\n")
-print("\n".join(L))
+
+
+def build(records, price_of):
+    ex = {r["id"]: r for r in records if r.get("type") == "exit"}
+    open_ = [r for r in records if r.get("type") == "signal" and r["stage"] == "ONAYLANDI" and r["id"] not in ex]
+    realized = sum(e["pnl_usd_on_100"] for e in ex.values())
+    unreal, rows = 0.0, []
+    for p in open_:
+        try:
+            price = float(price_of(p["symbol"]))
+        except Exception:
+            continue
+        m = price / p["price"] - 1
+        d = m if p["action"] == "BUY" else -m
+        lev = p.get("leverage") or 1
+        pnl = 100 * (p.get("size_pct") or 0.1) * lev * (d - 2 * FEE)
+        unreal += pnl
+        since = dt.datetime.fromisoformat(p["ts"]).astimezone().strftime("%H:%M")
+        rows.append(f"| {p['symbol'].split('/')[0]} | {'LONG' if p['action'] == 'BUY' else 'SHORT'} {lev}x | {since} | "
+                    f"{p['price']:.6g} | {price:.6g} | {float(p['stop_loss']):.6g} | {float(p['take_profit']):.6g} | {pnl:+.2f}$ |")
+    tz = dt.datetime.now().astimezone()
+    total = 100 + realized + unreal
+    L = [f"# Anlık durum — {tz:%d.%m.%Y %H:%M}", "",
+         f"## 💰 100$ → {total:.2f}$ ({realized + unreal:+.2f}$)", "",
+         f"- Kapanan işlemler ({len(ex)} adet): **{realized:+.2f}$**",
+         f"- Açık pozisyonlar ({len(rows)} adet, şu an kapatılsa): **{unreal:+.2f}$**", ""]
+    if rows:
+        L += ["## Açık pozisyonlar", "| Coin | Yön | Giriş saati | Giriş | Şu an | Stop | Hedef | K/Z |",
+              "|---|---|---|---|---|---|---|---|"] + rows
+    closed = sorted(ex.values(), key=lambda e: e["ts"], reverse=True)[:10]
+    if closed:
+        L += ["", "## Son kapanan işlemler", "| Çıkış saati | Coin | Yön | Sebep | Çıkış fiyatı | K/Z |", "|---|---|---|---|---|---|"]
+        for e in closed:
+            t = dt.datetime.fromisoformat(e["ts"]).astimezone().strftime("%d.%m %H:%M")
+            L.append(f"| {t} | {e['symbol'].split('/')[0]} | {'LONG' if e['action'] == 'BUY' else 'SHORT'} | "
+                     f"{e['reason']} | {e['exit_price']:.6g} | {e['pnl_usd_on_100']:+.2f}$ |")
+    L += ["", "_Bot bu dosyayı her dakika günceller. Gerçek işlem yoktur, sanal 100$ hesaptır._"]
+    return "\n".join(L) + "\n"
+
+
+if __name__ == "__main__":
+    from binance_data import _get
+    recs = [json.loads(l) for l in open("signals.jsonl", encoding="utf-8") if l.strip()]
+    text = build(recs, lambda s: _get("ticker/price", {"symbol": s.replace("/", "")})["price"])
+    open("anlik.md", "w", encoding="utf-8").write(text)
+    print(text)

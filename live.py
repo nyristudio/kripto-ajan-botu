@@ -23,7 +23,7 @@ SCAN_EVERY = 300        # 5 dakikada bir ajan turu
 TRACK_EVERY = 60        # her dakika açık pozisyon kontrolü
 MAX_HOLD_H = 4          # pozisyon en fazla 4 saat açık kalır
 NEWS_EVERY = 900        # haberler 15 dakikada bir yenilenir
-COMMIT_EVERY = 600      # 10 dakikada bir sonuçları GitHub'a kaydet
+COMMIT_EVERY = 90       # ~1,5 dakikada bir sonuçları GitHub'a kaydet (anlik.md güncel kalsın)
 REPORT_EVERY = 1800     # 30 dakikada bir raporu yenile
 FEE = 0.0005
 
@@ -90,7 +90,8 @@ def track(positions):
         if done:
             del positions[pid]
         elif cs:
-            p["_checked"] = cs[-1][0]  # son tamamlanmamış mumu bir sonraki kontrolde tekrar okur
+            p["_checked"] = cs[-1][0]
+            p["_last"] = cs[-1][4]  # anlık fiyat  # son tamamlanmamış mumu bir sonraki kontrolde tekrar okur
 
 
 def scan(mkt, agents, positions, recent):
@@ -148,12 +149,29 @@ def scan(mkt, agents, positions, recent):
 def git_save(msg):
     if os.getenv("GIT_AUTOCOMMIT") != "1":
         return
-    files = [f for f in (S.SIGNALS_FILE, "rapor.md", "coins.txt") if os.path.exists(f)]
+    files = [f for f in (S.SIGNALS_FILE, "rapor.md", "coins.txt", "anlik.md") if os.path.exists(f)]
     subprocess.run(["git", "add", *files])
     if subprocess.run(["git", "diff", "--cached", "--quiet"]).returncode != 0:
         subprocess.run(["git", "commit", "-qm", msg])
         subprocess.run(["git", "pull", "-q", "--rebase"])
         subprocess.run(["git", "push", "-q"])
+
+
+def write_status(positions):
+    """anlik.md: açık pozisyonların şu anki fiyatıyla kâr/zarar. Her dakika yazılır."""
+    try:
+        import anlik
+        last = {p["symbol"]: p["_last"] for p in positions.values() if p.get("_last")}
+
+        def price_of(sym):
+            if sym in last:
+                return last[sym]
+            from binance_data import _get
+            return _get("ticker/price", {"symbol": sym.replace("/", "")})["price"]
+        with open("anlik.md", "w", encoding="utf-8") as f:
+            f.write(anlik.build(load_records(), price_of))
+    except Exception as e:
+        print(f"Anlık durum yazılamadı: {e!r}")
 
 
 def make_report():
@@ -221,6 +239,7 @@ def main():
                     print("  24 saat doldu: yeni pozisyon açılmıyor, açıklar izleniyor.")
                 else:
                     scan(mkt, agents, positions, recent)
+            write_status(positions)
             if time.time() - last["report"] >= REPORT_EVERY:
                 last["report"] = time.time(); make_report()
             if time.time() - last["commit"] >= COMMIT_EVERY:
