@@ -1,20 +1,22 @@
-# Anlık durum — 05.12.2026 02:20
+# Anlık durum — 05.12.2026 02:22
 
-## 💰 100$ → 110.19$ (+10.19$)
+## 💰 100$ → 90.81$ (-9.19$)
 
-- Kapanan işlemler (391 adet): **+21.50$**
-- Açık pozisyonlar (2 adet, şu an kapatılsa): **-11.31$**
-- Kasa: 121.50$ · pozisyonlarda teminat: 121.50$ · boş: 0.00$
+- Kapanan işlemler (392 adet): **+2.36$**
+- Açık pozisyonlar (3 adet, şu an kapatılsa): **-11.55$**
+- Kasa: 102.36$ · pozisyonlarda teminat: 102.35$ · boş: 0.01$
 
 ## Açık pozisyonlar
 | Coin | Yön | Giriş saati | Giriş | Şu an | Stop | İlk hedef | K/Z |
 |---|---|---|---|---|---|---|---|
-| STRK | SHORT 15x | 02:14 | 0.02983 | 0.03012 | 0.0304266 | 0.0286368 | -9.77$ |
-| NEAR | SHORT 15x | 02:16 | 2.917 | 2.919 | 2.97534 | 2.80032 | -1.54$ |
+| NEAR | SHORT 15x | 02:16 | 2.917 | 2.948 | 2.97534 | 2.80032 | -10.60$ |
+| SOL | SHORT 15x | 02:21 | 56.91 | 56.94 | 58.0482 | 54.6336 | -0.48$ |
+| UNI | SHORT 15x | 02:21 | 3.684 | 3.686 | 3.75768 | 3.53664 | -0.48$ |
 
 ## Son kapanan işlemler
 | Çıkış saati | Coin | Yön | Sebep | Çıkış fiyatı | K/Z |
 |---|---|---|---|---|---|
+| 05.12 02:20 | STRK | SHORT | STOP | 0.0304266 | -19.14$ |
 | 05.12 02:16 | HYPE | SHORT | STOP | 61.3224 | -27.93$ |
 | 05.12 02:14 | STRK | SHORT | STOP | 0.0300696 | -27.93$ |
 | 05.12 02:09 | STRK | SHORT | HEDEF | 0.0279648 | +65.46$ |
@@ -24,7 +26,6 @@
 | 05.12 01:47 | SUI | SHORT | HEDEF | 0.566304 | +37.41$ |
 | 05.12 01:47 | ENA | SHORT | HEDEF | 0.087744 | +10.72$ |
 | 05.12 01:47 | HYPE | SHORT | HEDEF | 59.8944 | +0.87$ |
-| 05.12 01:46 | NEAR | SHORT | HEDEF | 3.08352 | +6.53$ |
 
 Komitenin son tartışmaları: tartisma.md
 
