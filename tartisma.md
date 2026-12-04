@@ -2,6 +2,18 @@
 
 Açık pozisyonlar her dakika tartışılır. Burada en az bir ajanın 'kapat' dediği ya da kapatılan pozisyonlar var (en yeni üstte).
 
+### 21:32 · NEAR SHORT 15x · teminat %-9.5 · KAPATILDI
+- **Trader:** Son 5 ve 15 dakika aleyhimize (-0.34% / -1.26%), kısa ortalamalar da döndü. Bu hareket devam eder gibi: kapatalım.
+- **Risk Ajanı:** Teminat getirisi %-9.5 (zirve %-1.0). Sınırlar içinde.
+- **Kırmızı Takım:** Geri çekilme (%8.4) normal oynamanın (~%3.4) çok üstünde. Gürültü değil, katılıyorum.
+- **Yönetici:** 2/3 kapat oyu. KAPATIYORUZ (zarar kes).
+
+### 21:32 · ANTB LONG 15x · teminat %+19.3 · KAPATILDI
+- **Trader:** Karışık sinyal (5 dk -0.20%, 15 dk +0.92%). Şimdilik devam.
+- **Risk Ajanı:** Zirvede teminat getirisi %+27.2 idi, şimdi %+19.3. Zirve kârın %29 kadarı geri gitti; kalanı cebe koyalım.
+- **Kırmızı Takım:** Geri çekilme (%7.9) normal oynamanın (~%2.5) çok üstünde. Gürültü değil, katılıyorum.
+- **Yönetici:** 2/3 kapat oyu. KAPATIYORUZ (kâr koruma).
+
 ### 21:31 · LTC SHORT 15x · teminat %-5.8 · KAPATILDI
 - **Trader:** Son 5 ve 15 dakika aleyhimize (-0.18% / -0.29%), kısa ortalamalar da döndü. Bu hareket devam eder gibi: kapatalım.
 - **Risk Ajanı:** Teminat getirisi %-5.8 (zirve %+1.2). Sınırlar içinde.
@@ -229,16 +241,4 @@ Açık pozisyonlar her dakika tartışılır. Burada en az bir ajanın 'kapat' d
 - **Risk Ajanı:** Teminat getirisi %+1.9 (zirve %+3.1). Sınırlar içinde.
 - **Kırmızı Takım:** Geri çekilme %1.2, dakikalık normal oynama ~%4.2. Bu gürültü olabilir; erken kapatmayalım.
 - **Yönetici:** 1/3 kapat oyu. Pozisyon açık kalıyor.
-
-### 21:12 · ANTB LONG 15x · teminat %+1.3 · KAPATILDI
-- **Trader:** Son 5 ve 15 dakika aleyhimize (-0.04% / -1.73%), kısa ortalamalar da döndü. Bu hareket devam eder gibi: kapatalım.
-- **Risk Ajanı:** Zirvede teminat getirisi %+5.8 idi, şimdi %+1.3. Zirve kârın %77 kadarı geri gitti; kalanı cebe koyalım.
-- **Kırmızı Takım:** Geri çekilme %4.5, dakikalık normal oynama ~%4.1. Bu gürültü olabilir; erken kapatmayalım.
-- **Yönetici:** 2/3 kapat oyu. KAPATIYORUZ (kâr koruma).
-
-### 21:11 · HYPE SHORT 15x · teminat %-9.0 · KAPATILDI
-- **Trader:** Son 5 ve 15 dakika aleyhimize (-0.50% / -0.26%), kısa ortalamalar da döndü. Bu hareket devam eder gibi: kapatalım.
-- **Risk Ajanı:** Teminat getirisi %-9.0 (zirve %+3.4). Sınırlar içinde.
-- **Kırmızı Takım:** Geri çekilme (%12.4) normal oynamanın (~%4.5) çok üstünde. Gürültü değil, katılıyorum.
-- **Yönetici:** 2/3 kapat oyu. KAPATIYORUZ (zarar kes).
 
