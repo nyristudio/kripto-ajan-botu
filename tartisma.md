@@ -2,6 +2,30 @@
 
 Açık pozisyonlar her dakika tartışılır. Burada en az bir ajanın 'kapat' dediği ya da kapatılan pozisyonlar var (en yeni üstte).
 
+### 16:27 · BTC SHORT 15x · teminat %+0.9 · KAPATILDI
+- **Trader:** Karışık sinyal (5 dk -0.14%, 15 dk -0.17%). Şimdilik devam.
+- **Risk Ajanı:** Zirvede teminat getirisi %+5.3 idi, şimdi %+0.9. Zirve kârın %83 kadarı geri gitti; kalanı cebe koyalım.
+- **Kırmızı Takım:** Geri çekilme (%4.4) normal oynamanın (~%1.2) çok üstünde. Gürültü değil, katılıyorum.
+- **Yönetici:** 2/3 kapat oyu. KAPATIYORUZ (kâr koruma).
+
+### 16:27 · LTC SHORT 29x · teminat %+2.3 · açık kaldı
+- **Trader:** Momentum hâlâ bizden yana (5 dk +0.15%). Devam.
+- **Risk Ajanı:** Zirvede teminat getirisi %+5.2 idi, şimdi %+2.3. Zirve kârın %57 kadarı geri gitti; kalanı cebe koyalım.
+- **Kırmızı Takım:** Geri çekilme %3.0, dakikalık normal oynama ~%1.8. Bu gürültü olabilir; erken kapatmayalım.
+- **Yönetici:** 1/3 kapat oyu. Pozisyon açık kalıyor.
+
+### 16:26 · BTC SHORT 15x · teminat %+3.5 · açık kaldı
+- **Trader:** Momentum hâlâ bizden yana (5 dk +0.02%). Devam.
+- **Risk Ajanı:** Zirvede teminat getirisi %+5.3 idi, şimdi %+3.5. Zirve kârın %34 kadarı geri gitti; kalanı cebe koyalım.
+- **Kırmızı Takım:** Geri çekilme %1.8, dakikalık normal oynama ~%1.2. Bu gürültü olabilir; erken kapatmayalım.
+- **Yönetici:** 1/3 kapat oyu. Pozisyon açık kalıyor.
+
+### 16:26 · LTC SHORT 29x · teminat %+3.7 · açık kaldı
+- **Trader:** Momentum hâlâ bizden yana (5 dk +0.20%). Devam.
+- **Risk Ajanı:** Zirvede teminat getirisi %+5.2 idi, şimdi %+3.7. Zirve kârın %28 kadarı geri gitti; kalanı cebe koyalım.
+- **Kırmızı Takım:** Geri çekilme %1.5, dakikalık normal oynama ~%1.8. Bu gürültü olabilir; erken kapatmayalım.
+- **Yönetici:** 1/3 kapat oyu. Pozisyon açık kalıyor.
+
 ### 16:24 · BTC SHORT 15x · teminat %+2.2 · açık kaldı
 - **Trader:** Son 5 ve 15 dakika aleyhimize (-0.00% / -0.04%), kısa ortalamalar da döndü. Bu hareket devam eder gibi: kapatalım.
 - **Risk Ajanı:** Teminat getirisi %+2.2 (zirve %+3.5). Sınırlar içinde.
