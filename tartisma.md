@@ -2,6 +2,12 @@
 
 Açık pozisyonlar her dakika tartışılır. Burada en az bir ajanın 'kapat' dediği ya da kapatılan pozisyonlar var (en yeni üstte).
 
+### 19:42 · DOGE SHORT 15x · teminat %-5.6 · açık kaldı
+- **Trader:** Son 5 ve 15 dakika aleyhimize (-0.26% / -0.09%), kısa ortalamalar da döndü. Bu hareket devam eder gibi: kapatalım.
+- **Risk Ajanı:** Teminat getirisi %-5.6 (zirve %-3.7). Sınırlar içinde.
+- **Kırmızı Takım:** Geri çekilme %1.9, dakikalık normal oynama ~%1.5. Bu gürültü olabilir; erken kapatmayalım.
+- **Yönetici:** 1/3 kapat oyu. Pozisyon açık kalıyor.
+
 ### 19:40 · LINK SHORT 15x · teminat %+1.9 · KAPATILDI
 - **Trader:** Karışık sinyal (5 dk -0.02%, 15 dk +0.04%). Şimdilik devam.
 - **Risk Ajanı:** Zirvede teminat getirisi %+5.7 idi, şimdi %+1.9. Zirve kârın %66 kadarı geri gitti; kalanı cebe koyalım.
