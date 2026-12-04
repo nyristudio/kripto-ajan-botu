@@ -1,17 +1,21 @@
-# Anlık durum — 04.12.2026 17:27
+# Anlık durum — 04.12.2026 17:30
 
-## 💰 100$ → 63.61$ (-36.39$)
+## 💰 100$ → 63.80$ (-36.20$)
 
 - Kapanan işlemler (146 adet): **-34.26$**
-- Açık pozisyonlar (3 adet, şu an kapatılsa): **-2.13$**
-- Kasa: 65.74$ · pozisyonlarda teminat: 36.27$ · boş: 29.47$
+- Açık pozisyonlar (7 adet, şu an kapatılsa): **-1.93$**
+- Kasa: 65.74$ · pozisyonlarda teminat: 65.72$ · boş: 0.02$
 
 ## Açık pozisyonlar
 | Coin | Yön | Giriş saati | Giriş | Şu an | Stop | İlk hedef | K/Z |
 |---|---|---|---|---|---|---|---|
-| SOL | SHORT 15x | 17:18 | 65.56 | 65.72 | 66.5019 | 63.6763 | -0.62$ |
-| LINK | SHORT 15x | 17:18 | 8.509 | 8.53 | 8.59375 | 8.3395 | -0.63$ |
-| LTC | SHORT 15x | 17:18 | 39.23 | 39.38 | 39.6275 | 38.435 | -0.87$ |
+| SOL | SHORT 15x | 17:18 | 65.56 | 65.64 | 66.5019 | 63.6763 | -0.40$ |
+| LINK | SHORT 15x | 17:18 | 8.509 | 8.515 | 8.59375 | 8.3395 | -0.31$ |
+| LTC | SHORT 15x | 17:18 | 39.23 | 39.35 | 39.6275 | 38.435 | -0.74$ |
+| XRP | SHORT 15x | 17:30 | 0.8214 | 0.8214 | 0.8313 | 0.8016 | -0.11$ |
+| UNI | SHORT 15x | 17:30 | 4.267 | 4.268 | 4.3276 | 4.1458 | -0.14$ |
+| SUI | SHORT 15x | 17:30 | 0.6351 | 0.6352 | 0.64335 | 0.6186 | -0.13$ |
+| ADA | SHORT 15x | 17:30 | 0.1392 | 0.1392 | 0.141 | 0.1356 | -0.11$ |
 
 ## Son kapanan işlemler
 | Çıkış saati | Coin | Yön | Sebep | Çıkış fiyatı | K/Z |
