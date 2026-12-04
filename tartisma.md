@@ -2,6 +2,30 @@
 
 Açık pozisyonlar her dakika tartışılır. Burada en az bir ajanın 'kapat' dediği ya da kapatılan pozisyonlar var (en yeni üstte).
 
+### 18:46 · UNI SHORT 15x · teminat %+5.0 · açık kaldı
+- **Trader:** Karışık sinyal (5 dk +0.36%, 15 dk -0.43%). Şimdilik devam.
+- **Risk Ajanı:** Zirvede teminat getirisi %+6.8 idi, şimdi %+5.0. Zirve kârın %27 kadarı geri gitti; kalanı cebe koyalım.
+- **Kırmızı Takım:** Geri çekilme %1.8, dakikalık normal oynama ~%2.8. Bu gürültü olabilir; erken kapatmayalım.
+- **Yönetici:** 1/3 kapat oyu. Pozisyon açık kalıyor.
+
+### 18:45 · LTC SHORT 15x · teminat %-6.5 · KAPATILDI
+- **Trader:** Son 5 ve 15 dakika aleyhimize (-0.47% / -0.93%), kısa ortalamalar da döndü. Bu hareket devam eder gibi: kapatalım.
+- **Risk Ajanı:** Teminat getirisi %-6.5 (zirve %-3.8). Sınırlar içinde.
+- **Kırmızı Takım:** Geri çekilme (%2.7) normal oynamanın (~%1.3) çok üstünde. Gürültü değil, katılıyorum.
+- **Yönetici:** 2/3 kapat oyu. KAPATIYORUZ (zarar kes).
+
+### 18:45 · ADA SHORT 15x · teminat %-1.5 · açık kaldı
+- **Trader:** Son 5 ve 15 dakika aleyhimize (-0.22% / -0.51%), kısa ortalamalar da döndü. Bu hareket devam eder gibi: kapatalım.
+- **Risk Ajanı:** Teminat getirisi %-1.5 (zirve %-1.5). Sınırlar içinde.
+- **Kırmızı Takım:** Geri çekilme %0.0, dakikalık normal oynama ~%1.5. Bu gürültü olabilir; erken kapatmayalım.
+- **Yönetici:** 1/3 kapat oyu. Pozisyon açık kalıyor.
+
+### 18:45 · BNB SHORT 15x · teminat %-2.0 · açık kaldı
+- **Trader:** Son 5 ve 15 dakika aleyhimize (-0.16% / -0.39%), kısa ortalamalar da döndü. Bu hareket devam eder gibi: kapatalım.
+- **Risk Ajanı:** Teminat getirisi %-2.0 (zirve %-1.2). Sınırlar içinde.
+- **Kırmızı Takım:** Geri çekilme %0.9, dakikalık normal oynama ~%1.3. Bu gürültü olabilir; erken kapatmayalım.
+- **Yönetici:** 1/3 kapat oyu. Pozisyon açık kalıyor.
+
 ### 18:43 · SUI SHORT 15x · teminat %-3.0 · KAPATILDI
 - **Trader:** Son 5 ve 15 dakika aleyhimize (-0.26% / -0.26%), kısa ortalamalar da döndü. Bu hareket devam eder gibi: kapatalım.
 - **Risk Ajanı:** Teminat getirisi %-3.0 (zirve %+0.9). Sınırlar içinde.
