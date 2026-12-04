@@ -1,7 +1,7 @@
 # Sinyal Doğruluk Raporu
-Oluşturulma: 2026-12-04 11:17  |  Değerlendirme süresi: 4 saat
-Takip edilen coinler: BTC, ETH, SOL, ZEC, XRP, NEAR, BNB, HYPE, PEPE, DOGE, STRK, UNI, SUI, ENA, ALGO, TRX, ADA, LINK, TAO, LTC
-Toplam sinyal: 47  |  Puanlanan: 9  |  Bekleyen/açık: 38
+Oluşturulma: 2026-12-04 11:18  |  Değerlendirme süresi: 4 saat
+Takip edilen coinler: BTC, ETH, SOL, ZEC, XRP, NEAR, BNB, HYPE, PEPE, DOGE, STRK, UNI, SUI, ENA, TRX, ALGO, ADA, LINK, LTC, TAO
+Toplam sinyal: 60  |  Puanlanan: 9  |  Bekleyen/açık: 51
 
 **Genel isabet: 5/9 (%56)**
 
@@ -98,5 +98,18 @@ En iyi işlem: BTC/USDT SELL 7x → +2.79$ · En kötü işlem: ALGO/USDT SELL 7
 | 04.12 10:47 | ETH/USDT | SELL | 15x | 1549.86 | ONAYLANDI | AÇIK | - |
 | 04.12 10:53 | ALGO/USDT | SELL | 20x | 0.0969 | risk reddetti | BEKLİYOR | - |
 | 04.12 11:15 | HYPE/USDT | SELL | 20x | 62.76 | risk reddetti | BEKLİYOR | - |
+| 04.12 11:18 | BTC/USDT | SELL | 20x | 50462.4 | risk reddetti | BEKLİYOR | - |
+| 04.12 11:18 | SOL/USDT | SELL | 20x | 66.62 | risk reddetti | BEKLİYOR | - |
+| 04.12 11:18 | HYPE/USDT | SELL | 20x | 62.49 | risk reddetti | BEKLİYOR | - |
+| 04.12 11:18 | DOGE/USDT | SELL | 20x | 0.05515 | risk reddetti | BEKLİYOR | - |
+| 04.12 11:18 | STRK/USDT | SELL | 20x | 0.03076 | risk reddetti | BEKLİYOR | - |
+| 04.12 11:18 | UNI/USDT | SELL | 10x | 4.219 | risk reddetti | BEKLİYOR | - |
+| 04.12 11:18 | SUI/USDT | SELL | 20x | 0.6312 | risk reddetti | BEKLİYOR | - |
+| 04.12 11:18 | ENA/USDT | SELL | 20x | 0.0968 | risk reddetti | BEKLİYOR | - |
+| 04.12 11:18 | TRX/USDT | SELL | 20x | 0.2788 | risk reddetti | BEKLİYOR | - |
+| 04.12 11:18 | ADA/USDT | SELL | 20x | 0.1376 | risk reddetti | BEKLİYOR | - |
+| 04.12 11:18 | LINK/USDT | SELL | 20x | 8.44 | risk reddetti | BEKLİYOR | - |
+| 04.12 11:18 | LTC/USDT | SELL | 20x | 39.24 | risk reddetti | BEKLİYOR | - |
+| 04.12 11:18 | TAO/USDT | SELL | 20x | 167.8 | risk reddetti | BEKLİYOR | - |
 
 _Not: Bir günlük sonuç istatistiksel olarak çok küçük bir örnektir; şansla da yüksek/düşük çıkabilir._
