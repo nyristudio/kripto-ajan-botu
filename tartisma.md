@@ -2,6 +2,30 @@
 
 Açık pozisyonlar her dakika tartışılır. Burada en az bir ajanın 'kapat' dediği ya da kapatılan pozisyonlar var (en yeni üstte).
 
+### 16:53 · HYPE SHORT 15x · teminat %+4.8 · KAPATILDI
+- **Trader:** Karışık sinyal (5 dk -0.20%, 15 dk +0.23%). Şimdilik devam.
+- **Risk Ajanı:** Zirvede teminat getirisi %+11.3 idi, şimdi %+4.8. Zirve kârın %58 kadarı geri gitti; kalanı cebe koyalım.
+- **Kırmızı Takım:** Geri çekilme (%6.5) normal oynamanın (~%2.1) çok üstünde. Gürültü değil, katılıyorum.
+- **Yönetici:** 2/3 kapat oyu. KAPATIYORUZ (kâr koruma).
+
+### 16:53 · BNB SHORT 15x · teminat %-0.7 · KAPATILDI
+- **Trader:** Karışık sinyal (5 dk -0.36%, 15 dk -0.11%). Şimdilik devam.
+- **Risk Ajanı:** Zirvede teminat getirisi %+5.8 idi, şimdi %-0.7. Zirve kârın %100 kadarı geri gitti; kalanı cebe koyalım.
+- **Kırmızı Takım:** Geri çekilme (%6.5) normal oynamanın (~%1.4) çok üstünde. Gürültü değil, katılıyorum.
+- **Yönetici:** 2/3 kapat oyu. KAPATIYORUZ (zarar kes).
+
+### 16:53 · SOL SHORT 15x · teminat %-3.3 · KAPATILDI
+- **Trader:** Karışık sinyal (5 dk -0.62%, 15 dk -0.26%). Şimdilik devam.
+- **Risk Ajanı:** Zirvede teminat getirisi %+7.8 idi, şimdi %-3.3. Zirve kârın %100 kadarı geri gitti; kalanı cebe koyalım.
+- **Kırmızı Takım:** Geri çekilme (%11.1) normal oynamanın (~%2.9) çok üstünde. Gürültü değil, katılıyorum.
+- **Yönetici:** 2/3 kapat oyu. KAPATIYORUZ (zarar kes).
+
+### 16:51 · SOL SHORT 15x · teminat %+4.1 · açık kaldı
+- **Trader:** Momentum hâlâ bizden yana (5 dk +0.24%). Devam.
+- **Risk Ajanı:** Zirvede teminat getirisi %+7.8 idi, şimdi %+4.1. Zirve kârın %47 kadarı geri gitti; kalanı cebe koyalım.
+- **Kırmızı Takım:** Geri çekilme %3.6, dakikalık normal oynama ~%2.9. Bu gürültü olabilir; erken kapatmayalım.
+- **Yönetici:** 1/3 kapat oyu. Pozisyon açık kalıyor.
+
 ### 16:45 · SOL SHORT 15x · teminat %-4.0 · açık kaldı
 - **Trader:** Son 5 ve 15 dakika aleyhimize (-0.23% / -0.06%), kısa ortalamalar da döndü. Bu hareket devam eder gibi: kapatalım.
 - **Risk Ajanı:** Teminat getirisi %-4.0 (zirve %-0.6). Sınırlar içinde.
