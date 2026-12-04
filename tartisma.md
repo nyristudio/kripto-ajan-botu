@@ -2,6 +2,42 @@
 
 Açık pozisyonlar her dakika tartışılır. Burada en az bir ajanın 'kapat' dediği ya da kapatılan pozisyonlar var (en yeni üstte).
 
+### 20:27 · ENA SHORT 15x · teminat %+4.7 · açık kaldı
+- **Trader:** Momentum hâlâ bizden yana (5 dk +0.10%). Devam.
+- **Risk Ajanı:** Zirvede teminat getirisi %+9.4 idi, şimdi %+4.7. Zirve kârın %50 kadarı geri gitti; kalanı cebe koyalım.
+- **Kırmızı Takım:** Geri çekilme %4.7, dakikalık normal oynama ~%3.4. Bu gürültü olabilir; erken kapatmayalım.
+- **Yönetici:** 1/3 kapat oyu. Pozisyon açık kalıyor.
+
+### 20:27 · LTC SHORT 15x · teminat %+1.6 · açık kaldı
+- **Trader:** Momentum hâlâ bizden yana (5 dk +0.10%). Devam.
+- **Risk Ajanı:** Zirvede teminat getirisi %+5.8 idi, şimdi %+1.6. Zirve kârın %73 kadarı geri gitti; kalanı cebe koyalım.
+- **Kırmızı Takım:** Geri çekilme %4.3, dakikalık normal oynama ~%2.2. Bu gürültü olabilir; erken kapatmayalım.
+- **Yönetici:** 1/3 kapat oyu. Pozisyon açık kalıyor.
+
+### 20:27 · ANTB LONG 15x · teminat %+3.8 · açık kaldı
+- **Trader:** Karışık sinyal (5 dk -0.08%, 15 dk -0.12%). Şimdilik devam.
+- **Risk Ajanı:** Zirvede teminat getirisi %+8.0 idi, şimdi %+3.8. Zirve kârın %52 kadarı geri gitti; kalanı cebe koyalım.
+- **Kırmızı Takım:** Geri çekilme %4.2, dakikalık normal oynama ~%2.6. Bu gürültü olabilir; erken kapatmayalım.
+- **Yönetici:** 1/3 kapat oyu. Pozisyon açık kalıyor.
+
+### 20:27 · ADA SHORT 15x · teminat %+2.9 · açık kaldı
+- **Trader:** Momentum hâlâ bizden yana (5 dk +0.15%). Devam.
+- **Risk Ajanı:** Zirvede teminat getirisi %+5.1 idi, şimdi %+2.9. Zirve kârın %43 kadarı geri gitti; kalanı cebe koyalım.
+- **Kırmızı Takım:** Geri çekilme %2.2, dakikalık normal oynama ~%2.5. Bu gürültü olabilir; erken kapatmayalım.
+- **Yönetici:** 1/3 kapat oyu. Pozisyon açık kalıyor.
+
+### 20:27 · SUI SHORT 15x · teminat %+3.8 · açık kaldı
+- **Trader:** Momentum hâlâ bizden yana (5 dk +0.15%). Devam.
+- **Risk Ajanı:** Zirvede teminat getirisi %+6.2 idi, şimdi %+3.8. Zirve kârın %39 kadarı geri gitti; kalanı cebe koyalım.
+- **Kırmızı Takım:** Geri çekilme %2.4, dakikalık normal oynama ~%2.5. Bu gürültü olabilir; erken kapatmayalım.
+- **Yönetici:** 1/3 kapat oyu. Pozisyon açık kalıyor.
+
+### 20:26 · ANTB LONG 15x · teminat %+2.8 · açık kaldı
+- **Trader:** Karışık sinyal (5 dk -0.34%, 15 dk +0.16%). Şimdilik devam.
+- **Risk Ajanı:** Zirvede teminat getirisi %+8.0 idi, şimdi %+2.8. Zirve kârın %65 kadarı geri gitti; kalanı cebe koyalım.
+- **Kırmızı Takım:** Geri çekilme %5.2, dakikalık normal oynama ~%2.6. Bu gürültü olabilir; erken kapatmayalım.
+- **Yönetici:** 1/3 kapat oyu. Pozisyon açık kalıyor.
+
 ### 20:25 · ANTB LONG 15x · teminat %+2.8 · açık kaldı
 - **Trader:** Karışık sinyal (5 dk -0.05%, 15 dk +0.26%). Şimdilik devam.
 - **Risk Ajanı:** Zirvede teminat getirisi %+8.0 idi, şimdi %+2.8. Zirve kârın %65 kadarı geri gitti; kalanı cebe koyalım.
@@ -204,41 +240,5 @@ Açık pozisyonlar her dakika tartışılır. Burada en az bir ajanın 'kapat' d
 - **Trader:** Son 5 ve 15 dakika aleyhimize (-0.10% / -0.13%), kısa ortalamalar da döndü. Bu hareket devam eder gibi: kapatalım.
 - **Risk Ajanı:** Teminat getirisi %-2.3 (zirve %+0.4). Sınırlar içinde.
 - **Kırmızı Takım:** Geri çekilme (%2.7) normal oynamanın (~%1.3) çok üstünde. Gürültü değil, katılıyorum.
-- **Yönetici:** 2/3 kapat oyu. KAPATIYORUZ (zarar kes).
-
-### 19:56 · ENA SHORT 15x · teminat %-12.4 · KAPATILDI
-- **Trader:** Son 5 ve 15 dakika aleyhimize (-0.41% / -1.26%), kısa ortalamalar da döndü. Bu hareket devam eder gibi: kapatalım.
-- **Risk Ajanı:** Teminatta %-12.4 zarar var ve trend aleyhte. Stop'u beklemeden zararı keselim.
-- **Kırmızı Takım:** Geri çekilme (%9.4) normal oynamanın (~%2.7) çok üstünde. Gürültü değil, katılıyorum.
-- **Yönetici:** 3/3 kapat oyu. KAPATIYORUZ (zarar kes).
-
-### 19:56 · UNI SHORT 15x · teminat %-7.3 · KAPATILDI
-- **Trader:** Son 5 ve 15 dakika aleyhimize (-0.48% / -0.41%), kısa ortalamalar da döndü. Bu hareket devam eder gibi: kapatalım.
-- **Risk Ajanı:** Teminat getirisi %-7.3 (zirve %+2.9). Sınırlar içinde.
-- **Kırmızı Takım:** Geri çekilme (%10.2) normal oynamanın (~%3.1) çok üstünde. Gürültü değil, katılıyorum.
-- **Yönetici:** 2/3 kapat oyu. KAPATIYORUZ (zarar kes).
-
-### 19:56 · DOGE SHORT 15x · teminat %-7.2 · KAPATILDI
-- **Trader:** Son 5 ve 15 dakika aleyhimize (-0.36% / -0.66%), kısa ortalamalar da döndü. Bu hareket devam eder gibi: kapatalım.
-- **Risk Ajanı:** Teminat getirisi %-7.2 (zirve %-1.2). Sınırlar içinde.
-- **Kırmızı Takım:** Geri çekilme (%6.0) normal oynamanın (~%1.8) çok üstünde. Gürültü değil, katılıyorum.
-- **Yönetici:** 2/3 kapat oyu. KAPATIYORUZ (zarar kes).
-
-### 19:56 · XRP SHORT 15x · teminat %-0.4 · açık kaldı
-- **Trader:** Son 5 ve 15 dakika aleyhimize (-0.01% / -0.07%), kısa ortalamalar da döndü. Bu hareket devam eder gibi: kapatalım.
-- **Risk Ajanı:** Teminat getirisi %-0.4 (zirve %+1.9). Sınırlar içinde.
-- **Kırmızı Takım:** Geri çekilme %2.2, dakikalık normal oynama ~%1.5. Bu gürültü olabilir; erken kapatmayalım.
-- **Yönetici:** 1/3 kapat oyu. Pozisyon açık kalıyor.
-
-### 19:56 · ADA SHORT 15x · teminat %-9.2 · KAPATILDI
-- **Trader:** Son 5 ve 15 dakika aleyhimize (-0.36% / -0.58%), kısa ortalamalar da döndü. Bu hareket devam eder gibi: kapatalım.
-- **Risk Ajanı:** Teminat getirisi %-9.2 (zirve %-3.7). Sınırlar içinde.
-- **Kırmızı Takım:** Geri çekilme (%5.5) normal oynamanın (~%1.9) çok üstünde. Gürültü değil, katılıyorum.
-- **Yönetici:** 2/3 kapat oyu. KAPATIYORUZ (zarar kes).
-
-### 19:56 · NEAR SHORT 15x · teminat %-9.9 · KAPATILDI
-- **Trader:** Son 5 ve 15 dakika aleyhimize (-0.56% / -0.97%), kısa ortalamalar da döndü. Bu hareket devam eder gibi: kapatalım.
-- **Risk Ajanı:** Teminat getirisi %-9.9 (zirve %+2.2). Sınırlar içinde.
-- **Kırmızı Takım:** Geri çekilme (%12.1) normal oynamanın (~%3.1) çok üstünde. Gürültü değil, katılıyorum.
 - **Yönetici:** 2/3 kapat oyu. KAPATIYORUZ (zarar kes).
 
