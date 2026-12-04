@@ -2,6 +2,30 @@
 
 Açık pozisyonlar her dakika tartışılır. Burada en az bir ajanın 'kapat' dediği ya da kapatılan pozisyonlar var (en yeni üstte).
 
+### 18:51 · SUI SHORT 15x · teminat %+1.9 · KAPATILDI
+- **Trader:** Karışık sinyal (5 dk -0.08%, 15 dk +0.32%). Şimdilik devam.
+- **Risk Ajanı:** Zirvede teminat getirisi %+7.2 idi, şimdi %+1.9. Zirve kârın %74 kadarı geri gitti; kalanı cebe koyalım.
+- **Kırmızı Takım:** Geri çekilme (%5.3) normal oynamanın (~%1.9) çok üstünde. Gürültü değil, katılıyorum.
+- **Yönetici:** 2/3 kapat oyu. KAPATIYORUZ (kâr koruma).
+
+### 18:51 · UNI SHORT 15x · teminat %+8.6 · açık kaldı
+- **Trader:** Momentum hâlâ bizden yana (5 dk +0.14%). Devam.
+- **Risk Ajanı:** Zirvede teminat getirisi %+11.4 idi, şimdi %+8.6. Zirve kârın %25 kadarı geri gitti; kalanı cebe koyalım.
+- **Kırmızı Takım:** Geri çekilme %2.9, dakikalık normal oynama ~%2.4. Bu gürültü olabilir; erken kapatmayalım.
+- **Yönetici:** 1/3 kapat oyu. Pozisyon açık kalıyor.
+
+### 18:51 · DOGE SHORT 15x · teminat %+4.8 · açık kaldı
+- **Trader:** Momentum hâlâ bizden yana (5 dk +0.04%). Devam.
+- **Risk Ajanı:** Zirvede teminat getirisi %+8.3 idi, şimdi %+4.8. Zirve kârın %43 kadarı geri gitti; kalanı cebe koyalım.
+- **Kırmızı Takım:** Geri çekilme %3.5, dakikalık normal oynama ~%2.0. Bu gürültü olabilir; erken kapatmayalım.
+- **Yönetici:** 1/3 kapat oyu. Pozisyon açık kalıyor.
+
+### 18:50 · SUI SHORT 15x · teminat %+4.1 · açık kaldı
+- **Trader:** Momentum hâlâ bizden yana (5 dk +0.13%). Devam.
+- **Risk Ajanı:** Zirvede teminat getirisi %+7.2 idi, şimdi %+4.1. Zirve kârın %44 kadarı geri gitti; kalanı cebe koyalım.
+- **Kırmızı Takım:** Geri çekilme %3.1, dakikalık normal oynama ~%1.9. Bu gürültü olabilir; erken kapatmayalım.
+- **Yönetici:** 1/3 kapat oyu. Pozisyon açık kalıyor.
+
 ### 18:49 · SUI SHORT 15x · teminat %+3.6 · açık kaldı
 - **Trader:** Momentum hâlâ bizden yana (5 dk +0.29%). Devam.
 - **Risk Ajanı:** Zirvede teminat getirisi %+7.2 idi, şimdi %+3.6. Zirve kârın %50 kadarı geri gitti; kalanı cebe koyalım.
