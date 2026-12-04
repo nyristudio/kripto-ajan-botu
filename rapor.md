@@ -1,21 +1,21 @@
 # Sinyal Doğruluk Raporu
-Oluşturulma: 2026-12-04 10:20  |  Değerlendirme süresi: 4 saat
+Oluşturulma: 2026-12-04 10:51  |  Değerlendirme süresi: 4 saat
 Takip edilen coinler: BTC, ETH, SOL, ZEC, XRP, NEAR, BNB, HYPE, PEPE, DOGE, STRK, UNI, SUI, ENA, ALGO, TRX, ADA, LINK, TAO, LTC
-Toplam sinyal: 43  |  Puanlanan: 8  |  Bekleyen/açık: 35
+Toplam sinyal: 45  |  Puanlanan: 9  |  Bekleyen/açık: 36
 
-**Genel isabet: 5/8 (%62)**
+**Genel isabet: 5/9 (%56)**
 
 ## Sinyal türüne göre
 | Tür | Doğru | Yanlış | İsabet |
 |---|---|---|---|
-| SELL | 3 | 1 | %75 |
+| SELL | 3 | 2 | %60 |
 | HOLD | 2 | 2 | %50 |
 
 ## Ekip filtresi işe yaradı mı?
 Trader'ın AL/SAT önerileri hangi aşamada kaldı ve sonradan doğru mu çıktı:
 | Aşama | Doğru | Yanlış | İsabet |
 |---|---|---|---|
-| ONAYLANDI | 3 | 1 | %75 |
+| ONAYLANDI | 3 | 2 | %60 |
 
 ## Coin bazında
 | Coin | Doğru | Yanlış | İsabet |
@@ -23,6 +23,7 @@ Trader'ın AL/SAT önerileri hangi aşamada kaldı ve sonradan doğru mu çıkt�
 | ALGO/USDT | 0 | 1 | %0 |
 | BTC/USDT | 2 | 0 | %100 |
 | ETH/USDT | 0 | 2 | %0 |
+| HYPE/USDT | 0 | 1 | %0 |
 | SOL/USDT | 2 | 0 | %100 |
 | XRP/USDT | 1 | 0 | %100 |
 
@@ -30,9 +31,9 @@ Trader'ın AL/SAT önerileri hangi aşamada kaldı ve sonradan doğru mu çıkt�
 Her sinyal, sanal 100$ hesabın `size_pct` kadarı teminat olarak kullanılıp önerilen kaldıraçla açılmış gibi hesaplanır. Komisyon dahil, fonlama ücreti hariç. Fiyatlar spot piyasadan alınır.
 | Aşama | İşlem | Kârlı | Toplam K/Z ($) |
 |---|---|---|---|
-| ONAYLANDI | 4 | 3 | +1.11 |
+| ONAYLANDI | 5 | 3 | -1.38 |
 
-**Sadece onaylanan sinyaller uygulansaydı: 100$ → 101.11$ (+1.1%)**
+**Sadece onaylanan sinyaller uygulansaydı: 100$ → 98.62$ (-1.4%)**
 En iyi işlem: BTC/USDT SELL 7x → +2.79$ · En kötü işlem: ALGO/USDT SELL 7x → -3.15$
 
 ## Canlı işlem günlüğü (Binance'ten saatine bakarak kontrol et)
@@ -42,9 +43,10 @@ En iyi işlem: BTC/USDT SELL 7x → +2.79$ · En kötü işlem: ALGO/USDT SELL 7
 | 04.12 02:20 | XRP/USDT | SHORT (SAT) | 10x | 0.8574 | 0.87345 | 0.8253 | 04.12 06:21 | 0.8515 | SÜRE DOLDU (4s) | +5.9% |
 | 04.12 09:42 | ZEC/USDT | SHORT (SAT) | 9x | 917.32 | 936.19 | 879.58 | açık | - | - | - |
 | 04.12 09:42 | NEAR/USDT | SHORT (SAT) | 10x | 3.344 | 3.4001 | 3.2318 | açık | - | - | - |
-| 04.12 09:42 | HYPE/USDT | SHORT (SAT) | 10x | 63.25 | 64.1168 | 61.5163 | açık | - | - | - |
+| 04.12 09:42 | HYPE/USDT | SHORT (SAT) | 10x | 63.25 | 64.1168 | 61.5163 | 04.12 10:46 | 64.1168 | STOP | -14.7% |
 | 04.12 09:53 | XRP/USDT | SHORT (SAT) | 10x | 0.8438 | 0.85505 | 0.8213 | açık | - | - | - |
 | 04.12 09:53 | BNB/USDT | SHORT (SAT) | 10x | 509.6 | 514.924 | 498.952 | açık | - | - | - |
+| 04.12 10:47 | ETH/USDT | SHORT (SAT) | 15x | 1549.86 | 1569.68 | 1510.22 | açık | - | - | - |
 
 ## Tüm sinyaller
 | Zaman | Coin | Sinyal | Kaldıraç | Fiyat | Aşama | Sonuç | Süre sonu hareket |
@@ -60,7 +62,7 @@ En iyi işlem: BTC/USDT SELL 7x → +2.79$ · En kötü işlem: ALGO/USDT SELL 7
 | 04.12 09:42 | ETH/USDT | SELL | 10x | 1570.34 | yönetici iptal | BEKLİYOR | - |
 | 04.12 09:42 | ZEC/USDT | SELL | 9x | 917.32 | ONAYLANDI | AÇIK | - |
 | 04.12 09:42 | NEAR/USDT | SELL | 10x | 3.344 | ONAYLANDI | AÇIK | - |
-| 04.12 09:42 | HYPE/USDT | SELL | 10x | 63.25 | ONAYLANDI | AÇIK | - |
+| 04.12 09:42 | HYPE/USDT | SELL | 10x | 63.25 | ONAYLANDI | YANLIŞ | -1.37% |
 | 04.12 09:42 | STRK/USDT | SELL | 7x | 0.03193 | yönetici iptal | BEKLİYOR | - |
 | 04.12 09:42 | UNI/USDT | SELL | 10x | 4.396 | yönetici iptal | BEKLİYOR | - |
 | 04.12 09:42 | ENA/USDT | SELL | 10x | 0.0995 | yönetici iptal | BEKLİYOR | - |
@@ -92,5 +94,7 @@ En iyi işlem: BTC/USDT SELL 7x → +2.79$ · En kötü işlem: ALGO/USDT SELL 7
 | 04.12 10:20 | LINK/USDT | SELL | 20x | 8.522 | risk reddetti | BEKLİYOR | - |
 | 04.12 10:20 | TAO/USDT | SELL | 20x | 170.5 | risk reddetti | BEKLİYOR | - |
 | 04.12 10:20 | LTC/USDT | SELL | 20x | 39.56 | risk reddetti | BEKLİYOR | - |
+| 04.12 10:36 | DOGE/USDT | SELL | 20x | 0.0559 | risk reddetti | BEKLİYOR | - |
+| 04.12 10:47 | ETH/USDT | SELL | 15x | 1549.86 | ONAYLANDI | AÇIK | - |
 
 _Not: Bir günlük sonuç istatistiksel olarak çok küçük bir örnektir; şansla da yüksek/düşük çıkabilir._
