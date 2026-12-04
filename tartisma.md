@@ -2,6 +2,30 @@
 
 Açık pozisyonlar her dakika tartışılır. Burada en az bir ajanın 'kapat' dediği ya da kapatılan pozisyonlar var (en yeni üstte).
 
+### 20:30 · ANTB LONG 15x · teminat %+4.3 · açık kaldı
+- **Trader:** Momentum hâlâ bizden yana (5 dk +0.11%). Devam.
+- **Risk Ajanı:** Zirvede teminat getirisi %+8.5 idi, şimdi %+4.3. Zirve kârın %49 kadarı geri gitti; kalanı cebe koyalım.
+- **Kırmızı Takım:** Geri çekilme %4.2, dakikalık normal oynama ~%2.9. Bu gürültü olabilir; erken kapatmayalım.
+- **Yönetici:** 1/3 kapat oyu. Pozisyon açık kalıyor.
+
+### 20:29 · ENA SHORT 15x · teminat %+6.3 · açık kaldı
+- **Trader:** Momentum hâlâ bizden yana (5 dk +0.10%). Devam.
+- **Risk Ajanı:** Zirvede teminat getirisi %+9.4 idi, şimdi %+6.3. Zirve kârın %33 kadarı geri gitti; kalanı cebe koyalım.
+- **Kırmızı Takım:** Geri çekilme %3.1, dakikalık normal oynama ~%3.1. Bu gürültü olabilir; erken kapatmayalım.
+- **Yönetici:** 1/3 kapat oyu. Pozisyon açık kalıyor.
+
+### 20:29 · LTC SHORT 15x · teminat %+3.1 · açık kaldı
+- **Trader:** Momentum hâlâ bizden yana (5 dk +0.08%). Devam.
+- **Risk Ajanı:** Zirvede teminat getirisi %+5.8 idi, şimdi %+3.1. Zirve kârın %46 kadarı geri gitti; kalanı cebe koyalım.
+- **Kırmızı Takım:** Geri çekilme %2.7, dakikalık normal oynama ~%2.1. Bu gürültü olabilir; erken kapatmayalım.
+- **Yönetici:** 1/3 kapat oyu. Pozisyon açık kalıyor.
+
+### 20:29 · ADA SHORT 15x · teminat %+2.9 · açık kaldı
+- **Trader:** Karışık sinyal (5 dk -0.00%, 15 dk +0.36%). Şimdilik devam.
+- **Risk Ajanı:** Zirvede teminat getirisi %+5.1 idi, şimdi %+2.9. Zirve kârın %43 kadarı geri gitti; kalanı cebe koyalım.
+- **Kırmızı Takım:** Geri çekilme %2.2, dakikalık normal oynama ~%2.1. Bu gürültü olabilir; erken kapatmayalım.
+- **Yönetici:** 1/3 kapat oyu. Pozisyon açık kalıyor.
+
 ### 20:27 · ENA SHORT 15x · teminat %+4.7 · açık kaldı
 - **Trader:** Momentum hâlâ bizden yana (5 dk +0.10%). Devam.
 - **Risk Ajanı:** Zirvede teminat getirisi %+9.4 idi, şimdi %+4.7. Zirve kârın %50 kadarı geri gitti; kalanı cebe koyalım.
@@ -217,28 +241,4 @@ Açık pozisyonlar her dakika tartışılır. Burada en az bir ajanın 'kapat' d
 - **Risk Ajanı:** Zirvede teminat getirisi %+8.3 idi, şimdi %+5.6. Zirve kârın %33 kadarı geri gitti; kalanı cebe koyalım.
 - **Kırmızı Takım:** Geri çekilme %2.7, dakikalık normal oynama ~%1.5. Bu gürültü olabilir; erken kapatmayalım.
 - **Yönetici:** 1/3 kapat oyu. Pozisyon açık kalıyor.
-
-### 20:00 · NEAR SHORT 15x · teminat %+1.3 · açık kaldı
-- **Trader:** Son 5 ve 15 dakika aleyhimize (-0.19% / -0.62%), kısa ortalamalar da döndü. Bu hareket devam eder gibi: kapatalım.
-- **Risk Ajanı:** Teminat getirisi %+1.3 (zirve %+3.1). Sınırlar içinde.
-- **Kırmızı Takım:** Geri çekilme %1.9, dakikalık normal oynama ~%3.5. Bu gürültü olabilir; erken kapatmayalım.
-- **Yönetici:** 1/3 kapat oyu. Pozisyon açık kalıyor.
-
-### 19:58 · XRP SHORT 15x · teminat %+1.3 · açık kaldı
-- **Trader:** Son 5 ve 15 dakika aleyhimize (-0.04% / -0.16%), kısa ortalamalar da döndü. Bu hareket devam eder gibi: kapatalım.
-- **Risk Ajanı:** Teminat getirisi %+1.3 (zirve %+1.9). Sınırlar içinde.
-- **Kırmızı Takım:** Geri çekilme %0.6, dakikalık normal oynama ~%1.2. Bu gürültü olabilir; erken kapatmayalım.
-- **Yönetici:** 1/3 kapat oyu. Pozisyon açık kalıyor.
-
-### 19:56 · SOL SHORT 15x · teminat %-2.7 · KAPATILDI
-- **Trader:** Son 5 ve 15 dakika aleyhimize (-0.28% / -0.09%), kısa ortalamalar da döndü. Bu hareket devam eder gibi: kapatalım.
-- **Risk Ajanı:** Teminat getirisi %-2.7 (zirve %+2.9). Sınırlar içinde.
-- **Kırmızı Takım:** Geri çekilme (%5.6) normal oynamanın (~%2.0) çok üstünde. Gürültü değil, katılıyorum.
-- **Yönetici:** 2/3 kapat oyu. KAPATIYORUZ (zarar kes).
-
-### 19:56 · LTC SHORT 15x · teminat %-2.3 · KAPATILDI
-- **Trader:** Son 5 ve 15 dakika aleyhimize (-0.10% / -0.13%), kısa ortalamalar da döndü. Bu hareket devam eder gibi: kapatalım.
-- **Risk Ajanı:** Teminat getirisi %-2.3 (zirve %+0.4). Sınırlar içinde.
-- **Kırmızı Takım:** Geri çekilme (%2.7) normal oynamanın (~%1.3) çok üstünde. Gürültü değil, katılıyorum.
-- **Yönetici:** 2/3 kapat oyu. KAPATIYORUZ (zarar kes).
 
