@@ -1,22 +1,24 @@
-# Anlık durum — 04.12.2026 19:01
+# Anlık durum — 04.12.2026 19:03
 
-## 💰 100$ → 78.63$ (-21.37$)
+## 💰 100$ → 76.31$ (-23.69$)
 
-- Kapanan işlemler (208 adet): **-25.14$**
-- Açık pozisyonlar (4 adet, şu an kapatılsa): **+3.77$**
-- Kasa: 74.86$ · pozisyonlarda teminat: 74.86$ · boş: 0.00$
+- Kapanan işlemler (210 adet): **-24.02$**
+- Açık pozisyonlar (4 adet, şu an kapatılsa): **+0.34$**
+- Kasa: 75.98$ · pozisyonlarda teminat: 75.98$ · boş: 0.00$
 
 ## Açık pozisyonlar
 | Coin | Yön | Giriş saati | Giriş | Şu an | Stop | İlk hedef | K/Z |
 |---|---|---|---|---|---|---|---|
-| DOGE | SHORT 15x | 18:53 | 0.05486 | 0.05467 | 0.05561 | 0.05336 | +0.74$ |
-| ENA | SHORT 15x | 18:53 | 0.0958 | 0.0955 | 0.0976 | 0.0922 | +0.64$ |
-| LTC | SHORT 15x | 18:53 | 38.84 | 38.6 | 39.3457 | 37.8287 | +1.55$ |
-| BNB | SHORT 15x | 18:54 | 500.19 | 497.8 | 506.37 | 487.83 | +0.84$ |
+| DOGE | SHORT 15x | 18:53 | 0.05486 | 0.05479 | 0.05561 | 0.05336 | +0.08$ |
+| ENA | SHORT 15x | 18:53 | 0.0958 | 0.0956 | 0.0976 | 0.0922 | +0.33$ |
+| BNB | SHORT 15x | 19:02 | 498.71 | 498.62 | 504.76 | 486.609 | -0.22$ |
+| LTC | SHORT 15x | 19:02 | 38.74 | 38.68 | 39.2469 | 37.7263 | +0.15$ |
 
 ## Son kapanan işlemler
 | Çıkış saati | Coin | Yön | Sebep | Çıkış fiyatı | K/Z |
 |---|---|---|---|---|---|
+| 04.12 19:02 | LTC | SHORT | AJAN KARARI (kâr koruma) | 38.71 | +0.70$ |
+| 04.12 19:02 | BNB | SHORT | AJAN KARARI (kâr koruma) | 498.76 | +0.41$ |
 | 04.12 18:54 | BNB | SHORT | AJAN KARARI (zarar kes) | 499.72 | -0.11$ |
 | 04.12 18:54 | LINK | SHORT | AJAN KARARI (kâr koruma) | 8.346 | +0.30$ |
 | 04.12 18:52 | DOGE | SHORT | AJAN KARARI (kâr koruma) | 0.05493 | +0.22$ |
@@ -25,8 +27,6 @@
 | 04.12 18:52 | ENA | SHORT | AJAN KARARI (zarar kes) | 0.0958 | -0.85$ |
 | 04.12 18:52 | LTC | SHORT | AJAN KARARI (zarar kes) | 38.86 | -0.46$ |
 | 04.12 18:51 | SUI | SHORT | AJAN KARARI (kâr koruma) | 0.6184 | +0.21$ |
-| 04.12 18:49 | ADA | SHORT | AJAN KARARI (kâr koruma) | 0.1368 | +0.18$ |
-| 04.12 18:49 | SOL | SHORT | AJAN KARARI (kâr koruma) | 64.25 | +0.17$ |
 
 Komitenin son tartışmaları: tartisma.md
 
