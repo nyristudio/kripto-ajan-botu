@@ -2,6 +2,12 @@
 
 Açık pozisyonlar her dakika tartışılır. Burada en az bir ajanın 'kapat' dediği ya da kapatılan pozisyonlar var (en yeni üstte).
 
+### 17:58 · XRP SHORT 15x · teminat %-5.4 · KAPATILDI
+- **Trader:** Son 5 ve 15 dakika aleyhimize (-0.54% / -0.01%), kısa ortalamalar da döndü. Bu hareket devam eder gibi: kapatalım.
+- **Risk Ajanı:** Teminat getirisi %-5.4 (zirve %+2.7). Sınırlar içinde.
+- **Kırmızı Takım:** Geri çekilme (%8.1) normal oynamanın (~%2.7) çok üstünde. Gürültü değil, katılıyorum.
+- **Yönetici:** 2/3 kapat oyu. KAPATIYORUZ (zarar kes).
+
 ### 17:57 · LTC SHORT 15x · teminat %-8.0 · KAPATILDI
 - **Trader:** Son 5 ve 15 dakika aleyhimize (-0.23% / -0.10%), kısa ortalamalar da döndü. Bu hareket devam eder gibi: kapatalım.
 - **Risk Ajanı:** Teminat getirisi %-8.0 (zirve %-3.4). Sınırlar içinde.
