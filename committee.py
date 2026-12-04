@@ -54,10 +54,10 @@ def review(p, candles, sentiment, minutes_held):
     r_vote = False
     if peak >= PROTECT_FROM and g <= peak * (1 - GIVEBACK):
         r_vote = True
-        msgs.append(("Risk Ajanı", f"Kâr zirvede teminatın %{peak:+.1f}'iydi, şimdi %{g:+.1f}. Kârın %{(1 - g / peak) * 100:.0f}'ını geri verdik; cebe koyalım."))
+        msgs.append(("Risk Ajanı", f"Zirvede teminat getirisi %{peak:+.1f} idi, şimdi %{g:+.1f}. Zirve kârın %{min((1 - g / peak) * 100, 100):.0f} kadarı geri gitti; kalanı cebe koyalım."))
     elif g <= CUT_LOSS and trend < 0:
         r_vote = True
-        msgs.append(("Risk Ajanı", f"Teminatta %{g:.1f} zarardayız ve trend aleyhte. Stop'u beklemeden zararı keselim."))
+        msgs.append(("Risk Ajanı", f"Teminatta %{g:.1f} zarar var ve trend aleyhte. Stop'u beklemeden zararı keselim."))
     else:
         msgs.append(("Risk Ajanı", f"Teminat getirisi %{g:+.1f} (zirve %{peak:+.1f}). Sınırlar içinde."))
 
