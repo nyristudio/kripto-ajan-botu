@@ -1,7 +1,7 @@
 # Sinyal Doğruluk Raporu
-Oluşturulma: 2026-12-04 09:53  |  Değerlendirme süresi: 4 saat
+Oluşturulma: 2026-12-04 10:20  |  Değerlendirme süresi: 4 saat
 Takip edilen coinler: BTC, ETH, SOL, ZEC, XRP, NEAR, BNB, HYPE, PEPE, DOGE, STRK, UNI, SUI, ENA, ALGO, TRX, ADA, LINK, TAO, LTC
-Toplam sinyal: 29  |  Puanlanan: 8  |  Bekleyen/açık: 21
+Toplam sinyal: 43  |  Puanlanan: 8  |  Bekleyen/açık: 35
 
 **Genel isabet: 5/8 (%62)**
 
@@ -78,5 +78,19 @@ En iyi işlem: BTC/USDT SELL 7x → +2.79$ · En kötü işlem: ALGO/USDT SELL 7
 | 04.12 09:53 | LINK/USDT | SELL | 10x | 8.53 | risk reddetti | BEKLİYOR | - |
 | 04.12 09:53 | TAO/USDT | SELL | 10x | 170.7 | risk reddetti | BEKLİYOR | - |
 | 04.12 09:53 | LTC/USDT | SELL | 10x | 39.68 | risk reddetti | BEKLİYOR | - |
+| 04.12 10:09 | DOGE/USDT | SELL | 10x | 0.05585 | risk reddetti | BEKLİYOR | - |
+| 04.12 10:09 | ADA/USDT | SELL | 10x | 0.14 | risk reddetti | BEKLİYOR | - |
+| 04.12 10:20 | BTC/USDT | SELL | 20x | 51293 | risk reddetti | BEKLİYOR | - |
+| 04.12 10:20 | ETH/USDT | SELL | 20x | 1558.31 | risk reddetti | BEKLİYOR | - |
+| 04.12 10:20 | SOL/USDT | SELL | 20x | 67.74 | risk reddetti | BEKLİYOR | - |
+| 04.12 10:20 | STRK/USDT | SELL | 20x | 0.03121 | risk reddetti | BEKLİYOR | - |
+| 04.12 10:20 | UNI/USDT | SELL | 20x | 4.342 | risk reddetti | BEKLİYOR | - |
+| 04.12 10:20 | SUI/USDT | SELL | 20x | 0.6437 | risk reddetti | BEKLİYOR | - |
+| 04.12 10:20 | ENA/USDT | SELL | 20x | 0.0984 | risk reddetti | BEKLİYOR | - |
+| 04.12 10:20 | TRX/USDT | SELL | 20x | 0.2803 | risk reddetti | BEKLİYOR | - |
+| 04.12 10:20 | ADA/USDT | SELL | 20x | 0.1399 | risk reddetti | BEKLİYOR | - |
+| 04.12 10:20 | LINK/USDT | SELL | 20x | 8.522 | risk reddetti | BEKLİYOR | - |
+| 04.12 10:20 | TAO/USDT | SELL | 20x | 170.5 | risk reddetti | BEKLİYOR | - |
+| 04.12 10:20 | LTC/USDT | SELL | 20x | 39.56 | risk reddetti | BEKLİYOR | - |
 
 _Not: Bir günlük sonuç istatistiksel olarak çok küçük bir örnektir; şansla da yüksek/düşük çıkabilir._
