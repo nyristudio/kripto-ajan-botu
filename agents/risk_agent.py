@@ -77,8 +77,11 @@ class RiskAgent:
 
     def run(self, decisions, market, positions, day_pnl_pct):
         passed, rejected = [], []
-        for d in decisions:
-            ok, why, d2 = self.hard_check(d, market, positions, day_pnl_pct)
+        held = dict(positions)  # aynı turda onaylananlar da sayılsın (maks. pozisyon kuralı)
+        for d in sorted(decisions, key=lambda x: -float(x.get("confidence") or 0)):
+            ok, why, d2 = self.hard_check(d, market, held, day_pnl_pct)
+            if ok and str(d2.get("action", "")).upper() in ("BUY", "SELL"):
+                held[d2["symbol"]] = d2
             (passed if ok else rejected).append(dict(d2, risk_note=why))
 
         trades = [d for d in passed if d.get("action", "").upper() != "HOLD"]

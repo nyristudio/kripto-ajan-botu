@@ -19,7 +19,7 @@ def fetch_klines(symbol, interval="1h", limit=100, since_ms=None):
 
 
 STABLES = {"USDC", "FDUSD", "TUSD", "USDP", "DAI", "BUSD", "EUR", "AEUR", "USD1", "PYUSD",
-           "RLUSD", "XUSD", "USDE", "EURI", "PAXG", "WBTC", "WBETH", "BFUSD"}
+           "RLUSD", "XUSD", "USDE", "EURI", "PAXG", "WBTC", "WBETH", "BFUSD", "XAUT"}
 
 
 def _get(path, params=None):

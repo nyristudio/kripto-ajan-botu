@@ -173,11 +173,15 @@ class RuleBrain:
     # 4) YÖNETİCİ: piyasa havası ters ise iptal et
     def supervisor(self, data):
         mood, execute, cancel = data.get("news_mood"), [], []
-        for d in data.get("candidates", []):
+        side_count = {"BUY": 0, "SELL": 0}
+        for d in sorted(data.get("candidates", []), key=lambda x: -float(x.get("confidence") or 0)):
             act = d["action"].upper()
             if (act == "BUY" and mood == "risk-off") or (act == "SELL" and mood == "risk-on"):
                 cancel.append({"symbol": d["symbol"], "why": f"genel piyasa havası {mood}"})
+            elif side_count.get(act, 0) >= 3:
+                cancel.append({"symbol": d["symbol"], "why": "aynı yönde turda en fazla 3 yeni pozisyon"})
             else:
+                side_count[act] = side_count.get(act, 0) + 1
                 execute.append(d["symbol"])
         return {"execute": execute, "cancel": cancel,
                 "report": f"{len(execute)} sinyal onaylandı, {len(cancel)} iptal (piyasa havası: {mood})."}

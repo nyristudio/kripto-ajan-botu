@@ -49,10 +49,11 @@ class RedTeamAgent:
                                      "issue": f"Trader giriş fiyatı piyasadan %{dev*100:.1f} sapmış",
                                      "agent": "Trader"})
         # 3) Hepsi aynı anda BUY ise yığılma riski
-        buys = [d for d in approved if d.get("action", "").upper() == "BUY"]
-        if len(buys) >= 3:
-            findings.append({"symbol": "GENEL", "severity": "medium",
-                             "issue": "Aynı turda 3+ alım: korelasyon/yığılma riski", "agent": "Risk"})
+        for side in ("BUY", "SELL"):
+            same = [d for d in approved if d.get("action", "").upper() == side]
+            if len(same) >= 3:
+                findings.append({"symbol": "GENEL", "severity": "medium", "agent": "Risk",
+                                 "issue": f"Aynı turda {len(same)} adet {side}: coinler birlikte hareket eder, yığılma riski"})
         return findings
 
     def run(self, news, decisions, risk_result, market):
