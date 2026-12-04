@@ -2,6 +2,30 @@
 
 Açık pozisyonlar her dakika tartışılır. Burada en az bir ajanın 'kapat' dediği ya da kapatılan pozisyonlar var (en yeni üstte).
 
+### 14:20 · STRK SHORT 15x · teminat %-9.6 · KAPATILDI
+- **Trader:** Son 5 ve 15 dakika aleyhimize (-0.21% / -1.97%), kısa ortalamalar da döndü. Bu hareket devam eder gibi: kapatalım.
+- **Risk Ajanı:** Zirvede teminat getirisi %+7.5 idi, şimdi %-9.6. Zirve kârın %100 kadarı geri gitti; kalanı cebe koyalım.
+- **Kırmızı Takım:** Geri çekilme (%17.0) normal oynamanın (~%5.9) çok üstünde. Gürültü değil, katılıyorum.
+- **Yönetici:** 3/3 kapat oyu. KAPATIYORUZ (zarar kes).
+
+### 14:18 · UNI SHORT 15x · teminat %-3.6 · KAPATILDI
+- **Trader:** Son 5 ve 15 dakika aleyhimize (-0.12% / -0.21%), kısa ortalamalar da döndü. Bu hareket devam eder gibi: kapatalım.
+- **Risk Ajanı:** Teminat getirisi %-3.6 (zirve %-0.8). Sınırlar içinde.
+- **Kırmızı Takım:** Geri çekilme (%2.8) normal oynamanın (~%1.1) çok üstünde. Gürültü değil, katılıyorum.
+- **Yönetici:** 2/3 kapat oyu. KAPATIYORUZ (zarar kes).
+
+### 14:18 · ADA SHORT 15x · teminat %-1.5 · KAPATILDI
+- **Trader:** Son 5 ve 15 dakika aleyhimize (-0.14% / -0.36%), kısa ortalamalar da döndü. Bu hareket devam eder gibi: kapatalım.
+- **Risk Ajanı:** Teminat getirisi %-1.5 (zirve %+3.9). Sınırlar içinde.
+- **Kırmızı Takım:** Geri çekilme (%5.4) normal oynamanın (~%1.1) çok üstünde. Gürültü değil, katılıyorum.
+- **Yönetici:** 2/3 kapat oyu. KAPATIYORUZ (zarar kes).
+
+### 14:18 · DOGE SHORT 15x · teminat %-1.5 · KAPATILDI
+- **Trader:** Son 5 ve 15 dakika aleyhimize (-0.05% / -0.16%), kısa ortalamalar da döndü. Bu hareket devam eder gibi: kapatalım.
+- **Risk Ajanı:** Teminat getirisi %-1.5 (zirve %+3.4). Sınırlar içinde.
+- **Kırmızı Takım:** Geri çekilme (%4.9) normal oynamanın (~%0.8) çok üstünde. Gürültü değil, katılıyorum.
+- **Yönetici:** 2/3 kapat oyu. KAPATIYORUZ (zarar kes).
+
 ### 14:17 · XRP SHORT 18x · teminat %-8.9 · KAPATILDI
 - **Trader:** Son 5 ve 15 dakika aleyhimize (-0.38% / -0.65%), kısa ortalamalar da döndü. Bu hareket devam eder gibi: kapatalım.
 - **Risk Ajanı:** Teminat getirisi %-8.9 (zirve %-6.0). Sınırlar içinde.
