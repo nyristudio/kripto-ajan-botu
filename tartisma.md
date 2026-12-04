@@ -2,6 +2,18 @@
 
 Açık pozisyonlar her dakika tartışılır. Burada en az bir ajanın 'kapat' dediği ya da kapatılan pozisyonlar var (en yeni üstte).
 
+### 16:16 · UNI SHORT 18x · teminat %-13.2 · KAPATILDI
+- **Trader:** Son 5 ve 15 dakika aleyhimize (-0.61% / -0.23%), kısa ortalamalar da döndü. Bu hareket devam eder gibi: kapatalım.
+- **Risk Ajanı:** Teminatta %-13.2 zarar var ve trend aleyhte. Stop'u beklemeden zararı keselim.
+- **Kırmızı Takım:** Geri çekilme (%12.7) normal oynamanın (~%2.1) çok üstünde. Gürültü değil, katılıyorum.
+- **Yönetici:** 3/3 kapat oyu. KAPATIYORUZ (zarar kes).
+
+### 16:16 · BTC SHORT 15x · teminat %+8.8 · KAPATILDI
+- **Trader:** Son 5 ve 15 dakika aleyhimize (-0.15% / -0.08%), kısa ortalamalar da döndü. Bu hareket devam eder gibi: kapatalım.
+- **Risk Ajanı:** Zirvede teminat getirisi %+14.4 idi, şimdi %+8.8. Zirve kârın %39 kadarı geri gitti; kalanı cebe koyalım.
+- **Kırmızı Takım:** Geri çekilme (%5.6) normal oynamanın (~%1.3) çok üstünde. Gürültü değil, katılıyorum.
+- **Yönetici:** 3/3 kapat oyu. KAPATIYORUZ (kâr koruma).
+
 ### 16:10 · SOL SHORT 20x · teminat %-0.5 · KAPATILDI
 - **Trader:** Karışık sinyal (5 dk -0.38%, 15 dk -0.15%). Şimdilik devam.
 - **Risk Ajanı:** Zirvede teminat getirisi %+8.0 idi, şimdi %-0.5. Zirve kârın %100 kadarı geri gitti; kalanı cebe koyalım.
