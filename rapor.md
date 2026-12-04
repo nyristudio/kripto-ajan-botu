@@ -1,7 +1,7 @@
 # Sinyal Doğruluk Raporu
-Oluşturulma: 2026-12-04 10:51  |  Değerlendirme süresi: 4 saat
+Oluşturulma: 2026-12-04 11:17  |  Değerlendirme süresi: 4 saat
 Takip edilen coinler: BTC, ETH, SOL, ZEC, XRP, NEAR, BNB, HYPE, PEPE, DOGE, STRK, UNI, SUI, ENA, ALGO, TRX, ADA, LINK, TAO, LTC
-Toplam sinyal: 45  |  Puanlanan: 9  |  Bekleyen/açık: 36
+Toplam sinyal: 47  |  Puanlanan: 9  |  Bekleyen/açık: 38
 
 **Genel isabet: 5/9 (%56)**
 
@@ -96,5 +96,7 @@ En iyi işlem: BTC/USDT SELL 7x → +2.79$ · En kötü işlem: ALGO/USDT SELL 7
 | 04.12 10:20 | LTC/USDT | SELL | 20x | 39.56 | risk reddetti | BEKLİYOR | - |
 | 04.12 10:36 | DOGE/USDT | SELL | 20x | 0.0559 | risk reddetti | BEKLİYOR | - |
 | 04.12 10:47 | ETH/USDT | SELL | 15x | 1549.86 | ONAYLANDI | AÇIK | - |
+| 04.12 10:53 | ALGO/USDT | SELL | 20x | 0.0969 | risk reddetti | BEKLİYOR | - |
+| 04.12 11:15 | HYPE/USDT | SELL | 20x | 62.76 | risk reddetti | BEKLİYOR | - |
 
 _Not: Bir günlük sonuç istatistiksel olarak çok küçük bir örnektir; şansla da yüksek/düşük çıkabilir._
