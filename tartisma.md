@@ -2,6 +2,12 @@
 
 Açık pozisyonlar her dakika tartışılır. Burada en az bir ajanın 'kapat' dediği ya da kapatılan pozisyonlar var (en yeni üstte).
 
+### 21:15 · HYPE SHORT 15x · teminat %+1.9 · açık kaldı
+- **Trader:** Son 5 ve 15 dakika aleyhimize (-0.05% / -0.45%), kısa ortalamalar da döndü. Bu hareket devam eder gibi: kapatalım.
+- **Risk Ajanı:** Teminat getirisi %+1.9 (zirve %+3.1). Sınırlar içinde.
+- **Kırmızı Takım:** Geri çekilme %1.2, dakikalık normal oynama ~%4.2. Bu gürültü olabilir; erken kapatmayalım.
+- **Yönetici:** 1/3 kapat oyu. Pozisyon açık kalıyor.
+
 ### 21:12 · ANTB LONG 15x · teminat %+1.3 · KAPATILDI
 - **Trader:** Son 5 ve 15 dakika aleyhimize (-0.04% / -1.73%), kısa ortalamalar da döndü. Bu hareket devam eder gibi: kapatalım.
 - **Risk Ajanı:** Zirvede teminat getirisi %+5.8 idi, şimdi %+1.3. Zirve kârın %77 kadarı geri gitti; kalanı cebe koyalım.
