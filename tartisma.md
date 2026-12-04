@@ -2,6 +2,18 @@
 
 Açık pozisyonlar her dakika tartışılır. Burada en az bir ajanın 'kapat' dediği ya da kapatılan pozisyonlar var (en yeni üstte).
 
+### 16:34 · LTC SHORT 15x · teminat %-13.3 · KAPATILDI
+- **Trader:** Son 5 ve 15 dakika aleyhimize (-0.71% / -0.69%), kısa ortalamalar da döndü. Bu hareket devam eder gibi: kapatalım.
+- **Risk Ajanı:** Teminatta %-13.3 zarar var ve trend aleyhte. Stop'u beklemeden zararı keselim.
+- **Kırmızı Takım:** Geri çekilme (%7.3) normal oynamanın (~%2.3) çok üstünde. Gürültü değil, katılıyorum.
+- **Yönetici:** 3/3 kapat oyu. KAPATIYORUZ (zarar kes).
+
+### 16:34 · SOL SHORT 15x · teminat %-16.3 · KAPATILDI
+- **Trader:** Son 5 ve 15 dakika aleyhimize (-0.86% / -0.93%), kısa ortalamalar da döndü. Bu hareket devam eder gibi: kapatalım.
+- **Risk Ajanı:** Teminatta %-16.3 zarar var ve trend aleyhte. Stop'u beklemeden zararı keselim.
+- **Kırmızı Takım:** Geri çekilme (%7.7) normal oynamanın (~%3.0) çok üstünde. Gürültü değil, katılıyorum.
+- **Yönetici:** 3/3 kapat oyu. KAPATIYORUZ (zarar kes).
+
 ### 16:33 · LTC SHORT 15x · teminat %-6.1 · açık kaldı
 - **Trader:** Son 5 ve 15 dakika aleyhimize (-0.23% / -0.25%), kısa ortalamalar da döndü. Bu hareket devam eder gibi: kapatalım.
 - **Risk Ajanı:** Teminat getirisi %-6.1 (zirve %-6.1). Sınırlar içinde.
