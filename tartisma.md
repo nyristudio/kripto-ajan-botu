@@ -2,6 +2,30 @@
 
 Açık pozisyonlar her dakika tartışılır. Burada en az bir ajanın 'kapat' dediği ya da kapatılan pozisyonlar var (en yeni üstte).
 
+### 21:04 · ZEC SHORT 15x · teminat %+8.9 · açık kaldı
+- **Trader:** Momentum hâlâ bizden yana (5 dk +0.73%). Devam.
+- **Risk Ajanı:** Zirvede teminat getirisi %+14.0 idi, şimdi %+8.9. Zirve kârın %37 kadarı geri gitti; kalanı cebe koyalım.
+- **Kırmızı Takım:** Geri çekilme %5.2, dakikalık normal oynama ~%4.9. Bu gürültü olabilir; erken kapatmayalım.
+- **Yönetici:** 1/3 kapat oyu. Pozisyon açık kalıyor.
+
+### 21:04 · SOL SHORT 15x · teminat %+9.3 · açık kaldı
+- **Trader:** Momentum hâlâ bizden yana (5 dk +0.97%). Devam.
+- **Risk Ajanı:** Zirvede teminat getirisi %+12.8 idi, şimdi %+9.3. Zirve kârın %27 kadarı geri gitti; kalanı cebe koyalım.
+- **Kırmızı Takım:** Geri çekilme %3.5, dakikalık normal oynama ~%3.4. Bu gürültü olabilir; erken kapatmayalım.
+- **Yönetici:** 1/3 kapat oyu. Pozisyon açık kalıyor.
+
+### 21:02 · NEAR SHORT 15x · teminat %-2.9 · KAPATILDI
+- **Trader:** Karışık sinyal (5 dk -0.09%, 15 dk +0.50%). Şimdilik devam.
+- **Risk Ajanı:** Zirvede teminat getirisi %+12.7 idi, şimdi %-2.9. Zirve kârın %100 kadarı geri gitti; kalanı cebe koyalım.
+- **Kırmızı Takım:** Geri çekilme (%15.6) normal oynamanın (~%3.9) çok üstünde. Gürültü değil, katılıyorum.
+- **Yönetici:** 2/3 kapat oyu. KAPATIYORUZ (zarar kes).
+
+### 21:02 · LTC SHORT 15x · teminat %+10.6 · KAPATILDI
+- **Trader:** Momentum hâlâ bizden yana (5 dk +0.55%). Devam.
+- **Risk Ajanı:** Zirvede teminat getirisi %+20.3 idi, şimdi %+10.6. Zirve kârın %48 kadarı geri gitti; kalanı cebe koyalım.
+- **Kırmızı Takım:** Geri çekilme (%9.7) normal oynamanın (~%3.0) çok üstünde. Gürültü değil, katılıyorum.
+- **Yönetici:** 2/3 kapat oyu. KAPATIYORUZ (kâr koruma).
+
 ### 21:00 · ENA SHORT 15x · teminat %+3.2 · KAPATILDI
 - **Trader:** Karışık sinyal (5 dk -0.11%, 15 dk -0.11%). Şimdilik devam.
 - **Risk Ajanı:** Zirvede teminat getirisi %+9.5 idi, şimdi %+3.2. Zirve kârın %66 kadarı geri gitti; kalanı cebe koyalım.
