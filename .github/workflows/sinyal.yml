@@ -32,6 +32,8 @@ jobs:
           GIT_AUTOCOMMIT: "1"
           SIGNAL_MAX_POSITION_PCT: "0.20"
           SIGNAL_MAX_OPEN: "5"
+          MIN_LEVERAGE: "10"
+          MAX_LEVERAGE: "20"
         run: |
           git config user.name "sinyal-botu"
           git config user.email "sinyal-botu@users.noreply.github.com"

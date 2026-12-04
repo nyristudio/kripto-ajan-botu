@@ -120,11 +120,11 @@ class RuleBrain:
             if abs(s) >= 0.2:
                 why.append(f"haberler {'olumlu' if s > 0 else 'olumsuz'} ({s:+.2f})")
 
-            dist = min(1.5 * atr, p * 0.025)  # stop mesafesi en fazla %2.5
+            dist = min(1.5 * atr, p * 0.02)  # stop en fazla %2 (10x'te teminatın %20'si)
             conf = round(0.5 + min(abs(score), 5) / 10, 2)
             size = round(min(0.08 + 0.03 * abs(score), 0.20), 3)
             reason = ", ".join(why) + f". Puan {score:+.1f}."
-            lev = 10 if conf >= 0.75 else 5  # Risk Ajanı %20 kurala göre düşürür
+            lev = 20 if conf >= 0.75 else 10  # 10x-20x; Risk Ajanı %20 kuralına göre düşürür
             if score >= 2:
                 decisions.append({"symbol": sym, "action": "BUY", "entry": p, "stop_loss": p - dist,
                                   "take_profit": p + 2 * dist, "size_pct": size, "leverage": lev,

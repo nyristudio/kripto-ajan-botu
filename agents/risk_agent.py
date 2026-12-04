@@ -59,12 +59,16 @@ class RiskAgent:
         if getattr(c, "signal_mode", False):
             # Kaldıraç: stop'a değince teminat kaybı en fazla max_margin_loss_pct olacak şekilde sınırla
             stop_pct = abs(price - sl) / price
-            cap = max(1, min(c.max_leverage, int(c.max_margin_loss_pct / stop_pct)))
+            cap = min(c.max_leverage, int(c.max_margin_loss_pct / stop_pct))
+            min_lev = getattr(c, "min_leverage", 1)
+            if cap < min_lev:
+                return False, (f"stop çok geniş (%{stop_pct*100:.2f}): {min_lev}x'te teminat kaybı "
+                               f"%{stop_pct*min_lev*100:.0f} > %{c.max_margin_loss_pct*100:.0f}"), d
             try:
                 want = int(d.get("leverage") or cap)
             except (TypeError, ValueError):
                 want = cap
-            lev = max(1, min(want, cap))
+            lev = max(min_lev, min(want, cap))
             # Tasfiye fiyatı (yaklaşık, %0.5 bakım teminatıyla); stop her zaman tasfiyeden önce gelmeli
             liq_dist = 1 / lev - 0.005
             if stop_pct >= liq_dist * 0.8:

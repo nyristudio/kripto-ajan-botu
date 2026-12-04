@@ -39,6 +39,7 @@ class Config:
     max_news_age_hours: float = _f("MAX_NEWS_AGE_HOURS", 12)
 
     # --- Kaldıraç (sadece sinyal/sanal) ---
+    min_leverage: int = int(os.getenv("MIN_LEVERAGE", "1"))
     max_leverage: int = int(os.getenv("MAX_LEVERAGE", "10"))
     max_margin_loss_pct: float = _f("MAX_MARGIN_LOSS_PCT", 0.20)  # stop'ta teminatın en fazla %20'si gider
 
