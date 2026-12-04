@@ -1,36 +1,36 @@
-# Anlık durum — 04.12.2026 19:38
+# Anlık durum — 04.12.2026 19:41
 
-## 💰 100$ → 77.96$ (-22.04$)
+## 💰 100$ → 74.54$ (-25.46$)
 
-- Kapanan işlemler (228 adet): **-29.39$**
-- Açık pozisyonlar (8 adet, şu an kapatılsa): **+7.35$**
-- Kasa: 70.61$ · pozisyonlarda teminat: 70.61$ · boş: 0.00$
+- Kapanan işlemler (235 adet): **-24.03$**
+- Açık pozisyonlar (8 adet, şu an kapatılsa): **-1.43$**
+- Kasa: 75.97$ · pozisyonlarda teminat: 75.94$ · boş: 0.03$
 
 ## Açık pozisyonlar
 | Coin | Yön | Giriş saati | Giriş | Şu an | Stop | İlk hedef | K/Z |
 |---|---|---|---|---|---|---|---|
-| XRP | SHORT 15x | 19:18 | 0.8102 | 0.8014 | 0.8213 | 0.788 | +1.27$ |
-| UNI | SHORT 15x | 19:18 | 4.183 | 4.095 | 4.25785 | 4.0333 | +2.69$ |
-| SUI | SHORT 15x | 19:18 | 0.6225 | 0.616 | 0.6321 | 0.6033 | +1.09$ |
-| ENA | SHORT 15x | 19:18 | 0.0964 | 0.0951 | 0.0982 | 0.0928 | +1.68$ |
-| LTC | SHORT 15x | 19:27 | 38.84 | 38.7 | 39.364 | 37.7921 | +0.36$ |
-| SOL | SHORT 15x | 19:28 | 64.43 | 64.28 | 65.479 | 62.3321 | +0.18$ |
-| LINK | SHORT 15x | 19:28 | 8.34 | 8.316 | 8.44335 | 8.1333 | +0.22$ |
-| DOGE | SHORT 15x | 19:38 | 0.05473 | 0.05473 | 0.05548 | 0.05323 | -0.15$ |
+| DOGE | SHORT 15x | 19:38 | 0.05473 | 0.05489 | 0.05548 | 0.05323 | -0.59$ |
+| SOL | SHORT 15x | 19:40 | 64.35 | 64.34 | 65.3969 | 62.2563 | -0.13$ |
+| XRP | SHORT 15x | 19:40 | 0.8044 | 0.8035 | 0.8161 | 0.781 | +0.02$ |
+| NEAR | SHORT 15x | 19:40 | 3.198 | 3.197 | 3.26196 | 3.07008 | -0.09$ |
+| ENA | SHORT 15x | 19:40 | 0.0955 | 0.0955 | 0.09741 | 0.09168 | -0.15$ |
+| ADA | SHORT 15x | 19:40 | 0.1368 | 0.1368 | 0.13875 | 0.1329 | -0.15$ |
+| LINK | SHORT 15x | 19:40 | 8.325 | 8.325 | 8.4321 | 8.1108 | -0.13$ |
+| LTC | SHORT 15x | 19:40 | 38.76 | 38.78 | 39.2935 | 37.6929 | -0.22$ |
 
 ## Son kapanan işlemler
 | Çıkış saati | Coin | Yön | Sebep | Çıkış fiyatı | K/Z |
 |---|---|---|---|---|---|
+| 04.12 19:40 | XRP | SHORT | AJAN KARARI (kâr koruma) | 0.8033 | +0.97$ |
+| 04.12 19:40 | UNI | SHORT | AJAN KARARI (kâr koruma) | 4.115 | +2.05$ |
+| 04.12 19:40 | SUI | SHORT | AJAN KARARI (kâr koruma) | 0.6174 | +0.83$ |
+| 04.12 19:40 | ENA | SHORT | AJAN KARARI (kâr koruma) | 0.0955 | +1.12$ |
+| 04.12 19:40 | LTC | SHORT | AJAN KARARI (kâr koruma) | 38.75 | +0.18$ |
+| 04.12 19:40 | SOL | SHORT | AJAN KARARI (kâr koruma) | 64.34 | +0.06$ |
+| 04.12 19:40 | LINK | SHORT | AJAN KARARI (kâr koruma) | 8.321 | +0.15$ |
 | 04.12 19:37 | ADA | SHORT | AJAN KARARI (kâr koruma) | 0.1365 | +1.04$ |
 | 04.12 19:28 | SOL | SHORT | AJAN KARARI (kâr koruma) | 64.45 | +0.43$ |
 | 04.12 19:28 | LINK | SHORT | AJAN KARARI (kâr koruma) | 8.344 | +0.08$ |
-| 04.12 19:26 | LTC | SHORT | AJAN KARARI (kâr koruma) | 38.84 | +0.24$ |
-| 04.12 19:18 | SOL | SHORT | AJAN KARARI (zarar kes) | 64.7 | -0.32$ |
-| 04.12 19:18 | NEAR | SHORT | AJAN KARARI (zarar kes) | 3.257 | -0.52$ |
-| 04.12 19:18 | UNI | SHORT | AJAN KARARI (zarar kes) | 4.185 | -0.42$ |
-| 04.12 19:18 | ADA | SHORT | AJAN KARARI (zarar kes) | 0.1377 | -0.51$ |
-| 04.12 19:18 | LINK | SHORT | AJAN KARARI (zarar kes) | 8.369 | -0.24$ |
-| 04.12 19:18 | LTC | SHORT | AJAN KARARI (zarar kes) | 38.98 | -0.71$ |
 
 Komitenin son tartışmaları: tartisma.md
 
