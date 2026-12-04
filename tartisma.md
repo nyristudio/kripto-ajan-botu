@@ -2,6 +2,30 @@
 
 Açık pozisyonlar her dakika tartışılır. Burada en az bir ajanın 'kapat' dediği ya da kapatılan pozisyonlar var (en yeni üstte).
 
+### 14:59 · NEAR SHORT 15x · teminat %+1.7 · KAPATILDI
+- **Trader:** Momentum hâlâ bizden yana (5 dk +0.03%). Devam.
+- **Risk Ajanı:** Zirvede teminat getirisi %+6.3 idi, şimdi %+1.7. Zirve kârın %73 kadarı geri gitti; kalanı cebe koyalım.
+- **Kırmızı Takım:** Geri çekilme (%4.6) normal oynamanın (~%1.8) çok üstünde. Gürültü değil, katılıyorum.
+- **Yönetici:** 2/3 kapat oyu. KAPATIYORUZ (kâr koruma).
+
+### 14:59 · SOL SHORT 15x · teminat %+5.2 · açık kaldı
+- **Trader:** Momentum hâlâ bizden yana (5 dk +0.61%). Devam.
+- **Risk Ajanı:** Zirvede teminat getirisi %+7.0 idi, şimdi %+5.2. Zirve kârın %26 kadarı geri gitti; kalanı cebe koyalım.
+- **Kırmızı Takım:** Geri çekilme %1.8, dakikalık normal oynama ~%1.8. Bu gürültü olabilir; erken kapatmayalım.
+- **Yönetici:** 1/3 kapat oyu. Pozisyon açık kalıyor.
+
+### 14:58 · NEAR SHORT 15x · teminat %+4.0 · açık kaldı
+- **Trader:** Momentum hâlâ bizden yana (5 dk +0.12%). Devam.
+- **Risk Ajanı:** Zirvede teminat getirisi %+6.3 idi, şimdi %+4.0. Zirve kârın %36 kadarı geri gitti; kalanı cebe koyalım.
+- **Kırmızı Takım:** Geri çekilme %2.3, dakikalık normal oynama ~%1.9. Bu gürültü olabilir; erken kapatmayalım.
+- **Yönetici:** 1/3 kapat oyu. Pozisyon açık kalıyor.
+
+### 14:58 · UNI SHORT 15x · teminat %-3.6 · açık kaldı
+- **Trader:** Son 5 ve 15 dakika aleyhimize (-0.09% / -0.07%), kısa ortalamalar da döndü. Bu hareket devam eder gibi: kapatalım.
+- **Risk Ajanı:** Teminat getirisi %-3.6 (zirve %-2.2). Sınırlar içinde.
+- **Kırmızı Takım:** Geri çekilme %1.4, dakikalık normal oynama ~%1.5. Bu gürültü olabilir; erken kapatmayalım.
+- **Yönetici:** 1/3 kapat oyu. Pozisyon açık kalıyor.
+
 ### 14:55 · BNB SHORT 15x · teminat %-0.8 · KAPATILDI
 - **Trader:** Son 5 ve 15 dakika aleyhimize (-0.28% / -0.08%), kısa ortalamalar da döndü. Bu hareket devam eder gibi: kapatalım.
 - **Risk Ajanı:** Teminat getirisi %-0.8 (zirve %+4.3). Sınırlar içinde.
