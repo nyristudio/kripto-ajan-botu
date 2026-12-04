@@ -2,6 +2,30 @@
 
 Açık pozisyonlar her dakika tartışılır. Burada en az bir ajanın 'kapat' dediği ya da kapatılan pozisyonlar var (en yeni üstte).
 
+### 14:28 · DOGE SHORT 15x · teminat %+3.7 · açık kaldı
+- **Trader:** Momentum hâlâ bizden yana (5 dk +0.38%). Devam.
+- **Risk Ajanı:** Zirvede teminat getirisi %+5.8 idi, şimdi %+3.7. Zirve kârın %37 kadarı geri gitti; kalanı cebe koyalım.
+- **Kırmızı Takım:** Geri çekilme %2.2, dakikalık normal oynama ~%1.1. Bu gürültü olabilir; erken kapatmayalım.
+- **Yönetici:** 1/3 kapat oyu. Pozisyon açık kalıyor.
+
+### 14:28 · BNB SHORT 15x · teminat %+2.1 · KAPATILDI
+- **Trader:** Momentum hâlâ bizden yana (5 dk +0.31%). Devam.
+- **Risk Ajanı:** Zirvede teminat getirisi %+5.7 idi, şimdi %+2.1. Zirve kârın %63 kadarı geri gitti; kalanı cebe koyalım.
+- **Kırmızı Takım:** Geri çekilme (%3.6) normal oynamanın (~%1.4) çok üstünde. Gürültü değil, katılıyorum.
+- **Yönetici:** 2/3 kapat oyu. KAPATIYORUZ (kâr koruma).
+
+### 14:28 · XRP SHORT 20x · teminat %+2.9 · açık kaldı
+- **Trader:** Karışık sinyal (5 dk +0.34%, 15 dk -0.54%). Şimdilik devam.
+- **Risk Ajanı:** Zirvede teminat getirisi %+6.8 idi, şimdi %+2.9. Zirve kârın %58 kadarı geri gitti; kalanı cebe koyalım.
+- **Kırmızı Takım:** Geri çekilme %3.9, dakikalık normal oynama ~%2.2. Bu gürültü olabilir; erken kapatmayalım.
+- **Yönetici:** 1/3 kapat oyu. Pozisyon açık kalıyor.
+
+### 14:27 · XRP SHORT 20x · teminat %+4.3 · açık kaldı
+- **Trader:** Karışık sinyal (5 dk +0.41%, 15 dk -0.45%). Şimdilik devam.
+- **Risk Ajanı:** Zirvede teminat getirisi %+6.8 idi, şimdi %+4.3. Zirve kârın %36 kadarı geri gitti; kalanı cebe koyalım.
+- **Kırmızı Takım:** Geri çekilme %2.4, dakikalık normal oynama ~%2.1. Bu gürültü olabilir; erken kapatmayalım.
+- **Yönetici:** 1/3 kapat oyu. Pozisyon açık kalıyor.
+
 ### 14:25 · SUI SHORT 15x · teminat %-0.8 · açık kaldı
 - **Trader:** Son 5 ve 15 dakika aleyhimize (-0.06% / -0.08%), kısa ortalamalar da döndü. Bu hareket devam eder gibi: kapatalım.
 - **Risk Ajanı:** Teminat getirisi %-0.8 (zirve %-0.8). Sınırlar içinde.
@@ -217,28 +241,4 @@ Açık pozisyonlar her dakika tartışılır. Burada en az bir ajanın 'kapat' d
 - **Risk Ajanı:** Zirvede teminat getirisi %+6.7 idi, şimdi %+1.7. Zirve kârın %75 kadarı geri gitti; kalanı cebe koyalım.
 - **Kırmızı Takım:** Geri çekilme (%5.0) normal oynamanın (~%1.7) çok üstünde. Gürültü değil, katılıyorum.
 - **Yönetici:** 2/3 kapat oyu. KAPATIYORUZ (kâr koruma).
-
-### 14:07 · UNI SHORT 15x · teminat %+7.3 · KAPATILDI
-- **Trader:** Momentum hâlâ bizden yana (5 dk +0.09%). Devam.
-- **Risk Ajanı:** Zirvede teminat getirisi %+10.8 idi, şimdi %+7.3. Zirve kârın %33 kadarı geri gitti; kalanı cebe koyalım.
-- **Kırmızı Takım:** Geri çekilme (%3.5) normal oynamanın (~%1.3) çok üstünde. Gürültü değil, katılıyorum.
-- **Yönetici:** 2/3 kapat oyu. KAPATIYORUZ (kâr koruma).
-
-### 13:57 · XRP SHORT 19x · teminat %+10.4 · KAPATILDI
-- **Trader:** Karışık sinyal (5 dk -0.05%, 15 dk +0.42%). Şimdilik devam.
-- **Risk Ajanı:** Zirvede teminat getirisi %+15.9 idi, şimdi %+10.4. Zirve kârın %35 kadarı geri gitti; kalanı cebe koyalım.
-- **Kırmızı Takım:** Geri çekilme (%5.6) normal oynamanın (~%2.0) çok üstünde. Gürültü değil, katılıyorum.
-- **Yönetici:** 2/3 kapat oyu. KAPATIYORUZ (kâr koruma).
-
-### 13:54 · STRK SHORT 15x · teminat %-2.4 · KAPATILDI
-- **Trader:** Karışık sinyal (5 dk -0.27%, 15 dk -1.31%). Şimdilik devam.
-- **Risk Ajanı:** Zirvede teminat getirisi %+10.7 idi, şimdi %-2.4. Zirve kârın %100 kadarı geri gitti; kalanı cebe koyalım.
-- **Kırmızı Takım:** Geri çekilme (%13.1) normal oynamanın (~%5.2) çok üstünde. Gürültü değil, katılıyorum.
-- **Yönetici:** 2/3 kapat oyu. KAPATIYORUZ (zarar kes).
-
-### 13:53 · STRK SHORT 15x · teminat %+0.8 · açık kaldı
-- **Trader:** Karışık sinyal (5 dk -0.30%, 15 dk +0.09%). Şimdilik devam.
-- **Risk Ajanı:** Zirvede teminat getirisi %+10.7 idi, şimdi %+0.8. Zirve kârın %93 kadarı geri gitti; kalanı cebe koyalım.
-- **Kırmızı Takım:** Geri çekilme %10.0, dakikalık normal oynama ~%6.1. Bu gürültü olabilir; erken kapatmayalım.
-- **Yönetici:** 1/3 kapat oyu. Pozisyon açık kalıyor.
 
