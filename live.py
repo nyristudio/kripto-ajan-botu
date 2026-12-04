@@ -148,6 +148,8 @@ def scan(mkt, agents, positions, recent):
     if free < 1:
         print(f"  {t.astimezone():%H:%M} kasada boş para yok (kasa {equity:.2f}$), yeni pozisyon açılmıyor")
         return
+    if hasattr(trader_a.llm, "threshold"):  # boşta para çoksa daha zayıf sinyalleri de değerlendir
+        trader_a.llm.threshold = 1.0 if free >= 0.2 * equity else 2.0
     decisions = [d for d in trader_a.run(market, news, pos_view, free)
                  if str(d.get("action", "")).upper() in ("BUY", "SELL")]
     if not decisions:
@@ -158,14 +160,13 @@ def scan(mkt, agents, positions, recent):
     final = boss.decide(news, risk, red)
     approved = {d["symbol"]: d for d in final["execute"]}
     # Boş parayı güvene göre sırayla dağıt: her işlem kalan boş paranın size_pct kadarını alır
-    margin_for, left = {}, free
-    for d in sorted(final["execute"], key=lambda x: -float(x.get("confidence") or 0)):
-        m = round(left * min(max(float(d.get("size_pct") or 0), 0), 1), 2)
-        if m < 1:
-            approved.pop(d["symbol"], None)
-            continue
-        margin_for[d["symbol"]] = m
-        left -= m
+    margin_for = {}
+    picks = sorted(final["execute"], key=lambda x: -float(x.get("confidence") or 0))
+    while picks and free / len(picks) < 1:   # işlem başına en az 1$ teminat
+        approved.pop(picks.pop()["symbol"], None)
+    wsum = sum(float(d.get("confidence") or 0.5) for d in picks)
+    for d in picks:  # boş para kalmasın: tamamı güvene göre paylaştırılır
+        margin_for[d["symbol"]] = round(free * float(d.get("confidence") or 0.5) / wsum, 2)
     risk_rej = {d.get("symbol"): d.get("risk_note") for d in risk["rejected"]}
     info = {d.get("symbol"): d for d in risk["approved"] + risk["rejected"]}
     for d in decisions:
@@ -301,7 +302,8 @@ def main():
                 last["scan"] = 0  # pozisyon kapandı: boşalan parayla hemen yeni fırsat ara
             if DEBATES:
                 write_debates()
-            if time.time() - last["scan"] >= SCAN_EVERY:
+            idle = cash(load_records(), positions)[1] >= 5
+            if time.time() - last["scan"] >= (60 if idle else SCAN_EVERY):
                 last["scan"] = time.time()
                 if S.experiment_over(args.end_after):
                     if not positions:

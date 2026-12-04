@@ -41,6 +41,7 @@ def _json_after(text, label):
 
 class RuleBrain:
     """LLM ile aynı arayüz: ask_json(system, user) -> dict"""
+    threshold = 2.0  # AL/SAT için gereken puan; kasada boş para varken bot bunu 1'e indirir
 
     def ask_json(self, system, user, max_tokens=0):
         if "haber analisti" in system:
@@ -125,11 +126,11 @@ class RuleBrain:
             size = round(min(0.15 + 0.08 * abs(score), 0.60), 3)  # boş kasanın oranı, güven arttıkça büyür
             reason = ", ".join(why) + f". Puan {score:+.1f}."
             lev = 30 if conf >= 0.75 else 15  # 15x-30x; Risk Ajanı %30 kuralına göre düşürür
-            if score >= 2:
+            if score >= self.threshold:
                 decisions.append({"symbol": sym, "action": "BUY", "entry": p, "stop_loss": p - dist,
                                   "take_profit": p + 2 * dist, "size_pct": size, "leverage": lev,
                                   "confidence": conf, "reasoning": reason})
-            elif score <= -2:
+            elif score <= -self.threshold:
                 decisions.append({"symbol": sym, "action": "SELL", "entry": p, "stop_loss": p + dist,
                                   "take_profit": p - 2 * dist, "size_pct": size, "leverage": lev,
                                   "confidence": conf, "reasoning": reason})
