@@ -2,6 +2,42 @@
 
 Açık pozisyonlar her dakika tartışılır. Burada en az bir ajanın 'kapat' dediği ya da kapatılan pozisyonlar var (en yeni üstte).
 
+### 14:54 · ADA SHORT 15x · teminat %+1.8 · KAPATILDI
+- **Trader:** Karışık sinyal (5 dk -0.22%, 15 dk +0.14%). Şimdilik devam.
+- **Risk Ajanı:** Zirvede teminat getirisi %+5.0 idi, şimdi %+1.8. Zirve kârın %65 kadarı geri gitti; kalanı cebe koyalım.
+- **Kırmızı Takım:** Geri çekilme (%3.3) normal oynamanın (~%1.0) çok üstünde. Gürültü değil, katılıyorum.
+- **Yönetici:** 2/3 kapat oyu. KAPATIYORUZ (kâr koruma).
+
+### 14:54 · SUI SHORT 15x · teminat %+3.7 · KAPATILDI
+- **Trader:** Karışık sinyal (5 dk -0.27%, 15 dk +0.13%). Şimdilik devam.
+- **Risk Ajanı:** Zirvede teminat getirisi %+7.7 idi, şimdi %+3.7. Zirve kârın %52 kadarı geri gitti; kalanı cebe koyalım.
+- **Kırmızı Takım:** Geri çekilme (%4.0) normal oynamanın (~%1.2) çok üstünde. Gürültü değil, katılıyorum.
+- **Yönetici:** 2/3 kapat oyu. KAPATIYORUZ (kâr koruma).
+
+### 14:54 · NEAR SHORT 15x · teminat %+4.9 · KAPATILDI
+- **Trader:** Karışık sinyal (5 dk -0.15%, 15 dk +0.31%). Şimdilik devam.
+- **Risk Ajanı:** Zirvede teminat getirisi %+10.0 idi, şimdi %+4.9. Zirve kârın %51 kadarı geri gitti; kalanı cebe koyalım.
+- **Kırmızı Takım:** Geri çekilme (%5.1) normal oynamanın (~%1.4) çok üstünde. Gürültü değil, katılıyorum.
+- **Yönetici:** 2/3 kapat oyu. KAPATIYORUZ (kâr koruma).
+
+### 14:53 · TAO SHORT 15x · teminat %+4.7 · KAPATILDI
+- **Trader:** Karışık sinyal (5 dk -0.06%, 15 dk +0.30%). Şimdilik devam.
+- **Risk Ajanı:** Zirvede teminat getirisi %+6.5 idi, şimdi %+4.7. Zirve kârın %27 kadarı geri gitti; kalanı cebe koyalım.
+- **Kırmızı Takım:** Geri çekilme (%1.8) normal oynamanın (~%0.8) çok üstünde. Gürültü değil, katılıyorum.
+- **Yönetici:** 2/3 kapat oyu. KAPATIYORUZ (kâr koruma).
+
+### 14:53 · UNI SHORT 15x · teminat %+3.8 · KAPATILDI
+- **Trader:** Karışık sinyal (5 dk -0.19%, 15 dk +0.09%). Şimdilik devam.
+- **Risk Ajanı:** Zirvede teminat getirisi %+7.3 idi, şimdi %+3.8. Zirve kârın %48 kadarı geri gitti; kalanı cebe koyalım.
+- **Kırmızı Takım:** Geri çekilme (%3.5) normal oynamanın (~%0.9) çok üstünde. Gürültü değil, katılıyorum.
+- **Yönetici:** 2/3 kapat oyu. KAPATIYORUZ (kâr koruma).
+
+### 14:53 · XRP SHORT 20x · teminat %+5.6 · KAPATILDI
+- **Trader:** Karışık sinyal (5 dk -0.20%, 15 dk +0.26%). Şimdilik devam.
+- **Risk Ajanı:** Zirvede teminat getirisi %+10.2 idi, şimdi %+5.6. Zirve kârın %45 kadarı geri gitti; kalanı cebe koyalım.
+- **Kırmızı Takım:** Geri çekilme (%4.6) normal oynamanın (~%1.6) çok üstünde. Gürültü değil, katılıyorum.
+- **Yönetici:** 2/3 kapat oyu. KAPATIYORUZ (kâr koruma).
+
 ### 14:48 · ENA SHORT 15x · teminat %+6.3 · KAPATILDI
 - **Trader:** Momentum hâlâ bizden yana (5 dk +0.31%). Devam.
 - **Risk Ajanı:** Zirvede teminat getirisi %+9.4 idi, şimdi %+6.3. Zirve kârın %33 kadarı geri gitti; kalanı cebe koyalım.
