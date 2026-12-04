@@ -2,11 +2,12 @@ name: Canlı kripto takip (durmadan)
 
 on:
   schedule:
-    - cron: "*/30 * * * *"   # sıradaki çalıştırma hep hazırda beklesin -> kesintisiz takip
+    - cron: "*/30 * * * *"   # yedek; asıl zincir her çalıştırmanın sonunda bir sonrakini başlatır
   workflow_dispatch:
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
   group: canli-takip
@@ -25,6 +26,7 @@ jobs:
           python-version: "3.12"
       - run: pip install anthropic feedparser python-dotenv
       - name: Ajanlar canlı takipte (gerçek işlem yok, sanal kaldıraçlı pozisyonlar)
+        id: run
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}  # boşsa ücretsiz mod
           GIT_AUTOCOMMIT: "1"
@@ -33,4 +35,11 @@ jobs:
         run: |
           git config user.name "sinyal-botu"
           git config user.email "sinyal-botu@users.noreply.github.com"
-          python live.py --minutes 57 --end-after 24
+          python live.py --minutes 57 --end-after 32
+      - name: Bir sonraki çalıştırmayı başlat (kesintisiz zincir)
+        if: always() && steps.run.outcome != 'failure'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ -f .bitti ]; then echo "Deneme bitti, zincir durdu."; exit 0; fi
+          gh workflow run sinyal.yml --ref main -R "$GITHUB_REPOSITORY"

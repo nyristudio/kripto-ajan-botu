@@ -61,30 +61,36 @@ def close(pos, price, reason, when):
 
 
 def track(positions):
-    """Açık pozisyonları 1 dakikalık mumlarla kontrol et (fitiller dahil)."""
+    """Açık pozisyonları 1 dakikalık mumlarla kontrol et (fitiller dahil).
+    Son kontrolden (ya da girişten) bu yana kaçırılan tüm mumlara bakar; bot bir süre durmuş olsa bile doğru kapatır."""
     t = now()
     for pid, p in list(positions.items()):
         t0 = dt.datetime.fromisoformat(p["ts"])
-        since = int(max(t0, t - dt.timedelta(minutes=10)).timestamp() * 1000)
+        expiry_ms = int((t0 + dt.timedelta(hours=MAX_HOLD_H)).timestamp() * 1000)
+        since = p.get("_checked", int(t0.timestamp() * 1000))
         try:
-            cs = fetch_klines(p["symbol"], "1m", limit=12, since_ms=since)
+            cs = fetch_klines(p["symbol"], "1m", limit=1000, since_ms=since)
         except Exception as e:
             print(f"  {p['symbol']} izlenemedi: {e}")
             continue
         sl, tp, buy = float(p["stop_loss"]), float(p["take_profit"]), p["action"] == "BUY"
+        done = False
         for ts, o, h, l, c, v in cs:
             if ts < int(t0.timestamp() * 1000):
                 continue
             when = dt.datetime.fromtimestamp(ts / 1000, dt.timezone.utc)
+            if ts >= expiry_ms:
+                close(p, o, f"SÜRE DOLDU ({MAX_HOLD_H}s)", when); done = True; break
             hit_sl = l <= sl if buy else h >= sl
             hit_tp = h >= tp if buy else l <= tp
             if hit_sl:  # aynı mumda ikisi de olursa temkinli: stop
-                close(p, sl, "STOP", when); del positions[pid]; break
+                close(p, sl, "STOP", when); done = True; break
             if hit_tp:
-                close(p, tp, "HEDEF", when); del positions[pid]; break
-        else:
-            if cs and t - t0 >= dt.timedelta(hours=MAX_HOLD_H):
-                close(p, cs[-1][4], f"SÜRE DOLDU ({MAX_HOLD_H}s)", t); del positions[pid]
+                close(p, tp, "HEDEF", when); done = True; break
+        if done:
+            del positions[pid]
+        elif cs:
+            p["_checked"] = cs[-1][0]  # son tamamlanmamış mumu bir sonraki kontrolde tekrar okur
 
 
 def scan(mkt, agents, positions, recent):
@@ -209,7 +215,8 @@ def main():
                 last["scan"] = time.time()
                 if S.experiment_over(args.end_after):
                     if not positions:
-                        print("  24 saat doldu ve açık pozisyon kalmadı: deneme bitti.")
+                        print("  Deneme süresi doldu ve açık pozisyon kalmadı: deneme bitti.")
+                        open(".bitti", "w").close()
                         break
                     print("  24 saat doldu: yeni pozisyon açılmıyor, açıklar izleniyor.")
                 else:
