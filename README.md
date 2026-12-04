@@ -60,6 +60,15 @@ Bu modun hiçbir maliyeti yoktur. Daha sonra anahtar eklenirse bot kendiliğinde
 GitHub Actions'ta her çalışma 57 dakika sürer ve bir sonraki çalışma sırada bekler. Sonuçlar 10 dakikada bir depoya kaydedilir. **Gerçek işlem açılmaz.**
 Not: Gizli depolarda GitHub Actions ayda 2000 dakika ücretsizdir ve kesintisiz bir gün yaklaşık 1450 dakika harcar.
 
+## Pozisyon komitesi (hedef beklenmez)
+Açık pozisyonların her biri her dakika `committee.py` içinde tartışılır:
+- **Trader** son 5 ve 15 dakikanın momentumuna bakar.
+- **Risk Ajanı** kârı korur: zirvedeki kârın %25'i geri verildiyse kapatmak ister. Teminatta %12'den fazla zarar varken trend de aleyhteyse zararı keser.
+- **Kırmızı Takım** geri çekilmenin normal dakikalık oynama mı, yoksa gerçek bir dönüş mü olduğunu sorgular; haberler pozisyonun tersine dönerse kapatmayı destekler.
+- **Yönetici** en az 2 kapat oyu varsa pozisyonu o anki fiyattan kapatır.
+
+İlk hedefe ulaşmak pozisyonu kendiliğinden kapatmaz, kâr bu şekilde yönetilir. Sert stop ve 4 saat sınırı güvenlik için yerinde kalır. Bir pozisyon kapandığında bot boşalan parayla hemen yeni fırsat arar. Tartışmalar `tartisma.md` dosyasına yazılır.
+
 ## Kaldıraçlı sanal sinyaller
 Sinyal modunda her AL/SAT sinyaline bir kaldıraç değeri eklenir. Trader bir kaldıraç önerir, Risk Ajanı ise bunu şu kurala göre sınırlar: stop'a değildiğinde **teminatın en fazla %20'si** kaybedilebilir (`MAX_MARGIN_LOSS_PCT`). Bulutta kaldıraç 15x-30x aralığında tutulur ve stop'a değildiğinde teminatın en fazla %30'u kaybedilir (`MIN_LEVERAGE`, `MAX_LEVERAGE`, `MAX_MARGIN_LOSS_PCT`). Para kullanımı için bir sınır yoktur: her onaylanan işlem, kasadaki boş paradan güven oranına göre pay alır. Kasada boş para kalmadığında yeni pozisyon açılmaz. Ayrıca stop'un her zaman tasfiye fiyatından önce gelmesi zorunludur.
 Raporda, onaylanan sinyaller sanal 100$'lık bir hesapla kaldıraçlı açılmış gibi hesaplanır. Bu hesaba komisyon dahildir, fonlama ücreti dahil değildir. **Gerçek işlem açılmaz.**

@@ -34,7 +34,7 @@ def build(records, price_of):
          f"- Açık pozisyonlar ({len(rows)} adet, şu an kapatılsa): **{unreal:+.2f}$**",
          f"- Kasa: {100 + realized:.2f}$ · pozisyonlarda teminat: {used:.2f}$ · boş: {max(100 + realized - used, 0):.2f}$", ""]
     if rows:
-        L += ["## Açık pozisyonlar", "| Coin | Yön | Giriş saati | Giriş | Şu an | Stop | Hedef | K/Z |",
+        L += ["## Açık pozisyonlar", "| Coin | Yön | Giriş saati | Giriş | Şu an | Stop | İlk hedef | K/Z |",
               "|---|---|---|---|---|---|---|---|"] + rows
     closed = sorted(ex.values(), key=lambda e: e["ts"], reverse=True)[:10]
     if closed:
@@ -43,7 +43,7 @@ def build(records, price_of):
             t = dt.datetime.fromisoformat(e["ts"]).astimezone().strftime("%d.%m %H:%M")
             L.append(f"| {t} | {e['symbol'].split('/')[0]} | {'LONG' if e['action'] == 'BUY' else 'SHORT'} | "
                      f"{e['reason']} | {e['exit_price']:.6g} | {e['pnl_usd_on_100']:+.2f}$ |")
-    L += ["", "_Bot bu dosyayı her dakika günceller. Gerçek işlem yoktur, sanal 100$ hesaptır._"]
+    L += ["", "Komitenin son tartışmaları: tartisma.md", "", "_Bot bu dosyayı her dakika günceller. Gerçek işlem yoktur, sanal 100$ hesaptır._"]
     return "\n".join(L) + "\n"
 
 

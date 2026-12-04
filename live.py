@@ -18,6 +18,11 @@ from config import CONFIG
 from agents import NewsAgent, TraderAgent, RiskAgent, RedTeamAgent, SupervisorAgent
 from binance_data import fetch_klines, top_usdt_symbols
 import signals as S
+import committee
+from collections import deque
+
+LAST_SENT = {}                 # son taramadaki haber duygu puanları
+DEBATES = deque(maxlen=40)     # son komite tartışmaları (tartisma.md)
 
 SCAN_EVERY = 300        # 5 dakikada bir ajan turu
 TRACK_EVERY = 60        # her dakika açık pozisyon kontrolü
@@ -75,9 +80,11 @@ def close(pos, price, reason, when):
 
 
 def track(positions):
-    """Açık pozisyonları 1 dakikalık mumlarla kontrol et (fitiller dahil).
-    Son kontrolden (ya da girişten) bu yana kaçırılan tüm mumlara bakar; bot bir süre durmuş olsa bile doğru kapatır."""
+    """Açık pozisyonları 1 dakikalık mumlarla kontrol et.
+    - Kaçırılan tüm mumlarda sert stop ve 4 saat sınırı kontrol edilir (bot durmuş olsa bile).
+    - Hedef beklenmez: komite her dakika 'devam mı kapat mı' tartışır. Kapanan sayısını döndürür."""
     t = now()
+    closed = 0
     for pid, p in list(positions.items()):
         t0 = dt.datetime.fromisoformat(p["ts"])
         expiry_ms = int((t0 + dt.timedelta(hours=MAX_HOLD_H)).timestamp() * 1000)
@@ -87,7 +94,7 @@ def track(positions):
         except Exception as e:
             print(f"  {p['symbol']} izlenemedi: {e}")
             continue
-        sl, tp, buy = float(p["stop_loss"]), float(p["take_profit"]), p["action"] == "BUY"
+        sl, buy = float(p["stop_loss"]), p["action"] == "BUY"
         done = False
         for ts, o, h, l, c, v in cs:
             if ts < int(t0.timestamp() * 1000):
@@ -95,17 +102,32 @@ def track(positions):
             when = dt.datetime.fromtimestamp(ts / 1000, dt.timezone.utc)
             if ts >= expiry_ms:
                 close(p, o, f"SÜRE DOLDU ({MAX_HOLD_H}s)", when); done = True; break
-            hit_sl = l <= sl if buy else h >= sl
-            hit_tp = h >= tp if buy else l <= tp
-            if hit_sl:  # aynı mumda ikisi de olursa temkinli: stop
+            if (l <= sl if buy else h >= sl):  # sert stop güvenlik için yerinde
                 close(p, sl, "STOP", when); done = True; break
-            if hit_tp:
-                close(p, tp, "HEDEF", when); done = True; break
+            p["_peak"] = max(p.get("_peak", -999.0), committee.margin_ret(p, c))
         if done:
             del positions[pid]
-        elif cs:
-            p["_checked"] = cs[-1][0]
-            p["_last"] = cs[-1][4]  # anlık fiyat  # son tamamlanmamış mumu bir sonraki kontrolde tekrar okur
+            closed += 1
+            continue
+        if cs:
+            p["_checked"] = cs[-1][0]  # son tamamlanmamış mumu bir sonraki kontrolde tekrar okur
+            p["_last"] = cs[-1][4]     # anlık fiyat
+        try:
+            recent = fetch_klines(p["symbol"], "1m", limit=30)
+        except Exception:
+            continue
+        if not recent:
+            continue
+        held = (t - t0).total_seconds() / 60
+        shut, why, msgs = committee.review(p, recent, LAST_SENT.get(p["symbol"].split("/")[0], 0), held)
+        if msgs:
+            DEBATES.appendleft({"t": t, "sym": p["symbol"], "side": p["action"], "lev": p.get("leverage"),
+                                "g": committee.margin_ret(p, recent[-1][4]), "msgs": msgs, "close": shut})
+        if shut:
+            close(p, recent[-1][4], f"AJAN KARARI ({why})", t)
+            del positions[pid]
+            closed += 1
+    return closed
 
 
 def scan(mkt, agents, positions, recent):
@@ -120,6 +142,7 @@ def scan(mkt, agents, positions, recent):
         except Exception as e:
             print(f"  {s} verisi alınamadı: {e}")
     news = news_a.run(list(market))
+    LAST_SENT.update({c: v.get("sentiment", 0) for c, v in news.get("coins", {}).items()})
     pos_view = {p["symbol"]: p for p in positions.values()}
     equity, free = cash(load_records(), positions)
     if free < 1:
@@ -180,10 +203,22 @@ def scan(mkt, agents, positions, recent):
         print(f"  {t.astimezone():%H:%M} {sym:<11} {act:<4} {lev:<4} @ {rec['price']} -> {stage}{rec_m} {rec['note']}")
 
 
+def write_debates():
+    L = ["# Komite tartışmaları", "",
+         "Açık pozisyonlar her dakika tartışılır. Burada en az bir ajanın 'kapat' dediği ya da kapatılan pozisyonlar var (en yeni üstte).", ""]
+    for d in DEBATES:
+        yon = "LONG" if d["side"] == "BUY" else "SHORT"
+        head = "KAPATILDI" if d["close"] else "açık kaldı"
+        L.append(f"### {d['t'].astimezone():%H:%M} · {d['sym'].split('/')[0]} {yon} {d['lev']}x · teminat %{d['g']:+.1f} · {head}")
+        L += [f"- **{who}:** {txt}" for who, txt in d["msgs"]] + [""]
+    with open("tartisma.md", "w", encoding="utf-8") as f:
+        f.write("\n".join(L) + "\n")
+
+
 def git_save(msg):
     if os.getenv("GIT_AUTOCOMMIT") != "1":
         return
-    files = [f for f in (S.SIGNALS_FILE, "rapor.md", "coins.txt", "anlik.md") if os.path.exists(f)]
+    files = [f for f in (S.SIGNALS_FILE, "rapor.md", "coins.txt", "anlik.md", "tartisma.md") if os.path.exists(f)]
     subprocess.run(["git", "add", *files])
     if subprocess.run(["git", "diff", "--cached", "--quiet"]).returncode != 0:
         subprocess.run(["git", "commit", "-qm", msg])
@@ -262,7 +297,10 @@ def main():
     last = {"scan": 0, "commit": time.time(), "report": 0}
     while time.time() < end and not os.path.exists(CONFIG.kill_switch_file):
         try:
-            track(positions)
+            if track(positions):
+                last["scan"] = 0  # pozisyon kapandı: boşalan parayla hemen yeni fırsat ara
+            if DEBATES:
+                write_debates()
             if time.time() - last["scan"] >= SCAN_EVERY:
                 last["scan"] = time.time()
                 if S.experiment_over(args.end_after):
