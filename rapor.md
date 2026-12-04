@@ -1,7 +1,7 @@
 # Sinyal Doğruluk Raporu
-Oluşturulma: 2026-12-04 13:36  |  Değerlendirme süresi: 4 saat
+Oluşturulma: 2026-12-04 13:40  |  Değerlendirme süresi: 4 saat
 Takip edilen coinler: BTC, ETH, ZEC, SOL, XRP, NEAR, BNB, HYPE, PEPE, DOGE, STRK, UNI, SUI, ENA, TRX, ALGO, ADA, LINK, LTC, TAO
-Toplam sinyal: 102  |  Puanlanan: 24  |  Bekleyen/açık: 78
+Toplam sinyal: 103  |  Puanlanan: 24  |  Bekleyen/açık: 79
 
 **Genel isabet: 11/24 (%46)**
 
@@ -65,6 +65,7 @@ En iyi işlem: ZEC/USDT SELL 9x → +6.11$ · En kötü işlem: ETH/USDT SELL 15
 | 04.12 12:48 | SUI/USDT | SHORT (SAT) | 17x | 0.6312 | 0.642 | 0.6096 | 04.12 13:26 | 0.642 | STOP | -30.8% |
 | 04.12 13:35 | XRP/USDT | SHORT (SAT) | 19x | 0.8204 | 0.83315 | 0.7949 | açık | - | - | - |
 | 04.12 13:35 | NEAR/USDT | SHORT (SAT) | 15x | 3.287 | 3.35274 | 3.15552 | açık | - | - | - |
+| 04.12 13:40 | BNB/USDT | SHORT (SAT) | 15x | 500.82 | 508.848 | 484.764 | açık | - | - | - |
 
 ## Tüm sinyaller
 | Zaman | Coin | Sinyal | Kaldıraç | Fiyat | Aşama | Sonuç | Süre sonu hareket |
@@ -171,5 +172,6 @@ En iyi işlem: ZEC/USDT SELL 9x → +6.11$ · En kötü işlem: ETH/USDT SELL 15
 | 04.12 12:48 | TAO/USDT | SELL | 18x | 167.8 | risk reddetti | BEKLİYOR | - |
 | 04.12 13:35 | XRP/USDT | SELL | 19x | 0.8204 | ONAYLANDI | AÇIK | - |
 | 04.12 13:35 | NEAR/USDT | SELL | 15x | 3.287 | ONAYLANDI | AÇIK | - |
+| 04.12 13:40 | BNB/USDT | SELL | 15x | 500.82 | ONAYLANDI | AÇIK | - |
 
 _Not: Bir günlük sonuç istatistiksel olarak çok küçük bir örnektir; şansla da yüksek/düşük çıkabilir._
