@@ -73,7 +73,7 @@ def leverage_section(done):
          "| Aşama | İşlem | Kârlı | Toplam K/Z ($) |", "|---|---|---|---|"]
     def pnl(r):
         lev = r.get("leverage") or 1
-        margin = ACCOUNT * (r.get("size_pct") or 0.1)
+        margin = r.get("margin_usd") or ACCOUNT * (r.get("size_pct") or 0.1)
         return margin * lev * (r["exit_move"] - 2 * FEE)
     for st in ("ONAYLANDI", "risk reddetti", "kırmızı takım veto", "yönetici iptal"):
         rs = [r for r in trades if r["stage"] == st]

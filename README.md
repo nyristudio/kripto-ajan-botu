@@ -61,7 +61,7 @@ GitHub Actions'ta her çalışma 57 dakika sürer ve bir sonraki çalışma sır
 Not: Gizli depolarda GitHub Actions ayda 2000 dakika ücretsizdir ve kesintisiz bir gün yaklaşık 1450 dakika harcar.
 
 ## Kaldıraçlı sanal sinyaller
-Sinyal modunda her AL/SAT sinyaline bir kaldıraç değeri eklenir. Trader bir kaldıraç önerir, Risk Ajanı ise bunu şu kurala göre sınırlar: stop'a değildiğinde **teminatın en fazla %20'si** kaybedilebilir (`MAX_MARGIN_LOSS_PCT`). Kaldıraç 10x ile 20x arasında tutulur (`MIN_LEVERAGE`, `MAX_LEVERAGE`). Stop'u 10x'te bile bu sınırı aşacak kadar geniş olan işlemler açılmaz. Ayrıca stop'un her zaman tasfiye fiyatından önce gelmesi zorunludur.
+Sinyal modunda her AL/SAT sinyaline bir kaldıraç değeri eklenir. Trader bir kaldıraç önerir, Risk Ajanı ise bunu şu kurala göre sınırlar: stop'a değildiğinde **teminatın en fazla %20'si** kaybedilebilir (`MAX_MARGIN_LOSS_PCT`). Bulutta kaldıraç 15x-30x aralığında tutulur ve stop'a değildiğinde teminatın en fazla %30'u kaybedilir (`MIN_LEVERAGE`, `MAX_LEVERAGE`, `MAX_MARGIN_LOSS_PCT`). Para kullanımı için bir sınır yoktur: her onaylanan işlem, kasadaki boş paradan güven oranına göre pay alır. Kasada boş para kalmadığında yeni pozisyon açılmaz. Ayrıca stop'un her zaman tasfiye fiyatından önce gelmesi zorunludur.
 Raporda, onaylanan sinyaller sanal 100$'lık bir hesapla kaldıraçlı açılmış gibi hesaplanır. Bu hesaba komisyon dahildir, fonlama ücreti dahil değildir. **Gerçek işlem açılmaz.**
 
 ## Sinyal modu: 24 saat izle, işlem açma, sonunda doğruluk raporu ver

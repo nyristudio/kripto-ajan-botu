@@ -45,11 +45,25 @@ def open_positions(records):
             if r.get("type") == "signal" and r["stage"] == "ONAYLANDI" and r["id"] not in closed}
 
 
+START_CASH = 100.0
+
+
+def margin_of(p):
+    return p.get("margin_usd") or START_CASH * (p.get("size_pct") or 0.1)
+
+
+def cash(records, positions):
+    """Kasa: başlangıç + kapanan işlemlerin kârı; boş para = kasa - açık pozisyonlara bağlı teminat."""
+    equity = START_CASH + sum(r["pnl_usd_on_100"] for r in records if r.get("type") == "exit")
+    used = sum(margin_of(p) for p in positions.values())
+    return equity, max(equity - used, 0.0)
+
+
 def close(pos, price, reason, when):
     lev = pos.get("leverage") or 1
     move = price / pos["price"] - 1
     dmove = move if pos["action"] == "BUY" else -move
-    margin = 100 * (pos.get("size_pct") or 0.1)
+    margin = margin_of(pos)
     rec = {"type": "exit", "id": pos["id"], "ts": when.isoformat(), "symbol": pos["symbol"],
            "action": pos["action"], "exit_price": price, "reason": reason,
            "price_move_pct": round(dmove * 100, 3),
@@ -107,7 +121,11 @@ def scan(mkt, agents, positions, recent):
             print(f"  {s} verisi alınamadı: {e}")
     news = news_a.run(list(market))
     pos_view = {p["symbol"]: p for p in positions.values()}
-    decisions = [d for d in trader_a.run(market, news, pos_view, S.VIRTUAL_BALANCE)
+    equity, free = cash(load_records(), positions)
+    if free < 1:
+        print(f"  {t.astimezone():%H:%M} kasada boş para yok (kasa {equity:.2f}$), yeni pozisyon açılmıyor")
+        return
+    decisions = [d for d in trader_a.run(market, news, pos_view, free)
                  if str(d.get("action", "")).upper() in ("BUY", "SELL")]
     if not decisions:
         print(f"  {t.astimezone():%H:%M} tarama: {len(market)} coin, fırsat yok (havası: {news.get('market_mood')})")
@@ -116,12 +134,24 @@ def scan(mkt, agents, positions, recent):
     red = red_a.run(news, decisions, risk, market)
     final = boss.decide(news, risk, red)
     approved = {d["symbol"]: d for d in final["execute"]}
+    # Boş parayı güvene göre sırayla dağıt: her işlem kalan boş paranın size_pct kadarını alır
+    margin_for, left = {}, free
+    for d in sorted(final["execute"], key=lambda x: -float(x.get("confidence") or 0)):
+        m = round(left * min(max(float(d.get("size_pct") or 0), 0), 1), 2)
+        if m < 1:
+            approved.pop(d["symbol"], None)
+            continue
+        margin_for[d["symbol"]] = m
+        left -= m
     risk_rej = {d.get("symbol"): d.get("risk_note") for d in risk["rejected"]}
     info = {d.get("symbol"): d for d in risk["approved"] + risk["rejected"]}
     for d in decisions:
         sym, act = d["symbol"], d["action"].upper()
         if sym in approved:
             stage = "ONAYLANDI"
+        elif sym in {x["symbol"] for x in final["execute"]}:
+            stage = "risk reddetti"
+            risk_rej[sym] = "kasada yeterli boş para kalmadı"
         elif sym in risk_rej:
             stage = "risk reddetti"
         elif sym in red["veto_symbols"]:
@@ -138,12 +168,16 @@ def scan(mkt, agents, positions, recent):
                "take_profit": src.get("take_profit"), "confidence": d.get("confidence"),
                "size_pct": src.get("size_pct"), "leverage": src.get("leverage"),
                "liquidation": src.get("liquidation"), "stage": stage,
+               "margin_usd": margin_for.get(sym) if stage == "ONAYLANDI" else None,
                "note": risk_rej.get(sym, ""), "reasoning": d.get("reasoning", "")}
         S.record(rec)
         if stage == "ONAYLANDI":
             positions[rec["id"]] = rec
+            rec_m = f" teminat {rec['margin_usd']:.2f}$"
+        else:
+            rec_m = ""
         lev = f"{rec['leverage']}x" if rec["leverage"] else ""
-        print(f"  {t.astimezone():%H:%M} {sym:<11} {act:<4} {lev:<4} @ {rec['price']} -> {stage} {rec['note']}")
+        print(f"  {t.astimezone():%H:%M} {sym:<11} {act:<4} {lev:<4} @ {rec['price']} -> {stage}{rec_m} {rec['note']}")
 
 
 def git_save(msg):

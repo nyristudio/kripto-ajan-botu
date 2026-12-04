@@ -10,7 +10,7 @@ def build(records, price_of):
     ex = {r["id"]: r for r in records if r.get("type") == "exit"}
     open_ = [r for r in records if r.get("type") == "signal" and r["stage"] == "ONAYLANDI" and r["id"] not in ex]
     realized = sum(e["pnl_usd_on_100"] for e in ex.values())
-    unreal, rows = 0.0, []
+    unreal, rows, used = 0.0, [], 0.0
     for p in open_:
         try:
             price = float(price_of(p["symbol"]))
@@ -19,7 +19,9 @@ def build(records, price_of):
         m = price / p["price"] - 1
         d = m if p["action"] == "BUY" else -m
         lev = p.get("leverage") or 1
-        pnl = 100 * (p.get("size_pct") or 0.1) * lev * (d - 2 * FEE)
+        margin = p.get("margin_usd") or 100 * (p.get("size_pct") or 0.1)
+        used += margin
+        pnl = margin * lev * (d - 2 * FEE)
         unreal += pnl
         since = dt.datetime.fromisoformat(p["ts"]).astimezone().strftime("%H:%M")
         rows.append(f"| {p['symbol'].split('/')[0]} | {'LONG' if p['action'] == 'BUY' else 'SHORT'} {lev}x | {since} | "
@@ -29,7 +31,8 @@ def build(records, price_of):
     L = [f"# Anlık durum — {tz:%d.%m.%Y %H:%M}", "",
          f"## 💰 100$ → {total:.2f}$ ({realized + unreal:+.2f}$)", "",
          f"- Kapanan işlemler ({len(ex)} adet): **{realized:+.2f}$**",
-         f"- Açık pozisyonlar ({len(rows)} adet, şu an kapatılsa): **{unreal:+.2f}$**", ""]
+         f"- Açık pozisyonlar ({len(rows)} adet, şu an kapatılsa): **{unreal:+.2f}$**",
+         f"- Kasa: {100 + realized:.2f}$ · pozisyonlarda teminat: {used:.2f}$ · boş: {max(100 + realized - used, 0):.2f}$", ""]
     if rows:
         L += ["## Açık pozisyonlar", "| Coin | Yön | Giriş saati | Giriş | Şu an | Stop | Hedef | K/Z |",
               "|---|---|---|---|---|---|---|---|"] + rows

@@ -120,11 +120,11 @@ class RuleBrain:
             if abs(s) >= 0.2:
                 why.append(f"haberler {'olumlu' if s > 0 else 'olumsuz'} ({s:+.2f})")
 
-            dist = min(1.5 * atr, p * 0.02)  # stop en fazla %2 (10x'te teminatın %20'si)
+            dist = min(1.5 * atr, p * 0.02)  # stop en fazla %2 (15x'te teminatın %30'u)
             conf = round(0.5 + min(abs(score), 5) / 10, 2)
-            size = round(min(0.08 + 0.03 * abs(score), 0.20), 3)
+            size = round(min(0.15 + 0.08 * abs(score), 0.60), 3)  # boş kasanın oranı, güven arttıkça büyür
             reason = ", ".join(why) + f". Puan {score:+.1f}."
-            lev = 20 if conf >= 0.75 else 10  # 10x-20x; Risk Ajanı %20 kuralına göre düşürür
+            lev = 30 if conf >= 0.75 else 15  # 15x-30x; Risk Ajanı %30 kuralına göre düşürür
             if score >= 2:
                 decisions.append({"symbol": sym, "action": "BUY", "entry": p, "stop_loss": p - dist,
                                   "take_profit": p + 2 * dist, "size_pct": size, "leverage": lev,
@@ -178,8 +178,6 @@ class RuleBrain:
             act = d["action"].upper()
             if (act == "BUY" and mood == "risk-off") or (act == "SELL" and mood == "risk-on"):
                 cancel.append({"symbol": d["symbol"], "why": f"genel piyasa havası {mood}"})
-            elif side_count.get(act, 0) >= 3:
-                cancel.append({"symbol": d["symbol"], "why": "aynı yönde turda en fazla 3 yeni pozisyon"})
             else:
                 side_count[act] = side_count.get(act, 0) + 1
                 execute.append(d["symbol"])

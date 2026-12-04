@@ -30,10 +30,11 @@ jobs:
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}  # boşsa ücretsiz mod
           GIT_AUTOCOMMIT: "1"
-          SIGNAL_MAX_POSITION_PCT: "0.20"
-          SIGNAL_MAX_OPEN: "5"
-          MIN_LEVERAGE: "10"
-          MAX_LEVERAGE: "20"
+          SIGNAL_MAX_POSITION_PCT: "1.0"
+          SIGNAL_MAX_OPEN: "20"
+          MIN_LEVERAGE: "15"
+          MAX_LEVERAGE: "30"
+          MAX_MARGIN_LOSS_PCT: "0.30"
         run: |
           git config user.name "sinyal-botu"
           git config user.email "sinyal-botu@users.noreply.github.com"

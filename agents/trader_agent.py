@@ -19,8 +19,8 @@ SİNYAL MODU: Gerçek işlem açılmıyor, verdiğin sinyaller sonradan gerçek 
 BUY = önümüzdeki saatlerde yükseliş bekliyorsun (stop_loss < entry < take_profit).
 SELL = önümüzdeki saatlerde düşüş bekliyorsun; elde pozisyon gerekmez (take_profit < entry < stop_loss).
 HOLD = belirgin bir hareket beklemiyorsun.
-Sinyaller vadeli işlem (kaldıraçlı) için sanal olarak değerlendirilecek: BUY/SELL için "leverage" (10-20) öner.
-Risk Ajanı kaldıracı, stop'ta teminatın en fazla %20'si kaybedilecek şekilde düşürebilir."""
+Sinyaller vadeli işlem (kaldıraçlı) için sanal olarak değerlendirilecek: BUY/SELL için "leverage" (15-30) öner; "size_pct" kasadaki boş paranın ne kadarını kullanmak istediğin (0-1).
+Risk Ajanı kaldıracı, stop'ta teminatın en fazla %30'u kaybedilecek şekilde düşürebilir."""
 
     def __init__(self, llm, signal_mode=False):
         self.llm = llm
