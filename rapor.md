@@ -1,6 +1,6 @@
 # Sinyal Doğruluk Raporu
-Oluşturulma: 2026-12-04 21:34  |  Değerlendirme süresi: 4 saat
-Takip edilen coinler: BTC, ETH, SOL, ZEC, XRP, NEAR, BNB, HYPE, DOGE, PEPE, UNI, STRK, SUI, TRX, ENA, ADA, ANTB, ALGO, LINK, LTC
+Oluşturulma: 2026-12-04 21:36  |  Değerlendirme süresi: 4 saat
+Takip edilen coinler: BTC, ETH, SOL, ZEC, XRP, NEAR, BNB, HYPE, DOGE, PEPE, UNI, SUI, TRX, ENA, STRK, ADA, ANTB, LINK, ALGO, LTC
 Toplam sinyal: 473  |  Puanlanan: 424  |  Bekleyen/açık: 49
 
 **Genel isabet: 187/424 (%44)**
@@ -648,7 +648,7 @@ En iyi işlem: ZEC/USDT SELL 9x → +6.11$ · En kötü işlem: XRP/USDT SELL 24
 | 04.12 17:18 | LINK/USDT | SELL | 15x | 8.509 | ONAYLANDI | YANLIŞ | -0.40% |
 | 04.12 17:18 | LTC/USDT | SELL | 15x | 39.23 | ONAYLANDI | YANLIŞ | -0.46% |
 | 04.12 17:27 | STRK/USDT | BUY | 15x | 0.03547 | yönetici iptal | YANLIŞ | -6.03% |
-| 04.12 17:30 | BTC/USDT | BUY | 15x | 51733.3 | kırmızı takım veto | YANLIŞ | -4.08% |
+| 04.12 17:30 | BTC/USDT | BUY | 15x | 51733.3 | kırmızı takım veto | YANLIŞ | -3.94% |
 | 04.12 17:30 | XRP/USDT | SELL | 15x | 0.8214 | ONAYLANDI | DOĞRU | +0.32% |
 | 04.12 17:30 | UNI/USDT | SELL | 15x | 4.267 | ONAYLANDI | DOĞRU | +0.94% |
 | 04.12 17:30 | SUI/USDT | SELL | 15x | 0.6351 | ONAYLANDI | DOĞRU | +0.66% |
@@ -656,7 +656,7 @@ En iyi işlem: ZEC/USDT SELL 9x → +6.11$ · En kötü işlem: XRP/USDT SELL 24
 | 04.12 17:32 | SOL/USDT | SELL | 15x | 65.93 | ONAYLANDI | DOĞRU | +1.32% |
 | 04.12 17:32 | BNB/USDT | SELL | 15x | 509.23 | ONAYLANDI | DOĞRU | +1.03% |
 | 04.12 17:32 | DOGE/USDT | SELL | 15x | 0.05638 | ONAYLANDI | DOĞRU | +0.62% |
-| 04.12 17:32 | LINK/USDT | BUY | 15x | 8.537 | yönetici iptal | YANLIŞ | -2.96% |
+| 04.12 17:32 | LINK/USDT | BUY | 15x | 8.537 | yönetici iptal | YANLIŞ | -2.88% |
 | 04.12 17:41 | ENA/USDT | SELL | 15x | 0.0973 | ONAYLANDI | DOĞRU | +0.51% |
 | 04.12 17:41 | LINK/USDT | SELL | 15x | 8.475 | ONAYLANDI | DOĞRU | +0.29% |
 | 04.12 17:41 | LTC/USDT | SELL | 15x | 39.18 | ONAYLANDI | DOĞRU | +0.33% |
