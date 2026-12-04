@@ -2,6 +2,12 @@
 
 Açık pozisyonlar her dakika tartışılır. Burada en az bir ajanın 'kapat' dediği ya da kapatılan pozisyonlar var (en yeni üstte).
 
+### 20:47 · NEAR SHORT 15x · teminat %+1.8 · açık kaldı
+- **Trader:** Momentum hâlâ bizden yana (5 dk +0.25%). Devam.
+- **Risk Ajanı:** Zirvede teminat getirisi %+5.1 idi, şimdi %+1.8. Zirve kârın %65 kadarı geri gitti; kalanı cebe koyalım.
+- **Kırmızı Takım:** Geri çekilme %3.3, dakikalık normal oynama ~%2.0. Bu gürültü olabilir; erken kapatmayalım.
+- **Yönetici:** 1/3 kapat oyu. Pozisyon açık kalıyor.
+
 ### 20:42 · ADA SHORT 15x · teminat %+13.8 · KAPATILDI
 - **Trader:** Karışık sinyal (5 dk -0.07%, 15 dk +0.80%). Şimdilik devam.
 - **Risk Ajanı:** Zirvede teminat getirisi %+19.3 idi, şimdi %+13.8. Zirve kârın %28 kadarı geri gitti; kalanı cebe koyalım.
