@@ -1,17 +1,17 @@
-# Anlık durum — 04.12.2026 13:30
+# Anlık durum — 04.12.2026 13:32
 
-## 💰 100$ → 95.08$ (-4.92$)
+## 💰 100$ → 94.59$ (-5.41$)
 
 - Kapanan işlemler (15 adet): **-2.57$**
-- Açık pozisyonlar (3 adet, şu an kapatılsa): **-2.35$**
+- Açık pozisyonlar (3 adet, şu an kapatılsa): **-2.84$**
 - Kasa: 97.43$ · pozisyonlarda teminat: 52.30$ · boş: 45.13$
 
 ## Açık pozisyonlar
 | Coin | Yön | Giriş saati | Giriş | Şu an | Stop | Hedef | K/Z |
 |---|---|---|---|---|---|---|---|
-| BTC | SHORT 10x | 11:37 | 51033.8 | 51566.3 | 52053.3 | 48994.9 | -2.04$ |
-| XRP | SHORT 11x | 11:37 | 0.8263 | 0.8247 | 0.84055 | 0.7978 | +0.18$ |
-| NEAR | SHORT 10x | 11:37 | 3.29 | 3.296 | 3.3558 | 3.1584 | -0.49$ |
+| BTC | SHORT 10x | 11:37 | 51033.8 | 51644.4 | 52053.3 | 48994.9 | -2.31$ |
+| XRP | SHORT 11x | 11:37 | 0.8263 | 0.8245 | 0.84055 | 0.7978 | +0.22$ |
+| NEAR | SHORT 10x | 11:37 | 3.29 | 3.301 | 3.3558 | 3.1584 | -0.76$ |
 
 ## Son kapanan işlemler
 | Çıkış saati | Coin | Yön | Sebep | Çıkış fiyatı | K/Z |
