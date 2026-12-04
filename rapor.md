@@ -1,7 +1,7 @@
 # Sinyal Doğruluk Raporu
-Oluşturulma: 2026-12-04 12:36  |  Değerlendirme süresi: 4 saat
-Takip edilen coinler: BTC, ETH, SOL, ZEC, XRP, NEAR, BNB, HYPE, PEPE, DOGE, STRK, UNI, SUI, ENA, TRX, ADA, ALGO, LINK, LTC, TAO
-Toplam sinyal: 90  |  Puanlanan: 14  |  Bekleyen/açık: 76
+Oluşturulma: 2026-12-04 12:48  |  Değerlendirme süresi: 4 saat
+Takip edilen coinler: BTC, ETH, SOL, ZEC, XRP, NEAR, BNB, HYPE, PEPE, DOGE, STRK, UNI, SUI, ENA, TRX, ALGO, ADA, LINK, LTC, TAO
+Toplam sinyal: 100  |  Puanlanan: 14  |  Bekleyen/açık: 86
 
 **Genel isabet: 9/14 (%64)**
 
@@ -55,6 +55,11 @@ En iyi işlem: ZEC/USDT SELL 9x → +6.11$ · En kötü işlem: BTC/USDT SELL 11
 | 04.12 11:37 | XRP/USDT | SHORT (SAT) | 11x | 0.8263 | 0.84055 | 0.7978 | açık | - | - | - |
 | 04.12 11:37 | NEAR/USDT | SHORT (SAT) | 10x | 3.29 | 3.3558 | 3.1584 | açık | - | - | - |
 | 04.12 11:43 | SOL/USDT | SHORT (SAT) | 12x | 66.73 | 67.7844 | 64.6213 | açık | - | - | - |
+| 04.12 12:48 | BNB/USDT | SHORT (SAT) | 18x | 496.46 | 504.402 | 480.575 | açık | - | - | - |
+| 04.12 12:48 | HYPE/USDT | SHORT (SAT) | 15x | 61.76 | 62.9952 | 59.2896 | açık | - | - | - |
+| 04.12 12:48 | DOGE/USDT | SHORT (SAT) | 22x | 0.05501 | 0.05576 | 0.05351 | açık | - | - | - |
+| 04.12 12:48 | UNI/USDT | SHORT (SAT) | 15x | 4.23 | 4.3146 | 4.0608 | açık | - | - | - |
+| 04.12 12:48 | SUI/USDT | SHORT (SAT) | 17x | 0.6312 | 0.642 | 0.6096 | açık | - | - | - |
 
 ## Tüm sinyaller
 | Zaman | Coin | Sinyal | Kaldıraç | Fiyat | Aşama | Sonuç | Süre sonu hareket |
@@ -149,5 +154,15 @@ En iyi işlem: ZEC/USDT SELL 9x → +6.11$ · En kötü işlem: BTC/USDT SELL 11
 | 04.12 12:35 | LINK/USDT | SELL | 20x | 8.467 | risk reddetti | BEKLİYOR | - |
 | 04.12 12:35 | LTC/USDT | SELL | 20x | 39.34 | risk reddetti | BEKLİYOR | - |
 | 04.12 12:35 | TAO/USDT | SELL | 20x | 168.8 | risk reddetti | BEKLİYOR | - |
+| 04.12 12:48 | BNB/USDT | SELL | 18x | 496.46 | ONAYLANDI | AÇIK | - |
+| 04.12 12:48 | HYPE/USDT | SELL | 15x | 61.76 | ONAYLANDI | AÇIK | - |
+| 04.12 12:48 | DOGE/USDT | SELL | 22x | 0.05501 | ONAYLANDI | AÇIK | - |
+| 04.12 12:48 | UNI/USDT | SELL | 15x | 4.23 | ONAYLANDI | AÇIK | - |
+| 04.12 12:48 | SUI/USDT | SELL | 17x | 0.6312 | ONAYLANDI | AÇIK | - |
+| 04.12 12:48 | ENA/USDT | SELL | 30x | 0.0965 | risk reddetti | BEKLİYOR | - |
+| 04.12 12:48 | ADA/USDT | SELL | 19x | 0.1379 | risk reddetti | BEKLİYOR | - |
+| 04.12 12:48 | LINK/USDT | SELL | 23x | 8.448 | risk reddetti | BEKLİYOR | - |
+| 04.12 12:48 | LTC/USDT | SELL | 21x | 39.34 | risk reddetti | BEKLİYOR | - |
+| 04.12 12:48 | TAO/USDT | SELL | 18x | 167.8 | risk reddetti | BEKLİYOR | - |
 
 _Not: Bir günlük sonuç istatistiksel olarak çok küçük bir örnektir; şansla da yüksek/düşük çıkabilir._
