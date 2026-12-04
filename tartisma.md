@@ -2,6 +2,18 @@
 
 Açık pozisyonlar her dakika tartışılır. Burada en az bir ajanın 'kapat' dediği ya da kapatılan pozisyonlar var (en yeni üstte).
 
+### 16:07 · SOL SHORT 20x · teminat %+4.4 · açık kaldı
+- **Trader:** Momentum hâlâ bizden yana (5 dk +0.14%). Devam.
+- **Risk Ajanı:** Zirvede teminat getirisi %+8.0 idi, şimdi %+4.4. Zirve kârın %45 kadarı geri gitti; kalanı cebe koyalım.
+- **Kırmızı Takım:** Geri çekilme %3.6, dakikalık normal oynama ~%3.0. Bu gürültü olabilir; erken kapatmayalım.
+- **Yönetici:** 1/3 kapat oyu. Pozisyon açık kalıyor.
+
+### 16:06 · ANTB SHORT 20x · teminat %-20.4 · KAPATILDI
+- **Trader:** Son 5 ve 15 dakika aleyhimize (-1.04% / -0.64%), kısa ortalamalar da döndü. Bu hareket devam eder gibi: kapatalım.
+- **Risk Ajanı:** Teminatta %-20.4 zarar var ve trend aleyhte. Stop'u beklemeden zararı keselim.
+- **Kırmızı Takım:** Geri çekilme (%22.6) normal oynamanın (~%2.6) çok üstünde. Gürültü değil, katılıyorum.
+- **Yönetici:** 3/3 kapat oyu. KAPATIYORUZ (zarar kes).
+
 ### 15:58 · HYPE SHORT 15x · teminat %+9.7 · KAPATILDI
 - **Trader:** Karışık sinyal (5 dk -0.09%, 15 dk +0.51%). Şimdilik devam.
 - **Risk Ajanı:** Zirvede teminat getirisi %+16.7 idi, şimdi %+9.7. Zirve kârın %42 kadarı geri gitti; kalanı cebe koyalım.
