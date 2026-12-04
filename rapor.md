@@ -1,7 +1,7 @@
 # Sinyal Doğruluk Raporu
-Oluşturulma: 2026-12-04 12:34  |  Değerlendirme süresi: 4 saat
+Oluşturulma: 2026-12-04 12:36  |  Değerlendirme süresi: 4 saat
 Takip edilen coinler: BTC, ETH, SOL, ZEC, XRP, NEAR, BNB, HYPE, PEPE, DOGE, STRK, UNI, SUI, ENA, TRX, ADA, ALGO, LINK, LTC, TAO
-Toplam sinyal: 80  |  Puanlanan: 14  |  Bekleyen/açık: 66
+Toplam sinyal: 90  |  Puanlanan: 14  |  Bekleyen/açık: 76
 
 **Genel isabet: 9/14 (%64)**
 
@@ -139,5 +139,15 @@ En iyi işlem: ZEC/USDT SELL 9x → +6.11$ · En kötü işlem: BTC/USDT SELL 11
 | 04.12 11:43 | SOL/USDT | SELL | 12x | 66.73 | ONAYLANDI | AÇIK | - |
 | 04.12 11:43 | HYPE/USDT | SELL | 20x | 61.56 | risk reddetti | BEKLİYOR | - |
 | 04.12 11:43 | TRX/USDT | SELL | 20x | 0.2801 | risk reddetti | BEKLİYOR | - |
+| 04.12 12:35 | BNB/USDT | SELL | 20x | 498.32 | risk reddetti | BEKLİYOR | - |
+| 04.12 12:35 | HYPE/USDT | SELL | 20x | 62.14 | risk reddetti | BEKLİYOR | - |
+| 04.12 12:35 | DOGE/USDT | SELL | 20x | 0.05517 | risk reddetti | BEKLİYOR | - |
+| 04.12 12:35 | UNI/USDT | SELL | 20x | 4.251 | risk reddetti | BEKLİYOR | - |
+| 04.12 12:35 | SUI/USDT | SELL | 20x | 0.6348 | risk reddetti | BEKLİYOR | - |
+| 04.12 12:35 | ENA/USDT | SELL | 20x | 0.0974 | risk reddetti | BEKLİYOR | - |
+| 04.12 12:35 | ADA/USDT | SELL | 20x | 0.1384 | risk reddetti | BEKLİYOR | - |
+| 04.12 12:35 | LINK/USDT | SELL | 20x | 8.467 | risk reddetti | BEKLİYOR | - |
+| 04.12 12:35 | LTC/USDT | SELL | 20x | 39.34 | risk reddetti | BEKLİYOR | - |
+| 04.12 12:35 | TAO/USDT | SELL | 20x | 168.8 | risk reddetti | BEKLİYOR | - |
 
 _Not: Bir günlük sonuç istatistiksel olarak çok küçük bir örnektir; şansla da yüksek/düşük çıkabilir._
