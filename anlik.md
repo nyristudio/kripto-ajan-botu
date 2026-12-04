@@ -1,21 +1,26 @@
-# Anlık durum — 04.12.2026 15:26
+# Anlık durum — 04.12.2026 15:29
 
-## 💰 100$ → 67.85$ (-32.15$)
+## 💰 100$ → 60.40$ (-39.60$)
 
-- Kapanan işlemler (112 adet): **-35.01$**
-- Açık pozisyonlar (3 adet, şu an kapatılsa): **+2.86$**
-- Kasa: 64.99$ · pozisyonlarda teminat: 64.99$ · boş: 0.00$
+- Kapanan işlemler (115 adet): **-36.22$**
+- Açık pozisyonlar (5 adet, şu an kapatılsa): **-3.38$**
+- Kasa: 63.78$ · pozisyonlarda teminat: 63.78$ · boş: 0.00$
 
 ## Açık pozisyonlar
 | Coin | Yön | Giriş saati | Giriş | Şu an | Stop | İlk hedef | K/Z |
 |---|---|---|---|---|---|---|---|
-| BTC | SHORT 15x | 15:23 | 52165.6 | 51933.4 | 52923.3 | 50650.1 | +1.05$ |
-| HYPE | SHORT 15x | 15:23 | 64.23 | 64.2 | 65.3325 | 62.025 | -0.18$ |
-| STRK | SHORT 15x | 15:23 | 0.03466 | 0.03442 | 0.0353532 | 0.0332736 | +1.99$ |
+| ZEC | SHORT 15x | 15:27 | 936.19 | 938.28 | 954.914 | 898.742 | -0.35$ |
+| SOL | SHORT 21x | 15:27 | 66.65 | 66.8 | 67.58 | 64.79 | -0.57$ |
+| STRK | SHORT 15x | 15:27 | 0.03461 | 0.03484 | 0.0353022 | 0.0332256 | -0.83$ |
+| BTC | SHORT 15x | 15:29 | 52200.2 | 52274.2 | 52957.9 | 50684.7 | -0.71$ |
+| HYPE | SHORT 15x | 15:29 | 64.41 | 64.53 | 65.5371 | 62.1558 | -0.92$ |
 
 ## Son kapanan işlemler
 | Çıkış saati | Coin | Yön | Sebep | Çıkış fiyatı | K/Z |
 |---|---|---|---|---|---|
+| 04.12 15:28 | BTC | SHORT | AJAN KARARI (zarar kes) | 52185.6 | -0.42$ |
+| 04.12 15:28 | HYPE | SHORT | AJAN KARARI (zarar kes) | 64.42 | -1.33$ |
+| 04.12 15:27 | STRK | SHORT | AJAN KARARI (kâr koruma) | 0.03457 | +0.54$ |
 | 04.12 15:23 | ZEC | SHORT | AJAN KARARI (zarar kes) | 936.2 | -1.33$ |
 | 04.12 15:23 | SOL | SHORT | AJAN KARARI (zarar kes) | 66.99 | -1.78$ |
 | 04.12 15:23 | STRK | SHORT | AJAN KARARI (zarar kes) | 0.03469 | -1.02$ |
@@ -23,9 +28,6 @@
 | 04.12 15:21 | XRP | SHORT | AJAN KARARI (zarar kes) | 0.8255 | -5.24$ |
 | 04.12 15:19 | BTC | SHORT | AJAN KARARI (zarar kes) | 51579.3 | -0.63$ |
 | 04.12 15:19 | ZEC | SHORT | AJAN KARARI (zarar kes) | 930.8 | -1.11$ |
-| 04.12 15:19 | SOL | SHORT | AJAN KARARI (zarar kes) | 66.69 | -0.65$ |
-| 04.12 15:19 | DOGE | SHORT | AJAN KARARI (zarar kes) | 0.05553 | -1.48$ |
-| 04.12 15:19 | STRK | SHORT | AJAN KARARI (zarar kes) | 0.03448 | -0.54$ |
 
 Komitenin son tartışmaları: tartisma.md
 
