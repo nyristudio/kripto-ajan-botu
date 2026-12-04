@@ -2,6 +2,12 @@
 
 Açık pozisyonlar her dakika tartışılır. Burada en az bir ajanın 'kapat' dediği ya da kapatılan pozisyonlar var (en yeni üstte).
 
+### 17:13 · BTC SHORT 15x · teminat %+4.3 · açık kaldı
+- **Trader:** Momentum hâlâ bizden yana (5 dk +0.31%). Devam.
+- **Risk Ajanı:** Zirvede teminat getirisi %+5.9 idi, şimdi %+4.3. Zirve kârın %28 kadarı geri gitti; kalanı cebe koyalım.
+- **Kırmızı Takım:** Geri çekilme %1.7, dakikalık normal oynama ~%2.5. Bu gürültü olabilir; erken kapatmayalım.
+- **Yönetici:** 1/3 kapat oyu. Pozisyon açık kalıyor.
+
 ### 17:05 · SOL SHORT 15x · teminat %+9.5 · KAPATILDI
 - **Trader:** Karışık sinyal (5 dk -0.17%, 15 dk -0.03%). Şimdilik devam.
 - **Risk Ajanı:** Zirvede teminat getirisi %+15.0 idi, şimdi %+9.5. Zirve kârın %36 kadarı geri gitti; kalanı cebe koyalım.
