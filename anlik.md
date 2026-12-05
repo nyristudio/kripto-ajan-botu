@@ -1,15 +1,15 @@
-# Anlık durum — 05.12.2026 11:02
+# Anlık durum — 05.12.2026 11:03
 
-## 💰 100$ → 55.22$ (-44.78$)
+## 💰 100$ → 53.85$ (-46.15$)
 
 - Kapanan işlemler (432 adet): **-47.71$**
-- Açık pozisyonlar (1 adet, şu an kapatılsa): **+2.93$**
+- Açık pozisyonlar (1 adet, şu an kapatılsa): **+1.56$**
 - Kasa: 52.29$ · pozisyonlarda teminat: 33.56$ · boş: 18.73$
 
 ## Açık pozisyonlar
 | Coin | Yön | Giriş saati | Giriş | Şu an | Stop | İlk hedef | K/Z |
 |---|---|---|---|---|---|---|---|
-| TAO | SHORT 15x | 08:02 | 146.7 | 145.7 | 149.634 | 140.832 | +2.93$ |
+| TAO | SHORT 15x | 08:02 | 146.7 | 146.1 | 149.634 | 140.832 | +1.56$ |
 
 ## Son kapanan işlemler
 | Çıkış saati | Coin | Yön | Sebep | Çıkış fiyatı | K/Z |
