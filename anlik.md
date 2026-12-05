@@ -1,22 +1,22 @@
-# Anlık durum — 05.12.2026 10:18
+# Anlık durum — 05.12.2026 10:20
 
-## 💰 100$ → 50.47$ (-49.53$)
+## 💰 100$ → 48.41$ (-51.59$)
 
-- Kapanan işlemler (429 adet): **-41.10$**
-- Açık pozisyonlar (4 adet, şu an kapatılsa): **-8.43$**
-- Kasa: 58.90$ · pozisyonlarda teminat: 54.52$ · boş: 4.38$
+- Kapanan işlemler (430 adet): **-42.82$**
+- Açık pozisyonlar (3 adet, şu an kapatılsa): **-8.77$**
+- Kasa: 57.18$ · pozisyonlarda teminat: 49.07$ · boş: 8.11$
 
 ## Açık pozisyonlar
 | Coin | Yön | Giriş saati | Giriş | Şu an | Stop | İlk hedef | K/Z |
 |---|---|---|---|---|---|---|---|
-| TAO | SHORT 15x | 08:02 | 146.7 | 147.6 | 149.634 | 140.832 | -3.59$ |
-| ZEC | SHORT 15x | 08:33 | 834.79 | 845.31 | 851.486 | 801.398 | -1.98$ |
-| BTC | SHORT 15x | 08:53 | 44324.6 | 44956.2 | 45211.1 | 42551.6 | -1.33$ |
-| HYPE | SHORT 15x | 08:53 | 59.2 | 60.25 | 60.384 | 56.832 | -1.53$ |
+| TAO | SHORT 15x | 08:02 | 146.7 | 148 | 149.634 | 140.832 | -4.96$ |
+| ZEC | SHORT 15x | 08:33 | 834.79 | 846.6 | 851.486 | 801.398 | -2.20$ |
+| BTC | SHORT 15x | 08:53 | 44324.6 | 45095.9 | 45211.1 | 42551.6 | -1.60$ |
 
 ## Son kapanan işlemler
 | Çıkış saati | Coin | Yön | Sebep | Çıkış fiyatı | K/Z |
 |---|---|---|---|---|---|
+| 05.12 10:19 | HYPE | SHORT | STOP | 60.384 | -1.72$ |
 | 05.12 09:12 | ETH | SHORT | SÜRE DOLDU (4s) | 1405.9 | -0.78$ |
 | 05.12 08:49 | TRX | SHORT | HEDEF | 0.258 | +1.67$ |
 | 05.12 08:19 | LINK | SHORT | STOP | 7.55412 | -3.48$ |
@@ -26,7 +26,6 @@
 | 05.12 08:01 | ZEC | SHORT | STOP | 842.867 | -6.56$ |
 | 05.12 07:59 | BTC | SHORT | SÜRE DOLDU (4s) | 44588.6 | -1.35$ |
 | 05.12 07:40 | ZEC | SHORT | HEDEF | 822.115 | +4.58$ |
-| 05.12 07:35 | XRP | SHORT | STOP | 0.733584 | -2.89$ |
 
 Komitenin son tartışmaları: tartisma.md
 
