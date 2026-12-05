@@ -1,20 +1,20 @@
-# Anlık durum — 05.12.2026 10:30
+# Anlık durum — 05.12.2026 10:32
 
-## 💰 100$ → 47.06$ (-52.94$)
+## 💰 100$ → 47.67$ (-52.33$)
 
-- Kapanan işlemler (431 adet): **-45.88$**
-- Açık pozisyonlar (2 adet, şu an kapatılsa): **-7.06$**
-- Kasa: 54.12$ · pozisyonlarda teminat: 39.37$ · boş: 14.75$
+- Kapanan işlemler (432 adet): **-47.71$**
+- Açık pozisyonlar (1 adet, şu an kapatılsa): **-4.62$**
+- Kasa: 52.29$ · pozisyonlarda teminat: 33.56$ · boş: 18.73$
 
 ## Açık pozisyonlar
 | Coin | Yön | Giriş saati | Giriş | Şu an | Stop | İlk hedef | K/Z |
 |---|---|---|---|---|---|---|---|
-| TAO | SHORT 15x | 08:02 | 146.7 | 148.1 | 149.634 | 140.832 | -5.31$ |
-| BTC | SHORT 15x | 08:53 | 44324.6 | 45172.4 | 45211.1 | 42551.6 | -1.75$ |
+| TAO | SHORT 15x | 08:02 | 146.7 | 147.9 | 149.634 | 140.832 | -4.62$ |
 
 ## Son kapanan işlemler
 | Çıkış saati | Coin | Yön | Sebep | Çıkış fiyatı | K/Z |
 |---|---|---|---|---|---|
+| 05.12 10:31 | BTC | SHORT | STOP | 45211.1 | -1.83$ |
 | 05.12 10:29 | ZEC | SHORT | STOP | 851.486 | -3.06$ |
 | 05.12 10:19 | HYPE | SHORT | STOP | 60.384 | -1.72$ |
 | 05.12 09:12 | ETH | SHORT | SÜRE DOLDU (4s) | 1405.9 | -0.78$ |
@@ -24,7 +24,6 @@
 | 05.12 08:01 | BNB | SHORT | STOP | 438.365 | -1.70$ |
 | 05.12 08:01 | NEAR | SHORT | STOP | 2.8407 | -4.05$ |
 | 05.12 08:01 | ZEC | SHORT | STOP | 842.867 | -6.56$ |
-| 05.12 07:59 | BTC | SHORT | SÜRE DOLDU (4s) | 44588.6 | -1.35$ |
 
 Komitenin son tartışmaları: tartisma.md
 
