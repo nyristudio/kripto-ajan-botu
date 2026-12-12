@@ -51,7 +51,7 @@ def open_positions(records):
             if r.get("type") == "signal" and r["stage"] == "ONAYLANDI" and r["id"] not in closed}
 
 
-START_CASH = 100.0
+START_CASH = float(os.getenv("START_CASH", "100"))
 
 
 def margin_of(p):

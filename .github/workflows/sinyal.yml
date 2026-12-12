@@ -35,11 +35,12 @@ jobs:
           MIN_LEVERAGE: "15"
           MAX_LEVERAGE: "30"
           MAX_MARGIN_LOSS_PCT: "0.30"
+          START_CASH: "2800"
           COMMITTEE: "0"   # kâr koruma / zarar kes kapalı: pozisyonlar hedef, stop ya da 4 saatte kapanır
         run: |
           git config user.name "sinyal-botu"
           git config user.email "sinyal-botu@users.noreply.github.com"
-          python live.py --minutes 57 --end-after 32
+          python live.py --minutes 57 --end-after 24
       - name: Bir sonraki çalıştırmayı başlat (kesintisiz zincir)
         if: always() && steps.run.outcome != 'failure'
         env:

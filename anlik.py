@@ -6,7 +6,9 @@ import json
 FEE = 0.0005
 
 
-def build(records, price_of):
+def build(records, price_of, start=None):
+    import os
+    start = start or float(os.getenv("START_CASH", "100"))
     ex = {r["id"]: r for r in records if r.get("type") == "exit"}
     open_ = [r for r in records if r.get("type") == "signal" and r["stage"] == "ONAYLANDI" and r["id"] not in ex]
     realized = sum(e["pnl_usd_on_100"] for e in ex.values())
@@ -19,7 +21,7 @@ def build(records, price_of):
         m = price / p["price"] - 1
         d = m if p["action"] == "BUY" else -m
         lev = p.get("leverage") or 1
-        margin = p.get("margin_usd") or 100 * (p.get("size_pct") or 0.1)
+        margin = p.get("margin_usd") or start * (p.get("size_pct") or 0.1)
         used += margin
         pnl = margin * lev * (d - 2 * FEE)
         unreal += pnl
@@ -27,12 +29,12 @@ def build(records, price_of):
         rows.append(f"| {p['symbol'].split('/')[0]} | {'LONG' if p['action'] == 'BUY' else 'SHORT'} {lev}x | {since} | "
                     f"{p['price']:.6g} | {price:.6g} | {float(p['stop_loss']):.6g} | {float(p['take_profit']):.6g} | {pnl:+.2f}$ |")
     tz = dt.datetime.now().astimezone()
-    total = 100 + realized + unreal
+    total = start + realized + unreal
     L = [f"# Anlık durum — {tz:%d.%m.%Y %H:%M}", "",
-         f"## 💰 100$ → {total:.2f}$ ({realized + unreal:+.2f}$)", "",
+         f"## 💰 {start:,.0f}$ → {total:,.2f}$ ({realized + unreal:+.2f}$)", "",
          f"- Kapanan işlemler ({len(ex)} adet): **{realized:+.2f}$**",
          f"- Açık pozisyonlar ({len(rows)} adet, şu an kapatılsa): **{unreal:+.2f}$**",
-         f"- Kasa: {100 + realized:.2f}$ · pozisyonlarda teminat: {used:.2f}$ · boş: {max(100 + realized - used, 0):.2f}$", ""]
+         f"- Kasa: {start + realized:,.2f}$ · pozisyonlarda teminat: {used:,.2f}$ · boş: {max(start + realized - used, 0):,.2f}$", ""]
     if rows:
         L += ["## Açık pozisyonlar", "| Coin | Yön | Giriş saati | Giriş | Şu an | Stop | İlk hedef | K/Z |",
               "|---|---|---|---|---|---|---|---|"] + rows
@@ -43,7 +45,7 @@ def build(records, price_of):
             t = dt.datetime.fromisoformat(e["ts"]).astimezone().strftime("%d.%m %H:%M")
             L.append(f"| {t} | {e['symbol'].split('/')[0]} | {'LONG' if e['action'] == 'BUY' else 'SHORT'} | "
                      f"{e['reason']} | {e['exit_price']:.6g} | {e['pnl_usd_on_100']:+.2f}$ |")
-    L += ["", "Komitenin son tartışmaları: tartisma.md", "", "_Bot bu dosyayı her dakika günceller. Gerçek işlem yoktur, sanal 100$ hesaptır._"]
+    L += ["", "Komitenin son tartışmaları: tartisma.md", "", "_Bot bu dosyayı her dakika günceller. Gerçek işlem yoktur, sanal hesaptır._"]
     return "\n".join(L) + "\n"
 
 

@@ -59,7 +59,7 @@ def grade(sig, candles, horizon_h, now):
 
 
 FEE = 0.0005      # vadeli taker komisyonu (giriş + çıkış ayrı ayrı), nominal tutar üzerinden
-ACCOUNT = 100.0   # sanal hesap
+ACCOUNT = float(os.getenv("START_CASH", "100"))   # sanal hesap
 
 
 def leverage_section(done):
