@@ -125,7 +125,9 @@ class RuleBrain:
             conf = round(0.5 + min(abs(score), 5) / 10, 2)
             size = round(min(0.15 + 0.08 * abs(score), 0.60), 3)  # boş kasanın oranı, güven arttıkça büyür
             reason = ", ".join(why) + f". Puan {score:+.1f}."
-            lev = 30 if conf >= 0.75 else 15  # 15x-30x; Risk Ajanı %30 kuralına göre düşürür
+            import os
+            hi = int(os.getenv("MAX_LEVERAGE", "30"))
+            lev = hi if conf >= 0.75 else max(int(os.getenv("MIN_LEVERAGE", "1")), hi // 2)  # Risk Ajanı sınıra göre düşürür
             if score >= self.threshold:
                 decisions.append({"symbol": sym, "action": "BUY", "entry": p, "stop_loss": p - dist,
                                   "take_profit": p + 2 * dist, "size_pct": size, "leverage": lev,

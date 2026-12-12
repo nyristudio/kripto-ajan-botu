@@ -22,6 +22,7 @@ import committee
 from collections import deque
 
 COMMITTEE = os.getenv("COMMITTEE", "1") == "1"  # kâr koruma / zarar kes komitesi
+CASH_LIMITS = {"per_trade": float("inf")}
 LAST_SENT = {}                 # son taramadaki haber duygu puanları
 DEBATES = deque(maxlen=40)     # son komite tartışmaları (tartisma.md)
 
@@ -62,7 +63,10 @@ def cash(records, positions):
     """Kasa: başlangıç + kapanan işlemlerin kârı; boş para = kasa - açık pozisyonlara bağlı teminat."""
     equity = START_CASH + sum(r["pnl_usd_on_100"] for r in records if r.get("type") == "exit")
     used = sum(margin_of(p) for p in positions.values())
-    return equity, max(equity - used, 0.0)
+    exposure = float(os.getenv("MAX_EXPOSURE", "1.0"))  # kasanın en fazla bu oranı pozisyonlarda
+    per_trade = float(os.getenv("MAX_PER_TRADE", "1.0"))  # tek işleme kasanın en fazla bu oranı
+    CASH_LIMITS["per_trade"] = equity * per_trade
+    return equity, max(equity * exposure - used, 0.0)
 
 
 def close(pos, price, reason, when):
@@ -155,7 +159,8 @@ def scan(mkt, agents, positions, recent):
         print(f"  {t.astimezone():%H:%M} kasada boş para yok (kasa {equity:.2f}$), yeni pozisyon açılmıyor")
         return
     if hasattr(trader_a.llm, "threshold"):  # boşta para çoksa daha zayıf sinyalleri de değerlendir
-        trader_a.llm.threshold = 1.0 if free >= 0.2 * equity else 2.0
+        weak_ok = os.getenv("WEAK_ENTRY", "1") == "1"
+        trader_a.llm.threshold = 1.0 if (weak_ok and free >= 0.2 * equity) else 2.0
     decisions = [d for d in trader_a.run(market, news, pos_view, free)
                  if str(d.get("action", "")).upper() in ("BUY", "SELL")]
     if not decisions:
@@ -172,7 +177,7 @@ def scan(mkt, agents, positions, recent):
         approved.pop(picks.pop()["symbol"], None)
     wsum = sum(float(d.get("confidence") or 0.5) for d in picks)
     for d in picks:  # boş para kalmasın: tamamı güvene göre paylaştırılır
-        margin_for[d["symbol"]] = round(free * float(d.get("confidence") or 0.5) / wsum, 2)
+        margin_for[d["symbol"]] = round(min(free * float(d.get("confidence") or 0.5) / wsum, CASH_LIMITS["per_trade"]), 2)
     risk_rej = {d.get("symbol"): d.get("risk_note") for d in risk["rejected"]}
     info = {d.get("symbol"): d for d in risk["approved"] + risk["rejected"]}
     for d in decisions:

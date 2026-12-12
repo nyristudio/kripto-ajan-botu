@@ -32,10 +32,13 @@ jobs:
           GIT_AUTOCOMMIT: "1"
           SIGNAL_MAX_POSITION_PCT: "1.0"
           SIGNAL_MAX_OPEN: "20"
-          MIN_LEVERAGE: "15"
-          MAX_LEVERAGE: "30"
-          MAX_MARGIN_LOSS_PCT: "0.30"
+          MIN_LEVERAGE: "3"
+          MAX_LEVERAGE: "10"
+          MAX_MARGIN_LOSS_PCT: "0.10"
           START_CASH: "2800"
+          MAX_EXPOSURE: "0.6"    # kasanın en fazla %60'ı pozisyonlarda, %40 yedek
+          MAX_PER_TRADE: "0.15"  # tek işleme en fazla kasanın %15'i
+          WEAK_ENTRY: "0"        # zayıf sinyallerle giriş yok
           COMMITTEE: "0"   # kâr koruma / zarar kes kapalı: pozisyonlar hedef, stop ya da 4 saatte kapanır
         run: |
           git config user.name "sinyal-botu"
