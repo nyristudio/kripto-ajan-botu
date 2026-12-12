@@ -78,7 +78,7 @@ class RuleBrain:
                 own = any(re.search(r"\b" + re.escape(w) + r"\b", low) for w in words)
                 if c == "BTC" and "bitcoin cash" in low:
                     own = False
-                w = 1.0 if own else 0.4 if general else 0
+                w = 1.0 if own else 0.2 if general else 0  # genel piyasa haberi her coini aynı yöne itmesin
                 if w:
                     stats[c][0] += pos * w
                     stats[c][1] += neg * w
@@ -112,12 +112,16 @@ class RuleBrain:
                 else:
                     score -= 1; why.append("kısa trend aşağı")
             rsi = m.get("rsi_14", 50)
-            if rsi < 30:
+            if rsi < 25:
+                score += 2; why.append(f"RSI {rsi:.0f} aşırı satım, tepki yükselişi beklenir")
+            elif rsi < 30:
                 score += 1; why.append(f"RSI {rsi:.0f} aşırı satım")
+            elif rsi > 75:
+                score -= 2; why.append(f"RSI {rsi:.0f} aşırı alım, geri çekilme beklenir")
             elif rsi > 70:
                 score -= 1; why.append(f"RSI {rsi:.0f} aşırı alım")
             s = news.get("coins", {}).get(sym.split("/")[0], {}).get("sentiment", 0)
-            score += 2 * s
+            score += 1.5 * s
             if abs(s) >= 0.2:
                 why.append(f"haberler {'olumlu' if s > 0 else 'olumsuz'} ({s:+.2f})")
 
@@ -173,13 +177,14 @@ class RuleBrain:
         return {"findings": findings, "veto_symbols": veto,
                 "summary": f"{len(findings)} bulgu, {len(veto)} veto."}
 
-    # 4) YÖNETİCİ: piyasa havası ters ise iptal et
+    # 4) YÖNETİCİ: piyasa havası tersse sadece zayıf sinyalleri iptal et (güçlü long/short serbest)
     def supervisor(self, data):
         mood, execute, cancel = data.get("news_mood"), [], []
         side_count = {"BUY": 0, "SELL": 0}
         for d in sorted(data.get("candidates", []), key=lambda x: -float(x.get("confidence") or 0)):
             act = d["action"].upper()
-            if (act == "BUY" and mood == "risk-off") or (act == "SELL" and mood == "risk-on"):
+            against = (act == "BUY" and mood == "risk-off") or (act == "SELL" and mood == "risk-on")
+            if against and float(d.get("confidence") or 0) < 0.75:
                 cancel.append({"symbol": d["symbol"], "why": f"genel piyasa havası {mood}"})
             else:
                 side_count[act] = side_count.get(act, 0) + 1
