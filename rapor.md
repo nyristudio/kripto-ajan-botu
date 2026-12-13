@@ -1,32 +1,33 @@
 # Sinyal Doğruluk Raporu
-Oluşturulma: 2026-12-13 04:27  |  Değerlendirme süresi: 4 saat
+Oluşturulma: 2026-12-13 04:53  |  Değerlendirme süresi: 4 saat
 Takip edilen coinler: BTC, ETH, SOL, ZEC, XRP, EDEN, HYPE, BNB, ENA, NEAR, LTC, TRX, KITE, AT, PEPE, PREDICT, DOGE, MON, GIGGLE, BARD
-Toplam sinyal: 51  |  Puanlanan: 24  |  Bekleyen/açık: 27
+Toplam sinyal: 54  |  Puanlanan: 26  |  Bekleyen/açık: 28
 
-**Genel isabet: 7/24 (%29)**
+**Genel isabet: 7/26 (%27)**
 
 ## Sinyal türüne göre
 | Tür | Doğru | Yanlış | İsabet |
 |---|---|---|---|
-| SELL | 7 | 17 | %29 |
+| SELL | 7 | 19 | %27 |
 
 ## Ekip filtresi işe yaradı mı?
 Trader'ın AL/SAT önerileri hangi aşamada kaldı ve sonradan doğru mu çıktı:
 | Aşama | Doğru | Yanlış | İsabet |
 |---|---|---|---|
-| ONAYLANDI | 7 | 17 | %29 |
+| ONAYLANDI | 7 | 19 | %27 |
 
 ## Coin bazında
 | Coin | Doğru | Yanlış | İsabet |
 |---|---|---|---|
 | AT/USDT | 0 | 1 | %0 |
-| BARD/USDT | 1 | 1 | %50 |
+| BARD/USDT | 1 | 2 | %33 |
 | BNB/USDT | 1 | 1 | %50 |
 | BTC/USDT | 1 | 1 | %50 |
 | DOGE/USDT | 0 | 2 | %0 |
 | EDEN/USDT | 0 | 2 | %0 |
 | ENA/USDT | 1 | 2 | %33 |
 | ETH/USDT | 1 | 1 | %50 |
+| GIGGLE/USDT | 0 | 1 | %0 |
 | HYPE/USDT | 0 | 1 | %0 |
 | KITE/USDT | 1 | 1 | %50 |
 | SOL/USDT | 1 | 1 | %50 |
@@ -37,9 +38,9 @@ Trader'ın AL/SAT önerileri hangi aşamada kaldı ve sonradan doğru mu çıkt�
 Her sinyal, sanal 2800$ hesabın `size_pct` kadarı teminat olarak kullanılıp önerilen kaldıraçla açılmış gibi hesaplanır. Komisyon dahil, fonlama ücreti hariç. Fiyatlar spot piyasadan alınır.
 | Aşama | İşlem | Kârlı | Toplam K/Z ($) |
 |---|---|---|---|
-| ONAYLANDI | 24 | 7 | +48.52 |
+| ONAYLANDI | 26 | 7 | +27.92 |
 
-**Sadece onaylanan sinyaller uygulansaydı: 2800$ → 2848.52$ (+1.7%)**
+**Sadece onaylanan sinyaller uygulansaydı: 2800$ → 2827.92$ (+1.0%)**
 En iyi işlem: SOL/USDT SELL 30x → +94.15$ · En kötü işlem: AT/USDT SELL 15x → -104.16$
 
 ## Canlı işlem günlüğü (Binance'ten saatine bakarak kontrol et)
@@ -76,9 +77,11 @@ En iyi işlem: SOL/USDT SELL 30x → +94.15$ · En kötü işlem: AT/USDT SELL 1
 | 13.12 03:23 | HYPE/USDT | SHORT (SAT) | 5x | 59.49 | 59.88 | 58.71 | açık | - | - | - |
 | 13.12 04:03 | EDEN/USDT | SHORT (SAT) | 4x | 0.08926 | 0.0910452 | 0.0856896 | 13.12 04:26 | 0.0910452 | STOP | -8.4% |
 | 13.12 04:03 | AT/USDT | SHORT (SAT) | 4x | 0.1486 | 0.151572 | 0.142656 | açık | - | - | - |
-| 13.12 04:03 | GIGGLE/USDT | SHORT (SAT) | 5x | 20.01 | 20.3786 | 19.2729 | açık | - | - | - |
+| 13.12 04:03 | GIGGLE/USDT | SHORT (SAT) | 5x | 20.01 | 20.3786 | 19.2729 | 13.12 04:42 | 20.3786 | STOP | -9.7% |
 | 13.12 04:10 | BARD/USDT | SHORT (SAT) | 5x | 0.076 | 0.07752 | 0.07296 | 13.12 04:27 | 0.07752 | STOP | -10.5% |
-| 13.12 04:27 | BARD/USDT | SHORT (SAT) | 5x | 0.0783 | 0.079866 | 0.075168 | açık | - | - | - |
+| 13.12 04:27 | BARD/USDT | SHORT (SAT) | 5x | 0.0783 | 0.079866 | 0.075168 | 13.12 04:28 | 0.079866 | STOP | -10.5% |
+| 13.12 04:33 | EDEN/USDT | SHORT (SAT) | 5x | 0.09 | 0.0918 | 0.0864 | açık | - | - | - |
+| 13.12 04:43 | BARD/USDT | SHORT (SAT) | 5x | 0.0774 | 0.078948 | 0.074304 | açık | - | - | - |
 
 ## Tüm sinyaller
 | Zaman | Coin | Sinyal | Kaldıraç | Fiyat | Aşama | Sonuç | Süre sonu hareket |
@@ -129,10 +132,13 @@ En iyi işlem: SOL/USDT SELL 30x → +94.15$ · En kötü işlem: AT/USDT SELL 1
 | 13.12 04:03 | LTC/USDT | BUY | 5x | 40.1 | yönetici iptal | BEKLİYOR | - |
 | 13.12 04:03 | AT/USDT | SELL | 4x | 0.1486 | ONAYLANDI | AÇIK | - |
 | 13.12 04:03 | MON/USDT | BUY | 4x | 0.007308 | yönetici iptal | BEKLİYOR | - |
-| 13.12 04:03 | GIGGLE/USDT | SELL | 5x | 20.01 | ONAYLANDI | AÇIK | - |
+| 13.12 04:03 | GIGGLE/USDT | SELL | 5x | 20.01 | ONAYLANDI | YANLIŞ | -1.84% |
 | 13.12 04:05 | TRX/USDT | BUY | 5x | 0.273 | yönetici iptal | BEKLİYOR | - |
 | 13.12 04:10 | BARD/USDT | SELL | 5x | 0.076 | ONAYLANDI | YANLIŞ | -2.00% |
 | 13.12 04:24 | PREDICT/USDT | BUY | 5x | 0.8598 | yönetici iptal | BEKLİYOR | - |
-| 13.12 04:27 | BARD/USDT | SELL | 5x | 0.0783 | ONAYLANDI | AÇIK | - |
+| 13.12 04:27 | BARD/USDT | SELL | 5x | 0.0783 | ONAYLANDI | YANLIŞ | -2.00% |
+| 13.12 04:30 | BNB/USDT | BUY | 5x | 451.72 | yönetici iptal | BEKLİYOR | - |
+| 13.12 04:33 | EDEN/USDT | SELL | 5x | 0.09 | ONAYLANDI | AÇIK | - |
+| 13.12 04:43 | BARD/USDT | SELL | 5x | 0.0774 | ONAYLANDI | AÇIK | - |
 
 _Not: Bir günlük sonuç istatistiksel olarak çok küçük bir örnektir; şansla da yüksek/düşük çıkabilir._
