@@ -1,45 +1,45 @@
 # Sinyal Doğruluk Raporu
-Oluşturulma: 2026-12-13 05:24  |  Değerlendirme süresi: 4 saat
+Oluşturulma: 2026-12-13 05:51  |  Değerlendirme süresi: 4 saat
 Takip edilen coinler: BTC, ETH, SOL, ZEC, XRP, EDEN, HYPE, BNB, NEAR, ENA, LTC, KITE, TRX, PEPE, AT, PREDICT, DOGE, MON, GIGGLE, BARD
-Toplam sinyal: 61  |  Puanlanan: 35  |  Bekleyen/açık: 26
+Toplam sinyal: 69  |  Puanlanan: 43  |  Bekleyen/açık: 26
 
-**Genel isabet: 9/35 (%26)**
+**Genel isabet: 11/43 (%26)**
 
 ## Sinyal türüne göre
 | Tür | Doğru | Yanlış | İsabet |
 |---|---|---|---|
-| BUY | 1 | 3 | %25 |
-| SELL | 8 | 23 | %26 |
+| BUY | 1 | 4 | %20 |
+| SELL | 10 | 28 | %26 |
 
 ## Ekip filtresi işe yaradı mı?
 Trader'ın AL/SAT önerileri hangi aşamada kaldı ve sonradan doğru mu çıktı:
 | Aşama | Doğru | Yanlış | İsabet |
 |---|---|---|---|
-| ONAYLANDI | 8 | 20 | %29 |
-| risk reddetti | 0 | 4 | %0 |
+| ONAYLANDI | 10 | 25 | %29 |
+| risk reddetti | 0 | 5 | %0 |
 | yönetici iptal | 1 | 2 | %33 |
 
-Engellenen 7 sinyalin 6 tanesi gerçekten yanlış çıktı. Yani filtreler bu sinyallerin bu kadarında haklıydı.
+Engellenen 8 sinyalin 7 tanesi gerçekten yanlış çıktı. Yani filtreler bu sinyallerin bu kadarında haklıydı.
 
 ## Coin bazında
 | Coin | Doğru | Yanlış | İsabet |
 |---|---|---|---|
-| AT/USDT | 0 | 1 | %0 |
-| BARD/USDT | 1 | 3 | %25 |
+| AT/USDT | 1 | 1 | %50 |
+| BARD/USDT | 2 | 3 | %40 |
 | BNB/USDT | 1 | 1 | %50 |
 | BTC/USDT | 1 | 1 | %50 |
 | DOGE/USDT | 0 | 2 | %0 |
 | EDEN/USDT | 0 | 3 | %0 |
 | ENA/USDT | 1 | 2 | %33 |
 | ETH/USDT | 1 | 2 | %33 |
-| GIGGLE/USDT | 0 | 1 | %0 |
-| HYPE/USDT | 0 | 1 | %0 |
-| KITE/USDT | 1 | 2 | %33 |
+| GIGGLE/USDT | 0 | 2 | %0 |
+| HYPE/USDT | 0 | 2 | %0 |
+| KITE/USDT | 1 | 3 | %25 |
 | LTC/USDT | 1 | 0 | %100 |
-| MON/USDT | 0 | 1 | %0 |
-| NEAR/USDT | 1 | 0 | %100 |
+| MON/USDT | 0 | 2 | %0 |
+| NEAR/USDT | 1 | 1 | %50 |
 | PREDICT/USDT | 0 | 1 | %0 |
-| SOL/USDT | 1 | 1 | %50 |
+| SOL/USDT | 1 | 2 | %33 |
 | TRX/USDT | 0 | 1 | %0 |
 | XRP/USDT | 0 | 1 | %0 |
 | ZEC/USDT | 0 | 2 | %0 |
@@ -48,11 +48,11 @@ Engellenen 7 sinyalin 6 tanesi gerçekten yanlış çıktı. Yani filtreler bu s
 Her sinyal, sanal 2800$ hesabın `size_pct` kadarı teminat olarak kullanılıp önerilen kaldıraçla açılmış gibi hesaplanır. Komisyon dahil, fonlama ücreti hariç. Fiyatlar spot piyasadan alınır.
 | Aşama | İşlem | Kârlı | Toplam K/Z ($) |
 |---|---|---|---|
-| ONAYLANDI | 28 | 8 | +59.31 |
-| risk reddetti | 4 | 0 | -813.32 |
+| ONAYLANDI | 35 | 10 | -4.40 |
+| risk reddetti | 5 | 0 | -1086.74 |
 | yönetici iptal | 3 | 1 | -214.32 |
 
-**Sadece onaylanan sinyaller uygulansaydı: 2800$ → 2859.31$ (+2.1%)**
+**Sadece onaylanan sinyaller uygulansaydı: 2800$ → 2795.60$ (-0.2%)**
 En iyi işlem: SOL/USDT SELL 30x → +94.15$ · En kötü işlem: AT/USDT SELL 15x → -104.16$
 
 ## Canlı işlem günlüğü (Binance'ten saatine bakarak kontrol et)
@@ -82,20 +82,28 @@ En iyi işlem: SOL/USDT SELL 30x → +94.15$ · En kötü işlem: AT/USDT SELL 1
 | 13.12 02:30 | KITE/USDT | SHORT (SAT) | 5x | 0.0749 | 0.0758 | 0.0731 | 13.12 03:15 | 0.0731 | HEDEF | +11.5% |
 | 13.12 03:12 | XRP/USDT | SHORT (SAT) | 5x | 0.7797 | 0.78315 | 0.7728 | açık | - | - | - |
 | 13.12 03:12 | DOGE/USDT | SHORT (SAT) | 5x | 0.04765 | 0.04795 | 0.04705 | 13.12 04:23 | 0.04795 | STOP | -3.6% |
-| 13.12 03:16 | KITE/USDT | SHORT (SAT) | 5x | 0.0732 | 0.07425 | 0.0711 | açık | - | - | - |
+| 13.12 03:16 | KITE/USDT | SHORT (SAT) | 5x | 0.0732 | 0.07425 | 0.0711 | 13.12 05:30 | 0.07425 | STOP | -7.7% |
 | 13.12 03:17 | ETH/USDT | SHORT (SAT) | 5x | 1462.06 | 1468.38 | 1449.42 | 13.12 05:17 | 1468.38 | STOP | -2.7% |
-| 13.12 03:17 | SOL/USDT | SHORT (SAT) | 5x | 57.37 | 57.6904 | 56.7292 | açık | - | - | - |
+| 13.12 03:17 | SOL/USDT | SHORT (SAT) | 5x | 57.37 | 57.6904 | 56.7292 | 13.12 05:42 | 57.6904 | STOP | -3.3% |
 | 13.12 03:19 | BTC/USDT | SHORT (SAT) | 5x | 47795.9 | 48042.1 | 47303.6 | açık | - | - | - |
-| 13.12 03:23 | HYPE/USDT | SHORT (SAT) | 5x | 59.49 | 59.88 | 58.71 | açık | - | - | - |
+| 13.12 03:23 | HYPE/USDT | SHORT (SAT) | 5x | 59.49 | 59.88 | 58.71 | 13.12 05:26 | 59.88 | STOP | -3.8% |
 | 13.12 04:03 | EDEN/USDT | SHORT (SAT) | 4x | 0.08926 | 0.0910452 | 0.0856896 | 13.12 04:26 | 0.0910452 | STOP | -8.4% |
-| 13.12 04:03 | AT/USDT | SHORT (SAT) | 4x | 0.1486 | 0.151572 | 0.142656 | açık | - | - | - |
+| 13.12 04:03 | AT/USDT | SHORT (SAT) | 4x | 0.1486 | 0.151572 | 0.142656 | 13.12 05:46 | 0.142656 | HEDEF | +15.6% |
 | 13.12 04:03 | GIGGLE/USDT | SHORT (SAT) | 5x | 20.01 | 20.3786 | 19.2729 | 13.12 04:42 | 20.3786 | STOP | -9.7% |
 | 13.12 04:10 | BARD/USDT | SHORT (SAT) | 5x | 0.076 | 0.07752 | 0.07296 | 13.12 04:27 | 0.07752 | STOP | -10.5% |
 | 13.12 04:27 | BARD/USDT | SHORT (SAT) | 5x | 0.0783 | 0.079866 | 0.075168 | 13.12 04:28 | 0.079866 | STOP | -10.5% |
 | 13.12 04:33 | EDEN/USDT | SHORT (SAT) | 5x | 0.09 | 0.0918 | 0.0864 | açık | - | - | - |
-| 13.12 04:43 | BARD/USDT | SHORT (SAT) | 5x | 0.0774 | 0.078948 | 0.074304 | açık | - | - | - |
-| 13.12 04:58 | NEAR/USDT | SHORT (SAT) | 5x | 2.49 | 2.51415 | 2.4417 | açık | - | - | - |
-| 13.12 05:18 | GIGGLE/USDT | SHORT (SAT) | 4x | 20.16 | 20.5632 | 19.3536 | açık | - | - | - |
+| 13.12 04:43 | BARD/USDT | SHORT (SAT) | 5x | 0.0774 | 0.078948 | 0.074304 | 13.12 05:27 | 0.074304 | HEDEF | +19.5% |
+| 13.12 04:58 | NEAR/USDT | SHORT (SAT) | 5x | 2.49 | 2.51415 | 2.4417 | 13.12 05:37 | 2.51415 | STOP | -5.3% |
+| 13.12 05:18 | GIGGLE/USDT | SHORT (SAT) | 4x | 20.16 | 20.5632 | 19.3536 | 13.12 05:41 | 20.5632 | STOP | -8.4% |
+| 13.12 05:27 | BARD/USDT | SHORT (SAT) | 4x | 0.0744 | 0.075888 | 0.071424 | açık | - | - | - |
+| 13.12 05:30 | ETH/USDT | SHORT (SAT) | 5x | 1469.01 | 1473.36 | 1460.31 | açık | - | - | - |
+| 13.12 05:30 | ENA/USDT | SHORT (SAT) | 5x | 0.0982 | 0.0988 | 0.097 | açık | - | - | - |
+| 13.12 05:30 | DOGE/USDT | SHORT (SAT) | 5x | 0.0481 | 0.04825 | 0.0478 | açık | - | - | - |
+| 13.12 05:43 | SOL/USDT | SHORT (SAT) | 5x | 57.68 | 57.95 | 57.14 | açık | - | - | - |
+| 13.12 05:43 | HYPE/USDT | SHORT (SAT) | 5x | 60.1 | 60.4481 | 59.4037 | açık | - | - | - |
+| 13.12 05:47 | KITE/USDT | SHORT (SAT) | 5x | 0.0737 | 0.07505 | 0.071 | açık | - | - | - |
+| 13.12 05:47 | GIGGLE/USDT | SHORT (SAT) | 5x | 20.21 | 20.6142 | 19.4016 | açık | - | - | - |
 
 ## Tüm sinyaller
 | Zaman | Coin | Sinyal | Kaldıraç | Fiyat | Aşama | Sonuç | Süre sonu hareket |
@@ -115,7 +123,7 @@ En iyi işlem: SOL/USDT SELL 30x → +94.15$ · En kötü işlem: AT/USDT SELL 1
 | 13.12 00:57 | KITE/USDT | SELL | 15x | 0.0737 | risk reddetti | YANLIŞ | -0.68% |
 | 13.12 00:57 | MON/USDT | BUY | 15x | 0.007268 | yönetici iptal | YANLIŞ | -0.25% |
 | 13.12 00:57 | BARD/USDT | SELL | 15x | 0.0793 | risk reddetti | YANLIŞ | -3.28% |
-| 13.12 01:30 | MON/USDT | BUY | 15x | 0.00744 | risk reddetti | BEKLİYOR | - |
+| 13.12 01:30 | MON/USDT | BUY | 15x | 0.00744 | risk reddetti | YANLIŞ | -2.39% |
 | 13.12 02:12 | BTC/USDT | SELL | 5x | 47597.1 | ONAYLANDI | YANLIŞ | -0.42% |
 | 13.12 02:12 | ETH/USDT | SELL | 5x | 1457.28 | ONAYLANDI | YANLIŞ | -0.35% |
 | 13.12 02:12 | ZEC/USDT | SELL | 5x | 720.08 | ONAYLANDI | YANLIŞ | -0.72% |
@@ -136,15 +144,15 @@ En iyi işlem: SOL/USDT SELL 30x → +94.15$ · En kötü işlem: AT/USDT SELL 1
 | 13.12 03:04 | LTC/USDT | BUY | 5x | 39.93 | yönetici iptal | BEKLİYOR | - |
 | 13.12 03:12 | XRP/USDT | SELL | 5x | 0.7797 | ONAYLANDI | AÇIK | - |
 | 13.12 03:12 | DOGE/USDT | SELL | 5x | 0.04765 | ONAYLANDI | YANLIŞ | -0.63% |
-| 13.12 03:16 | KITE/USDT | SELL | 5x | 0.0732 | ONAYLANDI | AÇIK | - |
+| 13.12 03:16 | KITE/USDT | SELL | 5x | 0.0732 | ONAYLANDI | YANLIŞ | -1.43% |
 | 13.12 03:17 | ETH/USDT | SELL | 5x | 1462.06 | ONAYLANDI | YANLIŞ | -0.43% |
-| 13.12 03:17 | SOL/USDT | SELL | 5x | 57.37 | ONAYLANDI | AÇIK | - |
+| 13.12 03:17 | SOL/USDT | SELL | 5x | 57.37 | ONAYLANDI | YANLIŞ | -0.56% |
 | 13.12 03:19 | BTC/USDT | SELL | 5x | 47795.9 | ONAYLANDI | AÇIK | - |
 | 13.12 03:19 | MON/USDT | BUY | 5x | 0.007304 | yönetici iptal | BEKLİYOR | - |
-| 13.12 03:23 | HYPE/USDT | SELL | 5x | 59.49 | ONAYLANDI | AÇIK | - |
+| 13.12 03:23 | HYPE/USDT | SELL | 5x | 59.49 | ONAYLANDI | YANLIŞ | -0.66% |
 | 13.12 04:03 | EDEN/USDT | SELL | 4x | 0.08926 | ONAYLANDI | YANLIŞ | -2.00% |
 | 13.12 04:03 | LTC/USDT | BUY | 5x | 40.1 | yönetici iptal | BEKLİYOR | - |
-| 13.12 04:03 | AT/USDT | SELL | 4x | 0.1486 | ONAYLANDI | AÇIK | - |
+| 13.12 04:03 | AT/USDT | SELL | 4x | 0.1486 | ONAYLANDI | DOĞRU | +4.00% |
 | 13.12 04:03 | MON/USDT | BUY | 4x | 0.007308 | yönetici iptal | BEKLİYOR | - |
 | 13.12 04:03 | GIGGLE/USDT | SELL | 5x | 20.01 | ONAYLANDI | YANLIŞ | -1.84% |
 | 13.12 04:05 | TRX/USDT | BUY | 5x | 0.273 | yönetici iptal | BEKLİYOR | - |
@@ -153,13 +161,21 @@ En iyi işlem: SOL/USDT SELL 30x → +94.15$ · En kötü işlem: AT/USDT SELL 1
 | 13.12 04:27 | BARD/USDT | SELL | 5x | 0.0783 | ONAYLANDI | YANLIŞ | -2.00% |
 | 13.12 04:30 | BNB/USDT | BUY | 5x | 451.72 | yönetici iptal | BEKLİYOR | - |
 | 13.12 04:33 | EDEN/USDT | SELL | 5x | 0.09 | ONAYLANDI | AÇIK | - |
-| 13.12 04:43 | BARD/USDT | SELL | 5x | 0.0774 | ONAYLANDI | AÇIK | - |
+| 13.12 04:43 | BARD/USDT | SELL | 5x | 0.0774 | ONAYLANDI | DOĞRU | +4.00% |
 | 13.12 04:58 | BNB/USDT | BUY | 5x | 452 | yönetici iptal | BEKLİYOR | - |
-| 13.12 04:58 | NEAR/USDT | SELL | 5x | 2.49 | ONAYLANDI | AÇIK | - |
+| 13.12 04:58 | NEAR/USDT | SELL | 5x | 2.49 | ONAYLANDI | YANLIŞ | -0.97% |
 | 13.12 04:58 | LTC/USDT | BUY | 5x | 40.16 | yönetici iptal | BEKLİYOR | - |
 | 13.12 04:58 | TRX/USDT | BUY | 5x | 0.2733 | yönetici iptal | BEKLİYOR | - |
 | 13.12 04:58 | MON/USDT | BUY | 5x | 0.007247 | yönetici iptal | BEKLİYOR | - |
 | 13.12 05:18 | PREDICT/USDT | BUY | 4x | 0.867 | yönetici iptal | BEKLİYOR | - |
-| 13.12 05:18 | GIGGLE/USDT | SELL | 4x | 20.16 | ONAYLANDI | AÇIK | - |
+| 13.12 05:18 | GIGGLE/USDT | SELL | 4x | 20.16 | ONAYLANDI | YANLIŞ | -2.00% |
+| 13.12 05:27 | BARD/USDT | SELL | 4x | 0.0744 | ONAYLANDI | AÇIK | - |
+| 13.12 05:30 | ETH/USDT | SELL | 5x | 1469.01 | ONAYLANDI | AÇIK | - |
+| 13.12 05:30 | ENA/USDT | SELL | 5x | 0.0982 | ONAYLANDI | AÇIK | - |
+| 13.12 05:30 | DOGE/USDT | SELL | 5x | 0.0481 | ONAYLANDI | AÇIK | - |
+| 13.12 05:43 | SOL/USDT | SELL | 5x | 57.68 | ONAYLANDI | AÇIK | - |
+| 13.12 05:43 | HYPE/USDT | SELL | 5x | 60.1 | ONAYLANDI | AÇIK | - |
+| 13.12 05:47 | KITE/USDT | SELL | 5x | 0.0737 | ONAYLANDI | AÇIK | - |
+| 13.12 05:47 | GIGGLE/USDT | SELL | 5x | 20.21 | ONAYLANDI | AÇIK | - |
 
 _Not: Bir günlük sonuç istatistiksel olarak çok küçük bir örnektir; şansla da yüksek/düşük çıkabilir._
