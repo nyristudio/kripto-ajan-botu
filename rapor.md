@@ -1,21 +1,21 @@
 # Sinyal Doğruluk Raporu
-Oluşturulma: 2026-12-17 23:51  |  Değerlendirme süresi: 4 saat
+Oluşturulma: 2026-12-18 00:22  |  Değerlendirme süresi: 4 saat
 Takip edilen coinler: BTC, ETH, SOL, XRP, ZEC, BNB, HYPE, PEPE, ENA, NEAR, WLD, DOGE, TRX, NOT, STRK, ADA, LTC, INIT, SUI, LINK
-Toplam sinyal: 115  |  Puanlanan: 81  |  Bekleyen/açık: 34
+Toplam sinyal: 121  |  Puanlanan: 83  |  Bekleyen/açık: 38
 
-**Genel isabet: 43/81 (%53)**
+**Genel isabet: 44/83 (%53)**
 
 ## Sinyal türüne göre
 | Tür | Doğru | Yanlış | İsabet |
 |---|---|---|---|
-| BUY | 43 | 27 | %61 |
+| BUY | 44 | 28 | %61 |
 | SELL | 0 | 11 | %0 |
 
 ## Ekip filtresi işe yaradı mı?
 Trader'ın AL/SAT önerileri hangi aşamada kaldı ve sonradan doğru mu çıktı:
 | Aşama | Doğru | Yanlış | İsabet |
 |---|---|---|---|
-| ONAYLANDI | 27 | 22 | %55 |
+| ONAYLANDI | 28 | 23 | %55 |
 | risk reddetti | 16 | 10 | %62 |
 | yönetici iptal | 0 | 6 | %0 |
 
@@ -27,7 +27,7 @@ Engellenen 32 sinyalin 16 tanesi gerçekten yanlış çıktı. Yani filtreler bu
 | AAVE/USDT | 4 | 3 | %57 |
 | ADA/USDT | 1 | 3 | %25 |
 | BNB/USDT | 2 | 1 | %67 |
-| BTC/USDT | 1 | 1 | %50 |
+| BTC/USDT | 1 | 2 | %33 |
 | DOGE/USDT | 3 | 1 | %75 |
 | ENA/USDT | 4 | 0 | %100 |
 | ETH/USDT | 2 | 0 | %100 |
@@ -40,7 +40,7 @@ Engellenen 32 sinyalin 16 tanesi gerçekten yanlış çıktı. Yani filtreler bu
 | STRK/USDT | 4 | 1 | %80 |
 | SUI/USDT | 3 | 3 | %50 |
 | TRX/USDT | 0 | 7 | %0 |
-| WLD/USDT | 3 | 0 | %100 |
+| WLD/USDT | 4 | 0 | %100 |
 | XRP/USDT | 2 | 2 | %50 |
 | ZEC/USDT | 2 | 2 | %50 |
 
@@ -48,11 +48,11 @@ Engellenen 32 sinyalin 16 tanesi gerçekten yanlış çıktı. Yani filtreler bu
 Her sinyal, sanal 4600$ hesabın `size_pct` kadarı teminat olarak kullanılıp önerilen kaldıraçla açılmış gibi hesaplanır. Komisyon dahil, fonlama ücreti hariç. Fiyatlar spot piyasadan alınır.
 | Aşama | İşlem | Kârlı | Toplam K/Z ($) |
 |---|---|---|---|
-| ONAYLANDI | 49 | 27 | +296.21 |
+| ONAYLANDI | 51 | 28 | +301.54 |
 | risk reddetti | 26 | 16 | +3648.35 |
 | yönetici iptal | 6 | 0 | -357.67 |
 
-**Sadece onaylanan sinyaller uygulansaydı: 4600$ → 4896.21$ (+6.4%)**
+**Sadece onaylanan sinyaller uygulansaydı: 4600$ → 4901.54$ (+6.6%)**
 En iyi işlem: ZEC/USDT BUY 10x → +108.84$ · En kötü işlem: ADA/USDT BUY 10x → -106.56$
 
 ## Canlı işlem günlüğü (Binance'ten saatine bakarak kontrol et)
@@ -104,10 +104,10 @@ En iyi işlem: ZEC/USDT BUY 10x → +108.84$ · En kötü işlem: ADA/USDT BUY 1
 | 17.12 19:13 | HYPE/USDT | LONG (AL) | 10x | 65.93 | 65.0944 | 67.6013 | 17.12 22:33 | 65.0944 | STOP | -13.7% |
 | 17.12 19:13 | STRK/USDT | LONG (AL) | 9x | 0.04298 | 0.0421204 | 0.0446992 | 17.12 23:14 | 0.04296 | SÜRE DOLDU (4s) | -1.3% |
 | 17.12 19:13 | LINK/USDT | LONG (AL) | 10x | 7.531 | 7.45435 | 7.6843 | 17.12 23:14 | 7.649 | SÜRE DOLDU (4s) | +14.7% |
-| 17.12 20:07 | BTC/USDT | LONG (AL) | 10x | 46168 | 45630.7 | 47242.6 | açık | - | - | - |
+| 17.12 20:07 | BTC/USDT | LONG (AL) | 10x | 46168 | 45630.7 | 47242.6 | 18.12 00:08 | 46155.1 | SÜRE DOLDU (4s) | -1.3% |
 | 17.12 20:07 | ZEC/USDT | LONG (AL) | 10x | 668.2 | 657.325 | 689.95 | 17.12 22:18 | 689.95 | HEDEF | +31.6% |
 | 17.12 20:07 | NEAR/USDT | LONG (AL) | 10x | 2.354 | 2.32175 | 2.4185 | 17.12 22:45 | 2.32175 | STOP | -14.7% |
-| 17.12 20:07 | WLD/USDT | LONG (AL) | 10x | 0.2258 | 0.221284 | 0.234832 | açık | - | - | - |
+| 17.12 20:07 | WLD/USDT | LONG (AL) | 10x | 0.2258 | 0.221284 | 0.234832 | 18.12 00:08 | 0.2285 | SÜRE DOLDU (4s) | +11.0% |
 | 17.12 20:08 | ADA/USDT | LONG (AL) | 10x | 0.1313 | 0.1298 | 0.1343 | 17.12 21:06 | 0.1298 | STOP | -12.4% |
 | 17.12 21:06 | ADA/USDT | LONG (AL) | 10x | 0.1298 | 0.1283 | 0.1328 | açık | - | - | - |
 | 17.12 21:06 | LTC/USDT | LONG (AL) | 10x | 41.24 | 40.6431 | 42.4337 | açık | - | - | - |
@@ -117,6 +117,7 @@ En iyi işlem: ZEC/USDT BUY 10x → +108.84$ · En kötü işlem: ADA/USDT BUY 1
 | 17.12 22:34 | ZEC/USDT | LONG (AL) | 10x | 677.3 | 667.711 | 696.479 | açık | - | - | - |
 | 17.12 22:45 | BNB/USDT | LONG (AL) | 10x | 444.4 | 441.628 | 449.944 | açık | - | - | - |
 | 17.12 23:14 | LINK/USDT | LONG (AL) | 10x | 7.65 | 7.59165 | 7.7667 | açık | - | - | - |
+| 18.12 00:09 | ENA/USDT | LONG (AL) | 10x | 0.1193 | 0.11795 | 0.122 | açık | - | - | - |
 
 ## Tüm sinyaller
 | Zaman | Coin | Sinyal | Kaldıraç | Fiyat | Aşama | Sonuç | Süre sonu hareket |
@@ -199,10 +200,10 @@ En iyi işlem: ZEC/USDT BUY 10x → +108.84$ · En kötü işlem: ADA/USDT BUY 1
 | 17.12 19:13 | HYPE/USDT | BUY | 10x | 65.93 | ONAYLANDI | YANLIŞ | -1.27% |
 | 17.12 19:13 | STRK/USDT | BUY | 9x | 0.04298 | ONAYLANDI | YANLIŞ | -0.05% |
 | 17.12 19:13 | LINK/USDT | BUY | 10x | 7.531 | ONAYLANDI | DOĞRU | +1.57% |
-| 17.12 20:07 | BTC/USDT | BUY | 10x | 46168 | ONAYLANDI | AÇIK | - |
+| 17.12 20:07 | BTC/USDT | BUY | 10x | 46168 | ONAYLANDI | YANLIŞ | -0.03% |
 | 17.12 20:07 | ZEC/USDT | BUY | 10x | 668.2 | ONAYLANDI | DOĞRU | +3.25% |
 | 17.12 20:07 | NEAR/USDT | BUY | 10x | 2.354 | ONAYLANDI | YANLIŞ | -1.37% |
-| 17.12 20:07 | WLD/USDT | BUY | 10x | 0.2258 | ONAYLANDI | AÇIK | - |
+| 17.12 20:07 | WLD/USDT | BUY | 10x | 0.2258 | ONAYLANDI | DOĞRU | +1.20% |
 | 17.12 20:08 | ADA/USDT | BUY | 10x | 0.1313 | ONAYLANDI | YANLIŞ | -1.14% |
 | 17.12 21:06 | ADA/USDT | BUY | 10x | 0.1298 | ONAYLANDI | AÇIK | - |
 | 17.12 21:06 | LTC/USDT | BUY | 10x | 41.24 | ONAYLANDI | AÇIK | - |
@@ -236,5 +237,11 @@ En iyi işlem: ZEC/USDT BUY 10x → +108.84$ · En kötü işlem: ADA/USDT BUY 1
 | 17.12 23:51 | HYPE/USDT | BUY | 10x | 64.93 | risk reddetti | BEKLİYOR | - |
 | 17.12 23:51 | ENA/USDT | BUY | 10x | 0.1191 | risk reddetti | BEKLİYOR | - |
 | 17.12 23:51 | INIT/USDT | BUY | 10x | 0.24193 | risk reddetti | BEKLİYOR | - |
+| 18.12 00:05 | DOGE/USDT | BUY | 10x | 0.04743 | risk reddetti | BEKLİYOR | - |
+| 18.12 00:09 | BTC/USDT | BUY | 10x | 46120 | risk reddetti | BEKLİYOR | - |
+| 18.12 00:09 | ENA/USDT | BUY | 10x | 0.1193 | ONAYLANDI | AÇIK | - |
+| 18.12 00:09 | NEAR/USDT | BUY | 10x | 2.322 | risk reddetti | BEKLİYOR | - |
+| 18.12 00:10 | XRP/USDT | BUY | 10x | 0.7869 | risk reddetti | BEKLİYOR | - |
+| 18.12 00:10 | WLD/USDT | BUY | 10x | 0.2284 | risk reddetti | BEKLİYOR | - |
 
 _Not: Bir günlük sonuç istatistiksel olarak çok küçük bir örnektir; şansla da yüksek/düşük çıkabilir._
