@@ -1,7 +1,7 @@
 # Sinyal Doğruluk Raporu
 Oluşturulma: 2026-12-17 15:03  |  Değerlendirme süresi: 4 saat
-Takip edilen coinler: BTC, ETH, SOL, ZEC, XRP, BNB, NEAR, HYPE, PEPE, ENA, TRX, DOGE, NOT, LTC, WLD, ADA, INIT, SUI, AAVE, STRK
-Toplam sinyal: 20  |  Puanlanan: 1  |  Bekleyen/açık: 19
+Takip edilen coinler: BTC, ETH, SOL, ZEC, XRP, BNB, NEAR, PEPE, HYPE, ENA, TRX, DOGE, NOT, ADA, WLD, LTC, SUI, INIT, AAVE, STRK
+Toplam sinyal: 24  |  Puanlanan: 1  |  Bekleyen/açık: 23
 
 **Genel isabet: 0/1 (%0)**
 
@@ -68,5 +68,9 @@ En iyi işlem: TRX/USDT SELL 10x → -36.34$ · En kötü işlem: TRX/USDT SELL 
 | 17.12 14:21 | STRK/USDT | BUY | 9x | 0.04029 | risk reddetti | BEKLİYOR | - |
 | 17.12 14:26 | SUI/USDT | BUY | 10x | 0.5594 | risk reddetti | BEKLİYOR | - |
 | 17.12 14:57 | ENA/USDT | BUY | 10x | 0.1123 | risk reddetti | BEKLİYOR | - |
+| 17.12 15:03 | ENA/USDT | BUY | 10x | 0.1132 | risk reddetti | BEKLİYOR | - |
+| 17.12 15:03 | TRX/USDT | SELL | 10x | 0.2785 | yönetici iptal | BEKLİYOR | - |
+| 17.12 15:03 | SUI/USDT | BUY | 10x | 0.5652 | risk reddetti | BEKLİYOR | - |
+| 17.12 15:03 | STRK/USDT | BUY | 9x | 0.04087 | risk reddetti | BEKLİYOR | - |
 
 _Not: Bir günlük sonuç istatistiksel olarak çok küçük bir örnektir; şansla da yüksek/düşük çıkabilir._
