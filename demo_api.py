@@ -9,8 +9,10 @@ import urllib.error
 import urllib.parse
 import urllib.request
 
-BASE = "https://demo-fapi.binance.com"   # DEMO. Gerçek adres (fapi.binance.com) bilerek kullanılmaz.
-assert "demo" in BASE
+# DEMO/TEST adresi. demo-fapi.binance.com GitHub sunucularından (ABD) engelli (451),
+# aynı test ortamına testnet.binancefuture.com üzerinden erişilir. Gerçek adres (fapi.binance.com) bilerek kullanılmaz.
+BASE = os.getenv("BINANCE_DEMO_BASE", "https://testnet.binancefuture.com")
+assert "testnet" in BASE or "demo" in BASE, "Sadece demo/test adresine izin var"
 
 KEY = os.getenv("BINANCE_TESTNET_API_KEY", "")
 SECRET = os.getenv("BINANCE_TESTNET_SECRET", "")
