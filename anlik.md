@@ -1,25 +1,25 @@
-# Anlık durum — 18.12.2026 01:56
+# Anlık durum — 18.12.2026 01:59
 
-## 💰 4,600$ → 4,672.78$ (+72.78$)
+## 💰 4,600$ → 4,681.46$ (+81.46$)
 
-- **Bugün: -223.37$** (hedef en az +200-300$, günlük zarar sınırı −300$)
-- Kapanan işlemler (58 adet): **+200.76$**
-- Açık pozisyonlar (5 adet, şu an kapatılsa): **-127.99$**
-- Kasa: 4,800.76$ · pozisyonlarda teminat: 4,387.99$ · boş: 412.77$
+- **Bugün: -214.68$** (hedef en az +200-300$, günlük zarar sınırı −300$)
+- Kapanan işlemler (59 adet): **+154.26$**
+- Açık pozisyonlar (4 adet, şu an kapatılsa): **-72.80$**
+- Kasa: 4,754.26$ · pozisyonlarda teminat: 3,848.97$ · boş: 905.29$
 
 ## Açık pozisyonlar
 Yatırılan: kasadan ayrılan para. İşlem büyüklüğü: yatırılan × kaldıraç.
 | Coin | Yön | Yatırılan (teminat) | İşlem büyüklüğü | Giriş saati | Giriş | Şu an | Stop | İlk hedef | K/Z |
 |---|---|---|---|---|---|---|---|---|---|
-| BNB | LONG 10x | 309.48$ | 3,095$ | 22:45 | 444.4 | 443.6 | 441.628 | 449.944 | -8.67$ |
-| LINK | LONG 10x | 539.02$ | 5,390$ | 23:14 | 7.65 | 7.599 | 7.59165 | 7.7667 | -41.32$ |
+| BNB | LONG 10x | 309.48$ | 3,095$ | 22:45 | 444.4 | 443.3 | 441.628 | 449.944 | -10.76$ |
 | LTC | LONG 10x | 1,240.09$ | 12,401$ | 01:07 | 41.81 | 41.71 | 41.4221 | 42.5858 | -42.06$ |
-| NEAR | SHORT 10x | 1,219.55$ | 12,196$ | 01:31 | 2.293 | 2.304 | 2.3137 | 2.2516 | -70.70$ |
+| NEAR | SHORT 10x | 1,219.55$ | 12,196$ | 01:31 | 2.293 | 2.301 | 2.3137 | 2.2516 | -54.74$ |
 | ENA | LONG 10x | 1,079.85$ | 10,798$ | 01:38 | 0.1185 | 0.119 | 0.11715 | 0.1212 | +34.76$ |
 
 ## Son kapanan işlemler
 | Çıkış saati | Coin | Yön | Yatırılan (teminat) | İşlem büyüklüğü | Sebep | Çıkış fiyatı | K/Z |
 |---|---|---|---|---|---|---|---|
+| 18.12 01:56 | LINK | LONG 10x | 539.02$ | 5,390$ | STOP | 7.59165 | -46.50$ |
 | 18.12 01:54 | ZEC | LONG 10x | 214.90$ | 2,149$ | STOP | 667.711 | -32.58$ |
 | 18.12 01:33 | SUI | LONG 10x | 421.15$ | 4,212$ | STOP | 0.56935 | -44.87$ |
 | 18.12 01:22 | ENA | LONG 10x | 443.36$ | 4,434$ | STOP | 0.11795 | -54.60$ |
@@ -29,7 +29,6 @@ Yatırılan: kasadan ayrılan para. İşlem büyüklüğü: yatırılan × kald�
 | 18.12 01:07 | LTC | LONG 10x | 462.42$ | 4,624$ | SÜRE DOLDU (4s) | 41.77 | +54.80$ |
 | 18.12 00:08 | BTC | LONG 10x | 350.04$ | 3,500$ | SÜRE DOLDU (4s) | 46155.1 | -4.48$ |
 | 18.12 00:08 | WLD | LONG 10x | 89.58$ | 896$ | SÜRE DOLDU (4s) | 0.2285 | +9.82$ |
-| 17.12 23:14 | ENA | LONG 10x | 237.65$ | 2,376$ | SÜRE DOLDU (4s) | 0.1183 | +34.34$ |
 
 Komitenin son tartışmaları: tartisma.md
 
