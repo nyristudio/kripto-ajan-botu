@@ -36,7 +36,8 @@ jobs:
           MAX_LEVERAGE: "20"
           MAX_MARGIN_LOSS_PCT: "0.20"
           START_CASH: "2800"
-          DAILY_TARGET: "300"    # günde +300$ olunca o günlük kârı kilitle, ertesi güne kadar dur
+          DAILY_TARGET: "0"      # kârda durmak yok: +300$ geçilse de devam
+          DAILY_GOAL: "200-300"  # günlük hedef (sadece raporda gösterilir)
           DAILY_STOP: "300"      # günde −300$ olunca o gün dur
           MAX_EXPOSURE: "0.9"    # kasanın en fazla %90'ı pozisyonlarda
           MAX_PER_TRADE: "0.25"  # tek işleme en fazla kasanın %25'i

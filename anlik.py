@@ -34,7 +34,7 @@ def build(records, price_of, start=None):
     total = start + realized + unreal
     L = [f"# Anlık durum — {tz:%d.%m.%Y %H:%M}", "",
          f"## 💰 {start:,.0f}$ → {total:,.2f}$ ({realized + unreal:+.2f}$)", "",
-         f"- **Bugün: {today_pnl:+,.2f}$** (hedef +{float(os.getenv('DAILY_TARGET', '0')):,.0f}$, zarar sınırı −{float(os.getenv('DAILY_STOP', '0')):,.0f}$)",
+         f"- **Bugün: {today_pnl:+,.2f}$** (hedef en az +{os.getenv('DAILY_GOAL', '-')}$, günlük zarar sınırı −{float(os.getenv('DAILY_STOP', '0')):,.0f}$)",
          f"- Kapanan işlemler ({len(ex)} adet): **{realized:+.2f}$**",
          f"- Açık pozisyonlar ({len(rows)} adet, şu an kapatılsa): **{unreal:+.2f}$**",
          f"- Kasa: {start + realized:,.2f}$ · pozisyonlarda teminat: {used:,.2f}$ · boş: {max(start + realized - used, 0):,.2f}$", ""]
