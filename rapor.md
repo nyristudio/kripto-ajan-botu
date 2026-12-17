@@ -1,7 +1,7 @@
 # Sinyal Doğruluk Raporu
-Oluşturulma: 2026-12-17 16:00  |  Değerlendirme süresi: 4 saat
-Takip edilen coinler: BTC, ETH, SOL, ZEC, XRP, BNB, NEAR, PEPE, HYPE, ENA, TRX, DOGE, NOT, ADA, WLD, LTC, SUI, INIT, AAVE, STRK
-Toplam sinyal: 32  |  Puanlanan: 5  |  Bekleyen/açık: 27
+Oluşturulma: 2026-12-17 16:01  |  Değerlendirme süresi: 4 saat
+Takip edilen coinler: BTC, ETH, SOL, ZEC, XRP, BNB, NEAR, PEPE, HYPE, ENA, TRX, DOGE, NOT, ADA, WLD, LTC, SUI, INIT, STRK, AAVE
+Toplam sinyal: 34  |  Puanlanan: 5  |  Bekleyen/açık: 29
 
 **Genel isabet: 2/5 (%40)**
 
@@ -89,5 +89,7 @@ En iyi işlem: LTC/USDT BUY 10x → +60.35$ · En kötü işlem: TRX/USDT SELL 1
 | 17.12 15:38 | NEAR/USDT | BUY | 10x | 2.329 | ONAYLANDI | AÇIK | - |
 | 17.12 15:39 | INIT/USDT | BUY | 10x | 0.20287 | risk reddetti | BEKLİYOR | - |
 | 17.12 15:57 | SUI/USDT | BUY | 10x | 0.5615 | ONAYLANDI | AÇIK | - |
+| 17.12 16:01 | HYPE/USDT | SELL | 10x | 65.35 | yönetici iptal | BEKLİYOR | - |
+| 17.12 16:01 | INIT/USDT | BUY | 9x | 0.20576 | risk reddetti | BEKLİYOR | - |
 
 _Not: Bir günlük sonuç istatistiksel olarak çok küçük bir örnektir; şansla da yüksek/düşük çıkabilir._
