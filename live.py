@@ -21,6 +21,8 @@ import signals as S
 import committee
 from collections import deque
 
+PFX = os.getenv("FILE_PREFIX", "")          # demo botu kendi dosyalarına yazar (demo_*.md)
+DEMO = os.getenv("DEMO_EXEC", "0") == "1"   # kararları Binance demo hesabında uygula
 COMMITTEE = os.getenv("COMMITTEE", "1") == "1"  # kâr koruma / zarar kes komitesi
 CASH_LIMITS = {"per_trade": float("inf")}
 LAST_SENT = {}                 # son taramadaki haber duygu puanları
@@ -70,6 +72,14 @@ def cash(records, positions):
 
 
 def close(pos, price, reason, when):
+    if DEMO:
+        try:
+            import demo_exec
+            fill = demo_exec.close_position(pos)
+            if fill:
+                price = fill  # demo hesaptaki gerçek dolum fiyatı
+        except Exception as e:
+            print(f"  !! Demo kapanış hatası {pos['symbol']}: {e}")
     lev = pos.get("leverage") or 1
     move = price / pos["price"] - 1
     dmove = move if pos["action"] == "BUY" else -move
@@ -220,6 +230,14 @@ def scan(mkt, agents, positions, recent):
                "liquidation": src.get("liquidation"), "stage": stage,
                "margin_usd": margin_for.get(sym) if stage == "ONAYLANDI" else None,
                "note": risk_rej.get(sym, ""), "reasoning": d.get("reasoning", "")}
+        if stage == "ONAYLANDI" and DEMO:
+            try:
+                import demo_exec
+                qty, fill, oid = demo_exec.open_position(rec)
+                rec.update(demo_qty=qty, price=fill, demo_order=oid)
+            except Exception as e:
+                rec.update(stage="risk reddetti", note=f"demo emri açılamadı: {e}", margin_usd=None)
+                stage = "risk reddetti"
         S.record(rec)
         if stage == "ONAYLANDI":
             positions[rec["id"]] = rec
@@ -238,14 +256,14 @@ def write_debates():
         head = "KAPATILDI" if d["close"] else "açık kaldı"
         L.append(f"### {d['t'].astimezone():%H:%M} · {d['sym'].split('/')[0]} {yon} {d['lev']}x · teminat %{d['g']:+.1f} · {head}")
         L += [f"- **{who}:** {txt}" for who, txt in d["msgs"]] + [""]
-    with open("tartisma.md", "w", encoding="utf-8") as f:
+    with open(PFX + "tartisma.md", "w", encoding="utf-8") as f:
         f.write("\n".join(L) + "\n")
 
 
 def git_save(msg):
     if os.getenv("GIT_AUTOCOMMIT") != "1":
         return
-    files = [f for f in (S.SIGNALS_FILE, "rapor.md", "coins.txt", "anlik.md", "tartisma.md") if os.path.exists(f)]
+    files = [f for f in (S.SIGNALS_FILE, "rapor.md", PFX + "coins.txt", PFX + "anlik.md", PFX + "tartisma.md") if os.path.exists(f)]
     subprocess.run(["git", "add", *files])
     if subprocess.run(["git", "diff", "--cached", "--quiet"]).returncode != 0:
         subprocess.run(["git", "commit", "-qm", msg])
@@ -300,13 +318,22 @@ def write_status(positions):
                 return last[sym]
             from binance_data import _get
             return _get("ticker/price", {"symbol": sym.replace("/", "")})["price"]
-        with open("anlik.md", "w", encoding="utf-8") as f:
-            f.write(anlik.build(load_records(), price_of))
+        text = anlik.build(load_records(), price_of)
+        if DEMO:
+            try:
+                import demo_exec
+                text = text.replace("\n- Kapanan", "\n" + demo_exec.account_line() + "\n- Kapanan", 1)
+            except Exception as e:
+                text += f"\nDemo hesap okunamadı: {e}\n"
+        with open(PFX + "anlik.md", "w", encoding="utf-8") as f:
+            f.write(text)
     except Exception as e:
         print(f"Anlık durum yazılamadı: {e!r}")
 
 
 def make_report():
+    if PFX:
+        return  # ayrıntılı rapor sadece ana sanal deneme için
     try:
         import report
         report.main([])
@@ -315,6 +342,7 @@ def make_report():
 
 
 def main():
+    S.SIGNALS_FILE = PFX + S.SIGNALS_FILE
     ap = argparse.ArgumentParser()
     ap.add_argument("--minutes", type=float, default=58, help="Bu çalıştırma kaç dakika sürsün")
     ap.add_argument("--end-after", type=float, default=24, help="İlk sinyalden kaç saat sonra yeni pozisyon açılmasın")
@@ -329,7 +357,7 @@ def main():
     except Exception as e:
         print(f"Coin listesi alınamadı, varsayılan liste: {e}")
     print("Takip edilen 20 coin:", ", ".join(s.split("/")[0] for s in CONFIG.symbols))
-    with open("coins.txt", "w", encoding="utf-8") as f:
+    with open(PFX + "coins.txt", "w", encoding="utf-8") as f:
         f.write(", ".join(s.split("/")[0] for s in CONFIG.symbols) + "\n")
     git_save("Takip edilen coin listesi")
 
@@ -373,7 +401,7 @@ def main():
                 if S.experiment_over(args.end_after):
                     if not positions:
                         print("  Deneme süresi doldu ve açık pozisyon kalmadı: deneme bitti.")
-                        open(".bitti", "w").close()
+                        open(PFX + ".bitti", "w").close()
                         break
                     print("  24 saat doldu: yeni pozisyon açılmıyor, açıklar izleniyor.")
                 else:
