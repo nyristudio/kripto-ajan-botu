@@ -42,7 +42,7 @@ jobs:
           MAX_EXPOSURE: "1.0"    # boşta para kalmasın
           MAX_PER_TRADE: "0.25"  # tek işleme en fazla kasanın %25'i
           WEAK_ENTRY: "1"        # para boştayken daha zayıf sinyallerle de gir
-          SIDE_MAX: "0.6"        # tek yöne (long ya da short) kasanın en fazla %60'ı
+          SIDE_MAX: "0.7"        # risk sınırı: tek yöne kasanın en fazla %70'i
           COMMITTEE: "0"   # kâr koruma / zarar kes kapalı: pozisyonlar hedef, stop ya da 4 saatte kapanır
         run: |
           git config user.name "sinyal-botu"

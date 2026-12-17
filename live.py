@@ -162,16 +162,7 @@ def scan(mkt, agents, positions, recent):
         weak_ok = os.getenv("WEAK_ENTRY", "1") == "1"
         base = 1.0 if (weak_ok and free >= 0.2 * equity) else 2.0
         trader_a.llm.threshold = base
-        # Yön dengesi: bir taraf ağır basıyorsa o yöne giriş zorlaşır, ters yöne giriş kolaylaşır
-        lng = sum(margin_of(p) for p in positions.values() if p["action"] == "BUY")
-        sht = sum(margin_of(p) for p in positions.values() if p["action"] == "SELL")
-        share = lng / (lng + sht) if (lng + sht) else 0.5
-        th = {"BUY": base, "SELL": base}
-        if share > 0.6:
-            th = {"BUY": base + 1, "SELL": max(base - 0.5, 1.0)}
-        elif share < 0.4:
-            th = {"BUY": max(base - 0.5, 1.0), "SELL": base + 1}
-        trader_a.llm.th = th
+        trader_a.llm.th = {"BUY": base, "SELL": base}  # yön aranmaz: sinyal ne derse o (long ya da short)
     decisions = [d for d in trader_a.run(market, news, pos_view, free)
                  if str(d.get("action", "")).upper() in ("BUY", "SELL")]
     if not decisions:
