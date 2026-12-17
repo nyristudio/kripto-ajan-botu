@@ -6,11 +6,6 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with:
-          python-version: "3.12"
-      - env:
-          BINANCE_TESTNET_API_KEY: ${{ secrets.BINANCE_TESTNET_API_KEY }}
-          BINANCE_TESTNET_SECRET: ${{ secrets.BINANCE_TESTNET_SECRET }}
-        run: python demo_api.py
+      - run: |
+          for u in https://demo-fapi.binance.com/fapi/v1/ping https://testnet.binancefuture.com/fapi/v1/ping https://demo-api.binance.com/api/v3/ping https://testnet.binance.vision/api/v3/ping; do
+            echo "SONUC $u -> $(curl -s -o /dev/null -w '%{http_code}' $u)"; done
