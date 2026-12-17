@@ -26,8 +26,8 @@ def build(records, price_of, start=None):
         pnl = margin * lev * (d - 2 * FEE)
         unreal += pnl
         since = dt.datetime.fromisoformat(p["ts"]).astimezone().strftime("%H:%M")
-        rows.append(f"| {p['symbol'].split('/')[0]} | {'LONG' if p['action'] == 'BUY' else 'SHORT'} {lev}x | {since} | "
-                    f"{p['price']:.6g} | {price:.6g} | {float(p['stop_loss']):.6g} | {float(p['take_profit']):.6g} | {pnl:+.2f}$ |")
+        rows.append(f"| {p['symbol'].split('/')[0]} | {'LONG' if p['action'] == 'BUY' else 'SHORT'} {lev}x | "
+                    f"{margin:,.2f}$ | {margin * lev:,.0f}$ | {since} | {p['price']:.6g} | {price:.6g} | {float(p['stop_loss']):.6g} | {float(p['take_profit']):.6g} | {pnl:+.2f}$ |")
     tz = dt.datetime.now().astimezone()
     today_pnl = unreal + sum(e["pnl_usd_on_100"] for e in ex.values()
                              if dt.datetime.fromisoformat(e["ts"]).astimezone().date() == tz.date())
@@ -39,15 +39,20 @@ def build(records, price_of, start=None):
          f"- Açık pozisyonlar ({len(rows)} adet, şu an kapatılsa): **{unreal:+.2f}$**",
          f"- Kasa: {start + realized:,.2f}$ · pozisyonlarda teminat: {used:,.2f}$ · boş: {max(start + realized - used, 0):,.2f}$", ""]
     if rows:
-        L += ["## Açık pozisyonlar", "| Coin | Yön | Giriş saati | Giriş | Şu an | Stop | İlk hedef | K/Z |",
-              "|---|---|---|---|---|---|---|---|"] + rows
+        L += ["## Açık pozisyonlar", "Yatırılan: kasadan ayrılan para. İşlem büyüklüğü: yatırılan × kaldıraç.", "| Coin | Yön | Yatırılan (teminat) | İşlem büyüklüğü | Giriş saati | Giriş | Şu an | Stop | İlk hedef | K/Z |",
+              "|---|---|---|---|---|---|---|---|---|---|"] + rows
     closed = sorted(ex.values(), key=lambda e: e["ts"], reverse=True)[:10]
     if closed:
-        L += ["", "## Son kapanan işlemler", "| Çıkış saati | Coin | Yön | Sebep | Çıkış fiyatı | K/Z |", "|---|---|---|---|---|---|"]
+        sig = {r["id"]: r for r in records if r.get("type") == "signal"}
+        L += ["", "## Son kapanan işlemler", "| Çıkış saati | Coin | Yön | Yatırılan (teminat) | İşlem büyüklüğü | Sebep | Çıkış fiyatı | K/Z |",
+              "|---|---|---|---|---|---|---|---|"]
         for e in closed:
+            p = sig.get(e["id"], {})
+            m = p.get("margin_usd") or start * (p.get("size_pct") or 0.1)
+            lv = p.get("leverage") or 1
             t = dt.datetime.fromisoformat(e["ts"]).astimezone().strftime("%d.%m %H:%M")
-            L.append(f"| {t} | {e['symbol'].split('/')[0]} | {'LONG' if e['action'] == 'BUY' else 'SHORT'} | "
-                     f"{e['reason']} | {e['exit_price']:.6g} | {e['pnl_usd_on_100']:+.2f}$ |")
+            L.append(f"| {t} | {e['symbol'].split('/')[0]} | {'LONG' if e['action'] == 'BUY' else 'SHORT'} {lv}x | "
+                     f"{m:,.2f}$ | {m * lv:,.0f}$ | {e['reason']} | {e['exit_price']:.6g} | {e['pnl_usd_on_100']:+.2f}$ |")
     L += ["", "Komitenin son tartışmaları: tartisma.md", "", "_Bot bu dosyayı her dakika günceller. Gerçek işlem yoktur, sanal hesaptır._"]
     return "\n".join(L) + "\n"
 
