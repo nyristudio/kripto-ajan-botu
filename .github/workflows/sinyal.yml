@@ -32,18 +32,20 @@ jobs:
           GIT_AUTOCOMMIT: "1"
           SIGNAL_MAX_POSITION_PCT: "1.0"
           SIGNAL_MAX_OPEN: "20"
-          MIN_LEVERAGE: "3"
-          MAX_LEVERAGE: "10"
-          MAX_MARGIN_LOSS_PCT: "0.10"
+          MIN_LEVERAGE: "5"
+          MAX_LEVERAGE: "20"
+          MAX_MARGIN_LOSS_PCT: "0.20"
           START_CASH: "2800"
-          MAX_EXPOSURE: "0.6"    # kasanın en fazla %60'ı pozisyonlarda, %40 yedek
-          MAX_PER_TRADE: "0.15"  # tek işleme en fazla kasanın %15'i
+          DAILY_TARGET: "300"    # günde +300$ olunca o günlük kârı kilitle, ertesi güne kadar dur
+          DAILY_STOP: "300"      # günde −300$ olunca o gün dur
+          MAX_EXPOSURE: "0.9"    # kasanın en fazla %90'ı pozisyonlarda
+          MAX_PER_TRADE: "0.25"  # tek işleme en fazla kasanın %25'i
           WEAK_ENTRY: "0"        # zayıf sinyallerle giriş yok
           COMMITTEE: "0"   # kâr koruma / zarar kes kapalı: pozisyonlar hedef, stop ya da 4 saatte kapanır
         run: |
           git config user.name "sinyal-botu"
           git config user.email "sinyal-botu@users.noreply.github.com"
-          python live.py --minutes 57 --end-after 24
+          python live.py --minutes 57 --end-after 720
       - name: Bir sonraki çalıştırmayı başlat (kesintisiz zincir)
         if: always() && steps.run.outcome != 'failure'
         env:

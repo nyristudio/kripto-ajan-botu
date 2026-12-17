@@ -29,9 +29,12 @@ def build(records, price_of, start=None):
         rows.append(f"| {p['symbol'].split('/')[0]} | {'LONG' if p['action'] == 'BUY' else 'SHORT'} {lev}x | {since} | "
                     f"{p['price']:.6g} | {price:.6g} | {float(p['stop_loss']):.6g} | {float(p['take_profit']):.6g} | {pnl:+.2f}$ |")
     tz = dt.datetime.now().astimezone()
+    today_pnl = unreal + sum(e["pnl_usd_on_100"] for e in ex.values()
+                             if dt.datetime.fromisoformat(e["ts"]).astimezone().date() == tz.date())
     total = start + realized + unreal
     L = [f"# Anlık durum — {tz:%d.%m.%Y %H:%M}", "",
          f"## 💰 {start:,.0f}$ → {total:,.2f}$ ({realized + unreal:+.2f}$)", "",
+         f"- **Bugün: {today_pnl:+,.2f}$** (hedef +{float(os.getenv('DAILY_TARGET', '0')):,.0f}$, zarar sınırı −{float(os.getenv('DAILY_STOP', '0')):,.0f}$)",
          f"- Kapanan işlemler ({len(ex)} adet): **{realized:+.2f}$**",
          f"- Açık pozisyonlar ({len(rows)} adet, şu an kapatılsa): **{unreal:+.2f}$**",
          f"- Kasa: {start + realized:,.2f}$ · pozisyonlarda teminat: {used:,.2f}$ · boş: {max(start + realized - used, 0):,.2f}$", ""]

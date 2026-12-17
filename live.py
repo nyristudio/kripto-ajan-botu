@@ -238,6 +238,42 @@ def git_save(msg):
         subprocess.run(["git", "push", "-q"])
 
 
+TR = dt.timezone(dt.timedelta(hours=3))
+
+
+def day_pnl(positions):
+    """Bugünün (Türkiye saati) kâr/zararı: bugün kapanan işlemler + açık pozisyonların şu anki durumu."""
+    today = now().astimezone(TR).date()
+    realized = sum(r["pnl_usd_on_100"] for r in load_records() if r.get("type") == "exit"
+                   and dt.datetime.fromisoformat(r["ts"]).astimezone(TR).date() == today)
+    unreal = sum(margin_of(p) * (committee.margin_ret(p, p["_last"]) / 100)
+                 for p in positions.values() if p.get("_last"))
+    return realized + unreal
+
+
+def day_guard(positions, state):
+    """Günlük hedef / günlük zarar sınırı. Biri gelince bütün pozisyonları kapatır, ertesi güne kadar bekler."""
+    target = float(os.getenv("DAILY_TARGET", "0"))
+    limit = float(os.getenv("DAILY_STOP", "0"))
+    today = now().astimezone(TR).date()
+    if state.get("paused") == today:
+        return True
+    if not (target or limit):
+        return False
+    pnl = day_pnl(positions)
+    reason = ("GÜNLÜK HEDEF" if target and pnl >= target else
+              "GÜNLÜK ZARAR SINIRI" if limit and pnl <= -limit else None)
+    if not reason:
+        return False
+    for pid, p in list(positions.items()):
+        if p.get("_last"):
+            close(p, p["_last"], reason, now())
+            del positions[pid]
+    state["paused"] = today
+    print(f"  {reason}: bugün {pnl:+.2f}$. Yarına kadar yeni işlem yok.")
+    return True
+
+
 def write_status(positions):
     """anlik.md: açık pozisyonların şu anki fiyatıyla kâr/zarar. Her dakika yazılır."""
     try:
@@ -307,6 +343,7 @@ def main():
     recent = {}
     end = time.time() + args.minutes * 60
     last = {"scan": 0, "commit": time.time(), "report": 0}
+    guard = {}
     while time.time() < end and not os.path.exists(CONFIG.kill_switch_file):
         try:
             if track(positions):
@@ -314,7 +351,9 @@ def main():
             if DEBATES:
                 write_debates()
             idle = cash(load_records(), positions)[1] >= 5
-            if time.time() - last["scan"] >= (60 if idle else SCAN_EVERY):
+            if day_guard(positions, guard):
+                pass  # günlük hedef/zarar sınırına ulaşıldı: bugün yeni işlem yok
+            elif time.time() - last["scan"] >= (60 if idle else SCAN_EVERY):
                 last["scan"] = time.time()
                 if S.experiment_over(args.end_after):
                     if not positions:
