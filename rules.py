@@ -132,11 +132,11 @@ class RuleBrain:
             import os
             hi = int(os.getenv("MAX_LEVERAGE", "30"))
             lev = hi if conf >= 0.75 else max(int(os.getenv("MIN_LEVERAGE", "1")), hi // 2)  # Risk Ajanı sınıra göre düşürür
-            if score >= self.threshold:
+            if score >= getattr(self, "th", {}).get("BUY", self.threshold):
                 decisions.append({"symbol": sym, "action": "BUY", "entry": p, "stop_loss": p - dist,
                                   "take_profit": p + 2 * dist, "size_pct": size, "leverage": lev,
                                   "confidence": conf, "reasoning": reason})
-            elif score <= -self.threshold:
+            elif score <= -getattr(self, "th", {}).get("SELL", self.threshold):
                 decisions.append({"symbol": sym, "action": "SELL", "entry": p, "stop_loss": p + dist,
                                   "take_profit": p - 2 * dist, "size_pct": size, "leverage": lev,
                                   "confidence": conf, "reasoning": reason})

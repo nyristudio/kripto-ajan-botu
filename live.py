@@ -160,7 +160,18 @@ def scan(mkt, agents, positions, recent):
         return
     if hasattr(trader_a.llm, "threshold"):  # boşta para çoksa daha zayıf sinyalleri de değerlendir
         weak_ok = os.getenv("WEAK_ENTRY", "1") == "1"
-        trader_a.llm.threshold = 1.0 if (weak_ok and free >= 0.2 * equity) else 2.0
+        base = 1.0 if (weak_ok and free >= 0.2 * equity) else 2.0
+        trader_a.llm.threshold = base
+        # Yön dengesi: bir taraf ağır basıyorsa o yöne giriş zorlaşır, ters yöne giriş kolaylaşır
+        lng = sum(margin_of(p) for p in positions.values() if p["action"] == "BUY")
+        sht = sum(margin_of(p) for p in positions.values() if p["action"] == "SELL")
+        share = lng / (lng + sht) if (lng + sht) else 0.5
+        th = {"BUY": base, "SELL": base}
+        if share > 0.6:
+            th = {"BUY": base + 1, "SELL": max(base - 0.5, 1.0)}
+        elif share < 0.4:
+            th = {"BUY": max(base - 0.5, 1.0), "SELL": base + 1}
+        trader_a.llm.th = th
     decisions = [d for d in trader_a.run(market, news, pos_view, free)
                  if str(d.get("action", "")).upper() in ("BUY", "SELL")]
     if not decisions:
@@ -172,12 +183,25 @@ def scan(mkt, agents, positions, recent):
     approved = {d["symbol"]: d for d in final["execute"]}
     # Boş parayı güvene göre sırayla dağıt: her işlem kalan boş paranın size_pct kadarını alır
     margin_for = {}
-    picks = sorted(final["execute"], key=lambda x: -float(x.get("confidence") or 0))
+    # Tek yöne kasanın en fazla SIDE_MAX kadarı (varsayılan %60)
+    side_room = {s: equity * float(os.getenv("SIDE_MAX", "0.6")) -
+                 sum(margin_of(p) for p in positions.values() if p["action"] == s) for s in ("BUY", "SELL")}
+    picks = [d for d in sorted(final["execute"], key=lambda x: -float(x.get("confidence") or 0))
+             if side_room[d["action"].upper()] >= 1]
+    for d in final["execute"]:
+        if d not in picks:
+            approved.pop(d["symbol"], None)  # o yön dolu
     while picks and free / len(picks) < 1:   # işlem başına en az 1$ teminat
         approved.pop(picks.pop()["symbol"], None)
     wsum = sum(float(d.get("confidence") or 0.5) for d in picks)
     for d in picks:  # boş para kalmasın: tamamı güvene göre paylaştırılır
-        margin_for[d["symbol"]] = round(min(free * float(d.get("confidence") or 0.5) / wsum, CASH_LIMITS["per_trade"]), 2)
+        side = d["action"].upper()
+        m = round(min(free * float(d.get("confidence") or 0.5) / wsum, CASH_LIMITS["per_trade"], side_room[side]), 2)
+        if m < 1:
+            approved.pop(d["symbol"], None)
+            continue
+        side_room[side] -= m
+        margin_for[d["symbol"]] = m
     risk_rej = {d.get("symbol"): d.get("risk_note") for d in risk["rejected"]}
     info = {d.get("symbol"): d for d in risk["approved"] + risk["rejected"]}
     for d in decisions:
