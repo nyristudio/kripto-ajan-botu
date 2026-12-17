@@ -1,22 +1,22 @@
-# Anlık durum — 18.12.2026 01:23
+# Anlık durum — 18.12.2026 01:25
 
-## 💰 200$ → 180.22$ (-19.78$)
+## 💰 200$ → 179.11$ (-20.89$)
 
-- **Bugün: -11.03$** (hedef en az +9-13$, günlük zarar sınırı −13$)
-- **Binance demo hesabı (gerçek emirler, sahte para):** bakiye 4,987.97 USDT · açık pozisyon 5 · gerçekleşmemiş K/Z -6.54$
+- **Bugün: -12.14$** (hedef en az +9-13$, günlük zarar sınırı −13$)
+- **Binance demo hesabı (gerçek emirler, sahte para):** bakiye 4,987.97 USDT · açık pozisyon 5 · gerçekleşmemiş K/Z -7.41$
 - Kapanan işlemler (13 adet): **-12.23$**
-- Açık pozisyonlar (5 adet, şu an kapatılsa): **-7.55$**
+- Açık pozisyonlar (5 adet, şu an kapatılsa): **-8.67$**
 - Kasa: 187.77$ · pozisyonlarda teminat: 109.15$ · boş: 78.62$
 
 ## Açık pozisyonlar
 Yatırılan: kasadan ayrılan para. İşlem büyüklüğü: yatırılan × kaldıraç.
 | Coin | Yön | Yatırılan (teminat) | İşlem büyüklüğü | Giriş saati | Giriş | Şu an | Stop | İlk hedef | K/Z |
 |---|---|---|---|---|---|---|---|---|---|
-| LINK | LONG 10x | 13.40$ | 134$ | 22:02 | 7.585 | 7.597 | 7.5301 | 7.6948 | +0.08$ |
-| LTC | LONG 10x | 11.53$ | 115$ | 22:06 | 41.68 | 41.73 | 41.1206 | 42.7987 | +0.02$ |
-| BTC | LONG 10x | 12.13$ | 121$ | 22:32 | 45981.7 | 45669 | 45610.1 | 46724.8 | -0.95$ |
-| ZEC | LONG 10x | 47.57$ | 476$ | 01:17 | 679.4 | 673.5 | 670.732 | 696.736 | -4.61$ |
-| ENA | LONG 10x | 24.52$ | 245$ | 01:17 | 0.1188 | 0.1179 | 0.1176 | 0.1212 | -2.10$ |
+| LINK | LONG 10x | 13.40$ | 134$ | 22:02 | 7.585 | 7.603 | 7.5301 | 7.6948 | +0.18$ |
+| LTC | LONG 10x | 11.53$ | 115$ | 22:06 | 41.68 | 41.72 | 41.1206 | 42.7987 | -0.00$ |
+| BTC | LONG 10x | 12.13$ | 121$ | 22:32 | 45981.7 | 45641.1 | 45610.1 | 46724.8 | -1.02$ |
+| ZEC | LONG 10x | 47.57$ | 476$ | 01:17 | 679.4 | 672.2 | 670.732 | 696.736 | -5.52$ |
+| ENA | LONG 10x | 24.52$ | 245$ | 01:17 | 0.1188 | 0.1178 | 0.1176 | 0.1212 | -2.31$ |
 
 ## Son kapanan işlemler
 | Çıkış saati | Coin | Yön | Yatırılan (teminat) | İşlem büyüklüğü | Sebep | Çıkış fiyatı | K/Z |
