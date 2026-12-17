@@ -1,14 +1,40 @@
 # Sinyal Doğruluk Raporu
-Oluşturulma: 2026-12-17 14:06  |  Değerlendirme süresi: 4 saat
+Oluşturulma: 2026-12-17 14:37  |  Değerlendirme süresi: 4 saat
 Takip edilen coinler: BTC, ETH, SOL, ZEC, XRP, BNB, NEAR, HYPE, PEPE, ENA, TRX, DOGE, NOT, LTC, WLD, ADA, INIT, SUI, AAVE, STRK
-Toplam sinyal: 12  |  Puanlanan: 0  |  Bekleyen/açık: 12
+Toplam sinyal: 19  |  Puanlanan: 1  |  Bekleyen/açık: 18
 
+**Genel isabet: 0/1 (%0)**
+
+## Sinyal türüne göre
+| Tür | Doğru | Yanlış | İsabet |
+|---|---|---|---|
+| SELL | 0 | 1 | %0 |
+
+## Ekip filtresi işe yaradı mı?
+Trader'ın AL/SAT önerileri hangi aşamada kaldı ve sonradan doğru mu çıktı:
+| Aşama | Doğru | Yanlış | İsabet |
+|---|---|---|---|
+| ONAYLANDI | 0 | 1 | %0 |
+
+## Coin bazında
+| Coin | Doğru | Yanlış | İsabet |
+|---|---|---|---|
+| TRX/USDT | 0 | 1 | %0 |
+
+## Kaldıraçlı sanal sonuç (gerçek işlem yok)
+Her sinyal, sanal 4600$ hesabın `size_pct` kadarı teminat olarak kullanılıp önerilen kaldıraçla açılmış gibi hesaplanır. Komisyon dahil, fonlama ücreti hariç. Fiyatlar spot piyasadan alınır.
+| Aşama | İşlem | Kârlı | Toplam K/Z ($) |
+|---|---|---|---|
+| ONAYLANDI | 1 | 0 | -36.34 |
+
+**Sadece onaylanan sinyaller uygulansaydı: 4600$ → 4563.66$ (-0.8%)**
+En iyi işlem: TRX/USDT SELL 10x → -36.34$ · En kötü işlem: TRX/USDT SELL 10x → -36.34$
 
 ## Canlı işlem günlüğü (Binance'ten saatine bakarak kontrol et)
 | Giriş | Coin | Yön | Kaldıraç | Giriş fiyatı | Stop | Hedef | Çıkış | Çıkış fiyatı | Sebep | Teminat getirisi |
 |---|---|---|---|---|---|---|---|---|---|---|
 | 17.12 13:52 | BTC/USDT | LONG (AL) | 10x | 45441.3 | 45123.6 | 46076.7 | açık | - | - | - |
-| 17.12 14:02 | TRX/USDT | SHORT (SAT) | 10x | 0.2779 | 0.2785 | 0.2767 | açık | - | - | - |
+| 17.12 14:02 | TRX/USDT | SHORT (SAT) | 10x | 0.2779 | 0.2785 | 0.2767 | 17.12 14:21 | 0.2785 | STOP | -3.2% |
 | 17.12 14:03 | ETH/USDT | LONG (AL) | 10x | 1424.57 | 1414.31 | 1445.1 | açık | - | - | - |
 | 17.12 14:03 | SOL/USDT | LONG (AL) | 10x | 56.9 | 56.5164 | 57.6671 | açık | - | - | - |
 | 17.12 14:03 | ZEC/USDT | LONG (AL) | 10x | 664.4 | 658.357 | 676.486 | açık | - | - | - |
@@ -16,12 +42,14 @@ Toplam sinyal: 12  |  Puanlanan: 0  |  Bekleyen/açık: 12
 | 17.12 14:03 | BNB/USDT | LONG (AL) | 10x | 435.6 | 433.125 | 440.55 | açık | - | - | - |
 | 17.12 14:03 | HYPE/USDT | LONG (AL) | 10x | 66.39 | 65.7965 | 67.5771 | açık | - | - | - |
 | 17.12 14:03 | DOGE/USDT | LONG (AL) | 10x | 0.04574 | 0.04544 | 0.04634 | açık | - | - | - |
+| 17.12 14:21 | LTC/USDT | LONG (AL) | 10x | 40.73 | 40.3689 | 41.4521 | açık | - | - | - |
+| 17.12 14:21 | WLD/USDT | LONG (AL) | 10x | 0.2033 | 0.2003 | 0.2093 | açık | - | - | - |
 
 ## Tüm sinyaller
 | Zaman | Coin | Sinyal | Kaldıraç | Fiyat | Aşama | Sonuç | Süre sonu hareket |
 |---|---|---|---|---|---|---|---|
 | 17.12 13:52 | BTC/USDT | BUY | 10x | 45441.3 | ONAYLANDI | AÇIK | - |
-| 17.12 14:02 | TRX/USDT | SELL | 10x | 0.2779 | ONAYLANDI | AÇIK | - |
+| 17.12 14:02 | TRX/USDT | SELL | 10x | 0.2779 | ONAYLANDI | YANLIŞ | -0.22% |
 | 17.12 14:03 | ETH/USDT | BUY | 10x | 1424.57 | ONAYLANDI | AÇIK | - |
 | 17.12 14:03 | SOL/USDT | BUY | 10x | 56.9 | ONAYLANDI | AÇIK | - |
 | 17.12 14:03 | ZEC/USDT | BUY | 10x | 664.4 | ONAYLANDI | AÇIK | - |
@@ -32,5 +60,12 @@ Toplam sinyal: 12  |  Puanlanan: 0  |  Bekleyen/açık: 12
 | 17.12 14:03 | LTC/USDT | BUY | 10x | 40.49 | risk reddetti | BEKLİYOR | - |
 | 17.12 14:03 | WLD/USDT | BUY | 10x | 0.204 | risk reddetti | BEKLİYOR | - |
 | 17.12 14:03 | STRK/USDT | BUY | 10x | 0.0402 | risk reddetti | BEKLİYOR | - |
+| 17.12 14:21 | TRX/USDT | SELL | 10x | 0.2784 | yönetici iptal | BEKLİYOR | - |
+| 17.12 14:21 | LTC/USDT | BUY | 10x | 40.73 | ONAYLANDI | AÇIK | - |
+| 17.12 14:21 | WLD/USDT | BUY | 10x | 0.2033 | ONAYLANDI | AÇIK | - |
+| 17.12 14:21 | INIT/USDT | BUY | 9x | 0.203 | risk reddetti | BEKLİYOR | - |
+| 17.12 14:21 | AAVE/USDT | BUY | 10x | 92.41 | risk reddetti | BEKLİYOR | - |
+| 17.12 14:21 | STRK/USDT | BUY | 9x | 0.04029 | risk reddetti | BEKLİYOR | - |
+| 17.12 14:26 | SUI/USDT | BUY | 10x | 0.5594 | risk reddetti | BEKLİYOR | - |
 
 _Not: Bir günlük sonuç istatistiksel olarak çok küçük bir örnektir; şansla da yüksek/düşük çıkabilir._
