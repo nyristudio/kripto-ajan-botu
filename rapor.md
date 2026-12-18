@@ -1,6 +1,6 @@
 # Sinyal Doğruluk Raporu
-Oluşturulma: 2026-12-18 04:41  |  Değerlendirme süresi: 4 saat
-Takip edilen coinler: BTC, ETH, SOL, XRP, ZEC, BNB, HYPE, PEPE, ENA, NEAR, WLD, DOGE, TRX, NOT, LTC, STRK, ADA, INIT, SUI, UNI
+Oluşturulma: 2026-12-18 04:42  |  Değerlendirme süresi: 4 saat
+Takip edilen coinler: BTC, ETH, SOL, XRP, ZEC, BNB, HYPE, ENA, PEPE, NEAR, WLD, DOGE, TRX, NOT, LTC, STRK, ADA, INIT, SUI, UNI
 Toplam sinyal: 131  |  Puanlanan: 128  |  Bekleyen/açık: 3
 
 **Genel isabet: 50/128 (%39)**
@@ -249,7 +249,7 @@ En iyi işlem: ZEC/USDT BUY 10x → +108.84$ · En kötü işlem: LTC/USDT BUY 1
 | 18.12 00:09 | NEAR/USDT | BUY | 10x | 2.322 | risk reddetti | YANLIŞ | -2.71% |
 | 18.12 00:10 | XRP/USDT | BUY | 10x | 0.7869 | risk reddetti | YANLIŞ | -1.83% |
 | 18.12 00:10 | WLD/USDT | BUY | 10x | 0.2284 | risk reddetti | YANLIŞ | -0.92% |
-| 18.12 00:31 | TRX/USDT | BUY | 10x | 0.2806 | risk reddetti | YANLIŞ | -0.36% |
+| 18.12 00:31 | TRX/USDT | BUY | 10x | 0.2806 | risk reddetti | YANLIŞ | -0.32% |
 | 18.12 00:49 | NEAR/USDT | BUY | 10x | 2.302 | risk reddetti | BEKLİYOR | - |
 | 18.12 00:49 | TRX/USDT | BUY | 10x | 0.2804 | risk reddetti | BEKLİYOR | - |
 | 18.12 00:54 | XRP/USDT | BUY | 10x | 0.7807 | risk reddetti | BEKLİYOR | - |
