@@ -1,21 +1,21 @@
 # Sinyal Doğruluk Raporu
-Oluşturulma: 2026-12-18 18:54  |  Değerlendirme süresi: 4 saat
+Oluşturulma: 2026-12-18 19:21  |  Değerlendirme süresi: 4 saat
 Takip edilen coinler: BTC, ETH, SOL, XRP, ZEC, HYPE, BNB, ENA, NEAR, WLD, DOGE, PEPE, TRX, EDEN, INIT, STRK, LTC, ADA, SUI, UNI
-Toplam sinyal: 143  |  Puanlanan: 131  |  Bekleyen/açık: 12
+Toplam sinyal: 144  |  Puanlanan: 132  |  Bekleyen/açık: 12
 
-**Genel isabet: 50/131 (%38)**
+**Genel isabet: 50/132 (%38)**
 
 ## Sinyal türüne göre
 | Tür | Doğru | Yanlış | İsabet |
 |---|---|---|---|
-| BUY | 49 | 70 | %41 |
+| BUY | 49 | 71 | %41 |
 | SELL | 1 | 11 | %8 |
 
 ## Ekip filtresi işe yaradı mı?
 Trader'ın AL/SAT önerileri hangi aşamada kaldı ve sonradan doğru mu çıktı:
 | Aşama | Doğru | Yanlış | İsabet |
 |---|---|---|---|
-| ONAYLANDI | 31 | 35 | %47 |
+| ONAYLANDI | 31 | 36 | %46 |
 | risk reddetti | 19 | 40 | %32 |
 | yönetici iptal | 0 | 6 | %0 |
 
@@ -32,7 +32,7 @@ Engellenen 65 sinyalin 46 tanesi gerçekten yanlış çıktı. Yani filtreler bu
 | ENA/USDT | 4 | 4 | %50 |
 | ETH/USDT | 2 | 3 | %40 |
 | HYPE/USDT | 0 | 9 | %0 |
-| INIT/USDT | 6 | 6 | %50 |
+| INIT/USDT | 6 | 7 | %46 |
 | LINK/USDT | 1 | 1 | %50 |
 | LTC/USDT | 5 | 1 | %83 |
 | NEAR/USDT | 2 | 5 | %29 |
@@ -48,11 +48,11 @@ Engellenen 65 sinyalin 46 tanesi gerçekten yanlış çıktı. Yani filtreler bu
 Her sinyal, sanal 4600$ hesabın `size_pct` kadarı teminat olarak kullanılıp önerilen kaldıraçla açılmış gibi hesaplanır. Komisyon dahil, fonlama ücreti hariç. Fiyatlar spot piyasadan alınır.
 | Aşama | İşlem | Kârlı | Toplam K/Z ($) |
 |---|---|---|---|
-| ONAYLANDI | 66 | 31 | -36.29 |
+| ONAYLANDI | 67 | 31 | -123.07 |
 | risk reddetti | 59 | 19 | +2123.12 |
 | yönetici iptal | 6 | 0 | -357.67 |
 
-**Sadece onaylanan sinyaller uygulansaydı: 4600$ → 4563.71$ (-0.8%)**
+**Sadece onaylanan sinyaller uygulansaydı: 4600$ → 4476.93$ (-2.7%)**
 En iyi işlem: ZEC/USDT BUY 10x → +108.84$ · En kötü işlem: LTC/USDT BUY 10x → -107.27$
 
 ## Canlı işlem günlüğü (Binance'ten saatine bakarak kontrol et)
@@ -130,11 +130,12 @@ En iyi işlem: ZEC/USDT BUY 10x → +108.84$ · En kötü işlem: LTC/USDT BUY 1
 | 18.12 18:23 | WLD/USDT | SHORT (SAT) | 10x | 0.221 | 0.224 | 0.215 | açık | - | - | - |
 | 18.12 18:23 | DOGE/USDT | LONG (AL) | 10x | 0.04633 | 0.04588 | 0.04723 | açık | - | - | - |
 | 18.12 18:23 | TRX/USDT | LONG (AL) | 10x | 0.2813 | 0.28055 | 0.2828 | açık | - | - | - |
-| 18.12 18:23 | INIT/USDT | LONG (AL) | 10x | 0.25953 | 0.254339 | 0.269911 | açık | - | - | - |
+| 18.12 18:23 | INIT/USDT | LONG (AL) | 10x | 0.25953 | 0.254339 | 0.269911 | 18.12 18:57 | 0.254339 | STOP | -21.0% |
 | 18.12 18:23 | LTC/USDT | LONG (AL) | 10x | 40.85 | 40.3904 | 41.7692 | açık | - | - | - |
 | 18.12 18:23 | SUI/USDT | LONG (AL) | 10x | 0.5715 | 0.5655 | 0.5835 | açık | - | - | - |
 | 18.12 18:23 | UNI/USDT | LONG (AL) | 10x | 4.08 | 4.03395 | 4.1721 | açık | - | - | - |
 | 18.12 18:33 | STRK/USDT | SHORT (SAT) | 10x | 0.04127 | 0.0420954 | 0.0396192 | açık | - | - | - |
+| 18.12 19:20 | ADA/USDT | SHORT (SAT) | 10x | 0.1297 | 0.1312 | 0.1267 | açık | - | - | - |
 
 ## Tüm sinyaller
 | Zaman | Coin | Sinyal | Kaldıraç | Fiyat | Aşama | Sonuç | Süre sonu hareket |
@@ -277,10 +278,11 @@ En iyi işlem: ZEC/USDT BUY 10x → +108.84$ · En kötü işlem: LTC/USDT BUY 1
 | 18.12 18:23 | WLD/USDT | SELL | 10x | 0.221 | ONAYLANDI | AÇIK | - |
 | 18.12 18:23 | DOGE/USDT | BUY | 10x | 0.04633 | ONAYLANDI | AÇIK | - |
 | 18.12 18:23 | TRX/USDT | BUY | 10x | 0.2813 | ONAYLANDI | AÇIK | - |
-| 18.12 18:23 | INIT/USDT | BUY | 10x | 0.25953 | ONAYLANDI | AÇIK | - |
+| 18.12 18:23 | INIT/USDT | BUY | 10x | 0.25953 | ONAYLANDI | YANLIŞ | -2.00% |
 | 18.12 18:23 | LTC/USDT | BUY | 10x | 40.85 | ONAYLANDI | AÇIK | - |
 | 18.12 18:23 | SUI/USDT | BUY | 10x | 0.5715 | ONAYLANDI | AÇIK | - |
 | 18.12 18:23 | UNI/USDT | BUY | 10x | 4.08 | ONAYLANDI | AÇIK | - |
 | 18.12 18:33 | STRK/USDT | SELL | 10x | 0.04127 | ONAYLANDI | AÇIK | - |
+| 18.12 19:20 | ADA/USDT | SELL | 10x | 0.1297 | ONAYLANDI | AÇIK | - |
 
 _Not: Bir günlük sonuç istatistiksel olarak çok küçük bir örnektir; şansla da yüksek/düşük çıkabilir._
