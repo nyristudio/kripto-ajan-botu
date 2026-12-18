@@ -39,7 +39,7 @@ jobs:
           START_CASH: "200"       # demo hesabındaki paranın sadece 200$'ı kullanılır
           DAILY_TARGET: "0"
           DAILY_GOAL: "9-13"      # 4.600$'daki 200-300$ hedefin 200$'a oranı
-          DAILY_STOP: "13"
+          DAILY_STOP: "0"        # günlük zarar sınırı kapalı
           MAX_EXPOSURE: "1.0"
           MAX_PER_TRADE: "0.25"
           WEAK_ENTRY: "1"
