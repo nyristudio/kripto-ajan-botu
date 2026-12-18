@@ -1,7 +1,7 @@
 # Sinyal Doğruluk Raporu
-Oluşturulma: 2026-12-18 20:21  |  Değerlendirme süresi: 4 saat
+Oluşturulma: 2026-12-18 20:51  |  Değerlendirme süresi: 4 saat
 Takip edilen coinler: BTC, ETH, SOL, XRP, ZEC, HYPE, BNB, NEAR, ENA, DOGE, EDEN, PEPE, TRX, WLD, INIT, STRK, LTC, UNI, LINK, ADA
-Toplam sinyal: 150  |  Puanlanan: 138  |  Bekleyen/açık: 12
+Toplam sinyal: 151  |  Puanlanan: 138  |  Bekleyen/açık: 13
 
 **Genel isabet: 53/138 (%38)**
 
@@ -139,6 +139,7 @@ En iyi işlem: ZEC/USDT BUY 10x → +108.84$ · En kötü işlem: LTC/USDT BUY 1
 | 18.12 19:20 | ADA/USDT | SHORT (SAT) | 10x | 0.1297 | 0.1312 | 0.1267 | açık | - | - | - |
 | 18.12 19:29 | SOL/USDT | SHORT (SAT) | 10x | 56.79 | 57.5079 | 55.3542 | açık | - | - | - |
 | 18.12 19:33 | BTC/USDT | SHORT (SAT) | 10x | 45500 | 46152.1 | 44195.7 | açık | - | - | - |
+| 18.12 20:27 | STRK/USDT | SHORT (SAT) | 9x | 0.04338 | 0.0442476 | 0.0416448 | açık | - | - | - |
 
 ## Tüm sinyaller
 | Zaman | Coin | Sinyal | Kaldıraç | Fiyat | Aşama | Sonuç | Süre sonu hareket |
@@ -293,5 +294,6 @@ En iyi işlem: ZEC/USDT BUY 10x → +108.84$ · En kötü işlem: LTC/USDT BUY 1
 | 18.12 19:29 | SOL/USDT | SELL | 10x | 56.79 | ONAYLANDI | AÇIK | - |
 | 18.12 19:29 | DOGE/USDT | BUY | 10x | 0.04724 | yönetici iptal | BEKLİYOR | - |
 | 18.12 19:33 | BTC/USDT | SELL | 10x | 45500 | ONAYLANDI | AÇIK | - |
+| 18.12 20:27 | STRK/USDT | SELL | 9x | 0.04338 | ONAYLANDI | AÇIK | - |
 
 _Not: Bir günlük sonuç istatistiksel olarak çok küçük bir örnektir; şansla da yüksek/düşük çıkabilir._
