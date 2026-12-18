@@ -1,23 +1,23 @@
-# Anlık durum — 18.12.2026 18:16
+# Anlık durum — 18.12.2026 18:18
 
-## 💰 200$ → 185.20$ (-14.80$)
+## 💰 200$ → 185.96$ (-14.04$)
 
-- **Bugün: -6.05$** (hedef en az +9-13$, günlük zarar sınırı −0$)
-- **Binance demo hesabı (gerçek emirler, sahte para):** bakiye 4,971.51 USDT · açık pozisyon 6 · gerçekleşmemiş K/Z +13.23$
+- **Bugün: -5.28$** (hedef en az +9-13$, günlük zarar sınırı −0$)
+- **Binance demo hesabı (gerçek emirler, sahte para):** bakiye 4,971.51 USDT · açık pozisyon 6 · gerçekleşmemiş K/Z +13.22$
 - Kapanan işlemler (70 adet): **-27.32$**
-- Açık pozisyonlar (6 adet, şu an kapatılsa): **+12.52$**
+- Açık pozisyonlar (6 adet, şu an kapatılsa): **+13.29$**
 - Kasa: 172.68$ · pozisyonlarda teminat: 172.68$ · boş: 0.00$
 
 ## Açık pozisyonlar
 Yatırılan: kasadan ayrılan para. İşlem büyüklüğü: yatırılan × kaldıraç.
 | Coin | Yön | Yatırılan (teminat) | İşlem büyüklüğü | Giriş saati | Giriş | Şu an | Stop | İlk hedef | K/Z |
 |---|---|---|---|---|---|---|---|---|---|
-| STRK | SHORT 10x | 11.34$ | 113$ | 16:13 | 0.04129 | 0.04155 | 0.04204 | 0.03979 | -0.83$ |
-| INIT | LONG 10x | 47.61$ | 476$ | 17:00 | 0.25818 | 0.25938 | 0.253016 | 0.268507 | +1.74$ |
-| ZEC | SHORT 10x | 44.17$ | 442$ | 17:46 | 660.9 | 649.5 | 668.818 | 645.064 | +7.18$ |
-| NEAR | SHORT 10x | 27.99$ | 280$ | 17:47 | 2.3 | 2.287 | 2.32415 | 2.2517 | +1.30$ |
-| SUI | SHORT 10x | 37.37$ | 374$ | 17:47 | 0.5764 | 0.5712 | 0.5815 | 0.5662 | +3.00$ |
-| ETH | LONG 10x | 4.20$ | 42$ | 17:54 | 1461.56 | 1467.74 | 1445.92 | 1492.84 | +0.14$ |
+| STRK | SHORT 10x | 11.34$ | 113$ | 16:13 | 0.04129 | 0.04151 | 0.04204 | 0.03979 | -0.72$ |
+| INIT | LONG 10x | 47.61$ | 476$ | 17:00 | 0.25818 | 0.25878 | 0.253016 | 0.268507 | +0.63$ |
+| ZEC | SHORT 10x | 44.17$ | 442$ | 17:46 | 660.9 | 648.1 | 668.818 | 645.064 | +8.11$ |
+| NEAR | SHORT 10x | 27.99$ | 280$ | 17:47 | 2.3 | 2.284 | 2.32415 | 2.2517 | +1.67$ |
+| SUI | SHORT 10x | 37.37$ | 374$ | 17:47 | 0.5764 | 0.5705 | 0.5815 | 0.5662 | +3.45$ |
+| ETH | LONG 10x | 4.20$ | 42$ | 17:54 | 1461.56 | 1468.02 | 1445.92 | 1492.84 | +0.14$ |
 
 ## Son kapanan işlemler
 | Çıkış saati | Coin | Yön | Yatırılan (teminat) | İşlem büyüklüğü | Sebep | Çıkış fiyatı | K/Z |
