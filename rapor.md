@@ -1,7 +1,7 @@
 # Sinyal Doğruluk Raporu
-Oluşturulma: 2026-12-18 21:18  |  Değerlendirme süresi: 4 saat
-Takip edilen coinler: BTC, ETH, SOL, XRP, ZEC, HYPE, BNB, NEAR, ENA, DOGE, EDEN, PEPE, TRX, WLD, INIT, STRK, LTC, UNI, LINK, ADA
-Toplam sinyal: 160  |  Puanlanan: 139  |  Bekleyen/açık: 21
+Oluşturulma: 2026-12-18 21:19  |  Değerlendirme süresi: 4 saat
+Takip edilen coinler: BTC, ETH, SOL, XRP, ZEC, HYPE, BNB, NEAR, EDEN, ENA, DOGE, PEPE, TRX, INIT, WLD, STRK, LTC, LINK, UNI, ADA
+Toplam sinyal: 167  |  Puanlanan: 139  |  Bekleyen/açık: 28
 
 **Genel isabet: 53/139 (%38)**
 
@@ -304,5 +304,12 @@ En iyi işlem: ZEC/USDT BUY 10x → +108.84$ · En kötü işlem: SOL/USDT SELL 
 | 18.12 21:02 | INIT/USDT | BUY | 10x | 0.2688 | yönetici iptal | BEKLİYOR | - |
 | 18.12 21:02 | UNI/USDT | BUY | 10x | 4.134 | yönetici iptal | BEKLİYOR | - |
 | 18.12 21:02 | LINK/USDT | BUY | 10x | 7.722 | yönetici iptal | BEKLİYOR | - |
+| 18.12 21:19 | ETH/USDT | BUY | 10x | 1504.53 | yönetici iptal | BEKLİYOR | - |
+| 18.12 21:19 | XRP/USDT | BUY | 10x | 0.7685 | yönetici iptal | BEKLİYOR | - |
+| 18.12 21:19 | ZEC/USDT | BUY | 10x | 666 | yönetici iptal | BEKLİYOR | - |
+| 18.12 21:19 | DOGE/USDT | BUY | 10x | 0.04743 | yönetici iptal | BEKLİYOR | - |
+| 18.12 21:19 | INIT/USDT | BUY | 10x | 0.26445 | yönetici iptal | BEKLİYOR | - |
+| 18.12 21:19 | LINK/USDT | BUY | 10x | 7.751 | yönetici iptal | BEKLİYOR | - |
+| 18.12 21:19 | UNI/USDT | BUY | 10x | 4.147 | yönetici iptal | BEKLİYOR | - |
 
 _Not: Bir günlük sonuç istatistiksel olarak çok küçük bir örnektir; şansla da yüksek/düşük çıkabilir._
