@@ -1,25 +1,25 @@
-# Anlık durum — 18.12.2026 11:06
+# Anlık durum — 18.12.2026 11:08
 
-## 💰 200$ → 178.17$ (-21.83$)
+## 💰 200$ → 178.46$ (-21.54$)
 
-- **Bugün: -13.08$** (hedef en az +9-13$, günlük zarar sınırı −0$)
-- **Binance demo hesabı (gerçek emirler, sahte para):** bakiye 4,977.29 USDT · açık pozisyon 8 · gerçekleşmemiş K/Z +1.92$
+- **Bugün: -12.78$** (hedef en az +9-13$, günlük zarar sınırı −0$)
+- **Binance demo hesabı (gerçek emirler, sahte para):** bakiye 4,977.29 USDT · açık pozisyon 8 · gerçekleşmemiş K/Z +2.22$
 - Kapanan işlemler (20 adet): **-22.59$**
-- Açık pozisyonlar (8 adet, şu an kapatılsa): **+0.76$**
+- Açık pozisyonlar (8 adet, şu an kapatılsa): **+1.05$**
 - Kasa: 177.41$ · pozisyonlarda teminat: 142.45$ · boş: 34.96$
 
 ## Açık pozisyonlar
 Yatırılan: kasadan ayrılan para. İşlem büyüklüğü: yatırılan × kaldıraç.
 | Coin | Yön | Yatırılan (teminat) | İşlem büyüklüğü | Giriş saati | Giriş | Şu an | Stop | İlk hedef | K/Z |
 |---|---|---|---|---|---|---|---|---|---|
-| SOL | SHORT 10x | 18.26$ | 183$ | 11:04 | 55.62 | 55.63 | 55.9221 | 55.0158 | -0.22$ |
-| XRP | SHORT 10x | 18.26$ | 183$ | 11:04 | 0.7603 | 0.7606 | 0.7642 | 0.7525 | -0.25$ |
-| ZEC | SHORT 10x | 18.26$ | 183$ | 11:04 | 645.3 | 645.9 | 649.693 | 636.514 | -0.35$ |
-| BNB | SHORT 10x | 18.26$ | 183$ | 11:04 | 432.3 | 432.6 | 434.529 | 427.843 | -0.31$ |
-| HYPE | SHORT 10x | 18.26$ | 183$ | 11:04 | 63.14 | 63.13 | 63.5879 | 62.2442 | -0.15$ |
-| LTC | SHORT 10x | 18.26$ | 183$ | 11:04 | 40.58 | 40.61 | 40.8393 | 40.0613 | -0.32$ |
-| INIT | LONG 10x | 18.26$ | 183$ | 11:04 | 0.24723 | 0.25087 | 0.242285 | 0.257119 | +2.51$ |
-| ADA | SHORT 10x | 14.63$ | 146$ | 11:04 | 0.127 | 0.127 | 0.1279 | 0.1252 | -0.15$ |
+| SOL | SHORT 10x | 18.26$ | 183$ | 11:04 | 55.62 | 55.65 | 55.9221 | 55.0158 | -0.28$ |
+| XRP | SHORT 10x | 18.26$ | 183$ | 11:04 | 0.7603 | 0.7609 | 0.7642 | 0.7525 | -0.33$ |
+| ZEC | SHORT 10x | 18.26$ | 183$ | 11:04 | 645.3 | 646.3 | 649.693 | 636.514 | -0.47$ |
+| BNB | SHORT 10x | 18.26$ | 183$ | 11:04 | 432.3 | 432.9 | 434.529 | 427.843 | -0.44$ |
+| HYPE | SHORT 10x | 18.26$ | 183$ | 11:04 | 63.14 | 63.14 | 63.5879 | 62.2442 | -0.18$ |
+| LTC | SHORT 10x | 18.26$ | 183$ | 11:04 | 40.58 | 40.56 | 40.8393 | 40.0613 | -0.09$ |
+| INIT | LONG 10x | 18.26$ | 183$ | 11:04 | 0.24723 | 0.25183 | 0.242285 | 0.257119 | +3.21$ |
+| ADA | SHORT 10x | 14.63$ | 146$ | 11:04 | 0.127 | 0.1272 | 0.1279 | 0.1252 | -0.38$ |
 
 ## Son kapanan işlemler
 | Çıkış saati | Coin | Yön | Yatırılan (teminat) | İşlem büyüklüğü | Sebep | Çıkış fiyatı | K/Z |
