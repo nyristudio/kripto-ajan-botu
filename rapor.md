@@ -1,14 +1,14 @@
 # Sinyal Doğruluk Raporu
-Oluşturulma: 2026-12-18 04:15  |  Değerlendirme süresi: 4 saat
+Oluşturulma: 2026-12-18 04:41  |  Değerlendirme süresi: 4 saat
 Takip edilen coinler: BTC, ETH, SOL, XRP, ZEC, BNB, HYPE, PEPE, ENA, NEAR, WLD, DOGE, TRX, NOT, LTC, STRK, ADA, INIT, SUI, UNI
-Toplam sinyal: 131  |  Puanlanan: 127  |  Bekleyen/açık: 4
+Toplam sinyal: 131  |  Puanlanan: 128  |  Bekleyen/açık: 3
 
-**Genel isabet: 50/127 (%39)**
+**Genel isabet: 50/128 (%39)**
 
 ## Sinyal türüne göre
 | Tür | Doğru | Yanlış | İsabet |
 |---|---|---|---|
-| BUY | 49 | 66 | %43 |
+| BUY | 49 | 67 | %42 |
 | SELL | 1 | 11 | %8 |
 
 ## Ekip filtresi işe yaradı mı?
@@ -16,10 +16,10 @@ Trader'ın AL/SAT önerileri hangi aşamada kaldı ve sonradan doğru mu çıkt�
 | Aşama | Doğru | Yanlış | İsabet |
 |---|---|---|---|
 | ONAYLANDI | 31 | 35 | %47 |
-| risk reddetti | 19 | 36 | %35 |
+| risk reddetti | 19 | 37 | %34 |
 | yönetici iptal | 0 | 6 | %0 |
 
-Engellenen 61 sinyalin 42 tanesi gerçekten yanlış çıktı. Yani filtreler bu sinyallerin bu kadarında haklıydı.
+Engellenen 62 sinyalin 43 tanesi gerçekten yanlış çıktı. Yani filtreler bu sinyallerin bu kadarında haklıydı.
 
 ## Coin bazında
 | Coin | Doğru | Yanlış | İsabet |
@@ -39,7 +39,7 @@ Engellenen 61 sinyalin 42 tanesi gerçekten yanlış çıktı. Yani filtreler bu
 | SOL/USDT | 2 | 4 | %33 |
 | STRK/USDT | 4 | 2 | %67 |
 | SUI/USDT | 3 | 6 | %33 |
-| TRX/USDT | 0 | 10 | %0 |
+| TRX/USDT | 0 | 11 | %0 |
 | WLD/USDT | 4 | 1 | %80 |
 | XRP/USDT | 3 | 3 | %50 |
 | ZEC/USDT | 2 | 4 | %33 |
@@ -49,7 +49,7 @@ Her sinyal, sanal 4600$ hesabın `size_pct` kadarı teminat olarak kullanılıp 
 | Aşama | İşlem | Kârlı | Toplam K/Z ($) |
 |---|---|---|---|
 | ONAYLANDI | 66 | 31 | -36.29 |
-| risk reddetti | 55 | 19 | +2285.50 |
+| risk reddetti | 56 | 19 | +2267.30 |
 | yönetici iptal | 6 | 0 | -357.67 |
 
 **Sadece onaylanan sinyaller uygulansaydı: 4600$ → 4563.71$ (-0.8%)**
@@ -249,7 +249,7 @@ En iyi işlem: ZEC/USDT BUY 10x → +108.84$ · En kötü işlem: LTC/USDT BUY 1
 | 18.12 00:09 | NEAR/USDT | BUY | 10x | 2.322 | risk reddetti | YANLIŞ | -2.71% |
 | 18.12 00:10 | XRP/USDT | BUY | 10x | 0.7869 | risk reddetti | YANLIŞ | -1.83% |
 | 18.12 00:10 | WLD/USDT | BUY | 10x | 0.2284 | risk reddetti | YANLIŞ | -0.92% |
-| 18.12 00:31 | TRX/USDT | BUY | 10x | 0.2806 | risk reddetti | BEKLİYOR | - |
+| 18.12 00:31 | TRX/USDT | BUY | 10x | 0.2806 | risk reddetti | YANLIŞ | -0.36% |
 | 18.12 00:49 | NEAR/USDT | BUY | 10x | 2.302 | risk reddetti | BEKLİYOR | - |
 | 18.12 00:49 | TRX/USDT | BUY | 10x | 0.2804 | risk reddetti | BEKLİYOR | - |
 | 18.12 00:54 | XRP/USDT | BUY | 10x | 0.7807 | risk reddetti | BEKLİYOR | - |
