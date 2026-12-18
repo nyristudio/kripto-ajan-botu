@@ -1,7 +1,7 @@
 # Sinyal Doğruluk Raporu
-Oluşturulma: 2026-12-18 21:49  |  Değerlendirme süresi: 4 saat
+Oluşturulma: 2026-12-18 22:17  |  Değerlendirme süresi: 4 saat
 Takip edilen coinler: BTC, ETH, SOL, XRP, ZEC, HYPE, BNB, NEAR, EDEN, ENA, DOGE, PEPE, TRX, INIT, WLD, STRK, LTC, LINK, UNI, ADA
-Toplam sinyal: 168  |  Puanlanan: 141  |  Bekleyen/açık: 27
+Toplam sinyal: 172  |  Puanlanan: 141  |  Bekleyen/açık: 31
 
 **Genel isabet: 53/141 (%38)**
 
@@ -313,5 +313,9 @@ En iyi işlem: ZEC/USDT BUY 10x → +108.84$ · En kötü işlem: SOL/USDT SELL 
 | 18.12 21:19 | LINK/USDT | BUY | 10x | 7.751 | yönetici iptal | BEKLİYOR | - |
 | 18.12 21:19 | UNI/USDT | BUY | 10x | 4.147 | yönetici iptal | BEKLİYOR | - |
 | 18.12 21:35 | WLD/USDT | SELL | 10x | 0.2287 | ONAYLANDI | YANLIŞ | -1.31% |
+| 18.12 21:51 | SOL/USDT | BUY | 10x | 57.78 | yönetici iptal | BEKLİYOR | - |
+| 18.12 21:51 | NEAR/USDT | BUY | 10x | 2.335 | yönetici iptal | BEKLİYOR | - |
+| 18.12 22:01 | ENA/USDT | BUY | 10x | 0.1156 | yönetici iptal | BEKLİYOR | - |
+| 18.12 22:05 | STRK/USDT | BUY | 9x | 0.04404 | yönetici iptal | BEKLİYOR | - |
 
 _Not: Bir günlük sonuç istatistiksel olarak çok küçük bir örnektir; şansla da yüksek/düşük çıkabilir._
