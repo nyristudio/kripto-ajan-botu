@@ -1,18 +1,18 @@
-# Anlık durum — 18.12.2026 19:29
+# Anlık durum — 18.12.2026 19:31
 
-## 💰 200$ → 145.94$ (-54.06$)
+## 💰 200$ → 147.74$ (-52.26$)
 
-- **Bugün: -45.31$** (hedef en az +9-13$, günlük zarar sınırı −0$)
-- **Binance demo hesabı (gerçek emirler, sahte para):** bakiye 4,949.30 USDT · açık pozisyon 1 · gerçekleşmemiş K/Z -1.80$
+- **Bugün: -43.51$** (hedef en az +9-13$, günlük zarar sınırı −0$)
+- **Binance demo hesabı (gerçek emirler, sahte para):** bakiye 4,949.30 USDT · açık pozisyon 1 · gerçekleşmemiş K/Z -0.57$
 - Kapanan işlemler (76 adet): **-51.27$**
-- Açık pozisyonlar (1 adet, şu an kapatılsa): **-2.79$**
+- Açık pozisyonlar (1 adet, şu an kapatılsa): **-0.99$**
 - Kasa: 148.73$ · pozisyonlarda teminat: 38.91$ · boş: 109.82$
 
 ## Açık pozisyonlar
 Yatırılan: kasadan ayrılan para. İşlem büyüklüğü: yatırılan × kaldıraç.
 | Coin | Yön | Yatırılan (teminat) | İşlem büyüklüğü | Giriş saati | Giriş | Şu an | Stop | İlk hedef | K/Z |
 |---|---|---|---|---|---|---|---|---|---|
-| ADA | SHORT 10x | 38.91$ | 389$ | 19:25 | 0.1298 | 0.1306 | 0.1313 | 0.1268 | -2.79$ |
+| ADA | SHORT 10x | 38.91$ | 389$ | 19:25 | 0.1298 | 0.13 | 0.1313 | 0.1268 | -0.99$ |
 
 ## Son kapanan işlemler
 | Çıkış saati | Coin | Yön | Yatırılan (teminat) | İşlem büyüklüğü | Sebep | Çıkış fiyatı | K/Z |
