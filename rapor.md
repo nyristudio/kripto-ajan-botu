@@ -1,21 +1,21 @@
 # Sinyal Doğruluk Raporu
-Oluşturulma: 2026-12-18 21:19  |  Değerlendirme süresi: 4 saat
+Oluşturulma: 2026-12-18 21:49  |  Değerlendirme süresi: 4 saat
 Takip edilen coinler: BTC, ETH, SOL, XRP, ZEC, HYPE, BNB, NEAR, EDEN, ENA, DOGE, PEPE, TRX, INIT, WLD, STRK, LTC, LINK, UNI, ADA
-Toplam sinyal: 167  |  Puanlanan: 139  |  Bekleyen/açık: 28
+Toplam sinyal: 168  |  Puanlanan: 141  |  Bekleyen/açık: 27
 
-**Genel isabet: 53/139 (%38)**
+**Genel isabet: 53/141 (%38)**
 
 ## Sinyal türüne göre
 | Tür | Doğru | Yanlış | İsabet |
 |---|---|---|---|
 | BUY | 52 | 71 | %42 |
-| SELL | 1 | 15 | %6 |
+| SELL | 1 | 17 | %6 |
 
 ## Ekip filtresi işe yaradı mı?
 Trader'ın AL/SAT önerileri hangi aşamada kaldı ve sonradan doğru mu çıktı:
 | Aşama | Doğru | Yanlış | İsabet |
 |---|---|---|---|
-| ONAYLANDI | 34 | 40 | %46 |
+| ONAYLANDI | 34 | 42 | %45 |
 | risk reddetti | 19 | 40 | %32 |
 | yönetici iptal | 0 | 6 | %0 |
 
@@ -37,11 +37,11 @@ Engellenen 65 sinyalin 46 tanesi gerçekten yanlış çıktı. Yani filtreler bu
 | LTC/USDT | 5 | 1 | %83 |
 | NEAR/USDT | 2 | 5 | %29 |
 | SOL/USDT | 2 | 5 | %29 |
-| STRK/USDT | 4 | 3 | %57 |
+| STRK/USDT | 4 | 4 | %50 |
 | SUI/USDT | 4 | 6 | %40 |
 | TRX/USDT | 0 | 12 | %0 |
 | UNI/USDT | 1 | 0 | %100 |
-| WLD/USDT | 4 | 2 | %67 |
+| WLD/USDT | 4 | 3 | %57 |
 | XRP/USDT | 3 | 4 | %43 |
 | ZEC/USDT | 2 | 4 | %33 |
 
@@ -49,11 +49,11 @@ Engellenen 65 sinyalin 46 tanesi gerçekten yanlış çıktı. Yani filtreler bu
 Her sinyal, sanal 4600$ hesabın `size_pct` kadarı teminat olarak kullanılıp önerilen kaldıraçla açılmış gibi hesaplanır. Komisyon dahil, fonlama ücreti hariç. Fiyatlar spot piyasadan alınır.
 | Aşama | İşlem | Kârlı | Toplam K/Z ($) |
 |---|---|---|---|
-| ONAYLANDI | 74 | 34 | -281.72 |
+| ONAYLANDI | 76 | 34 | -482.73 |
 | risk reddetti | 59 | 19 | +2123.12 |
 | yönetici iptal | 6 | 0 | -357.67 |
 
-**Sadece onaylanan sinyaller uygulansaydı: 4600$ → 4318.28$ (-6.1%)**
+**Sadece onaylanan sinyaller uygulansaydı: 4600$ → 4117.27$ (-10.5%)**
 En iyi işlem: ZEC/USDT BUY 10x → +108.84$ · En kötü işlem: SOL/USDT SELL 10x → -147.23$
 
 ## Canlı işlem günlüğü (Binance'ten saatine bakarak kontrol et)
@@ -139,7 +139,8 @@ En iyi işlem: ZEC/USDT BUY 10x → +108.84$ · En kötü işlem: SOL/USDT SELL 
 | 18.12 19:20 | ADA/USDT | SHORT (SAT) | 10x | 0.1297 | 0.1312 | 0.1267 | açık | - | - | - |
 | 18.12 19:29 | SOL/USDT | SHORT (SAT) | 10x | 56.79 | 57.5079 | 55.3542 | 18.12 21:01 | 57.5079 | STOP | -13.6% |
 | 18.12 19:33 | BTC/USDT | SHORT (SAT) | 10x | 45500 | 46152.1 | 44195.7 | açık | - | - | - |
-| 18.12 20:27 | STRK/USDT | SHORT (SAT) | 9x | 0.04338 | 0.0442476 | 0.0416448 | açık | - | - | - |
+| 18.12 20:27 | STRK/USDT | SHORT (SAT) | 9x | 0.04338 | 0.0442476 | 0.0416448 | 18.12 21:38 | 0.0442476 | STOP | -18.9% |
+| 18.12 21:35 | WLD/USDT | SHORT (SAT) | 10x | 0.2287 | 0.2317 | 0.2227 | 18.12 21:37 | 0.2317 | STOP | -14.1% |
 
 ## Tüm sinyaller
 | Zaman | Coin | Sinyal | Kaldıraç | Fiyat | Aşama | Sonuç | Süre sonu hareket |
@@ -294,7 +295,7 @@ En iyi işlem: ZEC/USDT BUY 10x → +108.84$ · En kötü işlem: SOL/USDT SELL 
 | 18.12 19:29 | SOL/USDT | SELL | 10x | 56.79 | ONAYLANDI | YANLIŞ | -1.26% |
 | 18.12 19:29 | DOGE/USDT | BUY | 10x | 0.04724 | yönetici iptal | BEKLİYOR | - |
 | 18.12 19:33 | BTC/USDT | SELL | 10x | 45500 | ONAYLANDI | AÇIK | - |
-| 18.12 20:27 | STRK/USDT | SELL | 9x | 0.04338 | ONAYLANDI | AÇIK | - |
+| 18.12 20:27 | STRK/USDT | SELL | 9x | 0.04338 | ONAYLANDI | YANLIŞ | -2.00% |
 | 18.12 21:02 | ETH/USDT | BUY | 10x | 1499.8 | yönetici iptal | BEKLİYOR | - |
 | 18.12 21:02 | SOL/USDT | BUY | 10x | 57.5 | yönetici iptal | BEKLİYOR | - |
 | 18.12 21:02 | XRP/USDT | BUY | 10x | 0.7663 | yönetici iptal | BEKLİYOR | - |
@@ -311,5 +312,6 @@ En iyi işlem: ZEC/USDT BUY 10x → +108.84$ · En kötü işlem: SOL/USDT SELL 
 | 18.12 21:19 | INIT/USDT | BUY | 10x | 0.26445 | yönetici iptal | BEKLİYOR | - |
 | 18.12 21:19 | LINK/USDT | BUY | 10x | 7.751 | yönetici iptal | BEKLİYOR | - |
 | 18.12 21:19 | UNI/USDT | BUY | 10x | 4.147 | yönetici iptal | BEKLİYOR | - |
+| 18.12 21:35 | WLD/USDT | SELL | 10x | 0.2287 | ONAYLANDI | YANLIŞ | -1.31% |
 
 _Not: Bir günlük sonuç istatistiksel olarak çok küçük bir örnektir; şansla da yüksek/düşük çıkabilir._
