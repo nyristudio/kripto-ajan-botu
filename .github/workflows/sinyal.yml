@@ -38,7 +38,7 @@ jobs:
           START_CASH: "4600"
           DAILY_TARGET: "0"      # kârda durmak yok: +300$ geçilse de devam
           DAILY_GOAL: "200-300"  # günlük hedef (sadece raporda gösterilir)
-          DAILY_STOP: "300"      # günde −300$ olunca o gün dur
+          DAILY_STOP: "0"        # günlük zarar sınırı kapalı
           MAX_EXPOSURE: "1.0"    # boşta para kalmasın
           MAX_PER_TRADE: "0.25"  # tek işleme en fazla kasanın %25'i
           WEAK_ENTRY: "1"        # para boştayken daha zayıf sinyallerle de gir
