@@ -1,20 +1,31 @@
-# Anlık durum — 18.12.2026 22:11
+# Anlık durum — 18.12.2026 22:13
 
-## 💰 200$ → 144.15$ (-55.85$)
+## 💰 200$ → 144.27$ (-55.73$)
 
-- **Bugün: -47.10$** (hedef en az +9-13$, günlük zarar sınırı −0$)
-- **Binance demo hesabı (gerçek emirler, sahte para):** bakiye 4,949.04 USDT · açık pozisyon 3 · gerçekleşmemiş K/Z -3.42$
+- **Bugün: -46.98$** (hedef en az +9-13$, günlük zarar sınırı −0$)
+- **Binance demo hesabı (gerçek emirler, sahte para):** bakiye 4,948.86 USDT · açık pozisyon 14 · gerçekleşmemiş K/Z -3.13$
 - Kapanan işlemler (76 adet): **-51.27$**
-- Açık pozisyonlar (3 adet, şu an kapatılsa): **-4.58$**
-- Kasa: 148.73$ · pozisyonlarda teminat: 104.11$ · boş: 44.62$
+- Açık pozisyonlar (14 adet, şu an kapatılsa): **-4.46$**
+- Kasa: 148.73$ · pozisyonlarda teminat: 148.74$ · boş: 0.00$
 
 ## Açık pozisyonlar
 Yatırılan: kasadan ayrılan para. İşlem büyüklüğü: yatırılan × kaldıraç.
 | Coin | Yön | Yatırılan (teminat) | İşlem büyüklüğü | Giriş saati | Giriş | Şu an | Stop | İlk hedef | K/Z |
 |---|---|---|---|---|---|---|---|---|---|
-| ADA | SHORT 10x | 38.91$ | 389$ | 19:25 | 0.1298 | 0.1302 | 0.1313 | 0.1268 | -1.59$ |
-| BTC | SHORT 10x | 37.18$ | 372$ | 19:32 | 45558.3 | 45818.5 | 46204.2 | 44266.5 | -2.50$ |
-| XRP | SHORT 10x | 28.02$ | 280$ | 19:48 | 0.7713 | 0.7719 | 0.7803 | 0.7533 | -0.50$ |
+| ADA | SHORT 10x | 38.91$ | 389$ | 19:25 | 0.1298 | 0.1301 | 0.1313 | 0.1268 | -1.29$ |
+| BTC | SHORT 10x | 37.18$ | 372$ | 19:32 | 45558.3 | 45816.2 | 46204.2 | 44266.5 | -2.48$ |
+| XRP | SHORT 10x | 28.02$ | 280$ | 19:48 | 0.7713 | 0.771 | 0.7803 | 0.7533 | -0.17$ |
+| ETH | LONG 10x | 4.11$ | 41$ | 22:12 | 1502.11 | 1502.19 | 1483.64 | 1539.06 | -0.04$ |
+| ZEC | LONG 10x | 4.30$ | 43$ | 22:12 | 660.5 | 660.2 | 649.325 | 682.85 | -0.06$ |
+| HYPE | LONG 10x | 3.68$ | 37$ | 22:12 | 65.58 | 65.59 | 64.8546 | 67.0308 | -0.03$ |
+| BNB | LONG 10x | 4.30$ | 43$ | 22:12 | 444.1 | 444.2 | 440.5 | 451.3 | -0.03$ |
+| DOGE | LONG 10x | 3.68$ | 37$ | 22:12 | 0.04762 | 0.04764 | 0.04717 | 0.04852 | -0.02$ |
+| TRX | LONG 10x | 4.30$ | 43$ | 22:12 | 0.2814 | 0.2814 | 0.28095 | 0.2823 | -0.04$ |
+| INIT | LONG 10x | 4.30$ | 43$ | 22:12 | 0.26725 | 0.2668 | 0.261905 | 0.27794 | -0.12$ |
+| STRK | LONG 9x | 3.68$ | 33$ | 22:12 | 0.04398 | 0.044 | 0.0431004 | 0.0457392 | -0.02$ |
+| LTC | LONG 10x | 3.68$ | 37$ | 22:12 | 41.57 | 41.56 | 41.1435 | 42.4229 | -0.05$ |
+| LINK | LONG 10x | 4.30$ | 43$ | 22:12 | 7.769 | 7.764 | 7.682 | 7.943 | -0.07$ |
+| UNI | LONG 10x | 4.30$ | 43$ | 22:12 | 4.187 | 4.187 | 4.13585 | 4.2893 | -0.04$ |
 
 ## Son kapanan işlemler
 | Çıkış saati | Coin | Yön | Yatırılan (teminat) | İşlem büyüklüğü | Sebep | Çıkış fiyatı | K/Z |
