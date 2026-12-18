@@ -1,7 +1,7 @@
 # Sinyal Doğruluk Raporu
-Oluşturulma: 2026-12-18 18:23  |  Değerlendirme süresi: 4 saat
+Oluşturulma: 2026-12-18 18:54  |  Değerlendirme süresi: 4 saat
 Takip edilen coinler: BTC, ETH, SOL, XRP, ZEC, HYPE, BNB, ENA, NEAR, WLD, DOGE, PEPE, TRX, EDEN, INIT, STRK, LTC, ADA, SUI, UNI
-Toplam sinyal: 142  |  Puanlanan: 131  |  Bekleyen/açık: 11
+Toplam sinyal: 143  |  Puanlanan: 131  |  Bekleyen/açık: 12
 
 **Genel isabet: 50/131 (%38)**
 
@@ -134,6 +134,7 @@ En iyi işlem: ZEC/USDT BUY 10x → +108.84$ · En kötü işlem: LTC/USDT BUY 1
 | 18.12 18:23 | LTC/USDT | LONG (AL) | 10x | 40.85 | 40.3904 | 41.7692 | açık | - | - | - |
 | 18.12 18:23 | SUI/USDT | LONG (AL) | 10x | 0.5715 | 0.5655 | 0.5835 | açık | - | - | - |
 | 18.12 18:23 | UNI/USDT | LONG (AL) | 10x | 4.08 | 4.03395 | 4.1721 | açık | - | - | - |
+| 18.12 18:33 | STRK/USDT | SHORT (SAT) | 10x | 0.04127 | 0.0420954 | 0.0396192 | açık | - | - | - |
 
 ## Tüm sinyaller
 | Zaman | Coin | Sinyal | Kaldıraç | Fiyat | Aşama | Sonuç | Süre sonu hareket |
@@ -280,5 +281,6 @@ En iyi işlem: ZEC/USDT BUY 10x → +108.84$ · En kötü işlem: LTC/USDT BUY 1
 | 18.12 18:23 | LTC/USDT | BUY | 10x | 40.85 | ONAYLANDI | AÇIK | - |
 | 18.12 18:23 | SUI/USDT | BUY | 10x | 0.5715 | ONAYLANDI | AÇIK | - |
 | 18.12 18:23 | UNI/USDT | BUY | 10x | 4.08 | ONAYLANDI | AÇIK | - |
+| 18.12 18:33 | STRK/USDT | SELL | 10x | 0.04127 | ONAYLANDI | AÇIK | - |
 
 _Not: Bir günlük sonuç istatistiksel olarak çok küçük bir örnektir; şansla da yüksek/düşük çıkabilir._
