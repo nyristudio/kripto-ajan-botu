@@ -1,7 +1,7 @@
 # Sinyal Doğruluk Raporu
-Oluşturulma: 2026-12-19 01:14  |  Değerlendirme süresi: 4 saat
-Takip edilen coinler: BTC, ETH, SOL, XRP, ZEC, BNB, HYPE, EDEN, NEAR, ENA, DOGE, TRX, PEPE, MMT, INIT, WLD, ANTB, STRK, UNI, LINK
-Toplam sinyal: 216  |  Puanlanan: 187  |  Bekleyen/açık: 29
+Oluşturulma: 2026-12-19 01:16  |  Değerlendirme süresi: 4 saat
+Takip edilen coinler: BTC, ETH, SOL, XRP, ZEC, BNB, HYPE, EDEN, NEAR, ENA, DOGE, PEPE, TRX, MMT, ANTB, INIT, WLD, UNI, STRK, LINK
+Toplam sinyal: 219  |  Puanlanan: 187  |  Bekleyen/açık: 32
 
 **Genel isabet: 77/187 (%41)**
 
@@ -53,7 +53,7 @@ Her sinyal, sanal 4600$ hesabın `size_pct` kadarı teminat olarak kullanılıp 
 |---|---|---|---|
 | ONAYLANDI | 108 | 48 | -184.44 |
 | risk reddetti | 60 | 20 | +2262.46 |
-| yönetici iptal | 19 | 9 | +305.95 |
+| yönetici iptal | 19 | 9 | +306.00 |
 
 **Sadece onaylanan sinyaller uygulansaydı: 4600$ → 4415.56$ (-4.0%)**
 En iyi işlem: ZEC/USDT BUY 10x → +108.84$ · En kötü işlem: SOL/USDT SELL 10x → -147.23$
@@ -335,12 +335,12 @@ En iyi işlem: ZEC/USDT BUY 10x → +108.84$ · En kötü işlem: SOL/USDT SELL 
 | 18.12 19:29 | DOGE/USDT | BUY | 10x | 0.04724 | yönetici iptal | DOĞRU | +0.49% |
 | 18.12 19:33 | BTC/USDT | SELL | 10x | 45500 | ONAYLANDI | YANLIŞ | -0.31% |
 | 18.12 20:27 | STRK/USDT | SELL | 9x | 0.04338 | ONAYLANDI | YANLIŞ | -2.00% |
-| 18.12 21:02 | ETH/USDT | BUY | 10x | 1499.8 | yönetici iptal | DOĞRU | +1.79% |
-| 18.12 21:02 | SOL/USDT | BUY | 10x | 57.5 | yönetici iptal | DOĞRU | +1.15% |
-| 18.12 21:02 | XRP/USDT | BUY | 10x | 0.7663 | yönetici iptal | DOĞRU | +1.28% |
+| 18.12 21:02 | ETH/USDT | BUY | 10x | 1499.8 | yönetici iptal | DOĞRU | +1.82% |
+| 18.12 21:02 | SOL/USDT | BUY | 10x | 57.5 | yönetici iptal | DOĞRU | +1.13% |
+| 18.12 21:02 | XRP/USDT | BUY | 10x | 0.7663 | yönetici iptal | DOĞRU | +1.27% |
 | 18.12 21:02 | ZEC/USDT | BUY | 10x | 667.6 | yönetici iptal | DOĞRU | +1.63% |
-| 18.12 21:02 | DOGE/USDT | BUY | 10x | 0.04722 | yönetici iptal | DOĞRU | +2.01% |
-| 18.12 21:02 | EDEN/USDT | BUY | 10x | 0.08455 | yönetici iptal | YANLIŞ | -8.23% |
+| 18.12 21:02 | DOGE/USDT | BUY | 10x | 0.04722 | yönetici iptal | DOĞRU | +1.99% |
+| 18.12 21:02 | EDEN/USDT | BUY | 10x | 0.08455 | yönetici iptal | YANLIŞ | -8.30% |
 | 18.12 21:02 | INIT/USDT | BUY | 10x | 0.2688 | yönetici iptal | YANLIŞ | -1.08% |
 | 18.12 21:02 | UNI/USDT | BUY | 10x | 4.134 | yönetici iptal | DOĞRU | +6.27% |
 | 18.12 21:02 | LINK/USDT | BUY | 10x | 7.722 | yönetici iptal | DOĞRU | +1.63% |
@@ -400,5 +400,8 @@ En iyi işlem: ZEC/USDT BUY 10x → +108.84$ · En kötü işlem: SOL/USDT SELL 
 | 19.12 00:56 | SOL/USDT | BUY | 10x | 58.34 | ONAYLANDI | AÇIK | - |
 | 19.12 00:56 | LINK/USDT | BUY | 10x | 7.84 | ONAYLANDI | AÇIK | - |
 | 19.12 00:57 | DOGE/USDT | BUY | 10x | 0.04817 | risk reddetti | BEKLİYOR | - |
+| 19.12 01:16 | DOGE/USDT | BUY | 10x | 0.04817 | risk reddetti | BEKLİYOR | - |
+| 19.12 01:16 | MMT/USDT | BUY | 9x | 0.1513 | risk reddetti | BEKLİYOR | - |
+| 19.12 01:16 | WLD/USDT | BUY | 10x | 0.2351 | risk reddetti | BEKLİYOR | - |
 
 _Not: Bir günlük sonuç istatistiksel olarak çok küçük bir örnektir; şansla da yüksek/düşük çıkabilir._
