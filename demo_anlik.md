@@ -1,23 +1,23 @@
-# Anlık durum — 19.12.2026 14:42
+# Anlık durum — 19.12.2026 14:45
 
-## 💰 200$ → 168.09$ (-31.91$)
+## 💰 200$ → 167.35$ (-32.65$)
 
-- **Bugün: +21.90$** (hedef en az +9-13$, günlük zarar sınırı −0$)
-- **Binance demo hesabı (gerçek emirler, sahte para):** bakiye 4,943.93 USDT · açık pozisyon 6 · gerçekleşmemiş K/Z +1.57$
+- **Bugün: +21.16$** (hedef en az +9-13$, günlük zarar sınırı −0$)
+- **Binance demo hesabı (gerçek emirler, sahte para):** bakiye 4,943.93 USDT · açık pozisyon 6 · gerçekleşmemiş K/Z +0.99$
 - Kapanan işlemler (164 adet): **-35.00$**
-- Açık pozisyonlar (6 adet, şu an kapatılsa): **+3.09$**
+- Açık pozisyonlar (6 adet, şu an kapatılsa): **+2.35$**
 - Kasa: 165.00$ · pozisyonlarda teminat: 102.53$ · boş: 62.47$
 
 ## Açık pozisyonlar
 Yatırılan: kasadan ayrılan para. İşlem büyüklüğü: yatırılan × kaldıraç.
 | Coin | Yön | Yatırılan (teminat) | İşlem büyüklüğü | Giriş saati | Giriş | Şu an | Stop | İlk hedef | K/Z |
 |---|---|---|---|---|---|---|---|---|---|
-| XRP | LONG 10x | 24.57$ | 246$ | 11:54 | 0.7947 | 0.8 | 0.78945 | 0.8052 | +1.39$ |
-| UNI | LONG 10x | 9.50$ | 95$ | 11:54 | 4.454 | 4.483 | 4.40825 | 4.5455 | +0.52$ |
-| BTC | LONG 10x | 15.26$ | 153$ | 12:02 | 47065.8 | 47231.3 | 46790 | 47617.3 | +0.38$ |
-| ETH | LONG 10x | 6.55$ | 66$ | 12:21 | 1566.6 | 1567.38 | 1554.79 | 1590.21 | -0.03$ |
-| DOGE | LONG 10x | 3.11$ | 31$ | 12:32 | 0.05005 | 0.05037 | 0.04975 | 0.05065 | +0.17$ |
-| ZEC | SHORT 10x | 43.54$ | 435$ | 14:16 | 678.5 | 676.8 | 683.793 | 667.914 | +0.66$ |
+| XRP | LONG 10x | 24.57$ | 246$ | 11:54 | 0.7947 | 0.7991 | 0.78945 | 0.8052 | +1.11$ |
+| UNI | LONG 10x | 9.50$ | 95$ | 11:54 | 4.454 | 4.466 | 4.40825 | 4.5455 | +0.16$ |
+| BTC | LONG 10x | 15.26$ | 153$ | 12:02 | 47065.8 | 47202.3 | 46790 | 47617.3 | +0.29$ |
+| ETH | LONG 10x | 6.55$ | 66$ | 12:21 | 1566.6 | 1566.74 | 1554.79 | 1590.21 | -0.06$ |
+| DOGE | LONG 10x | 3.11$ | 31$ | 12:32 | 0.05005 | 0.0503 | 0.04975 | 0.05065 | +0.12$ |
+| ZEC | SHORT 10x | 43.54$ | 435$ | 14:16 | 678.5 | 676.7 | 683.793 | 667.914 | +0.72$ |
 
 ## Son kapanan işlemler
 | Çıkış saati | Coin | Yön | Yatırılan (teminat) | İşlem büyüklüğü | Sebep | Çıkış fiyatı | K/Z |
