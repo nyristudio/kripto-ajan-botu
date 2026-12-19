@@ -1,21 +1,21 @@
 # Sinyal Doğruluk Raporu
-Oluşturulma: 2026-12-19 20:28  |  Değerlendirme süresi: 4 saat
+Oluşturulma: 2026-12-19 20:54  |  Değerlendirme süresi: 4 saat
 Takip edilen coinler: BTC, ETH, SOL, XRP, MMT, ZEC, BNB, PEPE, HYPE, NEAR, UNI, WLD, DOGE, ENA, EDEN, INIT, SUI, STRK, LTC, ANTB
-Toplam sinyal: 434  |  Puanlanan: 414  |  Bekleyen/açık: 20
+Toplam sinyal: 438  |  Puanlanan: 416  |  Bekleyen/açık: 22
 
-**Genel isabet: 184/414 (%44)**
+**Genel isabet: 185/416 (%44)**
 
 ## Sinyal türüne göre
 | Tür | Doğru | Yanlış | İsabet |
 |---|---|---|---|
-| BUY | 171 | 183 | %48 |
-| SELL | 13 | 47 | %22 |
+| BUY | 171 | 184 | %48 |
+| SELL | 14 | 47 | %23 |
 
 ## Ekip filtresi işe yaradı mı?
 Trader'ın AL/SAT önerileri hangi aşamada kaldı ve sonradan doğru mu çıktı:
 | Aşama | Doğru | Yanlış | İsabet |
 |---|---|---|---|
-| ONAYLANDI | 109 | 146 | %43 |
+| ONAYLANDI | 110 | 147 | %43 |
 | risk reddetti | 41 | 54 | %43 |
 | kırmızı takım veto | 6 | 1 | %86 |
 | yönetici iptal | 28 | 29 | %49 |
@@ -29,12 +29,12 @@ Engellenen 159 sinyalin 84 tanesi gerçekten yanlış çıktı. Yani filtreler b
 | ADA/USDT | 2 | 4 | %33 |
 | ANTB/USDT | 3 | 3 | %50 |
 | BNB/USDT | 7 | 6 | %54 |
-| BTC/USDT | 8 | 7 | %53 |
+| BTC/USDT | 8 | 8 | %50 |
 | DOGE/USDT | 10 | 12 | %45 |
 | EDEN/USDT | 7 | 14 | %33 |
 | ENA/USDT | 11 | 10 | %52 |
 | ETH/USDT | 12 | 10 | %55 |
-| HYPE/USDT | 3 | 15 | %17 |
+| HYPE/USDT | 4 | 15 | %21 |
 | INIT/USDT | 20 | 24 | %45 |
 | LINK/USDT | 6 | 4 | %60 |
 | LISTA/USDT | 5 | 13 | %28 |
@@ -54,12 +54,12 @@ Engellenen 159 sinyalin 84 tanesi gerçekten yanlış çıktı. Yani filtreler b
 Her sinyal, sanal 4600$ hesabın `size_pct` kadarı teminat olarak kullanılıp önerilen kaldıraçla açılmış gibi hesaplanır. Komisyon dahil, fonlama ücreti hariç. Fiyatlar spot piyasadan alınır.
 | Aşama | İşlem | Kârlı | Toplam K/Z ($) |
 |---|---|---|---|
-| ONAYLANDI | 255 | 107 | -255.32 |
+| ONAYLANDI | 257 | 108 | -291.58 |
 | risk reddetti | 95 | 41 | +4125.99 |
 | kırmızı takım veto | 7 | 6 | +288.30 |
 | yönetici iptal | 57 | 27 | +713.85 |
 
-**Sadece onaylanan sinyaller uygulansaydı: 4600$ → 4344.68$ (-5.6%)**
+**Sadece onaylanan sinyaller uygulansaydı: 4600$ → 4308.42$ (-6.3%)**
 En iyi işlem: INIT/USDT BUY 10x → +492.66$ · En kötü işlem: INIT/USDT BUY 10x → -294.40$
 
 ## Canlı işlem günlüğü (Binance'ten saatine bakarak kontrol et)
@@ -294,7 +294,7 @@ En iyi işlem: INIT/USDT BUY 10x → +492.66$ · En kötü işlem: INIT/USDT BUY
 | 19.12 16:32 | EDEN/USDT | LONG (AL) | 10x | 0.07839 | 0.0768222 | 0.0815256 | 19.12 19:20 | 0.0815256 | HEDEF | +39.0% |
 | 19.12 16:38 | INIT/USDT | LONG (AL) | 9x | 0.31486 | 0.308563 | 0.327454 | 19.12 18:28 | 0.327454 | HEDEF | +35.1% |
 | 19.12 16:41 | MMT/USDT | LONG (AL) | 9x | 0.2031 | 0.199038 | 0.211224 | 19.12 16:43 | 0.199038 | STOP | -18.9% |
-| 19.12 16:44 | HYPE/USDT | SHORT (SAT) | 10x | 65.96 | 66.365 | 65.15 | açık | - | - | - |
+| 19.12 16:44 | HYPE/USDT | SHORT (SAT) | 10x | 65.96 | 66.365 | 65.15 | 19.12 20:45 | 65.54 | SÜRE DOLDU (4s) | +5.4% |
 | 19.12 16:44 | MMT/USDT | LONG (AL) | 10x | 0.198 | 0.19404 | 0.20592 | 19.12 17:11 | 0.20592 | HEDEF | +39.0% |
 | 19.12 16:44 | ANTB/USDT | SHORT (SAT) | 10x | 153.33 | 153.754 | 152.481 | 19.12 18:05 | 153.754 | STOP | -3.8% |
 | 19.12 16:53 | LISTA/USDT | LONG (AL) | 10x | 0.1108 | 0.108584 | 0.115232 | 19.12 17:00 | 0.108584 | STOP | -21.0% |
@@ -323,9 +323,11 @@ En iyi işlem: INIT/USDT BUY 10x → +492.66$ · En kötü işlem: INIT/USDT BUY
 | 19.12 20:08 | INIT/USDT | LONG (AL) | 10x | 0.33801 | 0.33125 | 0.35153 | 19.12 20:14 | 0.33125 | STOP | -21.0% |
 | 19.12 20:14 | UNI/USDT | LONG (AL) | 10x | 4.496 | 4.46 | 4.568 | 19.12 20:25 | 4.46 | STOP | -9.0% |
 | 19.12 20:20 | SOL/USDT | LONG (AL) | 10x | 59.82 | 59.489 | 60.4821 | 19.12 20:25 | 59.489 | STOP | -6.5% |
-| 19.12 20:26 | BTC/USDT | LONG (AL) | 10x | 46798.6 | 46580.3 | 47235.1 | açık | - | - | - |
+| 19.12 20:26 | BTC/USDT | LONG (AL) | 10x | 46798.6 | 46580.3 | 47235.1 | 19.12 20:34 | 46580.3 | STOP | -5.7% |
 | 19.12 20:26 | SOL/USDT | LONG (AL) | 10x | 59.47 | 59.0981 | 60.2137 | açık | - | - | - |
 | 19.12 20:27 | BNB/USDT | LONG (AL) | 10x | 450 | 447.718 | 454.564 | açık | - | - | - |
+| 19.12 20:35 | BTC/USDT | LONG (AL) | 10x | 46720.3 | 46488.3 | 47184.5 | açık | - | - | - |
+| 19.12 20:45 | MMT/USDT | LONG (AL) | 9x | 0.1837 | 0.180026 | 0.191048 | açık | - | - | - |
 
 ## Tüm sinyaller
 | Zaman | Coin | Sinyal | Kaldıraç | Fiyat | Aşama | Sonuç | Süre sonu hareket |
@@ -718,7 +720,7 @@ En iyi işlem: INIT/USDT BUY 10x → +492.66$ · En kötü işlem: INIT/USDT BUY
 | 19.12 16:32 | EDEN/USDT | BUY | 10x | 0.07839 | ONAYLANDI | DOĞRU | +4.00% |
 | 19.12 16:38 | INIT/USDT | BUY | 9x | 0.31486 | ONAYLANDI | DOĞRU | +4.00% |
 | 19.12 16:41 | MMT/USDT | BUY | 9x | 0.2031 | ONAYLANDI | YANLIŞ | -2.00% |
-| 19.12 16:44 | HYPE/USDT | SELL | 10x | 65.96 | ONAYLANDI | AÇIK | - |
+| 19.12 16:44 | HYPE/USDT | SELL | 10x | 65.96 | ONAYLANDI | DOĞRU | +0.64% |
 | 19.12 16:44 | MMT/USDT | BUY | 10x | 0.198 | ONAYLANDI | DOĞRU | +4.00% |
 | 19.12 16:44 | ANTB/USDT | SELL | 10x | 153.33 | ONAYLANDI | YANLIŞ | -0.28% |
 | 19.12 16:53 | LISTA/USDT | BUY | 10x | 0.1108 | ONAYLANDI | YANLIŞ | -2.00% |
@@ -761,8 +763,12 @@ En iyi işlem: INIT/USDT BUY 10x → +492.66$ · En kötü işlem: INIT/USDT BUY
 | 19.12 20:14 | UNI/USDT | BUY | 10x | 4.496 | ONAYLANDI | YANLIŞ | -0.80% |
 | 19.12 20:17 | LTC/USDT | SELL | 10x | 43.13 | yönetici iptal | BEKLİYOR | - |
 | 19.12 20:20 | SOL/USDT | BUY | 10x | 59.82 | ONAYLANDI | YANLIŞ | -0.55% |
-| 19.12 20:26 | BTC/USDT | BUY | 10x | 46798.6 | ONAYLANDI | AÇIK | - |
+| 19.12 20:26 | BTC/USDT | BUY | 10x | 46798.6 | ONAYLANDI | YANLIŞ | -0.47% |
 | 19.12 20:26 | SOL/USDT | BUY | 10x | 59.47 | ONAYLANDI | AÇIK | - |
 | 19.12 20:27 | BNB/USDT | BUY | 10x | 450 | ONAYLANDI | AÇIK | - |
+| 19.12 20:35 | BTC/USDT | BUY | 10x | 46720.3 | ONAYLANDI | AÇIK | - |
+| 19.12 20:35 | ANTB/USDT | SELL | 10x | 153.58 | yönetici iptal | BEKLİYOR | - |
+| 19.12 20:45 | MMT/USDT | BUY | 9x | 0.1837 | ONAYLANDI | AÇIK | - |
+| 19.12 20:45 | HYPE/USDT | SELL | 10x | 65.5 | yönetici iptal | BEKLİYOR | - |
 
 _Not: Bir günlük sonuç istatistiksel olarak çok küçük bir örnektir; şansla da yüksek/düşük çıkabilir._
