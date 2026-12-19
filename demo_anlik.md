@@ -1,26 +1,26 @@
-# Anlık durum — 19.12.2026 04:11
+# Anlık durum — 19.12.2026 04:13
 
-## 💰 200$ → 162.67$ (-37.33$)
+## 💰 200$ → 163.05$ (-36.95$)
 
-- **Bugün: +16.49$** (hedef en az +9-13$, günlük zarar sınırı −0$)
-- **Binance demo hesabı (gerçek emirler, sahte para):** bakiye 4,956.69 USDT · açık pozisyon 9 · gerçekleşmemiş K/Z +4.17$
+- **Bugün: +16.87$** (hedef en az +9-13$, günlük zarar sınırı −0$)
+- **Binance demo hesabı (gerçek emirler, sahte para):** bakiye 4,956.69 USDT · açık pozisyon 9 · gerçekleşmemiş K/Z +4.81$
 - Kapanan işlemler (108 adet): **-40.83$**
-- Açık pozisyonlar (9 adet, şu an kapatılsa): **+3.51$**
+- Açık pozisyonlar (9 adet, şu an kapatılsa): **+3.89$**
 - Kasa: 159.17$ · pozisyonlarda teminat: 106.65$ · boş: 52.52$
 
 ## Açık pozisyonlar
 Yatırılan: kasadan ayrılan para. İşlem büyüklüğü: yatırılan × kaldıraç.
 | Coin | Yön | Yatırılan (teminat) | İşlem büyüklüğü | Giriş saati | Giriş | Şu an | Stop | İlk hedef | K/Z |
 |---|---|---|---|---|---|---|---|---|---|
-| XRP | LONG 10x | 12.02$ | 120$ | 01:19 | 0.7733 | 0.7799 | 0.7673 | 0.7853 | +0.91$ |
+| XRP | LONG 10x | 12.02$ | 120$ | 01:19 | 0.7733 | 0.7793 | 0.7673 | 0.7853 | +0.81$ |
 | NEAR | LONG 10x | 8.55$ | 86$ | 01:23 | 2.355 | 2.389 | 2.33055 | 2.4039 | +1.15$ |
-| ENA | LONG 10x | 11.30$ | 113$ | 01:25 | 0.1197 | 0.1203 | 0.11775 | 0.1236 | +0.45$ |
-| WLD | LONG 10x | 5.28$ | 53$ | 01:48 | 0.2346 | 0.2373 | 0.23145 | 0.2409 | +0.55$ |
-| ZEC | LONG 10x | 12.44$ | 124$ | 02:14 | 673.7 | 683.3 | 663.425 | 694.25 | +1.65$ |
+| ENA | LONG 10x | 11.30$ | 113$ | 01:25 | 0.1197 | 0.1201 | 0.11775 | 0.1236 | +0.26$ |
+| WLD | LONG 10x | 5.28$ | 53$ | 01:48 | 0.2346 | 0.238 | 0.23145 | 0.2409 | +0.71$ |
+| ZEC | LONG 10x | 12.44$ | 124$ | 02:14 | 673.7 | 685.2 | 663.425 | 694.25 | +2.00$ |
 | BNB | LONG 10x | 9.96$ | 100$ | 03:31 | 444.8 | 447.7 | 441.939 | 450.521 | +0.55$ |
-| BTC | LONG 10x | 21.65$ | 216$ | 03:35 | 46150.1 | 46322.5 | 45750.1 | 46950.2 | +0.59$ |
-| UNI | LONG 10x | 17.56$ | 176$ | 03:35 | 4.424 | 4.377 | 4.346 | 4.58 | -2.04$ |
-| HYPE | LONG 10x | 7.89$ | 79$ | 03:59 | 66.23 | 66.04 | 65.5979 | 67.4942 | -0.31$ |
+| BTC | LONG 10x | 21.65$ | 216$ | 03:35 | 46150.1 | 46275.6 | 45750.1 | 46950.2 | +0.37$ |
+| UNI | LONG 10x | 17.56$ | 176$ | 03:35 | 4.424 | 4.384 | 4.346 | 4.58 | -1.76$ |
+| HYPE | LONG 10x | 7.89$ | 79$ | 03:59 | 66.23 | 66.12 | 65.5979 | 67.4942 | -0.21$ |
 
 ## Son kapanan işlemler
 | Çıkış saati | Coin | Yön | Yatırılan (teminat) | İşlem büyüklüğü | Sebep | Çıkış fiyatı | K/Z |
