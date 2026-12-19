@@ -1,15 +1,15 @@
 # Sinyal Doğruluk Raporu
-Oluşturulma: 2026-12-19 20:57  |  Değerlendirme süresi: 4 saat
+Oluşturulma: 2026-12-19 21:27  |  Değerlendirme süresi: 4 saat
 Takip edilen coinler: BTC, ETH, SOL, XRP, MMT, ZEC, BNB, PEPE, HYPE, NEAR, UNI, WLD, DOGE, ENA, INIT, EDEN, SUI, STRK, ADA, LTC
-Toplam sinyal: 446  |  Puanlanan: 416  |  Bekleyen/açık: 30
+Toplam sinyal: 447  |  Puanlanan: 417  |  Bekleyen/açık: 30
 
-**Genel isabet: 185/416 (%44)**
+**Genel isabet: 185/417 (%44)**
 
 ## Sinyal türüne göre
 | Tür | Doğru | Yanlış | İsabet |
 |---|---|---|---|
 | BUY | 171 | 184 | %48 |
-| SELL | 14 | 47 | %23 |
+| SELL | 14 | 48 | %23 |
 
 ## Ekip filtresi işe yaradı mı?
 Trader'ın AL/SAT önerileri hangi aşamada kaldı ve sonradan doğru mu çıktı:
@@ -18,9 +18,9 @@ Trader'ın AL/SAT önerileri hangi aşamada kaldı ve sonradan doğru mu çıkt�
 | ONAYLANDI | 110 | 147 | %43 |
 | risk reddetti | 41 | 54 | %43 |
 | kırmızı takım veto | 6 | 1 | %86 |
-| yönetici iptal | 28 | 29 | %49 |
+| yönetici iptal | 28 | 30 | %48 |
 
-Engellenen 159 sinyalin 84 tanesi gerçekten yanlış çıktı. Yani filtreler bu sinyallerin bu kadarında haklıydı.
+Engellenen 160 sinyalin 85 tanesi gerçekten yanlış çıktı. Yani filtreler bu sinyallerin bu kadarında haklıydı.
 
 ## Coin bazında
 | Coin | Doğru | Yanlış | İsabet |
@@ -46,7 +46,7 @@ Engellenen 159 sinyalin 84 tanesi gerçekten yanlış çıktı. Yani filtreler b
 | SUI/USDT | 4 | 11 | %27 |
 | TRX/USDT | 3 | 19 | %14 |
 | UNI/USDT | 11 | 1 | %92 |
-| WLD/USDT | 9 | 6 | %60 |
+| WLD/USDT | 9 | 7 | %56 |
 | XRP/USDT | 10 | 8 | %56 |
 | ZEC/USDT | 7 | 7 | %50 |
 
@@ -57,7 +57,7 @@ Her sinyal, sanal 4600$ hesabın `size_pct` kadarı teminat olarak kullanılıp 
 | ONAYLANDI | 257 | 108 | -291.58 |
 | risk reddetti | 95 | 41 | +4125.99 |
 | kırmızı takım veto | 7 | 6 | +288.30 |
-| yönetici iptal | 57 | 27 | +713.85 |
+| yönetici iptal | 58 | 27 | +520.59 |
 
 **Sadece onaylanan sinyaller uygulansaydı: 4600$ → 4308.42$ (-6.3%)**
 En iyi işlem: INIT/USDT BUY 10x → +492.66$ · En kötü işlem: INIT/USDT BUY 10x → -294.40$
@@ -728,7 +728,7 @@ En iyi işlem: INIT/USDT BUY 10x → +492.66$ · En kötü işlem: INIT/USDT BUY
 | 19.12 17:11 | MMT/USDT | BUY | 9x | 0.2059 | ONAYLANDI | DOĞRU | +4.00% |
 | 19.12 17:25 | XRP/USDT | BUY | 10x | 0.7974 | ONAYLANDI | YANLIŞ | -0.45% |
 | 19.12 17:25 | MMT/USDT | BUY | 9x | 0.213 | ONAYLANDI | YANLIŞ | -2.00% |
-| 19.12 17:25 | WLD/USDT | SELL | 10x | 0.2558 | yönetici iptal | BEKLİYOR | - |
+| 19.12 17:25 | WLD/USDT | SELL | 10x | 0.2558 | yönetici iptal | YANLIŞ | +2.74% |
 | 19.12 17:25 | SUI/USDT | BUY | 10x | 0.609 | ONAYLANDI | YANLIŞ | -0.67% |
 | 19.12 17:47 | MMT/USDT | BUY | 9x | 0.2087 | ONAYLANDI | YANLIŞ | -2.00% |
 | 19.12 17:53 | MMT/USDT | BUY | 9x | 0.2028 | ONAYLANDI | YANLIŞ | -2.00% |
@@ -778,5 +778,6 @@ En iyi işlem: INIT/USDT BUY 10x → +492.66$ · En kötü işlem: INIT/USDT BUY
 | 19.12 20:56 | EDEN/USDT | SELL | 9x | 0.07783 | yönetici iptal | BEKLİYOR | - |
 | 19.12 20:56 | ADA/USDT | SELL | 10x | 0.1327 | yönetici iptal | BEKLİYOR | - |
 | 19.12 20:56 | LTC/USDT | SELL | 10x | 43.11 | yönetici iptal | BEKLİYOR | - |
+| 19.12 21:17 | SUI/USDT | SELL | 10x | 0.5978 | yönetici iptal | BEKLİYOR | - |
 
 _Not: Bir günlük sonuç istatistiksel olarak çok küçük bir örnektir; şansla da yüksek/düşük çıkabilir._
