@@ -1,26 +1,26 @@
-# Anlık durum — 20.12.2026 01:23
+# Anlık durum — 20.12.2026 01:25
 
-## 💰 200$ → 140.80$ (-59.20$)
+## 💰 200$ → 140.52$ (-59.48$)
 
-- **Bugün: +3.44$** (hedef en az +9-13$, günlük zarar sınırı −0$)
-- **Binance demo hesabı (gerçek emirler, sahte para):** bakiye 4,874.16 USDT · açık pozisyon 9 · gerçekleşmemiş K/Z -2.07$
+- **Bugün: +3.16$** (hedef en az +9-13$, günlük zarar sınırı −0$)
+- **Binance demo hesabı (gerçek emirler, sahte para):** bakiye 4,874.16 USDT · açık pozisyon 9 · gerçekleşmemiş K/Z -2.87$
 - Kapanan işlemler (230 adet): **-61.01$**
-- Açık pozisyonlar (9 adet, şu an kapatılsa): **+1.81$**
+- Açık pozisyonlar (9 adet, şu an kapatılsa): **+1.53$**
 - Kasa: 138.99$ · pozisyonlarda teminat: 114.73$ · boş: 24.26$
 
 ## Açık pozisyonlar
 Yatırılan: kasadan ayrılan para. İşlem büyüklüğü: yatırılan × kaldıraç.
 | Coin | Yön | Yatırılan (teminat) | İşlem büyüklüğü | Giriş saati | Giriş | Şu an | Stop | İlk hedef | K/Z |
 |---|---|---|---|---|---|---|---|---|---|
-| UNI | LONG 10x | 17.14$ | 171$ | 22:30 | 4.485 | 4.541 | 4.4496 | 4.5558 | +1.97$ |
-| WLD | LONG 10x | 7.54$ | 75$ | 00:06 | 0.2618 | 0.2608 | 0.25805 | 0.2693 | -0.36$ |
+| UNI | LONG 10x | 17.14$ | 171$ | 22:30 | 4.485 | 4.539 | 4.4496 | 4.5558 | +1.89$ |
+| WLD | LONG 10x | 7.54$ | 75$ | 00:06 | 0.2618 | 0.2613 | 0.25805 | 0.2693 | -0.22$ |
 | SOL | SHORT 10x | 11.82$ | 118$ | 00:09 | 60.31 | 60.19 | 60.6444 | 59.6413 | +0.12$ |
-| NEAR | SHORT 10x | 11.82$ | 118$ | 00:09 | 2.421 | 2.433 | 2.4417 | 2.3796 | -0.70$ |
-| STRK | SHORT 10x | 17.51$ | 175$ | 00:40 | 0.04516 | 0.0446 | 0.04576 | 0.04396 | +2.00$ |
-| ZEC | LONG 10x | 12.05$ | 120$ | 00:44 | 688.7 | 685.1 | 682.443 | 701.214 | -0.75$ |
+| NEAR | SHORT 10x | 11.82$ | 118$ | 00:09 | 2.421 | 2.437 | 2.4417 | 2.3796 | -0.90$ |
+| STRK | SHORT 10x | 17.51$ | 175$ | 00:40 | 0.04516 | 0.04456 | 0.04576 | 0.04396 | +2.15$ |
+| ZEC | LONG 10x | 12.05$ | 120$ | 00:44 | 688.7 | 684.1 | 682.443 | 701.214 | -0.93$ |
 | BNB | SHORT 10x | 15.26$ | 153$ | 00:48 | 455.4 | 455.1 | 457.425 | 451.35 | -0.05$ |
-| DOGE | SHORT 10x | 12.08$ | 121$ | 00:50 | 0.05009 | 0.05016 | 0.05039 | 0.04949 | -0.29$ |
-| INIT | SHORT 9x | 9.51$ | 86$ | 01:07 | 0.29509 | 0.29519 | 0.300992 | 0.283286 | -0.11$ |
+| DOGE | SHORT 10x | 12.08$ | 121$ | 00:50 | 0.05009 | 0.05021 | 0.05039 | 0.04949 | -0.41$ |
+| INIT | SHORT 9x | 9.51$ | 86$ | 01:07 | 0.29509 | 0.29523 | 0.300992 | 0.283286 | -0.13$ |
 
 ## Son kapanan işlemler
 | Çıkış saati | Coin | Yön | Yatırılan (teminat) | İşlem büyüklüğü | Sebep | Çıkış fiyatı | K/Z |
