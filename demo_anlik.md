@@ -1,23 +1,23 @@
-# Anlık durum — 19.12.2026 20:43
+# Anlık durum — 19.12.2026 20:46
 
-## 💰 200$ → 136.03$ (-63.97$)
+## 💰 200$ → 136.93$ (-63.07$)
 
-- **Bugün: -10.16$** (hedef en az +9-13$, günlük zarar sınırı −0$)
-- **Binance demo hesabı (gerçek emirler, sahte para):** bakiye 4,882.54 USDT · açık pozisyon 6 · gerçekleşmemiş K/Z -0.54$
+- **Bugün: -9.26$** (hedef en az +9-13$, günlük zarar sınırı −0$)
+- **Binance demo hesabı (gerçek emirler, sahte para):** bakiye 4,882.54 USDT · açık pozisyon 6 · gerçekleşmemiş K/Z +0.45$
 - Kapanan işlemler (206 adet): **-64.67$**
-- Açık pozisyonlar (6 adet, şu an kapatılsa): **+0.71$**
+- Açık pozisyonlar (6 adet, şu an kapatılsa): **+1.61$**
 - Kasa: 135.32$ · pozisyonlarda teminat: 119.18$ · boş: 16.14$
 
 ## Açık pozisyonlar
 Yatırılan: kasadan ayrılan para. İşlem büyüklüğü: yatırılan × kaldıraç.
 | Coin | Yön | Yatırılan (teminat) | İşlem büyüklüğü | Giriş saati | Giriş | Şu an | Stop | İlk hedef | K/Z |
 |---|---|---|---|---|---|---|---|---|---|
-| HYPE | SHORT 10x | 24.45$ | 244$ | 16:46 | 66.02 | 65.54 | 66.426 | 65.2079 | +1.53$ |
-| ENA | LONG 10x | 20.09$ | 201$ | 19:02 | 0.1254 | 0.125 | 0.1236 | 0.129 | -0.84$ |
-| STRK | LONG 10x | 11.20$ | 112$ | 19:02 | 0.04565 | 0.04558 | 0.04475 | 0.04745 | -0.28$ |
-| BTC | LONG 10x | 27.80$ | 278$ | 20:26 | 46767.5 | 46888.2 | 46541.1 | 47220.2 | +0.44$ |
+| HYPE | SHORT 10x | 24.45$ | 244$ | 16:46 | 66.02 | 65.5 | 66.426 | 65.2079 | +1.68$ |
+| ENA | LONG 10x | 20.09$ | 201$ | 19:02 | 0.1254 | 0.1252 | 0.1236 | 0.129 | -0.52$ |
+| STRK | LONG 10x | 11.20$ | 112$ | 19:02 | 0.04565 | 0.04579 | 0.04475 | 0.04745 | +0.23$ |
+| BTC | LONG 10x | 27.80$ | 278$ | 20:26 | 46767.5 | 46871 | 46541.1 | 47220.2 | +0.34$ |
 | SOL | LONG 10x | 27.80$ | 278$ | 20:26 | 59.47 | 59.49 | 59.0844 | 60.2413 | -0.18$ |
-| BNB | LONG 10x | 7.84$ | 78$ | 20:26 | 450.3 | 451 | 448.018 | 454.864 | +0.04$ |
+| BNB | LONG 10x | 7.84$ | 78$ | 20:26 | 450.3 | 451.1 | 448.018 | 454.864 | +0.06$ |
 
 ## Son kapanan işlemler
 | Çıkış saati | Coin | Yön | Yatırılan (teminat) | İşlem büyüklüğü | Sebep | Çıkış fiyatı | K/Z |
