@@ -1,6 +1,6 @@
 # Sinyal Doğruluk Raporu
-Oluşturulma: 2026-12-19 06:08  |  Değerlendirme süresi: 4 saat
-Takip edilen coinler: BTC, ETH, SOL, XRP, ZEC, BNB, HYPE, EDEN, PEPE, NEAR, ENA, DOGE, MMT, UNI, ANTB, INIT, TRX, WLD, STRK, LISTA
+Oluşturulma: 2026-12-19 06:10  |  Değerlendirme süresi: 4 saat
+Takip edilen coinler: BTC, ETH, SOL, XRP, ZEC, BNB, HYPE, EDEN, PEPE, NEAR, ENA, DOGE, MMT, UNI, ANTB, INIT, WLD, STRK, TRX, LISTA
 Toplam sinyal: 274  |  Puanlanan: 251  |  Bekleyen/açık: 23
 
 **Genel isabet: 115/251 (%46)**
@@ -455,7 +455,7 @@ En iyi işlem: EDEN/USDT SELL 10x → +417.60$ · En kötü işlem: EDEN/USDT SE
 | 19.12 01:48 | INIT/USDT | BUY | 10x | 0.26917 | ONAYLANDI | DOĞRU | +4.00% |
 | 19.12 01:52 | ZEC/USDT | BUY | 10x | 679.6 | ONAYLANDI | DOĞRU | +0.01% |
 | 19.12 01:52 | WLD/USDT | BUY | 10x | 0.2346 | ONAYLANDI | DOĞRU | +2.81% |
-| 19.12 02:00 | HYPE/USDT | BUY | 10x | 66.56 | risk reddetti | YANLIŞ | -0.48% |
+| 19.12 02:00 | HYPE/USDT | BUY | 10x | 66.56 | risk reddetti | YANLIŞ | -0.41% |
 | 19.12 02:00 | EDEN/USDT | SELL | 9x | 0.07898 | ONAYLANDI | DOĞRU | +4.00% |
 | 19.12 02:16 | ETH/USDT | BUY | 10x | 1517.29 | risk reddetti | BEKLİYOR | - |
 | 19.12 02:16 | EDEN/USDT | SELL | 9x | 0.07623 | ONAYLANDI | YANLIŞ | -2.00% |
