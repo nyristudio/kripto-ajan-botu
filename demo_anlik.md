@@ -1,24 +1,24 @@
-# Anlık durum — 20.12.2026 01:48
+# Anlık durum — 20.12.2026 01:51
 
-## 💰 200$ → 144.97$ (-55.03$)
+## 💰 200$ → 144.77$ (-55.23$)
 
-- **Bugün: +7.62$** (hedef en az +9-13$, günlük zarar sınırı −0$)
-- **Binance demo hesabı (gerçek emirler, sahte para):** bakiye 4,880.30 USDT · açık pozisyon 8 · gerçekleşmemiş K/Z -8.95$
+- **Bugün: +7.42$** (hedef en az +9-13$, günlük zarar sınırı −0$)
+- **Binance demo hesabı (gerçek emirler, sahte para):** bakiye 4,880.30 USDT · açık pozisyon 8 · gerçekleşmemiş K/Z -9.02$
 - Kapanan işlemler (233 adet): **-55.21$**
-- Açık pozisyonlar (8 adet, şu an kapatılsa): **+0.18$**
+- Açık pozisyonlar (8 adet, şu an kapatılsa): **-0.01$**
 - Kasa: 144.79$ · pozisyonlarda teminat: 81.15$ · boş: 63.64$
 
 ## Açık pozisyonlar
 Yatırılan: kasadan ayrılan para. İşlem büyüklüğü: yatırılan × kaldıraç.
 | Coin | Yön | Yatırılan (teminat) | İşlem büyüklüğü | Giriş saati | Giriş | Şu an | Stop | İlk hedef | K/Z |
 |---|---|---|---|---|---|---|---|---|---|
-| WLD | LONG 10x | 7.54$ | 75$ | 00:06 | 0.2618 | 0.2623 | 0.25805 | 0.2693 | +0.07$ |
-| SOL | SHORT 10x | 11.82$ | 118$ | 00:09 | 60.31 | 60.24 | 60.6444 | 59.6413 | +0.02$ |
-| NEAR | SHORT 10x | 11.82$ | 118$ | 00:09 | 2.421 | 2.433 | 2.4417 | 2.3796 | -0.70$ |
-| BNB | SHORT 10x | 15.26$ | 153$ | 00:48 | 455.4 | 454.3 | 457.425 | 451.35 | +0.22$ |
-| DOGE | SHORT 10x | 12.08$ | 121$ | 00:50 | 0.05009 | 0.05019 | 0.05039 | 0.04949 | -0.36$ |
-| INIT | SHORT 9x | 9.51$ | 86$ | 01:07 | 0.29509 | 0.29142 | 0.300992 | 0.283286 | +0.98$ |
-| SUI | SHORT 10x | 8.75$ | 88$ | 01:31 | 0.6118 | 0.6114 | 0.61585 | 0.6037 | -0.03$ |
+| WLD | LONG 10x | 7.54$ | 75$ | 00:06 | 0.2618 | 0.2627 | 0.25805 | 0.2693 | +0.18$ |
+| SOL | SHORT 10x | 11.82$ | 118$ | 00:09 | 60.31 | 60.27 | 60.6444 | 59.6413 | -0.04$ |
+| NEAR | SHORT 10x | 11.82$ | 118$ | 00:09 | 2.421 | 2.438 | 2.4417 | 2.3796 | -0.95$ |
+| BNB | SHORT 10x | 15.26$ | 153$ | 00:48 | 455.4 | 454.7 | 457.425 | 451.35 | +0.08$ |
+| DOGE | SHORT 10x | 12.08$ | 121$ | 00:50 | 0.05009 | 0.05021 | 0.05039 | 0.04949 | -0.41$ |
+| INIT | SHORT 9x | 9.51$ | 86$ | 01:07 | 0.29509 | 0.29067 | 0.300992 | 0.283286 | +1.20$ |
+| SUI | SHORT 10x | 8.75$ | 88$ | 01:31 | 0.6118 | 0.6117 | 0.61585 | 0.6037 | -0.07$ |
 | STRK | SHORT 10x | 4.37$ | 44$ | 01:32 | 0.04401 | 0.04397 | 0.04461 | 0.04281 | -0.00$ |
 
 ## Son kapanan işlemler
