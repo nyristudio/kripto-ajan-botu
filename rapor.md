@@ -1,26 +1,26 @@
 # Sinyal Doğruluk Raporu
-Oluşturulma: 2026-12-19 13:00  |  Değerlendirme süresi: 4 saat
-Takip edilen coinler: BTC, ETH, SOL, XRP, ZEC, BNB, HYPE, EDEN, PEPE, NEAR, DOGE, ENA, MMT, UNI, WLD, INIT, ANTB, LISTA, STRK, TRX
-Toplam sinyal: 337  |  Puanlanan: 310  |  Bekleyen/açık: 27
+Oluşturulma: 2026-12-19 13:02  |  Değerlendirme süresi: 4 saat
+Takip edilen coinler: BTC, ETH, SOL, XRP, ZEC, BNB, HYPE, EDEN, PEPE, NEAR, MMT, DOGE, ENA, UNI, WLD, INIT, ANTB, STRK, LISTA, SUI
+Toplam sinyal: 337  |  Puanlanan: 312  |  Bekleyen/açık: 25
 
-**Genel isabet: 145/310 (%47)**
+**Genel isabet: 146/312 (%47)**
 
 ## Sinyal türüne göre
 | Tür | Doğru | Yanlış | İsabet |
 |---|---|---|---|
-| BUY | 136 | 125 | %52 |
+| BUY | 137 | 126 | %52 |
 | SELL | 9 | 40 | %18 |
 
 ## Ekip filtresi işe yaradı mı?
 Trader'ın AL/SAT önerileri hangi aşamada kaldı ve sonradan doğru mu çıktı:
 | Aşama | Doğru | Yanlış | İsabet |
 |---|---|---|---|
-| ONAYLANDI | 89 | 103 | %46 |
+| ONAYLANDI | 89 | 104 | %46 |
 | risk reddetti | 38 | 49 | %44 |
-| kırmızı takım veto | 1 | 0 | %100 |
+| kırmızı takım veto | 2 | 0 | %100 |
 | yönetici iptal | 17 | 13 | %57 |
 
-Engellenen 118 sinyalin 62 tanesi gerçekten yanlış çıktı. Yani filtreler bu sinyallerin bu kadarında haklıydı.
+Engellenen 119 sinyalin 62 tanesi gerçekten yanlış çıktı. Yani filtreler bu sinyallerin bu kadarında haklıydı.
 
 ## Coin bazında
 | Coin | Doğru | Yanlış | İsabet |
@@ -33,14 +33,14 @@ Engellenen 118 sinyalin 62 tanesi gerçekten yanlış çıktı. Yani filtreler b
 | DOGE/USDT | 10 | 9 | %53 |
 | EDEN/USDT | 5 | 12 | %29 |
 | ENA/USDT | 8 | 8 | %50 |
-| ETH/USDT | 10 | 5 | %67 |
+| ETH/USDT | 11 | 5 | %69 |
 | HYPE/USDT | 2 | 13 | %13 |
 | INIT/USDT | 13 | 14 | %48 |
 | LINK/USDT | 6 | 4 | %60 |
 | LISTA/USDT | 3 | 7 | %30 |
 | LTC/USDT | 7 | 1 | %88 |
 | MMT/USDT | 7 | 13 | %35 |
-| NEAR/USDT | 6 | 7 | %46 |
+| NEAR/USDT | 6 | 8 | %43 |
 | SOL/USDT | 6 | 8 | %43 |
 | STRK/USDT | 7 | 6 | %54 |
 | SUI/USDT | 4 | 6 | %40 |
@@ -54,12 +54,12 @@ Engellenen 118 sinyalin 62 tanesi gerçekten yanlış çıktı. Yani filtreler b
 Her sinyal, sanal 4600$ hesabın `size_pct` kadarı teminat olarak kullanılıp önerilen kaldıraçla açılmış gibi hesaplanır. Komisyon dahil, fonlama ücreti hariç. Fiyatlar spot piyasadan alınır.
 | Aşama | İşlem | Kârlı | Toplam K/Z ($) |
 |---|---|---|---|
-| ONAYLANDI | 192 | 87 | +146.87 |
+| ONAYLANDI | 193 | 87 | +101.32 |
 | risk reddetti | 87 | 38 | +4039.91 |
-| kırmızı takım veto | 1 | 1 | +106.32 |
+| kırmızı takım veto | 2 | 2 | +186.91 |
 | yönetici iptal | 30 | 17 | +731.18 |
 
-**Sadece onaylanan sinyaller uygulansaydı: 4600$ → 4746.87$ (+3.2%)**
+**Sadece onaylanan sinyaller uygulansaydı: 4600$ → 4701.32$ (+2.2%)**
 En iyi işlem: EDEN/USDT SELL 10x → +417.60$ · En kötü işlem: LISTA/USDT SELL 10x → -277.17$
 
 ## Canlı işlem günlüğü (Binance'ten saatine bakarak kontrol et)
@@ -564,8 +564,8 @@ En iyi işlem: EDEN/USDT SELL 10x → +417.60$ · En kötü işlem: LISTA/USDT S
 | 19.12 08:16 | XRP/USDT | BUY | 10x | 0.7912 | ONAYLANDI | DOĞRU | +1.10% |
 | 19.12 08:16 | ZEC/USDT | BUY | 10x | 683.6 | ONAYLANDI | YANLIŞ | -0.42% |
 | 19.12 08:49 | EDEN/USDT | SELL | 9x | 0.0744 | ONAYLANDI | YANLIŞ | -2.00% |
-| 19.12 09:02 | ETH/USDT | BUY | 10x | 1566.73 | kırmızı takım veto | BEKLİYOR | - |
-| 19.12 09:02 | NEAR/USDT | BUY | 10x | 2.445 | ONAYLANDI | AÇIK | - |
+| 19.12 09:02 | ETH/USDT | BUY | 10x | 1566.73 | kırmızı takım veto | DOĞRU | -0.05% |
+| 19.12 09:02 | NEAR/USDT | BUY | 10x | 2.445 | ONAYLANDI | YANLIŞ | -0.65% |
 | 19.12 09:02 | MMT/USDT | BUY | 10x | 0.1663 | ONAYLANDI | YANLIŞ | -2.00% |
 | 19.12 09:02 | LISTA/USDT | SELL | 10x | 0.1067 | ONAYLANDI | YANLIŞ | -2.00% |
 | 19.12 09:28 | ETH/USDT | BUY | 10x | 1562.87 | kırmızı takım veto | BEKLİYOR | - |
