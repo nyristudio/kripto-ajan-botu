@@ -1,21 +1,21 @@
 # Sinyal Doğruluk Raporu
-Oluşturulma: 2026-12-19 13:33  |  Değerlendirme süresi: 4 saat
+Oluşturulma: 2026-12-19 14:00  |  Değerlendirme süresi: 4 saat
 Takip edilen coinler: BTC, ETH, SOL, XRP, ZEC, BNB, HYPE, EDEN, PEPE, NEAR, MMT, DOGE, ENA, UNI, WLD, INIT, ANTB, STRK, LISTA, SUI
-Toplam sinyal: 344  |  Puanlanan: 319  |  Bekleyen/açık: 25
+Toplam sinyal: 349  |  Puanlanan: 321  |  Bekleyen/açık: 28
 
-**Genel isabet: 151/319 (%47)**
+**Genel isabet: 152/321 (%47)**
 
 ## Sinyal türüne göre
 | Tür | Doğru | Yanlış | İsabet |
 |---|---|---|---|
-| BUY | 142 | 127 | %53 |
-| SELL | 9 | 41 | %18 |
+| BUY | 142 | 128 | %53 |
+| SELL | 10 | 41 | %20 |
 
 ## Ekip filtresi işe yaradı mı?
 Trader'ın AL/SAT önerileri hangi aşamada kaldı ve sonradan doğru mu çıktı:
 | Aşama | Doğru | Yanlış | İsabet |
 |---|---|---|---|
-| ONAYLANDI | 90 | 106 | %46 |
+| ONAYLANDI | 91 | 107 | %46 |
 | risk reddetti | 41 | 49 | %46 |
 | kırmızı takım veto | 3 | 0 | %100 |
 | yönetici iptal | 17 | 13 | %57 |
@@ -37,12 +37,12 @@ Engellenen 123 sinyalin 62 tanesi gerçekten yanlış çıktı. Yani filtreler b
 | HYPE/USDT | 2 | 13 | %13 |
 | INIT/USDT | 14 | 14 | %50 |
 | LINK/USDT | 6 | 4 | %60 |
-| LISTA/USDT | 3 | 8 | %27 |
+| LISTA/USDT | 4 | 8 | %33 |
 | LTC/USDT | 7 | 1 | %88 |
 | MMT/USDT | 8 | 13 | %38 |
 | NEAR/USDT | 6 | 8 | %43 |
 | SOL/USDT | 6 | 9 | %40 |
-| STRK/USDT | 7 | 6 | %54 |
+| STRK/USDT | 7 | 7 | %50 |
 | SUI/USDT | 4 | 6 | %40 |
 | TRX/USDT | 2 | 18 | %10 |
 | UNI/USDT | 9 | 0 | %100 |
@@ -54,12 +54,12 @@ Engellenen 123 sinyalin 62 tanesi gerçekten yanlış çıktı. Yani filtreler b
 Her sinyal, sanal 4600$ hesabın `size_pct` kadarı teminat olarak kullanılıp önerilen kaldıraçla açılmış gibi hesaplanır. Komisyon dahil, fonlama ücreti hariç. Fiyatlar spot piyasadan alınır.
 | Aşama | İşlem | Kârlı | Toplam K/Z ($) |
 |---|---|---|---|
-| ONAYLANDI | 196 | 88 | -86.99 |
+| ONAYLANDI | 198 | 89 | +265.90 |
 | risk reddetti | 90 | 41 | +4569.49 |
 | kırmızı takım veto | 3 | 3 | +260.87 |
 | yönetici iptal | 30 | 17 | +731.18 |
 
-**Sadece onaylanan sinyaller uygulansaydı: 4600$ → 4513.01$ (-1.9%)**
+**Sadece onaylanan sinyaller uygulansaydı: 4600$ → 4865.90$ (+5.8%)**
 En iyi işlem: EDEN/USDT SELL 10x → +417.60$ · En kötü işlem: LISTA/USDT SELL 10x → -277.17$
 
 ## Canlı işlem günlüğü (Binance'ten saatine bakarak kontrol et)
@@ -263,11 +263,13 @@ En iyi işlem: EDEN/USDT SELL 10x → +417.60$ · En kötü işlem: LISTA/USDT S
 | 19.12 12:12 | BNB/USDT | LONG (AL) | 10x | 454.6 | 452.161 | 459.477 | açık | - | - | - |
 | 19.12 12:12 | EDEN/USDT | LONG (AL) | 9x | 0.08306 | 0.0813988 | 0.0863824 | 19.12 12:33 | 0.0813988 | STOP | -18.9% |
 | 19.12 12:12 | UNI/USDT | LONG (AL) | 10x | 4.444 | 4.3969 | 4.5382 | açık | - | - | - |
-| 19.12 12:12 | STRK/USDT | LONG (AL) | 10x | 0.04618 | 0.0452564 | 0.0480272 | açık | - | - | - |
+| 19.12 12:12 | STRK/USDT | LONG (AL) | 10x | 0.04618 | 0.0452564 | 0.0480272 | 19.12 13:33 | 0.0452564 | STOP | -21.0% |
 | 19.12 12:17 | DOGE/USDT | LONG (AL) | 10x | 0.05014 | 0.04984 | 0.05074 | açık | - | - | - |
 | 19.12 12:17 | INIT/USDT | LONG (AL) | 10x | 0.31154 | 0.305309 | 0.324002 | 19.12 12:22 | 0.305309 | STOP | -21.0% |
 | 19.12 12:17 | ANTB/USDT | LONG (AL) | 10x | 153.85 | 153.269 | 155.011 | açık | - | - | - |
 | 19.12 12:41 | LISTA/USDT | SHORT (SAT) | 9x | 0.105 | 0.1071 | 0.1008 | 19.12 13:04 | 0.1071 | STOP | -18.9% |
+| 19.12 13:35 | LISTA/USDT | SHORT (SAT) | 9x | 0.105 | 0.1071 | 0.1008 | 19.12 13:50 | 0.1008 | HEDEF | +35.1% |
+| 19.12 13:51 | LISTA/USDT | SHORT (SAT) | 10x | 0.1012 | 0.103224 | 0.097152 | açık | - | - | - |
 
 ## Tüm sinyaller
 | Zaman | Coin | Sinyal | Kaldıraç | Fiyat | Aşama | Sonuç | Süre sonu hareket |
@@ -599,7 +601,7 @@ En iyi işlem: EDEN/USDT SELL 10x → +417.60$ · En kötü işlem: LISTA/USDT S
 | 19.12 12:12 | BNB/USDT | BUY | 10x | 454.6 | ONAYLANDI | AÇIK | - |
 | 19.12 12:12 | EDEN/USDT | BUY | 9x | 0.08306 | ONAYLANDI | YANLIŞ | -2.00% |
 | 19.12 12:12 | UNI/USDT | BUY | 10x | 4.444 | ONAYLANDI | AÇIK | - |
-| 19.12 12:12 | STRK/USDT | BUY | 10x | 0.04618 | ONAYLANDI | AÇIK | - |
+| 19.12 12:12 | STRK/USDT | BUY | 10x | 0.04618 | ONAYLANDI | YANLIŞ | -2.00% |
 | 19.12 12:17 | DOGE/USDT | BUY | 10x | 0.05014 | ONAYLANDI | AÇIK | - |
 | 19.12 12:17 | INIT/USDT | BUY | 10x | 0.31154 | ONAYLANDI | YANLIŞ | -2.00% |
 | 19.12 12:17 | ANTB/USDT | BUY | 10x | 153.85 | ONAYLANDI | AÇIK | - |
@@ -616,5 +618,10 @@ En iyi işlem: EDEN/USDT SELL 10x → +417.60$ · En kötü işlem: LISTA/USDT S
 | 19.12 13:12 | ETH/USDT | BUY | 10x | 1568.56 | yönetici iptal | BEKLİYOR | - |
 | 19.12 13:29 | ENA/USDT | BUY | 10x | 0.1245 | yönetici iptal | BEKLİYOR | - |
 | 19.12 13:33 | ZEC/USDT | BUY | 10x | 675.8 | yönetici iptal | BEKLİYOR | - |
+| 19.12 13:35 | LISTA/USDT | SELL | 9x | 0.105 | ONAYLANDI | DOĞRU | +4.00% |
+| 19.12 13:46 | STRK/USDT | BUY | 10x | 0.04617 | yönetici iptal | BEKLİYOR | - |
+| 19.12 13:50 | WLD/USDT | BUY | 9x | 0.2558 | yönetici iptal | BEKLİYOR | - |
+| 19.12 13:51 | LISTA/USDT | SELL | 10x | 0.1012 | ONAYLANDI | AÇIK | - |
+| 19.12 13:56 | BTC/USDT | BUY | 10x | 47081 | kırmızı takım veto | BEKLİYOR | - |
 
 _Not: Bir günlük sonuç istatistiksel olarak çok küçük bir örnektir; şansla da yüksek/düşük çıkabilir._
