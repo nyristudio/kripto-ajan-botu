@@ -1,22 +1,22 @@
-# Anlık durum — 19.12.2026 20:20
+# Anlık durum — 19.12.2026 20:23
 
-## 💰 200$ → 139.35$ (-60.65$)
+## 💰 200$ → 140.26$ (-59.74$)
 
-- **Bugün: -6.84$** (hedef en az +9-13$, günlük zarar sınırı −0$)
-- **Binance demo hesabı (gerçek emirler, sahte para):** bakiye 4,887.79 USDT · açık pozisyon 5 · gerçekleşmemiş K/Z +0.27$
+- **Bugün: -5.93$** (hedef en az +9-13$, günlük zarar sınırı −0$)
+- **Binance demo hesabı (gerçek emirler, sahte para):** bakiye 4,887.79 USDT · açık pozisyon 5 · gerçekleşmemiş K/Z +0.91$
 - Kapanan işlemler (203 adet): **-60.75$**
-- Açık pozisyonlar (5 adet, şu an kapatılsa): **+0.10$**
+- Açık pozisyonlar (5 adet, şu an kapatılsa): **+1.01$**
 - Kasa: 139.25$ · pozisyonlarda teminat: 75.31$ · boş: 63.94$
 
 ## Açık pozisyonlar
 Yatırılan: kasadan ayrılan para. İşlem büyüklüğü: yatırılan × kaldıraç.
 | Coin | Yön | Yatırılan (teminat) | İşlem büyüklüğü | Giriş saati | Giriş | Şu an | Stop | İlk hedef | K/Z |
 |---|---|---|---|---|---|---|---|---|---|
-| HYPE | SHORT 10x | 24.45$ | 244$ | 16:46 | 66.02 | 65.74 | 66.426 | 65.2079 | +0.79$ |
-| DOGE | LONG 10x | 5.14$ | 51$ | 18:15 | 0.05016 | 0.04997 | 0.04986 | 0.05076 | -0.25$ |
-| ENA | LONG 10x | 20.09$ | 201$ | 19:02 | 0.1254 | 0.1254 | 0.1236 | 0.129 | -0.20$ |
-| STRK | LONG 10x | 11.20$ | 112$ | 19:02 | 0.04565 | 0.04564 | 0.04475 | 0.04745 | -0.14$ |
-| UNI | LONG 10x | 14.43$ | 144$ | 19:56 | 4.499 | 4.5 | 4.4633 | 4.5704 | -0.11$ |
+| HYPE | SHORT 10x | 24.45$ | 244$ | 16:46 | 66.02 | 65.79 | 66.426 | 65.2079 | +0.61$ |
+| DOGE | LONG 10x | 5.14$ | 51$ | 18:15 | 0.05016 | 0.05 | 0.04986 | 0.05076 | -0.22$ |
+| ENA | LONG 10x | 20.09$ | 201$ | 19:02 | 0.1254 | 0.1259 | 0.1236 | 0.129 | +0.60$ |
+| STRK | LONG 10x | 11.20$ | 112$ | 19:02 | 0.04565 | 0.04576 | 0.04475 | 0.04745 | +0.16$ |
+| UNI | LONG 10x | 14.43$ | 144$ | 19:56 | 4.499 | 4.499 | 4.4633 | 4.5704 | -0.14$ |
 
 ## Son kapanan işlemler
 | Çıkış saati | Coin | Yön | Yatırılan (teminat) | İşlem büyüklüğü | Sebep | Çıkış fiyatı | K/Z |
