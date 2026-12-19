@@ -1,26 +1,26 @@
-# Anlık durum — 19.12.2026 06:55
+# Anlık durum — 19.12.2026 06:58
 
-## 💰 200$ → 188.16$ (-11.84$)
+## 💰 200$ → 188.73$ (-11.27$)
 
-- **Bugün: +41.97$** (hedef en az +9-13$, günlük zarar sınırı −0$)
-- **Binance demo hesabı (gerçek emirler, sahte para):** bakiye 4,973.67 USDT · açık pozisyon 9 · gerçekleşmemiş K/Z +4.14$
+- **Bugün: +42.54$** (hedef en az +9-13$, günlük zarar sınırı −0$)
+- **Binance demo hesabı (gerçek emirler, sahte para):** bakiye 4,973.67 USDT · açık pozisyon 9 · gerçekleşmemiş K/Z +4.79$
 - Kapanan işlemler (122 adet): **-15.58$**
-- Açık pozisyonlar (9 adet, şu an kapatılsa): **+3.74$**
+- Açık pozisyonlar (9 adet, şu an kapatılsa): **+4.31$**
 - Kasa: 184.42$ · pozisyonlarda teminat: 145.33$ · boş: 39.09$
 
 ## Açık pozisyonlar
 Yatırılan: kasadan ayrılan para. İşlem büyüklüğü: yatırılan × kaldıraç.
 | Coin | Yön | Yatırılan (teminat) | İşlem büyüklüğü | Giriş saati | Giriş | Şu an | Stop | İlk hedef | K/Z |
 |---|---|---|---|---|---|---|---|---|---|
-| UNI | LONG 10x | 17.56$ | 176$ | 03:35 | 4.424 | 4.457 | 4.346 | 4.58 | +1.13$ |
-| HYPE | LONG 10x | 7.89$ | 79$ | 03:59 | 66.23 | 66.54 | 65.5979 | 67.4942 | +0.29$ |
-| SOL | LONG 10x | 4.77$ | 48$ | 04:15 | 59.02 | 59.86 | 58.4265 | 60.2071 | +0.63$ |
-| XRP | LONG 10x | 26.83$ | 268$ | 04:30 | 0.7861 | 0.7906 | 0.77995 | 0.7984 | +1.27$ |
+| UNI | LONG 10x | 17.56$ | 176$ | 03:35 | 4.424 | 4.456 | 4.346 | 4.58 | +1.09$ |
+| HYPE | LONG 10x | 7.89$ | 79$ | 03:59 | 66.23 | 66.52 | 65.5979 | 67.4942 | +0.27$ |
+| SOL | LONG 10x | 4.77$ | 48$ | 04:15 | 59.02 | 59.9 | 58.4265 | 60.2071 | +0.66$ |
+| XRP | LONG 10x | 26.83$ | 268$ | 04:30 | 0.7861 | 0.7924 | 0.77995 | 0.7984 | +1.88$ |
 | TRX | SHORT 10x | 23.78$ | 238$ | 05:28 | 0.2821 | 0.2824 | 0.28255 | 0.2812 | -0.49$ |
-| ZEC | LONG 10x | 15.00$ | 150$ | 05:46 | 680.3 | 681.4 | 670.143 | 700.614 | +0.09$ |
+| ZEC | LONG 10x | 15.00$ | 150$ | 05:46 | 680.3 | 681.5 | 670.143 | 700.614 | +0.11$ |
 | ENA | LONG 10x | 15.00$ | 150$ | 05:46 | 0.1228 | 0.1227 | 0.1207 | 0.127 | -0.27$ |
 | BNB | LONG 10x | 17.18$ | 172$ | 06:01 | 450.8 | 452 | 447.065 | 458.27 | +0.29$ |
-| BTC | LONG 10x | 17.32$ | 173$ | 06:02 | 46694.5 | 46957.5 | 46245.7 | 47592.1 | +0.80$ |
+| BTC | LONG 10x | 17.32$ | 173$ | 06:02 | 46694.5 | 46947.8 | 46245.7 | 47592.1 | +0.77$ |
 
 ## Son kapanan işlemler
 | Çıkış saati | Coin | Yön | Yatırılan (teminat) | İşlem büyüklüğü | Sebep | Çıkış fiyatı | K/Z |
