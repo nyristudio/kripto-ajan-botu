@@ -1,6 +1,6 @@
 # Sinyal Doğruluk Raporu
-Oluşturulma: 2026-12-19 07:07  |  Değerlendirme süresi: 4 saat
-Takip edilen coinler: BTC, ETH, SOL, XRP, ZEC, BNB, HYPE, EDEN, PEPE, NEAR, ENA, DOGE, MMT, UNI, ANTB, INIT, WLD, STRK, TRX, LISTA
+Oluşturulma: 2026-12-19 07:09  |  Değerlendirme süresi: 4 saat
+Takip edilen coinler: BTC, ETH, SOL, XRP, ZEC, BNB, HYPE, PEPE, EDEN, NEAR, ENA, DOGE, UNI, MMT, ANTB, WLD, INIT, STRK, TRX, LISTA
 Toplam sinyal: 274  |  Puanlanan: 256  |  Bekleyen/açık: 18
 
 **Genel isabet: 120/256 (%47)**
@@ -54,7 +54,7 @@ Her sinyal, sanal 4600$ hesabın `size_pct` kadarı teminat olarak kullanılıp 
 | Aşama | İşlem | Kârlı | Toplam K/Z ($) |
 |---|---|---|---|
 | ONAYLANDI | 146 | 68 | +1239.95 |
-| risk reddetti | 80 | 33 | +3801.98 |
+| risk reddetti | 80 | 33 | +3805.43 |
 | yönetici iptal | 30 | 17 | +731.18 |
 
 **Sadece onaylanan sinyaller uygulansaydı: 4600$ → 5839.95$ (+27.0%)**
@@ -463,11 +463,11 @@ En iyi işlem: EDEN/USDT SELL 10x → +417.60$ · En kötü işlem: EDEN/USDT SE
 | 19.12 02:16 | LINK/USDT | BUY | 10x | 7.801 | ONAYLANDI | DOĞRU | +1.79% |
 | 19.12 02:20 | ETH/USDT | BUY | 10x | 1518.2 | ONAYLANDI | DOĞRU | +2.06% |
 | 19.12 02:26 | STRK/USDT | BUY | 10x | 0.04406 | ONAYLANDI | DOĞRU | +3.40% |
-| 19.12 03:04 | XRP/USDT | BUY | 10x | 0.7723 | risk reddetti | DOĞRU | +2.56% |
+| 19.12 03:04 | XRP/USDT | BUY | 10x | 0.7723 | risk reddetti | DOĞRU | +2.67% |
 | 19.12 03:04 | EDEN/USDT | SELL | 10x | 0.07605 | ONAYLANDI | YANLIŞ | -2.00% |
-| 19.12 03:04 | MMT/USDT | BUY | 9x | 0.15 | risk reddetti | DOĞRU | +8.87% |
-| 19.12 03:04 | ANTB/USDT | BUY | 10x | 152.78 | risk reddetti | DOĞRU | +1.21% |
-| 19.12 03:04 | UNI/USDT | BUY | 10x | 4.361 | risk reddetti | DOĞRU | +2.06% |
+| 19.12 03:04 | MMT/USDT | BUY | 9x | 0.15 | risk reddetti | DOĞRU | +8.80% |
+| 19.12 03:04 | ANTB/USDT | BUY | 10x | 152.78 | risk reddetti | DOĞRU | +1.24% |
+| 19.12 03:04 | UNI/USDT | BUY | 10x | 4.361 | risk reddetti | DOĞRU | +2.09% |
 | 19.12 03:20 | XRP/USDT | BUY | 10x | 0.7739 | risk reddetti | BEKLİYOR | - |
 | 19.12 03:20 | BNB/USDT | BUY | 10x | 444 | risk reddetti | BEKLİYOR | - |
 | 19.12 03:20 | HYPE/USDT | BUY | 10x | 66.64 | risk reddetti | BEKLİYOR | - |
