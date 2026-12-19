@@ -1,7 +1,7 @@
 # Sinyal Doğruluk Raporu
-Oluşturulma: 2026-12-20 01:52  |  Değerlendirme süresi: 4 saat
-Takip edilen coinler: BTC, ETH, SOL, XRP, MMT, ZEC, BNB, PEPE, ENA, HYPE, INIT, NEAR, DOGE, WLD, UNI, EDEN, SUI, STRK, LTC, ADA
-Toplam sinyal: 498  |  Puanlanan: 473  |  Bekleyen/açık: 25
+Oluşturulma: 2026-12-20 01:54  |  Değerlendirme süresi: 4 saat
+Takip edilen coinler: BTC, ETH, SOL, XRP, MMT, ZEC, BNB, ENA, PEPE, HYPE, INIT, NEAR, DOGE, WLD, UNI, EDEN, SUI, STRK, LTC, ADA
+Toplam sinyal: 503  |  Puanlanan: 473  |  Bekleyen/açık: 30
 
 **Genel isabet: 206/473 (%44)**
 
@@ -865,5 +865,10 @@ En iyi işlem: INIT/USDT BUY 10x → +492.66$ · En kötü işlem: INIT/USDT BUY
 | 20.12 01:38 | ENA/USDT | BUY | 9x | 0.1349 | yönetici iptal | BEKLİYOR | - |
 | 20.12 01:45 | UNI/USDT | BUY | 10x | 4.557 | yönetici iptal | BEKLİYOR | - |
 | 20.12 01:48 | MMT/USDT | SELL | 10x | 0.1663 | ONAYLANDI | AÇIK | - |
+| 20.12 01:54 | ZEC/USDT | BUY | 10x | 680.7 | yönetici iptal | BEKLİYOR | - |
+| 20.12 01:54 | ENA/USDT | BUY | 9x | 0.1362 | yönetici iptal | BEKLİYOR | - |
+| 20.12 01:54 | HYPE/USDT | BUY | 10x | 66.43 | yönetici iptal | BEKLİYOR | - |
+| 20.12 01:54 | NEAR/USDT | BUY | 10x | 2.435 | yönetici iptal | BEKLİYOR | - |
+| 20.12 01:54 | STRK/USDT | SELL | 10x | 0.04407 | risk reddetti | BEKLİYOR | - |
 
 _Not: Bir günlük sonuç istatistiksel olarak çok küçük bir örnektir; şansla da yüksek/düşük çıkabilir._
