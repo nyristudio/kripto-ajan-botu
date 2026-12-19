@@ -1,6 +1,6 @@
 # Sinyal Doğruluk Raporu
-Oluşturulma: 2026-12-20 00:52  |  Değerlendirme süresi: 4 saat
-Takip edilen coinler: BTC, ETH, SOL, XRP, MMT, ZEC, BNB, PEPE, HYPE, ENA, INIT, NEAR, DOGE, WLD, UNI, EDEN, SUI, STRK, LTC, ADA
+Oluşturulma: 2026-12-20 00:54  |  Değerlendirme süresi: 4 saat
+Takip edilen coinler: BTC, ETH, SOL, XRP, MMT, ZEC, BNB, PEPE, ENA, HYPE, INIT, NEAR, DOGE, WLD, UNI, EDEN, SUI, STRK, LTC, ADA
 Toplam sinyal: 485  |  Puanlanan: 458  |  Bekleyen/açık: 27
 
 **Genel isabet: 202/458 (%44)**
@@ -799,7 +799,7 @@ En iyi işlem: INIT/USDT BUY 10x → +492.66$ · En kötü işlem: INIT/USDT BUY
 | 19.12 20:35 | BTC/USDT | BUY | 10x | 46720.3 | ONAYLANDI | DOĞRU | +0.99% |
 | 19.12 20:35 | ANTB/USDT | SELL | 10x | 153.58 | yönetici iptal | YANLIŞ | +0.73% |
 | 19.12 20:45 | MMT/USDT | BUY | 9x | 0.1837 | ONAYLANDI | DOĞRU | +4.00% |
-| 19.12 20:45 | HYPE/USDT | SELL | 10x | 65.5 | yönetici iptal | YANLIŞ | +2.05% |
+| 19.12 20:45 | HYPE/USDT | SELL | 10x | 65.5 | yönetici iptal | YANLIŞ | +1.97% |
 | 19.12 20:56 | ETH/USDT | SELL | 10x | 1545.07 | kırmızı takım veto | BEKLİYOR | - |
 | 19.12 20:56 | ZEC/USDT | SELL | 10x | 666.5 | yönetici iptal | BEKLİYOR | - |
 | 19.12 20:56 | HYPE/USDT | SELL | 10x | 65.64 | yönetici iptal | BEKLİYOR | - |
