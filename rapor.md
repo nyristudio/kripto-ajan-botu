@@ -1,6 +1,6 @@
 # Sinyal Doğruluk Raporu
-Oluşturulma: 2026-12-19 17:56  |  Değerlendirme süresi: 4 saat
-Takip edilen coinler: BTC, ETH, SOL, XRP, ZEC, BNB, MMT, PEPE, HYPE, EDEN, NEAR, DOGE, UNI, WLD, ENA, INIT, STRK, ANTB, SUI, ADA
+Oluşturulma: 2026-12-19 17:59  |  Değerlendirme süresi: 4 saat
+Takip edilen coinler: BTC, ETH, SOL, XRP, ZEC, BNB, MMT, PEPE, HYPE, EDEN, NEAR, DOGE, UNI, WLD, ENA, INIT, STRK, SUI, ANTB, ADA
 Toplam sinyal: 400  |  Puanlanan: 370  |  Bekleyen/açık: 30
 
 **Genel isabet: 168/370 (%45)**
@@ -56,8 +56,8 @@ Her sinyal, sanal 4600$ hesabın `size_pct` kadarı teminat olarak kullanılıp 
 |---|---|---|---|
 | ONAYLANDI | 226 | 98 | -362.48 |
 | risk reddetti | 95 | 41 | +4125.99 |
-| kırmızı takım veto | 6 | 5 | +281.88 |
-| yönetici iptal | 43 | 21 | +803.35 |
+| kırmızı takım veto | 6 | 5 | +278.81 |
+| yönetici iptal | 43 | 21 | +805.70 |
 
 **Sadece onaylanan sinyaller uygulansaydı: 4600$ → 4237.52$ (-7.9%)**
 En iyi işlem: EDEN/USDT SELL 10x → +417.60$ · En kötü işlem: LISTA/USDT SELL 10x → -277.17$
@@ -654,10 +654,10 @@ En iyi işlem: EDEN/USDT SELL 10x → +417.60$ · En kötü işlem: LISTA/USDT S
 | 19.12 13:29 | ENA/USDT | BUY | 10x | 0.1245 | yönetici iptal | YANLIŞ | +0.48% |
 | 19.12 13:33 | ZEC/USDT | BUY | 10x | 675.8 | yönetici iptal | YANLIŞ | -1.51% |
 | 19.12 13:35 | LISTA/USDT | SELL | 9x | 0.105 | ONAYLANDI | DOĞRU | +4.00% |
-| 19.12 13:46 | STRK/USDT | BUY | 10x | 0.04617 | yönetici iptal | DOĞRU | -0.30% |
-| 19.12 13:50 | WLD/USDT | BUY | 9x | 0.2558 | yönetici iptal | DOĞRU | +0.20% |
+| 19.12 13:46 | STRK/USDT | BUY | 10x | 0.04617 | yönetici iptal | DOĞRU | -0.24% |
+| 19.12 13:50 | WLD/USDT | BUY | 9x | 0.2558 | yönetici iptal | DOĞRU | +0.23% |
 | 19.12 13:51 | LISTA/USDT | SELL | 10x | 0.1012 | ONAYLANDI | YANLIŞ | -2.00% |
-| 19.12 13:56 | BTC/USDT | BUY | 10x | 47081 | kırmızı takım veto | DOĞRU | +0.48% |
+| 19.12 13:56 | BTC/USDT | BUY | 10x | 47081 | kırmızı takım veto | DOĞRU | +0.43% |
 | 19.12 14:02 | BTC/USDT | BUY | 10x | 47193.6 | kırmızı takım veto | BEKLİYOR | - |
 | 19.12 14:02 | ETH/USDT | BUY | 10x | 1571.6 | yönetici iptal | BEKLİYOR | - |
 | 19.12 14:02 | WLD/USDT | BUY | 10x | 0.2568 | yönetici iptal | BEKLİYOR | - |
