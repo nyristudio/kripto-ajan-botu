@@ -1,31 +1,32 @@
-# Anlık durum — 19.12.2026 11:48
+# Anlık durum — 19.12.2026 11:50
 
-## 💰 200$ → 196.50$ (-3.50$)
+## 💰 200$ → 195.59$ (-4.41$)
 
-- **Bugün: +50.31$** (hedef en az +9-13$, günlük zarar sınırı −0$)
-- **Binance demo hesabı (gerçek emirler, sahte para):** bakiye 4,979.27 USDT · açık pozisyon 10 · gerçekleşmemiş K/Z +2.72$
-- Kapanan işlemler (144 adet): **-5.62$**
-- Açık pozisyonlar (10 adet, şu an kapatılsa): **+2.12$**
-- Kasa: 194.38$ · pozisyonlarda teminat: 134.28$ · boş: 60.10$
+- **Bugün: +49.40$** (hedef en az +9-13$, günlük zarar sınırı −0$)
+- **Binance demo hesabı (gerçek emirler, sahte para):** bakiye 4,979.93 USDT · açık pozisyon 9 · gerçekleşmemiş K/Z +1.32$
+- Kapanan işlemler (146 adet): **-4.64$**
+- Açık pozisyonlar (9 adet, şu an kapatılsa): **+0.23$**
+- Kasa: 195.36$ · pozisyonlarda teminat: 146.35$ · boş: 49.01$
 
 ## Açık pozisyonlar
 Yatırılan: kasadan ayrılan para. İşlem büyüklüğü: yatırılan × kaldıraç.
 | Coin | Yön | Yatırılan (teminat) | İşlem büyüklüğü | Giriş saati | Giriş | Şu an | Stop | İlk hedef | K/Z |
 |---|---|---|---|---|---|---|---|---|---|
-| NEAR | LONG 10x | 6.22$ | 62$ | 07:49 | 2.44 | 2.445 | 2.4115 | 2.497 | +0.07$ |
-| UNI | LONG 10x | 6.22$ | 62$ | 07:49 | 4.423 | 4.485 | 4.37785 | 4.5133 | +0.81$ |
-| HYPE | LONG 10x | 10.48$ | 105$ | 08:31 | 66.03 | 66.3 | 65.6411 | 66.8079 | +0.32$ |
-| ZEC | LONG 10x | 9.51$ | 95$ | 09:47 | 684.7 | 686.6 | 679.107 | 695.886 | +0.17$ |
-| ENA | LONG 10x | 9.51$ | 95$ | 09:47 | 0.1228 | 0.1237 | 0.12145 | 0.1255 | +0.60$ |
-| BNB | LONG 10x | 8.03$ | 80$ | 10:02 | 454.5 | 456.1 | 452.325 | 458.85 | +0.20$ |
-| INIT | LONG 9x | 5.05$ | 45$ | 11:08 | 0.31323 | 0.31653 | 0.306965 | 0.325759 | +0.43$ |
-| XRP | LONG 10x | 45.67$ | 457$ | 11:10 | 0.8001 | 0.7985 | 0.79545 | 0.8094 | -1.37$ |
-| LISTA | SHORT 9x | 17.75$ | 160$ | 11:32 | 0.1041 | 0.1032 | 0.106182 | 0.099936 | +1.22$ |
-| BTC | LONG 10x | 15.84$ | 158$ | 11:34 | 47212.3 | 47160.1 | 46965.3 | 47706.3 | -0.33$ |
+| HYPE | LONG 10x | 10.48$ | 105$ | 08:31 | 66.03 | 66.23 | 65.6411 | 66.8079 | +0.21$ |
+| ZEC | LONG 10x | 9.51$ | 95$ | 09:47 | 684.7 | 687.2 | 679.107 | 695.886 | +0.25$ |
+| ENA | LONG 10x | 9.51$ | 95$ | 09:47 | 0.1228 | 0.1242 | 0.12145 | 0.1255 | +0.99$ |
+| BNB | LONG 10x | 8.03$ | 80$ | 10:02 | 454.5 | 455.7 | 452.325 | 458.85 | +0.13$ |
+| INIT | LONG 9x | 5.05$ | 45$ | 11:08 | 0.31323 | 0.31654 | 0.306965 | 0.325759 | +0.43$ |
+| XRP | LONG 10x | 45.67$ | 457$ | 11:10 | 0.8001 | 0.7984 | 0.79545 | 0.8094 | -1.43$ |
+| LISTA | SHORT 9x | 17.75$ | 160$ | 11:32 | 0.1041 | 0.1037 | 0.106182 | 0.099936 | +0.45$ |
+| BTC | LONG 10x | 15.84$ | 158$ | 11:34 | 47212.3 | 47089 | 46965.3 | 47706.3 | -0.57$ |
+| NEAR | LONG 10x | 24.51$ | 245$ | 11:50 | 2.446 | 2.446 | 2.42815 | 2.4817 | -0.25$ |
 
 ## Son kapanan işlemler
 | Çıkış saati | Coin | Yön | Yatırılan (teminat) | İşlem büyüklüğü | Sebep | Çıkış fiyatı | K/Z |
 |---|---|---|---|---|---|---|---|
+| 19.12 11:50 | NEAR | LONG 10x | 6.22$ | 62$ | SÜRE DOLDU (4s) | 2.448 | +0.14$ |
+| 19.12 11:50 | UNI | LONG 10x | 6.22$ | 62$ | SÜRE DOLDU (4s) | 4.487 | +0.84$ |
 | 19.12 11:41 | SOL | LONG 10x | 11.21$ | 112$ | HEDEF | 60.6292 | +1.39$ |
 | 19.12 11:17 | BTC | LONG 10x | 10.49$ | 105$ | HEDEF | 47473.6 | +0.83$ |
 | 19.12 11:16 | LISTA | SHORT 9x | 26.84$ | 242$ | STOP | 0.104754 | -5.07$ |
@@ -34,8 +35,6 @@ Yatırılan: kasadan ayrılan para. İşlem büyüklüğü: yatırılan × kald�
 | 19.12 11:01 | DOGE | LONG 10x | 7.54$ | 75$ | SÜRE DOLDU (4s) | 0.05002 | +0.59$ |
 | 19.12 11:01 | INIT | LONG 10x | 2.74$ | 27$ | HEDEF | 0.325125 | +1.07$ |
 | 19.12 10:45 | STRK | LONG 10x | 3.34$ | 33$ | STOP | 0.04566 | -0.68$ |
-| 19.12 10:41 | INIT | LONG 9x | 2.94$ | 26$ | STOP | 0.311346 | -0.56$ |
-| 19.12 10:35 | INIT | LONG 10x | 8.76$ | 88$ | HEDEF | 0.313082 | +3.42$ |
 
 Komitenin son tartışmaları: tartisma.md
 
