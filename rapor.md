@@ -1,6 +1,6 @@
 # Sinyal Doğruluk Raporu
-Oluşturulma: 2026-12-19 18:56  |  Değerlendirme süresi: 4 saat
-Takip edilen coinler: BTC, ETH, SOL, XRP, ZEC, BNB, MMT, PEPE, HYPE, EDEN, NEAR, DOGE, UNI, WLD, ENA, INIT, STRK, SUI, ANTB, ADA
+Oluşturulma: 2026-12-19 18:59  |  Değerlendirme süresi: 4 saat
+Takip edilen coinler: BTC, ETH, SOL, XRP, ZEC, MMT, BNB, PEPE, HYPE, NEAR, EDEN, UNI, DOGE, WLD, ENA, INIT, SUI, STRK, ANTB, ADA
 Toplam sinyal: 409  |  Puanlanan: 387  |  Bekleyen/açık: 22
 
 **Genel isabet: 175/387 (%45)**
@@ -675,7 +675,7 @@ En iyi işlem: EDEN/USDT SELL 10x → +417.60$ · En kötü işlem: LISTA/USDT S
 | 19.12 14:15 | ZEC/USDT | SELL | 10x | 677.5 | ONAYLANDI | DOĞRU | +1.53% |
 | 19.12 14:16 | LISTA/USDT | SELL | 10x | 0.1045 | ONAYLANDI | YANLIŞ | -2.00% |
 | 19.12 14:35 | SOL/USDT | BUY | 10x | 60.2 | yönetici iptal | DOĞRU | +0.32% |
-| 19.12 14:53 | LISTA/USDT | BUY | 10x | 0.1124 | yönetici iptal | YANLIŞ | -3.47% |
+| 19.12 14:53 | LISTA/USDT | BUY | 10x | 0.1124 | yönetici iptal | YANLIŞ | -3.20% |
 | 19.12 14:56 | HYPE/USDT | SELL | 10x | 66.22 | ONAYLANDI | DOĞRU | +1.15% |
 | 19.12 15:34 | HYPE/USDT | SELL | 10x | 65.49 | ONAYLANDI | YANLIŞ | -0.65% |
 | 19.12 15:34 | EDEN/USDT | BUY | 10x | 0.08218 | yönetici iptal | BEKLİYOR | - |
