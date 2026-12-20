@@ -1,24 +1,25 @@
-# Anlık durum — 20.12.2026 19:06
+# Anlık durum — 20.12.2026 19:12
 
-## 💰 4,600$ → 5,685.90$ (+1085.90$)
+## 💰 4,600$ → 5,555.38$ (+955.38$)
 
-- **Bugün: +1,553.85$** (hedef en az +200-300$, günlük zarar sınırı −0$)
-- Kapanan işlemler (370 adet): **+477.24$**
-- Açık pozisyonlar (4 adet, şu an kapatılsa): **+608.66$**
-- Kasa: 5,077.23$ · pozisyonlarda teminat: 3,554.06$ · boş: 1,523.17$
+- **Bugün: +1,423.34$** (hedef en az +200-300$, günlük zarar sınırı −0$)
+- Kapanan işlemler (371 adet): **+488.35$**
+- Açık pozisyonlar (4 adet, şu an kapatılsa): **+467.03$**
+- Kasa: 5,088.35$ · pozisyonlarda teminat: 3,561.84$ · boş: 1,526.51$
 
 ## Açık pozisyonlar
 Yatırılan: kasadan ayrılan para. İşlem büyüklüğü: yatırılan × kaldıraç.
 | Coin | Yön | Yatırılan (teminat) | İşlem büyüklüğü | Giriş saati | Giriş | Şu an | Stop | İlk hedef | K/Z |
 |---|---|---|---|---|---|---|---|---|---|
-| TRX | SHORT 10x | 340.87$ | 3,409$ | 15:07 | 0.2817 | 0.2806 | 0.28275 | 0.2796 | +9.90$ |
-| NEAR | SHORT 10x | 1,336.93$ | 13,369$ | 17:04 | 2.362 | 2.312 | 2.39485 | 2.2963 | +269.64$ |
-| WLD | SHORT 10x | 1,336.93$ | 13,369$ | 17:04 | 0.2515 | 0.246 | 0.2554 | 0.2437 | +279.00$ |
-| ENA | SHORT 10x | 539.33$ | 5,393$ | 17:43 | 0.1263 | 0.125 | 0.12825 | 0.1224 | +50.12$ |
+| NEAR | SHORT 10x | 1,336.93$ | 13,369$ | 17:04 | 2.362 | 2.32 | 2.39485 | 2.2963 | +224.36$ |
+| WLD | SHORT 10x | 1,336.93$ | 13,369$ | 17:04 | 0.2515 | 0.2471 | 0.2554 | 0.2437 | +220.53$ |
+| ENA | SHORT 10x | 539.33$ | 5,393$ | 17:43 | 0.1263 | 0.1256 | 0.12825 | 0.1224 | +24.50$ |
+| ETH | SHORT 10x | 348.65$ | 3,486$ | 19:11 | 1537.14 | 1536.64 | 1556.39 | 1498.64 | -2.35$ |
 
 ## Son kapanan işlemler
 | Çıkış saati | Coin | Yön | Yatırılan (teminat) | İşlem büyüklüğü | Sebep | Çıkış fiyatı | K/Z |
 |---|---|---|---|---|---|---|---|
+| 20.12 19:08 | TRX | SHORT 10x | 340.87$ | 3,409$ | SÜRE DOLDU (4s) | 0.2805 | +11.11$ |
 | 20.12 17:43 | MMT | SHORT 10x | 632.28$ | 6,323$ | STOP | 0.142596 | -132.78$ |
 | 20.12 17:41 | MMT | SHORT 9x | 728.68$ | 6,558$ | STOP | 0.14025 | -137.72$ |
 | 20.12 17:00 | ENA | SHORT 10x | 1,215.16$ | 12,152$ | HEDEF | 0.1268 | +213.57$ |
@@ -28,7 +29,6 @@ Yatırılan: kasadan ayrılan para. İşlem büyüklüğü: yatırılan × kald�
 | 20.12 16:34 | ENA | SHORT 10x | 1,278.33$ | 12,783$ | STOP | 0.12885 | -117.81$ |
 | 20.12 16:30 | BTC | SHORT 10x | 1,299.89$ | 12,999$ | STOP | 47343.4 | -83.90$ |
 | 20.12 16:13 | LTC | SHORT 10x | 1,299.89$ | 12,999$ | STOP | 43.3832 | -86.27$ |
-| 20.12 16:09 | BTC | SHORT 10x | 18.49$ | 185$ | STOP | 46705.2 | -0.93$ |
 
 Komitenin son tartışmaları: tartisma.md
 
