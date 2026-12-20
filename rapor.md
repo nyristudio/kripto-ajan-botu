@@ -1,21 +1,21 @@
 # Sinyal Doğruluk Raporu
-Oluşturulma: 2026-12-21 01:58  |  Değerlendirme süresi: 4 saat
+Oluşturulma: 2026-12-21 02:26  |  Değerlendirme süresi: 4 saat
 Takip edilen coinler: BTC, ETH, SOL, ZEC, XRP, ENA, STRK, NEAR, BNB, HYPE, DOGE, TRX, UNI, PEPE, ONDO, RESOLV, INIT, WLD, FET, MMT
-Toplam sinyal: 814  |  Puanlanan: 806  |  Bekleyen/açık: 8
+Toplam sinyal: 823  |  Puanlanan: 809  |  Bekleyen/açık: 14
 
-**Genel isabet: 340/806 (%42)**
+**Genel isabet: 340/809 (%42)**
 
 ## Sinyal türüne göre
 | Tür | Doğru | Yanlış | İsabet |
 |---|---|---|---|
 | BUY | 225 | 267 | %46 |
-| SELL | 115 | 199 | %37 |
+| SELL | 115 | 202 | %36 |
 
 ## Ekip filtresi işe yaradı mı?
 Trader'ın AL/SAT önerileri hangi aşamada kaldı ve sonradan doğru mu çıktı:
 | Aşama | Doğru | Yanlış | İsabet |
 |---|---|---|---|
-| ONAYLANDI | 175 | 232 | %43 |
+| ONAYLANDI | 175 | 235 | %43 |
 | risk reddetti | 80 | 118 | %40 |
 | kırmızı takım veto | 11 | 6 | %65 |
 | yönetici iptal | 74 | 110 | %40 |
@@ -41,7 +41,7 @@ Engellenen 399 sinyalin 234 tanesi gerçekten yanlış çıktı. Yani filtreler 
 | LISTA/USDT | 5 | 13 | %28 |
 | LTC/USDT | 10 | 18 | %36 |
 | MMT/USDT | 26 | 38 | %41 |
-| NEAR/USDT | 17 | 22 | %44 |
+| NEAR/USDT | 17 | 23 | %42 |
 | ONDO/USDT | 1 | 0 | %100 |
 | RESOLV/USDT | 0 | 1 | %0 |
 | SOL/USDT | 12 | 20 | %38 |
@@ -50,20 +50,20 @@ Engellenen 399 sinyalin 234 tanesi gerçekten yanlış çıktı. Yani filtreler 
 | TAO/USDT | 2 | 0 | %100 |
 | TRX/USDT | 7 | 20 | %26 |
 | UNI/USDT | 19 | 15 | %56 |
-| WLD/USDT | 20 | 13 | %61 |
+| WLD/USDT | 20 | 14 | %59 |
 | XRP/USDT | 16 | 19 | %46 |
-| ZEC/USDT | 12 | 21 | %36 |
+| ZEC/USDT | 12 | 22 | %35 |
 
 ## Kaldıraçlı sanal sonuç (gerçek işlem yok)
 Her sinyal, sanal 4600$ hesabın `size_pct` kadarı teminat olarak kullanılıp önerilen kaldıraçla açılmış gibi hesaplanır. Komisyon dahil, fonlama ücreti hariç. Fiyatlar spot piyasadan alınır.
 | Aşama | İşlem | Kârlı | Toplam K/Z ($) |
 |---|---|---|---|
-| ONAYLANDI | 407 | 172 | +1355.17 |
+| ONAYLANDI | 410 | 172 | +1127.74 |
 | risk reddetti | 198 | 78 | +1556.03 |
 | kırmızı takım veto | 17 | 11 | +326.38 |
 | yönetici iptal | 184 | 72 | -3325.42 |
 
-**Sadece onaylanan sinyaller uygulansaydı: 4600$ → 5955.17$ (+29.5%)**
+**Sadece onaylanan sinyaller uygulansaydı: 4600$ → 5727.74$ (+24.5%)**
 En iyi işlem: INIT/USDT BUY 10x → +492.66$ · En kötü işlem: INIT/USDT BUY 10x → -294.40$
 
 ## Canlı işlem günlüğü (Binance'ten saatine bakarak kontrol et)
@@ -479,11 +479,20 @@ En iyi işlem: INIT/USDT BUY 10x → +492.66$ · En kötü işlem: INIT/USDT BUY
 | 21.12 01:28 | ENA/USDT | LONG (AL) | 10x | 0.1247 | 0.12335 | 0.1274 | 21.12 01:29 | 0.12335 | STOP | -11.8% |
 | 21.12 01:28 | ONDO/USDT | SHORT (SAT) | 9x | 0.1902 | 0.194004 | 0.182592 | açık | - | - | - |
 | 21.12 01:33 | BTC/USDT | LONG (AL) | 10x | 45949.3 | 45681.2 | 46485.7 | açık | - | - | - |
-| 21.12 01:33 | ZEC/USDT | SHORT (SAT) | 10x | 654.7 | 663.764 | 636.571 | açık | - | - | - |
+| 21.12 01:33 | ZEC/USDT | SHORT (SAT) | 10x | 654.7 | 663.764 | 636.571 | 21.12 02:11 | 663.764 | STOP | -14.8% |
 | 21.12 01:33 | ENA/USDT | LONG (AL) | 10x | 0.122 | 0.1202 | 0.1256 | açık | - | - | - |
-| 21.12 01:33 | NEAR/USDT | SHORT (SAT) | 10x | 2.275 | 2.30395 | 2.2171 | açık | - | - | - |
+| 21.12 01:33 | NEAR/USDT | SHORT (SAT) | 10x | 2.275 | 2.30395 | 2.2171 | 21.12 02:09 | 2.30395 | STOP | -13.7% |
 | 21.12 01:33 | BNB/USDT | LONG (AL) | 10x | 446.8 | 443.982 | 452.436 | açık | - | - | - |
 | 21.12 01:33 | MMT/USDT | SHORT (SAT) | 10x | 0.1324 | 0.13495 | 0.1273 | açık | - | - | - |
+| 21.12 02:07 | ETH/USDT | SHORT (SAT) | 10x | 1534.22 | 1546.64 | 1509.38 | açık | - | - | - |
+| 21.12 02:10 | NEAR/USDT | SHORT (SAT) | 10x | 2.307 | 2.33895 | 2.2431 | açık | - | - | - |
+| 21.12 02:10 | WLD/USDT | SHORT (SAT) | 10x | 0.2434 | 0.24655 | 0.2371 | 21.12 02:11 | 0.24655 | STOP | -13.9% |
+| 21.12 02:10 | FET/USDT | SHORT (SAT) | 10x | 0.0804 | 0.0819 | 0.0774 | açık | - | - | - |
+| 21.12 02:12 | SOL/USDT | SHORT (SAT) | 10x | 59.28 | 59.8779 | 58.0842 | açık | - | - | - |
+| 21.12 02:12 | ZEC/USDT | SHORT (SAT) | 10x | 662.9 | 673.229 | 642.243 | açık | - | - | - |
+| 21.12 02:12 | XRP/USDT | SHORT (SAT) | 10x | 0.7773 | 0.78345 | 0.765 | açık | - | - | - |
+| 21.12 02:12 | UNI/USDT | SHORT (SAT) | 10x | 4.41 | 4.4508 | 4.3284 | açık | - | - | - |
+| 21.12 02:12 | WLD/USDT | SHORT (SAT) | 10x | 0.2434 | 0.2476 | 0.235 | açık | - | - | - |
 
 ## Tüm sinyaller
 | Zaman | Coin | Sinyal | Kaldıraç | Fiyat | Aşama | Sonuç | Süre sonu hareket |
@@ -1297,10 +1306,19 @@ En iyi işlem: INIT/USDT BUY 10x → +492.66$ · En kötü işlem: INIT/USDT BUY
 | 21.12 01:28 | ENA/USDT | BUY | 10x | 0.1247 | ONAYLANDI | YANLIŞ | -1.08% |
 | 21.12 01:28 | ONDO/USDT | SELL | 9x | 0.1902 | ONAYLANDI | AÇIK | - |
 | 21.12 01:33 | BTC/USDT | BUY | 10x | 45949.3 | ONAYLANDI | AÇIK | - |
-| 21.12 01:33 | ZEC/USDT | SELL | 10x | 654.7 | ONAYLANDI | AÇIK | - |
+| 21.12 01:33 | ZEC/USDT | SELL | 10x | 654.7 | ONAYLANDI | YANLIŞ | -1.39% |
 | 21.12 01:33 | ENA/USDT | BUY | 10x | 0.122 | ONAYLANDI | AÇIK | - |
-| 21.12 01:33 | NEAR/USDT | SELL | 10x | 2.275 | ONAYLANDI | AÇIK | - |
+| 21.12 01:33 | NEAR/USDT | SELL | 10x | 2.275 | ONAYLANDI | YANLIŞ | -1.27% |
 | 21.12 01:33 | BNB/USDT | BUY | 10x | 446.8 | ONAYLANDI | AÇIK | - |
 | 21.12 01:33 | MMT/USDT | SELL | 10x | 0.1324 | ONAYLANDI | AÇIK | - |
+| 21.12 02:07 | ETH/USDT | SELL | 10x | 1534.22 | ONAYLANDI | AÇIK | - |
+| 21.12 02:10 | NEAR/USDT | SELL | 10x | 2.307 | ONAYLANDI | AÇIK | - |
+| 21.12 02:10 | WLD/USDT | SELL | 10x | 0.2434 | ONAYLANDI | YANLIŞ | -1.29% |
+| 21.12 02:10 | FET/USDT | SELL | 10x | 0.0804 | ONAYLANDI | AÇIK | - |
+| 21.12 02:12 | SOL/USDT | SELL | 10x | 59.28 | ONAYLANDI | AÇIK | - |
+| 21.12 02:12 | ZEC/USDT | SELL | 10x | 662.9 | ONAYLANDI | AÇIK | - |
+| 21.12 02:12 | XRP/USDT | SELL | 10x | 0.7773 | ONAYLANDI | AÇIK | - |
+| 21.12 02:12 | UNI/USDT | SELL | 10x | 4.41 | ONAYLANDI | AÇIK | - |
+| 21.12 02:12 | WLD/USDT | SELL | 10x | 0.2434 | ONAYLANDI | AÇIK | - |
 
 _Not: Bir günlük sonuç istatistiksel olarak çok küçük bir örnektir; şansla da yüksek/düşük çıkabilir._
