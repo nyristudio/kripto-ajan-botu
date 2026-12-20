@@ -1,23 +1,23 @@
-# Anlık durum — 20.12.2026 10:02
+# Anlık durum — 20.12.2026 10:05
 
-## 💰 200$ → 143.42$ (-56.58$)
+## 💰 200$ → 142.97$ (-57.03$)
 
-- **Bugün: +6.06$** (hedef en az +9-13$, günlük zarar sınırı −0$)
-- **Binance demo hesabı (gerçek emirler, sahte para):** bakiye 4,858.48 USDT · açık pozisyon 8 · gerçekleşmemiş K/Z +5.18$
+- **Bugün: +5.62$** (hedef en az +9-13$, günlük zarar sınırı −0$)
+- **Binance demo hesabı (gerçek emirler, sahte para):** bakiye 4,858.48 USDT · açık pozisyon 8 · gerçekleşmemiş K/Z +4.82$
 - Kapanan işlemler (258 adet): **-61.84$**
-- Açık pozisyonlar (8 adet, şu an kapatılsa): **+5.25$**
+- Açık pozisyonlar (8 adet, şu an kapatılsa): **+4.81$**
 - Kasa: 138.16$ · pozisyonlarda teminat: 96.71$ · boş: 41.45$
 
 ## Açık pozisyonlar
 Yatırılan: kasadan ayrılan para. İşlem büyüklüğü: yatırılan × kaldıraç.
 | Coin | Yön | Yatırılan (teminat) | İşlem büyüklüğü | Giriş saati | Giriş | Şu an | Stop | İlk hedef | K/Z |
 |---|---|---|---|---|---|---|---|---|---|
-| TAO | SHORT 10x | 35.52$ | 355$ | 06:07 | 176.3 | 174.4 | 177.618 | 173.664 | +3.47$ |
+| TAO | SHORT 10x | 35.52$ | 355$ | 06:07 | 176.3 | 174.5 | 177.618 | 173.664 | +3.27$ |
 | WLD | SHORT 10x | 1.88$ | 19$ | 06:46 | 0.2569 | 0.2548 | 0.26065 | 0.2494 | +0.13$ |
-| XRP | SHORT 10x | 10.03$ | 100$ | 09:13 | 0.7828 | 0.7813 | 0.78595 | 0.7765 | +0.09$ |
-| ENA | SHORT 10x | 8.08$ | 81$ | 09:13 | 0.1295 | 0.1277 | 0.1313 | 0.1259 | +1.04$ |
-| HYPE | SHORT 10x | 10.03$ | 100$ | 09:14 | 66.09 | 66.18 | 66.5346 | 65.2008 | -0.24$ |
-| INIT | SHORT 9x | 17.01$ | 153$ | 09:28 | 0.28678 | 0.28615 | 0.292516 | 0.275309 | +0.18$ |
+| XRP | SHORT 10x | 10.03$ | 100$ | 09:13 | 0.7828 | 0.7811 | 0.78595 | 0.7765 | +0.12$ |
+| ENA | SHORT 10x | 8.08$ | 81$ | 09:13 | 0.1295 | 0.1279 | 0.1313 | 0.1259 | +0.92$ |
+| HYPE | SHORT 10x | 10.03$ | 100$ | 09:14 | 66.09 | 66.14 | 66.5346 | 65.2008 | -0.18$ |
+| INIT | SHORT 9x | 17.01$ | 153$ | 09:28 | 0.28678 | 0.28653 | 0.292516 | 0.275309 | -0.02$ |
 | ZEC | SHORT 10x | 4.43$ | 44$ | 09:35 | 673.3 | 668.8 | 677.832 | 664.236 | +0.25$ |
 | DOGE | SHORT 10x | 9.73$ | 97$ | 09:45 | 0.04977 | 0.04956 | 0.05007 | 0.04917 | +0.31$ |
 
