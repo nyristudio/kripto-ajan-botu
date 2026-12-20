@@ -1,26 +1,26 @@
 # Sinyal Doğruluk Raporu
-Oluşturulma: 2026-12-20 06:51  |  Değerlendirme süresi: 4 saat
-Takip edilen coinler: BTC, ETH, SOL, MMT, XRP, ENA, ZEC, HYPE, INIT, BNB, PEPE, NEAR, WLD, DOGE, UNI, EDEN, SUI, STRK, LTC, FET
-Toplam sinyal: 578  |  Puanlanan: 527  |  Bekleyen/açık: 51
+Oluşturulma: 2026-12-20 06:55  |  Değerlendirme süresi: 4 saat
+Takip edilen coinler: BTC, ETH, SOL, MMT, XRP, ENA, ZEC, HYPE, INIT, BNB, PEPE, WLD, NEAR, DOGE, UNI, EDEN, SUI, STRK, LTC, FET
+Toplam sinyal: 583  |  Puanlanan: 534  |  Bekleyen/açık: 49
 
-**Genel isabet: 232/527 (%44)**
+**Genel isabet: 235/534 (%44)**
 
 ## Sinyal türüne göre
 | Tür | Doğru | Yanlış | İsabet |
 |---|---|---|---|
-| BUY | 185 | 198 | %48 |
-| SELL | 47 | 97 | %33 |
+| BUY | 186 | 202 | %48 |
+| SELL | 49 | 97 | %34 |
 
 ## Ekip filtresi işe yaradı mı?
 Trader'ın AL/SAT önerileri hangi aşamada kaldı ve sonradan doğru mu çıktı:
 | Aşama | Doğru | Yanlış | İsabet |
 |---|---|---|---|
 | ONAYLANDI | 137 | 180 | %43 |
-| risk reddetti | 49 | 57 | %46 |
-| kırmızı takım veto | 9 | 5 | %64 |
-| yönetici iptal | 37 | 53 | %41 |
+| risk reddetti | 50 | 57 | %47 |
+| kırmızı takım veto | 10 | 5 | %67 |
+| yönetici iptal | 38 | 57 | %40 |
 
-Engellenen 210 sinyalin 115 tanesi gerçekten yanlış çıktı. Yani filtreler bu sinyallerin bu kadarında haklıydı.
+Engellenen 217 sinyalin 119 tanesi gerçekten yanlış çıktı. Yani filtreler bu sinyallerin bu kadarında haklıydı.
 
 ## Coin bazında
 | Coin | Doğru | Yanlış | İsabet |
@@ -30,35 +30,35 @@ Engellenen 210 sinyalin 115 tanesi gerçekten yanlış çıktı. Yani filtreler 
 | ANTB/USDT | 3 | 4 | %43 |
 | BNB/USDT | 10 | 6 | %62 |
 | BTC/USDT | 13 | 8 | %62 |
-| DOGE/USDT | 13 | 14 | %48 |
+| DOGE/USDT | 14 | 14 | %50 |
 | EDEN/USDT | 10 | 18 | %36 |
-| ENA/USDT | 15 | 13 | %54 |
-| ETH/USDT | 13 | 15 | %46 |
-| HYPE/USDT | 6 | 18 | %25 |
+| ENA/USDT | 15 | 14 | %52 |
+| ETH/USDT | 14 | 15 | %48 |
+| HYPE/USDT | 7 | 18 | %28 |
 | INIT/USDT | 22 | 29 | %43 |
 | LINK/USDT | 6 | 4 | %60 |
 | LISTA/USDT | 5 | 13 | %28 |
 | LTC/USDT | 7 | 5 | %58 |
 | MMT/USDT | 16 | 31 | %34 |
-| NEAR/USDT | 10 | 13 | %43 |
+| NEAR/USDT | 10 | 14 | %42 |
 | SOL/USDT | 9 | 11 | %45 |
 | STRK/USDT | 10 | 17 | %37 |
 | SUI/USDT | 6 | 15 | %29 |
 | TAO/USDT | 1 | 0 | %100 |
 | TRX/USDT | 3 | 19 | %14 |
-| UNI/USDT | 13 | 3 | %81 |
+| UNI/USDT | 13 | 4 | %76 |
 | WLD/USDT | 11 | 8 | %58 |
 | XRP/USDT | 11 | 9 | %55 |
-| ZEC/USDT | 8 | 13 | %38 |
+| ZEC/USDT | 8 | 14 | %36 |
 
 ## Kaldıraçlı sanal sonuç (gerçek işlem yok)
 Her sinyal, sanal 4600$ hesabın `size_pct` kadarı teminat olarak kullanılıp önerilen kaldıraçla açılmış gibi hesaplanır. Komisyon dahil, fonlama ücreti hariç. Fiyatlar spot piyasadan alınır.
 | Aşama | İşlem | Kârlı | Toplam K/Z ($) |
 |---|---|---|---|
 | ONAYLANDI | 317 | 134 | -17.55 |
-| risk reddetti | 106 | 49 | +5000.48 |
-| kırmızı takım veto | 14 | 9 | +187.67 |
-| yönetici iptal | 90 | 36 | -927.47 |
+| risk reddetti | 107 | 50 | +5146.52 |
+| kırmızı takım veto | 15 | 10 | +290.41 |
+| yönetici iptal | 95 | 37 | -1413.65 |
 
 **Sadece onaylanan sinyaller uygulansaydı: 4600$ → 4582.45$ (-0.4%)**
 En iyi işlem: INIT/USDT BUY 10x → +492.66$ · En kötü işlem: INIT/USDT BUY 10x → -294.40$
@@ -901,15 +901,15 @@ En iyi işlem: INIT/USDT BUY 10x → +492.66$ · En kötü işlem: INIT/USDT BUY
 | 20.12 02:20 | ETH/USDT | SELL | 10x | 1561.31 | kırmızı takım veto | YANLIŞ | -1.12% |
 | 20.12 02:32 | DOGE/USDT | SELL | 10x | 0.05015 | risk reddetti | DOĞRU | -1.85% |
 | 20.12 02:45 | STRK/USDT | SELL | 10x | 0.04426 | ONAYLANDI | YANLIŞ | -1.02% |
-| 20.12 02:46 | BTC/USDT | SELL | 10x | 47085.4 | kırmızı takım veto | DOĞRU | -1.39% |
-| 20.12 02:48 | ADA/USDT | SELL | 10x | 0.1336 | risk reddetti | DOĞRU | -1.65% |
-| 20.12 02:54 | ETH/USDT | SELL | 10x | 1566.23 | kırmızı takım veto | BEKLİYOR | - |
-| 20.12 02:54 | ZEC/USDT | BUY | 10x | 681.6 | yönetici iptal | BEKLİYOR | - |
-| 20.12 02:54 | ENA/USDT | BUY | 9x | 0.1337 | yönetici iptal | BEKLİYOR | - |
-| 20.12 02:54 | HYPE/USDT | BUY | 10x | 66.55 | yönetici iptal | BEKLİYOR | - |
-| 20.12 02:54 | NEAR/USDT | BUY | 10x | 2.431 | yönetici iptal | BEKLİYOR | - |
-| 20.12 02:54 | DOGE/USDT | SELL | 10x | 0.05022 | risk reddetti | BEKLİYOR | - |
-| 20.12 02:54 | UNI/USDT | BUY | 10x | 4.554 | yönetici iptal | BEKLİYOR | - |
+| 20.12 02:46 | BTC/USDT | SELL | 10x | 47085.4 | kırmızı takım veto | DOĞRU | -1.32% |
+| 20.12 02:48 | ADA/USDT | SELL | 10x | 0.1336 | risk reddetti | DOĞRU | -1.57% |
+| 20.12 02:54 | ETH/USDT | SELL | 10x | 1566.23 | kırmızı takım veto | DOĞRU | -1.21% |
+| 20.12 02:54 | ZEC/USDT | BUY | 10x | 681.6 | yönetici iptal | YANLIŞ | -2.86% |
+| 20.12 02:54 | ENA/USDT | BUY | 9x | 0.1337 | yönetici iptal | YANLIŞ | -2.69% |
+| 20.12 02:54 | HYPE/USDT | BUY | 10x | 66.55 | yönetici iptal | DOĞRU | -0.90% |
+| 20.12 02:54 | NEAR/USDT | BUY | 10x | 2.431 | yönetici iptal | YANLIŞ | -2.06% |
+| 20.12 02:54 | DOGE/USDT | SELL | 10x | 0.05022 | risk reddetti | DOĞRU | -1.67% |
+| 20.12 02:54 | UNI/USDT | BUY | 10x | 4.554 | yönetici iptal | YANLIŞ | -1.87% |
 | 20.12 02:56 | WLD/USDT | BUY | 10x | 0.2624 | yönetici iptal | BEKLİYOR | - |
 | 20.12 02:56 | ADA/USDT | SELL | 10x | 0.1336 | ONAYLANDI | DOĞRU | +0.90% |
 | 20.12 02:58 | BTC/USDT | SELL | 10x | 47087.1 | kırmızı takım veto | BEKLİYOR | - |
@@ -969,5 +969,10 @@ En iyi işlem: INIT/USDT BUY 10x → +492.66$ · En kötü işlem: INIT/USDT BUY
 | 20.12 06:30 | BNB/USDT | SELL | 10x | 449.3 | risk reddetti | BEKLİYOR | - |
 | 20.12 06:46 | HYPE/USDT | BUY | 10x | 65.75 | yönetici iptal | BEKLİYOR | - |
 | 20.12 06:46 | WLD/USDT | SELL | 10x | 0.2571 | risk reddetti | BEKLİYOR | - |
+| 20.12 06:55 | BNB/USDT | SELL | 10x | 449.7 | risk reddetti | BEKLİYOR | - |
+| 20.12 06:55 | NEAR/USDT | BUY | 10x | 2.376 | yönetici iptal | BEKLİYOR | - |
+| 20.12 06:55 | DOGE/USDT | SELL | 10x | 0.04934 | risk reddetti | BEKLİYOR | - |
+| 20.12 06:55 | UNI/USDT | BUY | 10x | 4.462 | yönetici iptal | BEKLİYOR | - |
+| 20.12 06:55 | SUI/USDT | BUY | 10x | 0.5962 | yönetici iptal | BEKLİYOR | - |
 
 _Not: Bir günlük sonuç istatistiksel olarak çok küçük bir örnektir; şansla da yüksek/düşük çıkabilir._
