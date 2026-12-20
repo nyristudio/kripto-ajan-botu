@@ -1,58 +1,9 @@
-name: Binance demo hesabı (200$)
-
+name: Binance demo hesabı (eski bağımsız bot - kapalı)
+# Demo hesap artık ana botun aynası olarak sinyal.yml içinden yönetiliyor (MIRROR_DEMO).
 on:
   workflow_dispatch:
-
-permissions:
-  contents: write
-  actions: write
-
-concurrency:
-  group: demo-takip
-  cancel-in-progress: false
-
 jobs:
-  demo:
+  kapali:
     runs-on: ubuntu-latest
-    timeout-minutes: 75
-    env:
-      TZ: Europe/Istanbul
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with:
-          python-version: "3.12"
-      - run: pip install feedparser python-dotenv
-      - name: Ajanlar Binance demo hesabında işlem yapıyor (sahte para, 200$ bütçe)
-        id: run
-        env:
-          BINANCE_TESTNET_API_KEY: ${{ secrets.BINANCE_TESTNET_API_KEY }}
-          BINANCE_TESTNET_SECRET: ${{ secrets.BINANCE_TESTNET_SECRET }}
-          DEMO_EXEC: "1"
-          FILE_PREFIX: "demo_"
-          GIT_AUTOCOMMIT: "1"
-          SIGNAL_MAX_POSITION_PCT: "1.0"
-          SIGNAL_MAX_OPEN: "20"
-          MIN_LEVERAGE: "5"
-          MAX_LEVERAGE: "20"
-          MAX_MARGIN_LOSS_PCT: "0.20"
-          START_CASH: "200"       # demo hesabındaki paranın sadece 200$'ı kullanılır
-          DAILY_TARGET: "0"
-          DAILY_GOAL: "9-13"      # 4.600$'daki 200-300$ hedefin 200$'a oranı
-          DAILY_STOP: "0"        # günlük zarar sınırı kapalı
-          MAX_EXPOSURE: "1.0"
-          MAX_PER_TRADE: "0.25"
-          WEAK_ENTRY: "1"
-          SIDE_MAX: "0.7"
-          COMMITTEE: "0"
-        run: |
-          git config user.name "sinyal-botu"
-          git config user.email "sinyal-botu@users.noreply.github.com"
-          python live.py --minutes 57 --end-after 720
-      - name: Bir sonraki çalıştırmayı başlat
-        if: always() && steps.run.outcome != 'failure'
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          if [ -f demo_.bitti ]; then echo "Demo deneme bitti."; exit 0; fi
-          gh workflow run demo.yml --ref main -R "$GITHUB_REPOSITORY"
+      - run: echo "Bu bağımsız demo bot kapatıldı; demo hesap ana botu aynalıyor."

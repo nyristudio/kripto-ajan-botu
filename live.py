@@ -23,6 +23,7 @@ from collections import deque
 
 PFX = os.getenv("FILE_PREFIX", "")          # demo botu kendi dosyalarına yazar (demo_*.md)
 DEMO = os.getenv("DEMO_EXEC", "0") == "1"   # kararları Binance demo hesabında uygula
+MIRROR = os.getenv("MIRROR_DEMO", "0") == "1"  # ana botun işlemlerini demo hesapta aynala
 COMMITTEE = os.getenv("COMMITTEE", "1") == "1"  # kâr koruma / zarar kes komitesi
 CASH_LIMITS = {"per_trade": float("inf")}
 LAST_SENT = {}                 # son taramadaki haber duygu puanları
@@ -80,6 +81,9 @@ def close(pos, price, reason, when):
                 price = fill  # demo hesaptaki gerçek dolum fiyatı
         except Exception as e:
             print(f"  !! Demo kapanış hatası {pos['symbol']}: {e}")
+    if MIRROR:
+        import mirror
+        mirror.closed(pos["id"], reason)
     lev = pos.get("leverage") or 1
     move = price / pos["price"] - 1
     dmove = move if pos["action"] == "BUY" else -move
@@ -241,6 +245,9 @@ def scan(mkt, agents, positions, recent):
         S.record(rec)
         if stage == "ONAYLANDI":
             positions[rec["id"]] = rec
+            if MIRROR:
+                import mirror
+                mirror.opened(rec)
             rec_m = f" teminat {rec['margin_usd']:.2f}$"
         else:
             rec_m = ""
@@ -263,7 +270,7 @@ def write_debates():
 def git_save(msg):
     if os.getenv("GIT_AUTOCOMMIT") != "1":
         return
-    files = [f for f in (S.SIGNALS_FILE, "rapor.md", PFX + "coins.txt", PFX + "anlik.md", PFX + "tartisma.md") if os.path.exists(f)]
+    files = [f for f in (S.SIGNALS_FILE, "rapor.md", PFX + "coins.txt", PFX + "anlik.md", PFX + "tartisma.md", "demo_mirror.jsonl", "demo_anlik.md") if os.path.exists(f)]
     subprocess.run(["git", "add", *files])
     if subprocess.run(["git", "diff", "--cached", "--quiet"]).returncode != 0:
         subprocess.run(["git", "commit", "-qm", msg])
@@ -327,6 +334,10 @@ def write_status(positions):
                 text += f"\nDemo hesap okunamadı: {e}\n"
         with open(PFX + "anlik.md", "w", encoding="utf-8") as f:
             f.write(text)
+        if MIRROR:
+            import mirror
+            with open("demo_anlik.md", "w", encoding="utf-8") as f:
+                f.write(mirror.status_md())
     except Exception as e:
         print(f"Anlık durum yazılamadı: {e!r}")
 
@@ -382,6 +393,12 @@ def main():
     mkt = S.PublicMarket()
 
     positions = open_positions(load_records())
+    if MIRROR:
+        try:
+            import mirror
+            mirror.start(positions)
+        except Exception as e:
+            print(f"Ayna başlatılamadı: {e}")
     print(f"Açık sanal pozisyon: {len(positions)}")
     recent = {}
     end = time.time() + args.minutes * 60

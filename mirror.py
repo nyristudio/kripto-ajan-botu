@@ -1,0 +1,102 @@
+"""AYNA MOD: Ana sanal botun (4.600$) açtığı her pozisyonu Binance DEMO hesabında aynı anda,
+bütçe oranında küçülterek açar; ana bot kapattığında demo'da da kapatır. Kayıtlar demo_mirror.jsonl'de."""
+import datetime as dt
+import json
+import os
+
+import demo_api as api
+import demo_exec
+
+FILE = "demo_mirror.jsonl"
+FEE = 0.0005
+SCALE = float(os.getenv("MIRROR_CASH", "200")) / float(os.getenv("START_CASH", "4600"))
+OPEN = {}   # ana pozisyon id -> demo bilgisi
+
+
+def _rec(r):
+    with open(FILE, "a", encoding="utf-8") as f:
+        f.write(json.dumps(r, ensure_ascii=False) + "\n")
+
+
+def _load():
+    if not os.path.exists(FILE):
+        return False
+    for l in open(FILE, encoding="utf-8"):
+        r = json.loads(l)
+        if r["type"] == "open":
+            OPEN[r["id"]] = r
+        elif r["type"] == "close":
+            OPEN.pop(r["id"], None)
+    return True
+
+
+def start(main_positions):
+    """İlk açılışta demo hesabı temizler ve ana botun açık pozisyonlarını kopyalar."""
+    if _load():
+        return
+    for p in api.positions():  # eski bağımsız demo botunun pozisyonları
+        amt = float(p["positionAmt"])
+        api.call("POST", "/fapi/v1/order", {"symbol": p["symbol"], "side": "SELL" if amt > 0 else "BUY",
+                                             "type": "MARKET", "quantity": abs(amt), "reduceOnly": "true"}, signed=True)
+    _rec({"type": "reset", "ts": dt.datetime.now(dt.timezone.utc).isoformat()})
+    for p in main_positions.values():
+        opened(p)
+
+
+def opened(p):
+    m = (p.get("margin_usd") or 0) * SCALE
+    try:
+        qty, fill, oid = demo_exec.open_position(dict(p, margin_usd=m))
+    except Exception as e:
+        _rec({"type": "skip", "id": p["id"], "symbol": p["symbol"], "why": str(e)[:120],
+              "ts": dt.datetime.now(dt.timezone.utc).isoformat()})
+        return
+    r = {"type": "open", "id": p["id"], "symbol": p["symbol"], "action": p["action"], "qty": qty,
+         "fill": fill, "margin": round(m, 2), "lev": p.get("leverage"), "ts": dt.datetime.now(dt.timezone.utc).isoformat()}
+    OPEN[p["id"]] = r
+    _rec(r)
+
+
+def closed(pid, reason):
+    o = OPEN.pop(pid, None)
+    if not o:
+        return
+    try:
+        fill = demo_exec.close_position({"symbol": o["symbol"], "action": o["action"], "demo_qty": o["qty"]}) or o["fill"]
+    except Exception as e:
+        print(f"  !! ayna kapanış hatası {o['symbol']}: {e}")
+        OPEN[pid] = o
+        return
+    sgn = 1 if o["action"] == "BUY" else -1
+    pnl = sgn * (fill - o["fill"]) * o["qty"] - FEE * o["qty"] * (fill + o["fill"])
+    _rec({"type": "close", "id": pid, "symbol": o["symbol"], "action": o["action"], "fill": fill,
+          "reason": reason, "pnl": round(pnl, 4), "ts": dt.datetime.now(dt.timezone.utc).isoformat()})
+
+
+def status_md():
+    R = [json.loads(l) for l in open(FILE, encoding="utf-8")] if os.path.exists(FILE) else []
+    cl = [r for r in R if r["type"] == "close"]
+    realized = sum(r["pnl"] for r in cl)
+    bal, _ = api.usdt_balance()
+    ps = {p["symbol"]: p for p in api.positions()}
+    unreal = sum(float(p.get("unRealizedProfit", 0)) for p in ps.values())
+    now = dt.datetime.now().astimezone()
+    L = [f"# Binance demo — ana botun aynası ({now:%d.%m.%Y %H:%M})", "",
+         f"Ana sanal botun (4.600$) her işlemi demo hesapta aynı anda, {SCALE * 100:.2f}% ölçekte (200$ bütçe) açılıp kapanır.", "",
+         f"## Ayna sonucu: {realized + unreal:+.2f}$ (kapanan {realized:+.2f}$, açık {unreal:+.2f}$)",
+         f"- Binance demo bakiyesi: {bal:,.2f} USDT · açık pozisyon {len(ps)}", ""]
+    if OPEN:
+        L += ["## Açık (demo hesapta)", "| Coin | Yön | Yatırılan | İşlem büyüklüğü | Giriş | K/Z |", "|---|---|---|---|---|---|"]
+        for o in OPEN.values():
+            p = ps.get(o["symbol"].replace("/", ""), {})
+            L.append(f"| {o['symbol'].split('/')[0]} | {'LONG' if o['action'] == 'BUY' else 'SHORT'} {o['lev']}x | "
+                     f"{o['margin']:.2f}$ | {o['qty'] * o['fill']:,.0f}$ | {o['fill']:.6g} | {float(p.get('unRealizedProfit', 0)):+.2f}$ |")
+    if cl:
+        L += ["", "## Son kapananlar", "| Saat | Coin | Yön | Sebep | K/Z |", "|---|---|---|---|---|"]
+        for r in cl[::-1][:15]:
+            t = dt.datetime.fromisoformat(r["ts"]).astimezone().strftime("%d.%m %H:%M")
+            L.append(f"| {t} | {r['symbol'].split('/')[0]} | {'LONG' if r['action'] == 'BUY' else 'SHORT'} | {r['reason']} | {r['pnl']:+.2f}$ |")
+    skips = [r for r in R if r["type"] == "skip"][-5:]
+    if skips:
+        L += ["", "Demo'da açılamayanlar (son 5): " + "; ".join(f"{r['symbol'].split('/')[0]} ({r['why']})" for r in skips)]
+    return "\n".join(L) + "\n"
