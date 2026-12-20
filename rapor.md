@@ -1,14 +1,14 @@
 # Sinyal Doğruluk Raporu
-Oluşturulma: 2026-12-20 20:03  |  Değerlendirme süresi: 4 saat
-Takip edilen coinler: BTC, ETH, SOL, ZEC, ENA, XRP, INIT, NEAR, MMT, BNB, HYPE, DOGE, STRK, PEPE, UNI, TRX, WLD, FET, SUI, LTC
-Toplam sinyal: 776  |  Puanlanan: 727  |  Bekleyen/açık: 49
+Oluşturulma: 2026-12-20 20:08  |  Değerlendirme süresi: 4 saat
+Takip edilen coinler: BTC, ETH, SOL, ZEC, ENA, XRP, NEAR, BNB, HYPE, INIT, STRK, DOGE, MMT, PEPE, UNI, TRX, WLD, FET, LTC, SUI
+Toplam sinyal: 776  |  Puanlanan: 729  |  Bekleyen/açık: 47
 
-**Genel isabet: 297/727 (%41)**
+**Genel isabet: 299/729 (%41)**
 
 ## Sinyal türüne göre
 | Tür | Doğru | Yanlış | İsabet |
 |---|---|---|---|
-| BUY | 205 | 240 | %46 |
+| BUY | 207 | 240 | %46 |
 | SELL | 92 | 190 | %33 |
 
 ## Ekip filtresi işe yaradı mı?
@@ -18,9 +18,9 @@ Trader'ın AL/SAT önerileri hangi aşamada kaldı ve sonradan doğru mu çıkt�
 | ONAYLANDI | 155 | 216 | %42 |
 | risk reddetti | 74 | 114 | %39 |
 | kırmızı takım veto | 11 | 5 | %69 |
-| yönetici iptal | 57 | 95 | %38 |
+| yönetici iptal | 59 | 95 | %38 |
 
-Engellenen 356 sinyalin 214 tanesi gerçekten yanlış çıktı. Yani filtreler bu sinyallerin bu kadarında haklıydı.
+Engellenen 358 sinyalin 214 tanesi gerçekten yanlış çıktı. Yani filtreler bu sinyallerin bu kadarında haklıydı.
 
 ## Coin bazında
 | Coin | Doğru | Yanlış | İsabet |
@@ -35,7 +35,7 @@ Engellenen 356 sinyalin 214 tanesi gerçekten yanlış çıktı. Yani filtreler 
 | ENA/USDT | 18 | 22 | %45 |
 | ETH/USDT | 18 | 23 | %44 |
 | FET/USDT | 1 | 6 | %14 |
-| HYPE/USDT | 9 | 27 | %25 |
+| HYPE/USDT | 10 | 27 | %27 |
 | INIT/USDT | 26 | 36 | %42 |
 | LINK/USDT | 6 | 4 | %60 |
 | LISTA/USDT | 5 | 13 | %28 |
@@ -49,7 +49,7 @@ Engellenen 356 sinyalin 214 tanesi gerçekten yanlış çıktı. Yani filtreler 
 | TRX/USDT | 6 | 19 | %24 |
 | UNI/USDT | 16 | 14 | %53 |
 | WLD/USDT | 18 | 13 | %58 |
-| XRP/USDT | 14 | 16 | %47 |
+| XRP/USDT | 15 | 16 | %48 |
 | ZEC/USDT | 9 | 19 | %32 |
 
 ## Kaldıraçlı sanal sonuç (gerçek işlem yok)
@@ -59,7 +59,7 @@ Her sinyal, sanal 4600$ hesabın `size_pct` kadarı teminat olarak kullanılıp 
 | ONAYLANDI | 371 | 152 | +488.55 |
 | risk reddetti | 188 | 72 | +564.43 |
 | kırmızı takım veto | 16 | 11 | +373.23 |
-| yönetici iptal | 152 | 56 | -3860.27 |
+| yönetici iptal | 154 | 58 | -3765.88 |
 
 **Sadece onaylanan sinyaller uygulansaydı: 4600$ → 5088.55$ (+10.6%)**
 En iyi işlem: INIT/USDT BUY 10x → +492.66$ · En kötü işlem: INIT/USDT BUY 10x → -294.40$
@@ -1163,11 +1163,11 @@ En iyi işlem: INIT/USDT BUY 10x → +492.66$ · En kötü işlem: INIT/USDT BUY
 | 20.12 15:45 | ETH/USDT | BUY | 10x | 1554.63 | yönetici iptal | DOĞRU | -0.71% |
 | 20.12 15:45 | HYPE/USDT | BUY | 10x | 66.29 | yönetici iptal | DOĞRU | -0.35% |
 | 20.12 15:55 | STRK/USDT | BUY | 9x | 0.05076 | yönetici iptal | YANLIŞ | +1.30% |
-| 20.12 16:03 | ETH/USDT | BUY | 10x | 1557.79 | yönetici iptal | DOĞRU | -0.72% |
-| 20.12 16:03 | SOL/USDT | BUY | 10x | 60.12 | yönetici iptal | DOĞRU | +0.23% |
-| 20.12 16:03 | UNI/USDT | BUY | 10x | 4.502 | yönetici iptal | DOĞRU | -0.58% |
-| 20.12 16:07 | XRP/USDT | BUY | 10x | 0.7869 | yönetici iptal | BEKLİYOR | - |
-| 20.12 16:07 | HYPE/USDT | BUY | 10x | 66.29 | yönetici iptal | BEKLİYOR | - |
+| 20.12 16:03 | ETH/USDT | BUY | 10x | 1557.79 | yönetici iptal | DOĞRU | -0.79% |
+| 20.12 16:03 | SOL/USDT | BUY | 10x | 60.12 | yönetici iptal | DOĞRU | +0.17% |
+| 20.12 16:03 | UNI/USDT | BUY | 10x | 4.502 | yönetici iptal | DOĞRU | -0.82% |
+| 20.12 16:07 | XRP/USDT | BUY | 10x | 0.7869 | yönetici iptal | DOĞRU | -0.24% |
+| 20.12 16:07 | HYPE/USDT | BUY | 10x | 66.29 | yönetici iptal | DOĞRU | -0.50% |
 | 20.12 16:09 | ZEC/USDT | BUY | 10x | 675.7 | yönetici iptal | BEKLİYOR | - |
 | 20.12 16:09 | DOGE/USDT | BUY | 10x | 0.0503 | yönetici iptal | BEKLİYOR | - |
 | 20.12 16:10 | BNB/USDT | BUY | 10x | 454.4 | yönetici iptal | BEKLİYOR | - |
