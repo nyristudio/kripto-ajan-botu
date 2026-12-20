@@ -1,25 +1,25 @@
-# Anlık durum — 20.12.2026 05:37
+# Anlık durum — 20.12.2026 05:39
 
-## 💰 4,600$ → 4,165.77$ (-434.23$)
+## 💰 4,600$ → 4,371.19$ (-228.81$)
 
-- **Bugün: +33.72$** (hedef en az +200-300$, günlük zarar sınırı −0$)
-- Kapanan işlemler (312 adet): **-433.98$**
-- Açık pozisyonlar (5 adet, şu an kapatılsa): **-0.25$**
-- Kasa: 4,166.02$ · pozisyonlarda teminat: 2,518.65$ · boş: 1,647.37$
+- **Bugün: +239.15$** (hedef en az +200-300$, günlük zarar sınırı −0$)
+- Kapanan işlemler (313 adet): **-153.12$**
+- Açık pozisyonlar (4 adet, şu an kapatılsa): **-75.69$**
+- Kasa: 4,446.88$ · pozisyonlarda teminat: 1,798.49$ · boş: 2,648.39$
 
 ## Açık pozisyonlar
 Yatırılan: kasadan ayrılan para. İşlem büyüklüğü: yatırılan × kaldıraç.
 | Coin | Yön | Yatırılan (teminat) | İşlem büyüklüğü | Giriş saati | Giriş | Şu an | Stop | İlk hedef | K/Z |
 |---|---|---|---|---|---|---|---|---|---|
-| EDEN | SHORT 10x | 874.78$ | 8,748$ | 03:18 | 0.0747 | 0.07572 | 0.076194 | 0.071712 | -128.20$ |
-| BTC | SHORT 10x | 263.83$ | 2,638$ | 03:42 | 46992.1 | 46748 | 47177.5 | 46621.3 | +11.07$ |
-| STRK | SHORT 10x | 44.97$ | 450$ | 04:11 | 0.04451 | 0.04435 | 0.04496 | 0.04361 | +1.17$ |
-| MMT | SHORT 10x | 720.16$ | 7,202$ | 05:05 | 0.1789 | 0.1761 | 0.182478 | 0.171744 | +105.51$ |
-| BNB | SHORT 10x | 614.91$ | 6,149$ | 05:08 | 451.5 | 450.3 | 453.225 | 448.05 | +10.19$ |
+| EDEN | SHORT 10x | 874.78$ | 8,748$ | 03:18 | 0.0747 | 0.07548 | 0.076194 | 0.071712 | -100.09$ |
+| BTC | SHORT 10x | 263.83$ | 2,638$ | 03:42 | 46992.1 | 46735.3 | 47177.5 | 46621.3 | +11.78$ |
+| STRK | SHORT 10x | 44.97$ | 450$ | 04:11 | 0.04451 | 0.04436 | 0.04496 | 0.04361 | +1.07$ |
+| BNB | SHORT 10x | 614.91$ | 6,149$ | 05:08 | 451.5 | 450.2 | 453.225 | 448.05 | +11.56$ |
 
 ## Son kapanan işlemler
 | Çıkış saati | Coin | Yön | Yatırılan (teminat) | İşlem büyüklüğü | Sebep | Çıkış fiyatı | K/Z |
 |---|---|---|---|---|---|---|---|
+| 20.12 05:39 | MMT | SHORT 10x | 720.16$ | 7,202$ | HEDEF | 0.171744 | +280.86$ |
 | 20.12 05:31 | DOGE | SHORT 10x | 198.67$ | 1,987$ | HEDEF | 0.04936 | +21.87$ |
 | 20.12 05:28 | XRP | SHORT 10x | 274.19$ | 2,742$ | HEDEF | 0.7836 | +24.28$ |
 | 20.12 05:27 | ETH | LONG 20x | 1,203.42$ | 24,068$ | STOP | 1551.79 | -153.72$ |
@@ -29,7 +29,6 @@ Yatırılan: kasadan ayrılan para. İşlem büyüklüğü: yatırılan × kald�
 | 20.12 04:49 | BNB | SHORT 10x | 813.69$ | 8,137$ | SÜRE DOLDU (4s) | 452.4 | +43.69$ |
 | 20.12 04:45 | INIT | SHORT 10x | 198.67$ | 1,987$ | STOP | 0.28558 | -41.72$ |
 | 20.12 04:44 | SUI | SHORT 10x | 385.05$ | 3,850$ | HEDEF | 0.6033 | +47.16$ |
-| 20.12 04:27 | ADA | SHORT 10x | 3.35$ | 34$ | HEDEF | 0.1324 | +0.27$ |
 
 Komitenin son tartışmaları: tartisma.md
 
