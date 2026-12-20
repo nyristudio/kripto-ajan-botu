@@ -1,6 +1,6 @@
 # Sinyal Doğruluk Raporu
-Oluşturulma: 2026-12-20 20:39  |  Değerlendirme süresi: 4 saat
-Takip edilen coinler: BTC, ETH, SOL, ZEC, ENA, XRP, NEAR, BNB, HYPE, INIT, STRK, DOGE, MMT, PEPE, UNI, TRX, WLD, FET, LTC, SUI
+Oluşturulma: 2026-12-20 20:58  |  Değerlendirme süresi: 4 saat
+Takip edilen coinler: BTC, ETH, SOL, ZEC, ENA, XRP, NEAR, BNB, HYPE, STRK, DOGE, INIT, MMT, UNI, PEPE, TRX, RESOLV, WLD, FET, LTC
 Toplam sinyal: 776  |  Puanlanan: 734  |  Bekleyen/açık: 42
 
 **Genel isabet: 301/734 (%41)**
@@ -1177,7 +1177,7 @@ En iyi işlem: INIT/USDT BUY 10x → +492.66$ · En kötü işlem: INIT/USDT BUY
 | 20.12 16:15 | INIT/USDT | BUY | 10x | 0.32265 | yönetici iptal | YANLIŞ | +3.92% |
 | 20.12 16:16 | SUI/USDT | SELL | 10x | 0.6029 | ONAYLANDI | YANLIŞ | -0.67% |
 | 20.12 16:37 | ENA/USDT | SELL | 10x | 0.1292 | ONAYLANDI | DOĞRU | +1.86% |
-| 20.12 16:37 | STRK/USDT | BUY | 10x | 0.05054 | yönetici iptal | YANLIŞ | +5.58% |
+| 20.12 16:37 | STRK/USDT | BUY | 10x | 0.05054 | yönetici iptal | YANLIŞ | +5.94% |
 | 20.12 16:37 | SUI/USDT | SELL | 10x | 0.6051 | ONAYLANDI | DOĞRU | +1.44% |
 | 20.12 16:40 | WLD/USDT | SELL | 10x | 0.2584 | ONAYLANDI | DOĞRU | +1.86% |
 | 20.12 17:00 | BTC/USDT | BUY | 10x | 46819.8 | kırmızı takım veto | BEKLİYOR | - |
