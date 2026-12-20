@@ -59,3 +59,4 @@
 {"type": "close", "id": "HYPE/USDT-20261220210117", "symbol": "HYPE/USDT", "action": "BUY", "fill": 67.38, "reason": "STOP", "pnl": -0.374, "ts": "2026-12-20T21:39:48.170979+00:00"}
 {"type": "open", "id": "UNI/USDT-20261220215002", "symbol": "UNI/USDT", "action": "SELL", "qty": 54.0, "fill": 4.433, "margin": 24.29, "lev": 10, "ts": "2026-12-20T21:50:10.821682+00:00"}
 {"type": "close", "id": "ONDO/USDT-20261220203124", "symbol": "ONDO/USDT", "action": "SELL", "fill": 0.196, "reason": "HEDEF", "pnl": -0.0508, "ts": "2026-12-20T22:19:41.003911+00:00"}
+{"type": "close", "id": "INIT/USDT-20261220213826", "symbol": "INIT/USDT", "action": "BUY", "fill": 0.33004, "reason": "STOP", "pnl": -0.3046, "ts": "2026-12-20T22:22:17.097735+00:00"}
