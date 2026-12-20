@@ -1,7 +1,7 @@
 # Sinyal Doğruluk Raporu
-Oluşturulma: 2026-12-20 19:02  |  Değerlendirme süresi: 4 saat
-Takip edilen coinler: BTC, ETH, SOL, ENA, ZEC, XRP, MMT, INIT, NEAR, BNB, HYPE, DOGE, STRK, UNI, PEPE, SUI, TRX, WLD, FET, LTC
-Toplam sinyal: 758  |  Puanlanan: 718  |  Bekleyen/açık: 40
+Oluşturulma: 2026-12-20 19:06  |  Değerlendirme süresi: 4 saat
+Takip edilen coinler: BTC, ETH, SOL, ZEC, ENA, XRP, INIT, NEAR, MMT, BNB, HYPE, DOGE, STRK, PEPE, UNI, TRX, WLD, FET, SUI, LTC
+Toplam sinyal: 762  |  Puanlanan: 718  |  Bekleyen/açık: 44
 
 **Genel isabet: 290/718 (%40)**
 
@@ -57,7 +57,7 @@ Her sinyal, sanal 4600$ hesabın `size_pct` kadarı teminat olarak kullanılıp 
 | Aşama | İşlem | Kârlı | Toplam K/Z ($) |
 |---|---|---|---|
 | ONAYLANDI | 370 | 151 | +477.43 |
-| risk reddetti | 187 | 72 | +779.82 |
+| risk reddetti | 187 | 72 | +783.90 |
 | kırmızı takım veto | 16 | 11 | +373.23 |
 | yönetici iptal | 145 | 50 | -4045.75 |
 
@@ -1148,10 +1148,10 @@ En iyi işlem: INIT/USDT BUY 10x → +492.66$ · En kötü işlem: INIT/USDT BUY
 | 20.12 14:21 | ENA/USDT | SELL | 10x | 0.1255 | ONAYLANDI | YANLIŞ | -0.60% |
 | 20.12 14:24 | MMT/USDT | SELL | 10x | 0.1479 | ONAYLANDI | DOĞRU | +4.00% |
 | 20.12 14:28 | HYPE/USDT | SELL | 10x | 66.17 | risk reddetti | YANLIŞ | -0.50% |
-| 20.12 15:00 | INIT/USDT | BUY | 10x | 0.31481 | yönetici iptal | DOĞRU | +0.65% |
-| 20.12 15:00 | UNI/USDT | BUY | 10x | 4.504 | yönetici iptal | DOĞRU | -1.22% |
-| 20.12 15:00 | DOGE/USDT | BUY | 10x | 0.05005 | yönetici iptal | DOĞRU | -1.68% |
-| 20.12 15:00 | TRX/USDT | SELL | 10x | 0.2813 | risk reddetti | DOĞRU | -0.25% |
+| 20.12 15:00 | INIT/USDT | BUY | 10x | 0.31481 | yönetici iptal | DOĞRU | -0.15% |
+| 20.12 15:00 | UNI/USDT | BUY | 10x | 4.504 | yönetici iptal | DOĞRU | -0.91% |
+| 20.12 15:00 | DOGE/USDT | BUY | 10x | 0.05005 | yönetici iptal | DOĞRU | -1.24% |
+| 20.12 15:00 | TRX/USDT | SELL | 10x | 0.2813 | risk reddetti | DOĞRU | -0.28% |
 | 20.12 15:00 | LTC/USDT | SELL | 10x | 42.73 | risk reddetti | YANLIŞ | +2.50% |
 | 20.12 15:07 | SOL/USDT | BUY | 10x | 60.02 | yönetici iptal | BEKLİYOR | - |
 | 20.12 15:07 | TRX/USDT | SELL | 10x | 0.2817 | ONAYLANDI | AÇIK | - |
@@ -1203,5 +1203,9 @@ En iyi işlem: INIT/USDT BUY 10x → +492.66$ · En kötü işlem: INIT/USDT BUY
 | 20.12 18:05 | LTC/USDT | BUY | 10x | 43.49 | yönetici iptal | BEKLİYOR | - |
 | 20.12 18:09 | STRK/USDT | BUY | 10x | 0.05044 | yönetici iptal | BEKLİYOR | - |
 | 20.12 18:30 | ETH/USDT | SELL | 10x | 1532.03 | risk reddetti | BEKLİYOR | - |
+| 20.12 19:06 | ETH/USDT | SELL | 10x | 1532.37 | risk reddetti | BEKLİYOR | - |
+| 20.12 19:06 | MMT/USDT | SELL | 10x | 0.1355 | risk reddetti | BEKLİYOR | - |
+| 20.12 19:06 | STRK/USDT | BUY | 10x | 0.05102 | yönetici iptal | BEKLİYOR | - |
+| 20.12 19:06 | FET/USDT | SELL | 10x | 0.084 | risk reddetti | BEKLİYOR | - |
 
 _Not: Bir günlük sonuç istatistiksel olarak çok küçük bir örnektir; şansla da yüksek/düşük çıkabilir._
