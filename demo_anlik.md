@@ -1,24 +1,24 @@
-# Anlık durum — 20.12.2026 03:07
+# Anlık durum — 20.12.2026 03:10
 
-## 💰 200$ → 146.71$ (-53.29$)
+## 💰 200$ → 149.48$ (-50.52$)
 
-- **Bugün: +9.36$** (hedef en az +9-13$, günlük zarar sınırı −0$)
-- **Binance demo hesabı (gerçek emirler, sahte para):** bakiye 4,869.71 USDT · açık pozisyon 8 · gerçekleşmemiş K/Z +0.47$
+- **Bugün: +12.13$** (hedef en az +9-13$, günlük zarar sınırı −0$)
+- **Binance demo hesabı (gerçek emirler, sahte para):** bakiye 4,869.71 USDT · açık pozisyon 8 · gerçekleşmemiş K/Z +3.26$
 - Kapanan işlemler (239 adet): **-54.02$**
-- Açık pozisyonlar (8 adet, şu an kapatılsa): **+0.73$**
+- Açık pozisyonlar (8 adet, şu an kapatılsa): **+3.51$**
 - Kasa: 145.98$ · pozisyonlarda teminat: 90.56$ · boş: 55.42$
 
 ## Açık pozisyonlar
 Yatırılan: kasadan ayrılan para. İşlem büyüklüğü: yatırılan × kaldıraç.
 | Coin | Yön | Yatırılan (teminat) | İşlem büyüklüğü | Giriş saati | Giriş | Şu an | Stop | İlk hedef | K/Z |
 |---|---|---|---|---|---|---|---|---|---|
-| WLD | LONG 10x | 7.54$ | 75$ | 00:06 | 0.2618 | 0.2636 | 0.25805 | 0.2693 | +0.44$ |
+| WLD | LONG 10x | 7.54$ | 75$ | 00:06 | 0.2618 | 0.264 | 0.25805 | 0.2693 | +0.56$ |
 | SOL | SHORT 10x | 11.82$ | 118$ | 00:09 | 60.31 | 60.13 | 60.6444 | 59.6413 | +0.23$ |
 | BNB | SHORT 10x | 15.26$ | 153$ | 00:48 | 455.4 | 453.2 | 457.425 | 451.35 | +0.58$ |
 | DOGE | SHORT 10x | 12.08$ | 121$ | 00:50 | 0.05009 | 0.05005 | 0.05039 | 0.04949 | -0.02$ |
-| SUI | SHORT 10x | 8.75$ | 88$ | 01:31 | 0.6118 | 0.61 | 0.61585 | 0.6037 | +0.17$ |
-| XRP | SHORT 10x | 17.46$ | 175$ | 03:00 | 0.7927 | 0.7917 | 0.79615 | 0.7858 | +0.05$ |
-| INIT | SHORT 10x | 15.56$ | 156$ | 03:02 | 0.27779 | 0.27876 | 0.283346 | 0.266678 | -0.70$ |
+| SUI | SHORT 10x | 8.75$ | 88$ | 01:31 | 0.6118 | 0.6098 | 0.61585 | 0.6037 | +0.20$ |
+| XRP | SHORT 10x | 17.46$ | 175$ | 03:00 | 0.7927 | 0.7919 | 0.79615 | 0.7858 | +0.00$ |
+| INIT | SHORT 10x | 15.56$ | 156$ | 03:02 | 0.27779 | 0.27399 | 0.283346 | 0.266678 | +1.97$ |
 | STRK | SHORT 10x | 2.09$ | 21$ | 03:07 | 0.04469 | 0.04469 | 0.04529 | 0.04349 | -0.02$ |
 
 ## Son kapanan işlemler
