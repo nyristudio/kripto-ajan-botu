@@ -1,26 +1,26 @@
-# Anlık durum — 20.12.2026 20:50
+# Anlık durum — 20.12.2026 20:53
 
-## 💰 200$ → 125.77$ (-74.23$)
+## 💰 200$ → 126.29$ (-73.71$)
 
-- **Bugün: -11.58$** (hedef en az +9-13$, günlük zarar sınırı −0$)
-- **Binance demo hesabı (gerçek emirler, sahte para):** bakiye 4,838.63 USDT · açık pozisyon 9 · gerçekleşmemiş K/Z +3.04$
+- **Bugün: -11.06$** (hedef en az +9-13$, günlük zarar sınırı −0$)
+- **Binance demo hesabı (gerçek emirler, sahte para):** bakiye 4,838.63 USDT · açık pozisyon 9 · gerçekleşmemiş K/Z +3.27$
 - Kapanan işlemler (296 adet): **-75.68$**
-- Açık pozisyonlar (9 adet, şu an kapatılsa): **+1.45$**
+- Açık pozisyonlar (9 adet, şu an kapatılsa): **+1.97$**
 - Kasa: 124.32$ · pozisyonlarda teminat: 108.88$ · boş: 15.44$
 
 ## Açık pozisyonlar
 Yatırılan: kasadan ayrılan para. İşlem büyüklüğü: yatırılan × kaldıraç.
 | Coin | Yön | Yatırılan (teminat) | İşlem büyüklüğü | Giriş saati | Giriş | Şu an | Stop | İlk hedef | K/Z |
 |---|---|---|---|---|---|---|---|---|---|
-| NEAR | SHORT 10x | 33.13$ | 331$ | 17:00 | 2.352 | 2.333 | 2.38485 | 2.2863 | +2.35$ |
+| NEAR | SHORT 10x | 33.13$ | 331$ | 17:00 | 2.352 | 2.334 | 2.38485 | 2.2863 | +2.20$ |
 | WLD | SHORT 10x | 1.34$ | 13$ | 17:00 | 0.2504 | 0.2482 | 0.2543 | 0.2426 | +0.10$ |
-| BNB | LONG 20x | 31.97$ | 639$ | 19:56 | 451.3 | 451.7 | 447.561 | 458.779 | -0.07$ |
-| XRP | LONG 20x | 6.39$ | 128$ | 20:01 | 0.7856 | 0.7863 | 0.7787 | 0.7994 | -0.01$ |
-| ENA | SHORT 10x | 8.52$ | 85$ | 20:05 | 0.1262 | 0.1271 | 0.12815 | 0.1223 | -0.69$ |
-| TRX | SHORT 10x | 8.40$ | 84$ | 20:05 | 0.2809 | 0.2807 | 0.28165 | 0.2794 | -0.02$ |
+| BNB | LONG 20x | 31.97$ | 639$ | 19:56 | 451.3 | 452.3 | 447.561 | 458.779 | +0.78$ |
+| XRP | LONG 20x | 6.39$ | 128$ | 20:01 | 0.7856 | 0.7873 | 0.7787 | 0.7994 | +0.15$ |
+| ENA | SHORT 10x | 8.52$ | 85$ | 20:05 | 0.1262 | 0.1273 | 0.12815 | 0.1223 | -0.83$ |
+| TRX | SHORT 10x | 8.40$ | 84$ | 20:05 | 0.2809 | 0.2808 | 0.28165 | 0.2794 | -0.05$ |
 | SOL | LONG 18x | 3.03$ | 55$ | 20:15 | 60.29 | 60.28 | 59.6429 | 61.5842 | -0.06$ |
 | FET | SHORT 10x | 2.80$ | 28$ | 20:15 | 0.0843 | 0.0843 | 0.08565 | 0.0816 | -0.03$ |
-| DOGE | SHORT 10x | 13.30$ | 133$ | 20:28 | 0.0496 | 0.04959 | 0.0502 | 0.0484 | -0.11$ |
+| DOGE | SHORT 10x | 13.30$ | 133$ | 20:28 | 0.0496 | 0.04966 | 0.0502 | 0.0484 | -0.29$ |
 
 ## Son kapanan işlemler
 | Çıkış saati | Coin | Yön | Yatırılan (teminat) | İşlem büyüklüğü | Sebep | Çıkış fiyatı | K/Z |
