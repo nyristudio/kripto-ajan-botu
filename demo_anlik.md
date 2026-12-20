@@ -1,20 +1,20 @@
-# Anlık durum — 20.12.2026 05:37
+# Anlık durum — 20.12.2026 05:40
 
-## 💰 200$ → 138.30$ (-61.70$)
+## 💰 200$ → 137.69$ (-62.31$)
 
-- **Bugün: +0.94$** (hedef en az +9-13$, günlük zarar sınırı −0$)
-- **Binance demo hesabı (gerçek emirler, sahte para):** bakiye 4,857.63 USDT · açık pozisyon 3 · gerçekleşmemiş K/Z +1.45$
+- **Bugün: +0.34$** (hedef en az +9-13$, günlük zarar sınırı −0$)
+- **Binance demo hesabı (gerçek emirler, sahte para):** bakiye 4,857.63 USDT · açık pozisyon 3 · gerçekleşmemiş K/Z +1.13$
 - Kapanan işlemler (252 adet): **-62.69$**
-- Açık pozisyonlar (3 adet, şu an kapatılsa): **+0.98$**
+- Açık pozisyonlar (3 adet, şu an kapatılsa): **+0.37$**
 - Kasa: 137.31$ · pozisyonlarda teminat: 71.22$ · boş: 66.09$
 
 ## Açık pozisyonlar
 Yatırılan: kasadan ayrılan para. İşlem büyüklüğü: yatırılan × kaldıraç.
 | Coin | Yön | Yatırılan (teminat) | İşlem büyüklüğü | Giriş saati | Giriş | Şu an | Stop | İlk hedef | K/Z |
 |---|---|---|---|---|---|---|---|---|---|
-| STRK | SHORT 10x | 2.09$ | 21$ | 03:07 | 0.04469 | 0.04431 | 0.04529 | 0.04349 | +0.16$ |
-| BNB | SHORT 10x | 34.80$ | 348$ | 05:09 | 451.5 | 449.9 | 453.225 | 448.05 | +0.89$ |
-| BTC | SHORT 10x | 34.33$ | 343$ | 05:33 | 46738.7 | 46700 | 46930 | 46356 | -0.06$ |
+| STRK | SHORT 10x | 2.09$ | 21$ | 03:07 | 0.04469 | 0.04444 | 0.04529 | 0.04349 | +0.10$ |
+| BNB | SHORT 10x | 34.80$ | 348$ | 05:09 | 451.5 | 450.2 | 453.225 | 448.05 | +0.65$ |
+| BTC | SHORT 10x | 34.33$ | 343$ | 05:33 | 46738.7 | 46743.1 | 46930 | 46356 | -0.38$ |
 
 ## Son kapanan işlemler
 | Çıkış saati | Coin | Yön | Yatırılan (teminat) | İşlem büyüklüğü | Sebep | Çıkış fiyatı | K/Z |
