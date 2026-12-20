@@ -1,11 +1,11 @@
-# Anlık durum — 20.12.2026 18:21
+# Anlık durum — 20.12.2026 18:24
 
-## 💰 200$ → 132.09$ (-67.91$)
+## 💰 200$ → 131.70$ (-68.30$)
 
-- **Bugün: -5.26$** (hedef en az +9-13$, günlük zarar sınırı −0$)
-- **Binance demo hesabı (gerçek emirler, sahte para):** bakiye 4,843.30 USDT · açık pozisyon 3 · gerçekleşmemiş K/Z +4.08$
+- **Bugün: -5.65$** (hedef en az +9-13$, günlük zarar sınırı −0$)
+- **Binance demo hesabı (gerçek emirler, sahte para):** bakiye 4,843.30 USDT · açık pozisyon 3 · gerçekleşmemiş K/Z +3.55$
 - Kapanan işlemler (294 adet): **-72.13$**
-- Açık pozisyonlar (3 adet, şu an kapatılsa): **+4.23$**
+- Açık pozisyonlar (3 adet, şu an kapatılsa): **+3.84$**
 - Kasa: 127.87$ · pozisyonlarda teminat: 59.65$ · boş: 68.22$
 
 ## Açık pozisyonlar
@@ -13,8 +13,8 @@ Yatırılan: kasadan ayrılan para. İşlem büyüklüğü: yatırılan × kald�
 | Coin | Yön | Yatırılan (teminat) | İşlem büyüklüğü | Giriş saati | Giriş | Şu an | Stop | İlk hedef | K/Z |
 |---|---|---|---|---|---|---|---|---|---|
 | TRX | SHORT 10x | 25.18$ | 252$ | 16:04 | 0.2816 | 0.2805 | 0.28265 | 0.2795 | +0.73$ |
-| NEAR | SHORT 10x | 33.13$ | 331$ | 17:00 | 2.352 | 2.325 | 2.38485 | 2.2863 | +3.47$ |
-| WLD | SHORT 10x | 1.34$ | 13$ | 17:00 | 0.2504 | 0.2497 | 0.2543 | 0.2426 | +0.02$ |
+| NEAR | SHORT 10x | 33.13$ | 331$ | 17:00 | 2.352 | 2.328 | 2.38485 | 2.2863 | +3.05$ |
+| WLD | SHORT 10x | 1.34$ | 13$ | 17:00 | 0.2504 | 0.2491 | 0.2543 | 0.2426 | +0.06$ |
 
 ## Son kapanan işlemler
 | Çıkış saati | Coin | Yön | Yatırılan (teminat) | İşlem büyüklüğü | Sebep | Çıkış fiyatı | K/Z |
