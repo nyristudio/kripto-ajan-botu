@@ -1,29 +1,29 @@
-# Binance demo — ana botun aynası (21.12.2026 02:44)
+# Binance demo — ana botun aynası (21.12.2026 02:46)
 
 Ana sanal botun (4.600$) her işlemi demo hesapta aynı anda, 4.35% ölçekte (200$ bütçe) açılıp kapanır.
 
-## Ayna sonucu: -8.97$ (kapanan -9.50$, açık +0.53$)
+## Ayna sonucu: -7.41$ (kapanan -9.50$, açık +2.09$)
 - Binance demo bakiyesi: 4,846.78 USDT · açık pozisyon 16
 
 ## Açık (demo hesapta)
 | Coin | Yön | Yatırılan | İşlem büyüklüğü | Giriş | K/Z |
 |---|---|---|---|---|---|
-| TRX | SHORT 10x | 5.65$ | 56$ | 0.2809 | +0.25$ |
-| ONDO | SHORT 9x | 23.68$ | 213$ | 0.1902 | +0.34$ |
-| BTC | LONG 10x | 33.32$ | 331$ | 45949.3 | -0.18$ |
+| TRX | SHORT 10x | 5.65$ | 56$ | 0.2809 | +0.17$ |
+| ONDO | SHORT 9x | 23.68$ | 213$ | 0.1902 | +1.78$ |
+| BTC | LONG 10x | 33.32$ | 331$ | 45949.3 | +0.10$ |
 | BNB | LONG 10x | 31.94$ | 317$ | 446.8 | +1.02$ |
-| ETH | SHORT 10x | 38.42$ | 384$ | 1534.22 | -1.22$ |
-| NEAR | SHORT 10x | 8.12$ | 81$ | 2.307 | +0.10$ |
-| FET | SHORT 10x | 8.12$ | 81$ | 0.0804 | +0.45$ |
-| SOL | SHORT 10x | 6.99$ | 69$ | 59.28 | -0.08$ |
-| ZEC | SHORT 10x | 6.99$ | 70$ | 662.9 | -0.04$ |
+| ETH | SHORT 10x | 38.42$ | 384$ | 1534.22 | -1.47$ |
+| NEAR | SHORT 10x | 8.12$ | 81$ | 2.307 | +0.14$ |
+| FET | SHORT 10x | 8.12$ | 81$ | 0.0804 | +0.61$ |
+| SOL | SHORT 10x | 6.99$ | 69$ | 59.28 | -0.06$ |
+| ZEC | SHORT 10x | 6.99$ | 70$ | 662.9 | -0.12$ |
 | XRP | SHORT 10x | 6.99$ | 70$ | 0.7773 | +0.05$ |
-| UNI | SHORT 10x | 6.99$ | 66$ | 4.41 | -0.43$ |
-| WLD | SHORT 10x | 6.99$ | 70$ | 0.2434 | -0.21$ |
-| ENA | SHORT 10x | 13.68$ | 137$ | 0.1256 | +0.17$ |
-| RESOLV | SHORT 9x | 13.68$ | 123$ | 0.0112 | -0.55$ |
-| STRK | LONG 9x | 5.40$ | 49$ | 0.05357 | +0.54$ |
-| INIT | LONG 9x | 5.40$ | 49$ | 0.33303 | +0.32$ |
+| UNI | SHORT 10x | 6.99$ | 66$ | 4.41 | -0.39$ |
+| WLD | SHORT 10x | 6.99$ | 70$ | 0.2434 | -0.17$ |
+| ENA | SHORT 10x | 13.68$ | 137$ | 0.1256 | +0.28$ |
+| RESOLV | SHORT 9x | 13.68$ | 123$ | 0.0112 | -0.83$ |
+| STRK | LONG 9x | 5.40$ | 49$ | 0.05357 | +0.45$ |
+| INIT | LONG 9x | 5.40$ | 49$ | 0.33303 | +0.51$ |
 
 ## Son kapananlar
 | Saat | Coin | Yön | Sebep | K/Z |
