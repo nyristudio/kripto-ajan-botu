@@ -1,27 +1,27 @@
-# Binance demo — ana botun aynası (20.12.2026 23:33)
+# Binance demo — ana botun aynası (20.12.2026 23:36)
 
 Ana sanal botun (4.600$) her işlemi demo hesapta aynı anda, 4.35% ölçekte (200$ bütçe) açılıp kapanır.
 
-## Ayna sonucu: +1.47$ (kapanan -2.40$, açık +3.87$)
+## Ayna sonucu: +1.63$ (kapanan -2.40$, açık +4.03$)
 - Binance demo bakiyesi: 4,833.65 USDT · açık pozisyon 14
 
 ## Açık (demo hesapta)
 | Coin | Yön | Yatırılan | İşlem büyüklüğü | Giriş | K/Z |
 |---|---|---|---|---|---|
-| BNB | LONG 20x | 55.31$ | 1,106$ | 451.3 | +3.01$ |
-| XRP | LONG 20x | 11.06$ | 221$ | 0.7862 | +0.37$ |
-| UNI | SHORT 10x | 15.18$ | 148$ | 4.473 | +0.50$ |
-| WLD | SHORT 10x | 13.04$ | 130$ | 0.2456 | -0.09$ |
-| FET | SHORT 10x | 15.18$ | 152$ | 0.0838 | +0.36$ |
-| LTC | LONG 10x | 14.75$ | 147$ | 43.92 | -0.49$ |
-| BTC | SHORT 10x | 7.99$ | 80$ | 46938 | -0.03$ |
-| ETH | SHORT 10x | 8.34$ | 82$ | 1554.15 | -0.10$ |
-| SOL | LONG 10x | 8.11$ | 81$ | 60.3 | +0.20$ |
-| ENA | LONG 10x | 8.11$ | 81$ | 0.1278 | -0.44$ |
-| DOGE | SHORT 10x | 18.23$ | 182$ | 0.04979 | +0.64$ |
-| NEAR | SHORT 10x | 31.36$ | 312$ | 2.36 | -0.14$ |
-| TRX | SHORT 10x | 5.65$ | 56$ | 0.2809 | +0.00$ |
-| ONDO | SHORT 9x | 5.65$ | 51$ | 0.196 | +0.10$ |
+| BNB | LONG 20x | 55.31$ | 1,106$ | 451.3 | +3.06$ |
+| XRP | LONG 20x | 11.06$ | 221$ | 0.7862 | +0.40$ |
+| UNI | SHORT 10x | 15.18$ | 148$ | 4.473 | +0.43$ |
+| WLD | SHORT 10x | 13.04$ | 130$ | 0.2456 | +0.27$ |
+| FET | SHORT 10x | 15.18$ | 152$ | 0.0838 | +0.26$ |
+| LTC | LONG 10x | 14.75$ | 147$ | 43.92 | -0.50$ |
+| BTC | SHORT 10x | 7.99$ | 80$ | 46938 | -0.02$ |
+| ETH | SHORT 10x | 8.34$ | 82$ | 1554.15 | -0.09$ |
+| SOL | LONG 10x | 8.11$ | 81$ | 60.3 | +0.24$ |
+| ENA | LONG 10x | 8.11$ | 81$ | 0.1278 | -0.38$ |
+| DOGE | SHORT 10x | 18.23$ | 182$ | 0.04979 | +0.59$ |
+| NEAR | SHORT 10x | 31.36$ | 312$ | 2.36 | -0.26$ |
+| TRX | SHORT 10x | 5.65$ | 56$ | 0.2809 | +0.13$ |
+| ONDO | SHORT 9x | 5.65$ | 51$ | 0.196 | -0.08$ |
 
 ## Son kapananlar
 | Saat | Coin | Yön | Sebep | K/Z |
