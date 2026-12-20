@@ -1,21 +1,21 @@
-# Anlık durum — 20.12.2026 16:09
+# Anlık durum — 20.12.2026 16:12
 
-## 💰 200$ → 125.34$ (-74.66$)
+## 💰 200$ → 127.50$ (-72.50$)
 
-- **Bugün: -12.02$** (hedef en az +9-13$, günlük zarar sınırı −0$)
-- **Binance demo hesabı (gerçek emirler, sahte para):** bakiye 4,849.30 USDT · açık pozisyon 4 · gerçekleşmemiş K/Z -6.97$
-- Kapanan işlemler (287 adet): **-71.30$**
-- Açık pozisyonlar (4 adet, şu an kapatılsa): **-3.37$**
-- Kasa: 128.70$ · pozisyonlarda teminat: 90.09$ · boş: 38.61$
+- **Bugün: -9.85$** (hedef en az +9-13$, günlük zarar sınırı −0$)
+- **Binance demo hesabı (gerçek emirler, sahte para):** bakiye 4,848.29 USDT · açık pozisyon 4 · gerçekleşmemiş K/Z -2.99$
+- Kapanan işlemler (288 adet): **-72.35$**
+- Açık pozisyonlar (4 adet, şu an kapatılsa): **-0.15$**
+- Kasa: 127.65$ · pozisyonlarda teminat: 89.36$ · boş: 38.29$
 
 ## Açık pozisyonlar
 Yatırılan: kasadan ayrılan para. İşlem büyüklüğü: yatırılan × kaldıraç.
 | Coin | Yön | Yatırılan (teminat) | İşlem büyüklüğü | Giriş saati | Giriş | Şu an | Stop | İlk hedef | K/Z |
 |---|---|---|---|---|---|---|---|---|---|
-| UNI | SHORT 10x | 14.67$ | 147$ | 14:26 | 4.53 | 4.546 | 4.5579 | 4.4742 | -0.66$ |
-| TRX | SHORT 10x | 25.18$ | 252$ | 16:04 | 0.2816 | 0.2819 | 0.28265 | 0.2795 | -0.52$ |
-| BTC | SHORT 10x | 30.54$ | 305$ | 16:09 | 47184.7 | 47368.5 | 47422.8 | 46708.4 | -1.50$ |
-| SUI | SHORT 10x | 19.70$ | 197$ | 16:09 | 0.6056 | 0.6071 | 0.60935 | 0.5981 | -0.68$ |
+| TRX | SHORT 10x | 25.18$ | 252$ | 16:04 | 0.2816 | 0.2818 | 0.28265 | 0.2795 | -0.43$ |
+| BTC | SHORT 10x | 30.54$ | 305$ | 16:09 | 47184.7 | 47083.1 | 47422.8 | 46708.4 | +0.35$ |
+| SUI | SHORT 10x | 19.70$ | 197$ | 16:09 | 0.6056 | 0.604 | 0.60935 | 0.5981 | +0.32$ |
+| LTC | SHORT 10x | 13.94$ | 139$ | 16:11 | 43.27 | 43.35 | 43.5132 | 42.7837 | -0.40$ |
 
 ## Son kapanan işlemler
 | Çıkış saati | Coin | Yön | Yatırılan (teminat) | İşlem büyüklüğü | Sebep | Çıkış fiyatı | K/Z |
@@ -26,10 +26,10 @@ Yatırılan: kasadan ayrılan para. İşlem büyüklüğü: yatırılan × kald�
 | 20.12 16:09 | NEAR | SHORT 10x | 15.22$ | 152$ | STOP | 2.3704 | -1.28$ |
 | 20.12 16:09 | FET | SHORT 10x | 1.07$ | 11$ | STOP | 0.08465 | -0.14$ |
 | 20.12 16:09 | BTC | SHORT 20x | 14.22$ | 284$ | STOP | 46650.6 | -1.31$ |
+| 20.12 16:09 | UNI | SHORT 10x | 14.67$ | 147$ | STOP | 4.5579 | -1.05$ |
 | 20.12 16:01 | WLD | SHORT 10x | 13.01$ | 130$ | STOP | 0.25385 | -1.14$ |
 | 20.12 16:00 | LTC | SHORT 10x | 13.53$ | 135$ | STOP | 42.9431 | -0.81$ |
 | 20.12 15:33 | XRP | SHORT 10x | 1.33$ | 13$ | STOP | 0.78535 | -0.06$ |
-| 20.12 15:32 | ETH | SHORT 10x | 8.29$ | 83$ | STOP | 1556.22 | -0.45$ |
 
 Komitenin son tartışmaları: tartisma.md
 
