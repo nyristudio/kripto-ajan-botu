@@ -1,31 +1,33 @@
-# Binance demo — ana botun aynası (20.12.2026 23:56)
+# Binance demo — ana botun aynası (21.12.2026 00:02)
 
 Ana sanal botun (4.600$) her işlemi demo hesapta aynı anda, 4.35% ölçekte (200$ bütçe) açılıp kapanır.
 
-## Ayna sonucu: +2.96$ (kapanan -2.40$, açık +5.36$)
-- Binance demo bakiyesi: 4,833.65 USDT · açık pozisyon 14
+## Ayna sonucu: +3.63$ (kapanan -3.69$, açık +7.32$)
+- Binance demo bakiyesi: 4,832.37 USDT · açık pozisyon 14
 
 ## Açık (demo hesapta)
 | Coin | Yön | Yatırılan | İşlem büyüklüğü | Giriş | K/Z |
 |---|---|---|---|---|---|
-| BNB | LONG 20x | 55.31$ | 1,106$ | 451.3 | -0.32$ |
-| XRP | LONG 20x | 11.06$ | 221$ | 0.7862 | -0.14$ |
-| UNI | SHORT 10x | 15.18$ | 148$ | 4.473 | +0.53$ |
-| WLD | SHORT 10x | 13.04$ | 130$ | 0.2456 | +0.69$ |
-| FET | SHORT 10x | 15.18$ | 152$ | 0.0838 | +1.99$ |
-| LTC | LONG 10x | 14.75$ | 147$ | 43.92 | -0.60$ |
-| BTC | SHORT 10x | 7.99$ | 80$ | 46938 | +0.20$ |
-| ETH | SHORT 10x | 8.34$ | 82$ | 1554.15 | +0.18$ |
-| SOL | LONG 10x | 8.11$ | 81$ | 60.3 | -0.05$ |
-| ENA | LONG 10x | 8.11$ | 81$ | 0.1278 | -0.44$ |
-| DOGE | SHORT 10x | 18.23$ | 182$ | 0.04979 | +1.53$ |
-| NEAR | SHORT 10x | 31.36$ | 312$ | 2.36 | +1.32$ |
-| TRX | SHORT 10x | 5.65$ | 56$ | 0.2809 | +0.15$ |
-| ONDO | SHORT 9x | 5.65$ | 51$ | 0.196 | +0.32$ |
+| XRP | LONG 20x | 11.06$ | 221$ | 0.7862 | -0.54$ |
+| UNI | SHORT 10x | 15.18$ | 148$ | 4.473 | +0.75$ |
+| WLD | SHORT 10x | 13.04$ | 130$ | 0.2456 | +0.96$ |
+| FET | SHORT 10x | 15.18$ | 152$ | 0.0838 | +2.54$ |
+| LTC | LONG 10x | 14.75$ | 147$ | 43.92 | -0.53$ |
+| BTC | SHORT 10x | 7.99$ | 80$ | 46938 | +0.33$ |
+| ETH | SHORT 10x | 8.34$ | 82$ | 1554.15 | +0.08$ |
+| SOL | LONG 10x | 8.11$ | 81$ | 60.3 | -0.19$ |
+| ENA | LONG 10x | 8.11$ | 81$ | 0.1278 | -0.63$ |
+| NEAR | SHORT 10x | 31.36$ | 312$ | 2.36 | +3.04$ |
+| TRX | SHORT 10x | 5.65$ | 56$ | 0.2809 | +0.18$ |
+| ONDO | SHORT 9x | 5.65$ | 51$ | 0.196 | +0.69$ |
+| HYPE | LONG 10x | 37.42$ | 374$ | 67.38 | +0.42$ |
+| DOGE | SHORT 10x | 38.50$ | 385$ | 0.04925 | +0.23$ |
 
 ## Son kapananlar
 | Saat | Coin | Yön | Sebep | K/Z |
 |---|---|---|---|---|
+| 21.12 00:01 | DOGE | SHORT | HEDEF | -0.18$ |
+| 21.12 00:01 | BNB | LONG | SÜRE DOLDU (4s) | -1.11$ |
 | 20.12 23:31 | TRX | SHORT | HEDEF | -0.11$ |
 | 20.12 23:10 | NEAR | SHORT | STOP | -0.15$ |
 | 20.12 23:05 | ZEC | LONG | HEDEF | -0.15$ |
