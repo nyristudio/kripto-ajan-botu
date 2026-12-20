@@ -1,20 +1,20 @@
-# Anlık durum — 20.12.2026 05:44
+# Anlık durum — 20.12.2026 05:46
 
-## 💰 4,600$ → 4,358.32$ (-241.68$)
+## 💰 4,600$ → 4,443.34$ (-156.66$)
 
-- **Bugün: +226.28$** (hedef en az +200-300$, günlük zarar sınırı −0$)
+- **Bugün: +311.30$** (hedef en az +200-300$, günlük zarar sınırı −0$)
 - Kapanan işlemler (313 adet): **-153.12$**
-- Açık pozisyonlar (4 adet, şu an kapatılsa): **-88.56$**
+- Açık pozisyonlar (4 adet, şu an kapatılsa): **-3.54$**
 - Kasa: 4,446.88$ · pozisyonlarda teminat: 1,798.49$ · boş: 2,648.39$
 
 ## Açık pozisyonlar
 Yatırılan: kasadan ayrılan para. İşlem büyüklüğü: yatırılan × kaldıraç.
 | Coin | Yön | Yatırılan (teminat) | İşlem büyüklüğü | Giriş saati | Giriş | Şu an | Stop | İlk hedef | K/Z |
 |---|---|---|---|---|---|---|---|---|---|
-| EDEN | SHORT 10x | 874.78$ | 8,748$ | 03:18 | 0.0747 | 0.0756 | 0.076194 | 0.071712 | -114.14$ |
-| BTC | SHORT 10x | 263.83$ | 2,638$ | 03:42 | 46992.1 | 46715.2 | 47177.5 | 46621.3 | +12.91$ |
-| STRK | SHORT 10x | 44.97$ | 450$ | 04:11 | 0.04451 | 0.04449 | 0.04496 | 0.04361 | -0.25$ |
-| BNB | SHORT 10x | 614.91$ | 6,149$ | 05:08 | 451.5 | 450.1 | 453.225 | 448.05 | +12.92$ |
+| EDEN | SHORT 10x | 874.78$ | 8,748$ | 03:18 | 0.0747 | 0.07496 | 0.076194 | 0.071712 | -39.20$ |
+| BTC | SHORT 10x | 263.83$ | 2,638$ | 03:42 | 46992.1 | 46653.4 | 47177.5 | 46621.3 | +16.38$ |
+| STRK | SHORT 10x | 44.97$ | 450$ | 04:11 | 0.04451 | 0.04451 | 0.04496 | 0.04361 | -0.45$ |
+| BNB | SHORT 10x | 614.91$ | 6,149$ | 05:08 | 451.5 | 449.6 | 453.225 | 448.05 | +19.73$ |
 
 ## Son kapanan işlemler
 | Çıkış saati | Coin | Yön | Yatırılan (teminat) | İşlem büyüklüğü | Sebep | Çıkış fiyatı | K/Z |
