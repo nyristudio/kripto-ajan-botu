@@ -1,20 +1,20 @@
-# Anlık durum — 20.12.2026 17:49
+# Anlık durum — 20.12.2026 17:51
 
-## 💰 4,600$ → 5,413.19$ (+813.19$)
+## 💰 4,600$ → 5,372.25$ (+772.25$)
 
-- **Bugün: +1,281.15$** (hedef en az +200-300$, günlük zarar sınırı −0$)
+- **Bugün: +1,240.21$** (hedef en az +200-300$, günlük zarar sınırı −0$)
 - Kapanan işlemler (370 adet): **+477.24$**
-- Açık pozisyonlar (4 adet, şu an kapatılsa): **+335.96$**
+- Açık pozisyonlar (4 adet, şu an kapatılsa): **+295.02$**
 - Kasa: 5,077.23$ · pozisyonlarda teminat: 3,554.06$ · boş: 1,523.17$
 
 ## Açık pozisyonlar
 Yatırılan: kasadan ayrılan para. İşlem büyüklüğü: yatırılan × kaldıraç.
 | Coin | Yön | Yatırılan (teminat) | İşlem büyüklüğü | Giriş saati | Giriş | Şu an | Stop | İlk hedef | K/Z |
 |---|---|---|---|---|---|---|---|---|---|
-| TRX | SHORT 10x | 340.87$ | 3,409$ | 15:07 | 0.2817 | 0.2803 | 0.28275 | 0.2796 | +13.53$ |
-| NEAR | SHORT 10x | 1,336.93$ | 13,369$ | 17:04 | 2.362 | 2.333 | 2.39485 | 2.2963 | +150.78$ |
-| WLD | SHORT 10x | 1,336.93$ | 13,369$ | 17:04 | 0.2515 | 0.2484 | 0.2554 | 0.2437 | +151.42$ |
-| ENA | SHORT 10x | 539.33$ | 5,393$ | 17:43 | 0.1263 | 0.1257 | 0.12825 | 0.1224 | +20.23$ |
+| TRX | SHORT 10x | 340.87$ | 3,409$ | 15:07 | 0.2817 | 0.2806 | 0.28275 | 0.2796 | +9.90$ |
+| NEAR | SHORT 10x | 1,336.93$ | 13,369$ | 17:04 | 2.362 | 2.33 | 2.39485 | 2.2963 | +167.76$ |
+| WLD | SHORT 10x | 1,336.93$ | 13,369$ | 17:04 | 0.2515 | 0.2491 | 0.2554 | 0.2437 | +114.21$ |
+| ENA | SHORT 10x | 539.33$ | 5,393$ | 17:43 | 0.1263 | 0.1261 | 0.12825 | 0.1224 | +3.15$ |
 
 ## Son kapanan işlemler
 | Çıkış saati | Coin | Yön | Yatırılan (teminat) | İşlem büyüklüğü | Sebep | Çıkış fiyatı | K/Z |
