@@ -17,3 +17,11 @@
 {"type": "open", "id": "FET/USDT-20261220182244", "symbol": "FET/USDT", "action": "SELL", "qty": 1811.0, "fill": 0.0838, "margin": 15.18, "lev": 10, "ts": "2026-12-20T18:22:57.367403+00:00"}
 {"type": "open", "id": "LTC/USDT-20261220182244", "symbol": "LTC/USDT", "action": "BUY", "qty": 3.358, "fill": 43.92, "margin": 14.75, "lev": 10, "ts": "2026-12-20T18:22:57.715157+00:00"}
 {"type": "close", "id": "ENA/USDT-20261220144349", "symbol": "ENA/USDT", "action": "SELL", "fill": 0.1263, "reason": "SÜRE DOLDU (4s)", "pnl": -0.2344, "ts": "2026-12-20T18:44:11.137612+00:00"}
+{"type": "close", "id": "ETH/USDT-20261220161122", "symbol": "ETH/USDT", "action": "SELL", "fill": 1537.14, "reason": "STOP", "pnl": -0.1506, "ts": "2026-12-20T18:46:34.886233+00:00"}
+{"type": "close", "id": "DOGE/USDT-20261220182244", "symbol": "DOGE/USDT", "action": "SELL", "fill": 0.04952, "reason": "STOP", "pnl": -0.1518, "ts": "2026-12-20T18:46:37.301132+00:00"}
+{"type": "open", "id": "BTC/USDT-20261220184640", "symbol": "BTC/USDT", "action": "SELL", "qty": 0.0017, "fill": 46937.99, "margin": 7.99, "lev": 10, "ts": "2026-12-20T18:46:46.225523+00:00"}
+{"type": "open", "id": "ETH/USDT-20261220184640", "symbol": "ETH/USDT", "action": "SELL", "qty": 0.053, "fill": 1554.15, "margin": 8.34, "lev": 10, "ts": "2026-12-20T18:46:46.569814+00:00"}
+{"type": "open", "id": "SOL/USDT-20261220184640", "symbol": "SOL/USDT", "action": "BUY", "qty": 1.34, "fill": 60.3, "margin": 8.11, "lev": 10, "ts": "2026-12-20T18:46:46.949540+00:00"}
+{"type": "open", "id": "ENA/USDT-20261220184640", "symbol": "ENA/USDT", "action": "BUY", "qty": 634.0, "fill": 0.1278, "margin": 8.11, "lev": 10, "ts": "2026-12-20T18:46:47.278266+00:00"}
+{"type": "open", "id": "STRK/USDT-20261220184640", "symbol": "STRK/USDT", "action": "BUY", "qty": 1386.6, "fill": 0.05262, "margin": 8.11, "lev": 9, "ts": "2026-12-20T18:46:47.605357+00:00"}
+{"type": "open", "id": "RESOLV/USDT-20261220184640", "symbol": "RESOLV/USDT", "action": "BUY", "qty": 5971.0, "fill": 0.01222, "margin": 8.11, "lev": 9, "ts": "2026-12-20T18:46:47.955127+00:00"}
