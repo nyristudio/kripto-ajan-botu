@@ -1,18 +1,19 @@
-# Anlık durum — 20.12.2026 06:10
+# Anlık durum — 20.12.2026 06:12
 
-## 💰 4,600$ → 4,572.34$ (-27.66$)
+## 💰 4,600$ → 4,580.15$ (-19.85$)
 
-- **Bugün: +440.29$** (hedef en az +200-300$, günlük zarar sınırı −0$)
+- **Bugün: +448.11$** (hedef en az +200-300$, günlük zarar sınırı −0$)
 - Kapanan işlemler (316 adet): **-12.74$**
-- Açık pozisyonlar (2 adet, şu an kapatılsa): **-14.93$**
-- Kasa: 4,587.26$ · pozisyonlarda teminat: 919.75$ · boş: 3,667.51$
+- Açık pozisyonlar (3 adet, şu an kapatılsa): **-7.11$**
+- Kasa: 4,587.26$ · pozisyonlarda teminat: 2,066.57$ · boş: 2,520.69$
 
 ## Açık pozisyonlar
 Yatırılan: kasadan ayrılan para. İşlem büyüklüğü: yatırılan × kaldıraç.
 | Coin | Yön | Yatırılan (teminat) | İşlem büyüklüğü | Giriş saati | Giriş | Şu an | Stop | İlk hedef | K/Z |
 |---|---|---|---|---|---|---|---|---|---|
-| EDEN | SHORT 10x | 874.78$ | 8,748$ | 03:18 | 0.0747 | 0.07478 | 0.076194 | 0.071712 | -18.12$ |
-| STRK | SHORT 10x | 44.97$ | 450$ | 04:11 | 0.04451 | 0.04415 | 0.04496 | 0.04361 | +3.19$ |
+| EDEN | SHORT 10x | 874.78$ | 8,748$ | 03:18 | 0.0747 | 0.07468 | 0.076194 | 0.071712 | -6.41$ |
+| STRK | SHORT 10x | 44.97$ | 450$ | 04:11 | 0.04451 | 0.04412 | 0.04496 | 0.04361 | +3.49$ |
+| MMT | SHORT 9x | 1,146.82$ | 10,321$ | 06:11 | 0.1686 | 0.1685 | 0.171972 | 0.161856 | -4.20$ |
 
 ## Son kapanan işlemler
 | Çıkış saati | Coin | Yön | Yatırılan (teminat) | İşlem büyüklüğü | Sebep | Çıkış fiyatı | K/Z |
