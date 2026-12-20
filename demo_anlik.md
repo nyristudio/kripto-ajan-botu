@@ -1,23 +1,23 @@
-# Anlık durum — 20.12.2026 12:38
+# Anlık durum — 20.12.2026 12:41
 
-## 💰 200$ → 132.35$ (-67.65$)
+## 💰 200$ → 132.00$ (-68.00$)
 
-- **Bugün: -5.00$** (hedef en az +9-13$, günlük zarar sınırı −0$)
-- **Binance demo hesabı (gerçek emirler, sahte para):** bakiye 4,852.32 USDT · açık pozisyon 6 · gerçekleşmemiş K/Z +1.17$
+- **Bugün: -5.35$** (hedef en az +9-13$, günlük zarar sınırı −0$)
+- **Binance demo hesabı (gerçek emirler, sahte para):** bakiye 4,852.32 USDT · açık pozisyon 6 · gerçekleşmemiş K/Z +0.85$
 - Kapanan işlemler (270 adet): **-68.38$**
-- Açık pozisyonlar (6 adet, şu an kapatılsa): **+0.73$**
+- Açık pozisyonlar (6 adet, şu an kapatılsa): **+0.39$**
 - Kasa: 131.62$ · pozisyonlarda teminat: 63.15$ · boş: 68.47$
 
 ## Açık pozisyonlar
 Yatırılan: kasadan ayrılan para. İşlem büyüklüğü: yatırılan × kaldıraç.
 | Coin | Yön | Yatırılan (teminat) | İşlem büyüklüğü | Giriş saati | Giriş | Şu an | Stop | İlk hedef | K/Z |
 |---|---|---|---|---|---|---|---|---|---|
-| ENA | SHORT 10x | 8.08$ | 81$ | 09:13 | 0.1295 | 0.1268 | 0.1313 | 0.1259 | +1.60$ |
-| ZEC | SHORT 10x | 4.43$ | 44$ | 09:35 | 673.3 | 672.5 | 677.832 | 664.236 | +0.01$ |
-| WLD | SHORT 10x | 4.88$ | 49$ | 10:50 | 0.2558 | 0.2546 | 0.2585 | 0.2504 | +0.18$ |
-| BTC | SHORT 10x | 13.75$ | 138$ | 11:23 | 46491.7 | 46593 | 46692.8 | 46089.4 | -0.44$ |
+| ENA | SHORT 10x | 8.08$ | 81$ | 09:13 | 0.1295 | 0.127 | 0.1313 | 0.1259 | +1.48$ |
+| ZEC | SHORT 10x | 4.43$ | 44$ | 09:35 | 673.3 | 672.8 | 677.832 | 664.236 | -0.01$ |
+| WLD | SHORT 10x | 4.88$ | 49$ | 10:50 | 0.2558 | 0.2548 | 0.2585 | 0.2504 | +0.14$ |
+| BTC | SHORT 10x | 13.75$ | 138$ | 11:23 | 46491.7 | 46595.5 | 46692.8 | 46089.4 | -0.44$ |
 | SOL | SHORT 10x | 13.53$ | 135$ | 11:46 | 59.75 | 59.85 | 60.0189 | 59.2121 | -0.36$ |
-| NEAR | SHORT 10x | 18.48$ | 185$ | 12:38 | 2.386 | 2.387 | 2.4016 | 2.3548 | -0.26$ |
+| NEAR | SHORT 10x | 18.48$ | 185$ | 12:38 | 2.386 | 2.389 | 2.4016 | 2.3548 | -0.42$ |
 
 ## Son kapanan işlemler
 | Çıkış saati | Coin | Yön | Yatırılan (teminat) | İşlem büyüklüğü | Sebep | Çıkış fiyatı | K/Z |
