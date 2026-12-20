@@ -1,0 +1,18 @@
+{"type": "reset", "ts": "2026-12-20T18:22:38.097280+00:00"}
+{"type": "open", "id": "NEAR/USDT-20261220140416", "symbol": "NEAR/USDT", "action": "SELL", "qty": 246.0, "fill": 2.362, "margin": 58.13, "lev": 10, "ts": "2026-12-20T18:22:39.334431+00:00"}
+{"type": "open", "id": "WLD/USDT-20261220140416", "symbol": "WLD/USDT", "action": "SELL", "qty": 2311.0, "fill": 0.2515, "margin": 58.13, "lev": 10, "ts": "2026-12-20T18:22:39.648314+00:00"}
+{"type": "open", "id": "ENA/USDT-20261220144349", "symbol": "ENA/USDT", "action": "SELL", "qty": 1856.0, "fill": 0.1263, "margin": 23.45, "lev": 10, "ts": "2026-12-20T18:22:39.980220+00:00"}
+{"type": "open", "id": "ETH/USDT-20261220161122", "symbol": "ETH/USDT", "action": "SELL", "qty": 0.098, "fill": 1537.14, "margin": 15.16, "lev": 10, "ts": "2026-12-20T18:22:40.346945+00:00"}
+{"type": "open", "id": "BNB/USDT-20261220165720", "symbol": "BNB/USDT", "action": "BUY", "qty": 2.45, "fill": 451.3, "margin": 55.31, "lev": 20, "ts": "2026-12-20T18:22:40.681178+00:00"}
+{"type": "open", "id": "XRP/USDT-20261220170229", "symbol": "XRP/USDT", "action": "BUY", "qty": 281.3, "fill": 0.7862, "margin": 11.06, "lev": 20, "ts": "2026-12-20T18:22:41.003873+00:00"}
+{"type": "close", "id": "NEAR/USDT-20261220140416", "symbol": "NEAR/USDT", "action": "SELL", "fill": 2.362, "reason": "SÜRE DOLDU (4s)", "pnl": -0.5811, "ts": "2026-12-20T18:22:41.775188+00:00"}
+{"type": "close", "id": "WLD/USDT-20261220140416", "symbol": "WLD/USDT", "action": "SELL", "fill": 0.2515, "reason": "SÜRE DOLDU (4s)", "pnl": -0.5812, "ts": "2026-12-20T18:22:42.513740+00:00"}
+{"type": "open", "id": "ZEC/USDT-20261220182244", "symbol": "ZEC/USDT", "action": "BUY", "qty": 0.222, "fill": 662.4, "margin": 14.75, "lev": 10, "ts": "2026-12-20T18:22:55.005065+00:00"}
+{"type": "open", "id": "NEAR/USDT-20261220182244", "symbol": "NEAR/USDT", "action": "SELL", "qty": 65.0, "fill": 2.334, "margin": 15.18, "lev": 10, "ts": "2026-12-20T18:22:55.393624+00:00"}
+{"type": "open", "id": "DOGE/USDT-20261220182244", "symbol": "DOGE/USDT", "action": "SELL", "qty": 3065.0, "fill": 0.04952, "margin": 15.18, "lev": 10, "ts": "2026-12-20T18:22:55.835372+00:00"}
+{"type": "open", "id": "INIT/USDT-20261220182244", "symbol": "INIT/USDT", "action": "BUY", "qty": 444.0, "fill": 0.33152, "margin": 14.75, "lev": 10, "ts": "2026-12-20T18:22:56.152005+00:00"}
+{"type": "skip", "id": "MMT/USDT-20261220182244", "symbol": "MMT/USDT", "why": "bu coin demo vadelide yok", "ts": "2026-12-20T18:22:56.296313+00:00"}
+{"type": "open", "id": "UNI/USDT-20261220182244", "symbol": "UNI/USDT", "action": "SELL", "qty": 33.0, "fill": 4.473, "margin": 15.18, "lev": 10, "ts": "2026-12-20T18:22:56.706551+00:00"}
+{"type": "open", "id": "WLD/USDT-20261220182244", "symbol": "WLD/USDT", "action": "SELL", "qty": 531.0, "fill": 0.2456, "margin": 13.04, "lev": 10, "ts": "2026-12-20T18:22:57.025889+00:00"}
+{"type": "open", "id": "FET/USDT-20261220182244", "symbol": "FET/USDT", "action": "SELL", "qty": 1811.0, "fill": 0.0838, "margin": 15.18, "lev": 10, "ts": "2026-12-20T18:22:57.367403+00:00"}
+{"type": "open", "id": "LTC/USDT-20261220182244", "symbol": "LTC/USDT", "action": "BUY", "qty": 3.358, "fill": 43.92, "margin": 14.75, "lev": 10, "ts": "2026-12-20T18:22:57.715157+00:00"}
