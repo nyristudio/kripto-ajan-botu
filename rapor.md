@@ -1,7 +1,7 @@
 # Sinyal Doğruluk Raporu
-Oluşturulma: 2026-12-20 04:51  |  Değerlendirme süresi: 4 saat
-Takip edilen coinler: BTC, ETH, SOL, XRP, MMT, ZEC, ENA, BNB, HYPE, INIT, PEPE, NEAR, DOGE, WLD, UNI, SUI, EDEN, STRK, LTC, TAO
-Toplam sinyal: 550  |  Puanlanan: 498  |  Bekleyen/açık: 52
+Oluşturulma: 2026-12-20 04:54  |  Değerlendirme süresi: 4 saat
+Takip edilen coinler: BTC, ETH, SOL, MMT, XRP, ENA, ZEC, HYPE, INIT, BNB, PEPE, NEAR, WLD, DOGE, EDEN, UNI, SUI, STRK, LTC, TAO
+Toplam sinyal: 554  |  Puanlanan: 498  |  Bekleyen/açık: 56
 
 **Genel isabet: 218/498 (%44)**
 
@@ -868,7 +868,7 @@ En iyi işlem: INIT/USDT BUY 10x → +492.66$ · En kötü işlem: INIT/USDT BUY
 | 20.12 00:41 | SUI/USDT | SELL | 10x | 0.607 | ONAYLANDI | YANLIŞ | -0.62% |
 | 20.12 00:41 | STRK/USDT | SELL | 10x | 0.04513 | ONAYLANDI | DOĞRU | +2.66% |
 | 20.12 00:48 | BNB/USDT | SELL | 10x | 455.3 | ONAYLANDI | DOĞRU | +0.64% |
-| 20.12 00:48 | INIT/USDT | SELL | 9x | 0.29258 | risk reddetti | YANLIŞ | -1.51% |
+| 20.12 00:48 | INIT/USDT | SELL | 9x | 0.29258 | risk reddetti | YANLIŞ | -2.35% |
 | 20.12 01:03 | HYPE/USDT | BUY | 10x | 66.5 | yönetici iptal | BEKLİYOR | - |
 | 20.12 01:07 | ZEC/USDT | BUY | 10x | 688.1 | yönetici iptal | BEKLİYOR | - |
 | 20.12 01:07 | INIT/USDT | SELL | 9x | 0.29517 | ONAYLANDI | DOĞRU | +4.00% |
@@ -934,5 +934,9 @@ En iyi işlem: INIT/USDT BUY 10x → +492.66$ · En kötü işlem: INIT/USDT BUY
 | 20.12 04:45 | SUI/USDT | BUY | 10x | 0.6026 | yönetici iptal | BEKLİYOR | - |
 | 20.12 04:45 | LTC/USDT | BUY | 10x | 43.32 | yönetici iptal | BEKLİYOR | - |
 | 20.12 04:50 | MMT/USDT | SELL | 10x | 0.1744 | ONAYLANDI | AÇIK | - |
+| 20.12 04:54 | ENA/USDT | BUY | 10x | 0.1312 | yönetici iptal | BEKLİYOR | - |
+| 20.12 04:54 | ZEC/USDT | BUY | 10x | 671.3 | yönetici iptal | BEKLİYOR | - |
+| 20.12 04:54 | HYPE/USDT | BUY | 10x | 66.74 | yönetici iptal | BEKLİYOR | - |
+| 20.12 04:54 | LTC/USDT | BUY | 10x | 43.24 | yönetici iptal | BEKLİYOR | - |
 
 _Not: Bir günlük sonuç istatistiksel olarak çok küçük bir örnektir; şansla da yüksek/düşük çıkabilir._
