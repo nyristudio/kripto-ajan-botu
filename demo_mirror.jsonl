@@ -40,3 +40,4 @@
 {"type": "close", "id": "DOGE/USDT-20261220190034", "symbol": "DOGE/USDT", "action": "SELL", "fill": 0.04979, "reason": "HEDEF", "pnl": -0.1823, "ts": "2026-12-20T21:01:16.232726+00:00"}
 {"type": "open", "id": "HYPE/USDT-20261220210117", "symbol": "HYPE/USDT", "action": "BUY", "qty": 5.55, "fill": 67.38, "margin": 37.42, "lev": 10, "ts": "2026-12-20T21:01:24.750324+00:00"}
 {"type": "open", "id": "DOGE/USDT-20261220210117", "symbol": "DOGE/USDT", "action": "SELL", "qty": 7817.0, "fill": 0.04925, "margin": 38.5, "lev": 10, "ts": "2026-12-20T21:01:25.129097+00:00"}
+{"type": "close", "id": "XRP/USDT-20261220170229", "symbol": "XRP/USDT", "action": "BUY", "fill": 0.7862, "reason": "SÜRE DOLDU (4s)", "pnl": -0.2212, "ts": "2026-12-20T21:03:38.470356+00:00"}
