@@ -77,3 +77,4 @@
 {"type": "open", "id": "NEAR/USDT-20261220223302", "symbol": "NEAR/USDT", "action": "SELL", "qty": 124.0, "fill": 2.275, "margin": 28.23, "lev": 10, "ts": "2026-12-20T22:33:15.079171+00:00"}
 {"type": "open", "id": "BNB/USDT-20261220223302", "symbol": "BNB/USDT", "action": "BUY", "qty": 0.71, "fill": 446.8, "margin": 31.94, "lev": 10, "ts": "2026-12-20T22:33:15.441210+00:00"}
 {"type": "skip", "id": "MMT/USDT-20261220223302", "symbol": "MMT/USDT", "why": "bu coin demo vadelide yok", "ts": "2026-12-20T22:33:15.621410+00:00"}
+{"type": "close", "id": "FET/USDT-20261220213826", "symbol": "FET/USDT", "action": "SELL", "fill": 0.0819, "reason": "HEDEF", "pnl": -0.2994, "ts": "2026-12-20T22:37:42.738387+00:00"}
