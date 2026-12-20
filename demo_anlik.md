@@ -1,24 +1,24 @@
-# Anlık durum — 20.12.2026 09:23
+# Anlık durum — 20.12.2026 09:25
 
-## 💰 200$ → 138.48$ (-61.52$)
+## 💰 200$ → 139.54$ (-60.46$)
 
-- **Bugün: +1.12$** (hedef en az +9-13$, günlük zarar sınırı −0$)
-- **Binance demo hesabı (gerçek emirler, sahte para):** bakiye 4,860.41 USDT · açık pozisyon 7 · gerçekleşmemiş K/Z -1.04$
+- **Bugün: +2.18$** (hedef en az +9-13$, günlük zarar sınırı −0$)
+- **Binance demo hesabı (gerçek emirler, sahte para):** bakiye 4,860.41 USDT · açık pozisyon 7 · gerçekleşmemiş K/Z -0.58$
 - Kapanan işlemler (256 adet): **-59.80$**
-- Açık pozisyonlar (7 adet, şu an kapatılsa): **-1.72$**
+- Açık pozisyonlar (7 adet, şu an kapatılsa): **-0.66$**
 - Kasa: 140.20$ · pozisyonlarda teminat: 98.14$ · boş: 42.06$
 
 ## Açık pozisyonlar
 Yatırılan: kasadan ayrılan para. İşlem büyüklüğü: yatırılan × kaldıraç.
 | Coin | Yön | Yatırılan (teminat) | İşlem büyüklüğü | Giriş saati | Giriş | Şu an | Stop | İlk hedef | K/Z |
 |---|---|---|---|---|---|---|---|---|---|
-| TAO | SHORT 10x | 35.52$ | 355$ | 06:07 | 176.3 | 175.8 | 177.618 | 173.664 | +0.65$ |
-| BTC | SHORT 10x | 25.08$ | 251$ | 06:30 | 46465.6 | 46670.3 | 46698 | 46001 | -1.36$ |
-| SOL | SHORT 10x | 7.52$ | 75$ | 06:30 | 59.26 | 59.51 | 59.6156 | 58.5487 | -0.39$ |
-| WLD | SHORT 10x | 1.88$ | 19$ | 06:46 | 0.2569 | 0.2589 | 0.26065 | 0.2494 | -0.17$ |
-| XRP | SHORT 10x | 10.03$ | 100$ | 09:13 | 0.7828 | 0.7839 | 0.78595 | 0.7765 | -0.24$ |
-| ENA | SHORT 10x | 8.08$ | 81$ | 09:13 | 0.1295 | 0.1289 | 0.1313 | 0.1259 | +0.29$ |
-| HYPE | SHORT 10x | 10.03$ | 100$ | 09:14 | 66.09 | 66.36 | 66.5346 | 65.2008 | -0.51$ |
+| TAO | SHORT 10x | 35.52$ | 355$ | 06:07 | 176.3 | 175.5 | 177.618 | 173.664 | +1.26$ |
+| BTC | SHORT 10x | 25.08$ | 251$ | 06:30 | 46465.6 | 46645.2 | 46698 | 46001 | -1.22$ |
+| SOL | SHORT 10x | 7.52$ | 75$ | 06:30 | 59.26 | 59.48 | 59.6156 | 58.5487 | -0.35$ |
+| WLD | SHORT 10x | 1.88$ | 19$ | 06:46 | 0.2569 | 0.2582 | 0.26065 | 0.2494 | -0.11$ |
+| XRP | SHORT 10x | 10.03$ | 100$ | 09:13 | 0.7828 | 0.7832 | 0.78595 | 0.7765 | -0.15$ |
+| ENA | SHORT 10x | 8.08$ | 81$ | 09:13 | 0.1295 | 0.1286 | 0.1313 | 0.1259 | +0.48$ |
+| HYPE | SHORT 10x | 10.03$ | 100$ | 09:14 | 66.09 | 66.39 | 66.5346 | 65.2008 | -0.56$ |
 
 ## Son kapanan işlemler
 | Çıkış saati | Coin | Yön | Yatırılan (teminat) | İşlem büyüklüğü | Sebep | Çıkış fiyatı | K/Z |
