@@ -1,30 +1,31 @@
-# Anlık durum — 20.12.2026 11:30
+# Anlık durum — 20.12.2026 11:34
 
-## 💰 200$ → 135.05$ (-64.95$)
+## 💰 200$ → 134.55$ (-65.45$)
 
-- **Bugün: -2.31$** (hedef en az +9-13$, günlük zarar sınırı −0$)
-- **Binance demo hesabı (gerçek emirler, sahte para):** bakiye 4,855.53 USDT · açık pozisyon 9 · gerçekleşmemiş K/Z +0.35$
-- Kapanan işlemler (264 adet): **-64.39$**
-- Açık pozisyonlar (9 adet, şu an kapatılsa): **-0.57$**
-- Kasa: 135.62$ · pozisyonlarda teminat: 85.12$ · boş: 50.50$
+- **Bugün: -2.80$** (hedef en az +9-13$, günlük zarar sınırı −0$)
+- **Binance demo hesabı (gerçek emirler, sahte para):** bakiye 4,854.56 USDT · açık pozisyon 8 · gerçekleşmemiş K/Z +0.67$
+- Kapanan işlemler (266 adet): **-65.46$**
+- Açık pozisyonlar (8 adet, şu an kapatılsa): **+0.01$**
+- Kasa: 134.54$ · pozisyonlarda teminat: 80.43$ · boş: 54.11$
 
 ## Açık pozisyonlar
 Yatırılan: kasadan ayrılan para. İşlem büyüklüğü: yatırılan × kaldıraç.
 | Coin | Yön | Yatırılan (teminat) | İşlem büyüklüğü | Giriş saati | Giriş | Şu an | Stop | İlk hedef | K/Z |
 |---|---|---|---|---|---|---|---|---|---|
-| XRP | SHORT 10x | 10.03$ | 100$ | 09:13 | 0.7828 | 0.7833 | 0.78595 | 0.7765 | -0.16$ |
-| ENA | SHORT 10x | 8.08$ | 81$ | 09:13 | 0.1295 | 0.1267 | 0.1313 | 0.1259 | +1.67$ |
-| ZEC | SHORT 10x | 4.43$ | 44$ | 09:35 | 673.3 | 672.1 | 677.832 | 664.236 | +0.03$ |
-| DOGE | SHORT 10x | 9.73$ | 97$ | 09:45 | 0.04977 | 0.05002 | 0.05007 | 0.04917 | -0.59$ |
-| UNI | SHORT 10x | 5.71$ | 57$ | 10:08 | 4.457 | 4.478 | 4.4831 | 4.4048 | -0.33$ |
-| SUI | SHORT 10x | 14.76$ | 148$ | 10:20 | 0.5942 | 0.5962 | 0.5969 | 0.5888 | -0.64$ |
-| WLD | SHORT 10x | 4.88$ | 49$ | 10:50 | 0.2558 | 0.2539 | 0.2585 | 0.2504 | +0.31$ |
-| BTC | SHORT 10x | 13.75$ | 138$ | 11:23 | 46491.7 | 46595.1 | 46692.8 | 46089.4 | -0.44$ |
-| ETH | SHORT 10x | 13.75$ | 138$ | 11:23 | 1547.22 | 1550.38 | 1555.21 | 1531.24 | -0.42$ |
+| XRP | SHORT 10x | 10.03$ | 100$ | 09:13 | 0.7828 | 0.7838 | 0.78595 | 0.7765 | -0.23$ |
+| ENA | SHORT 10x | 8.08$ | 81$ | 09:13 | 0.1295 | 0.1266 | 0.1313 | 0.1259 | +1.73$ |
+| ZEC | SHORT 10x | 4.43$ | 44$ | 09:35 | 673.3 | 671.6 | 677.832 | 664.236 | +0.07$ |
+| SUI | SHORT 10x | 14.76$ | 148$ | 10:20 | 0.5942 | 0.5958 | 0.5969 | 0.5888 | -0.55$ |
+| WLD | SHORT 10x | 4.88$ | 49$ | 10:50 | 0.2558 | 0.2545 | 0.2585 | 0.2504 | +0.20$ |
+| BTC | SHORT 10x | 13.75$ | 138$ | 11:23 | 46491.7 | 46636 | 46692.8 | 46089.4 | -0.56$ |
+| ETH | SHORT 10x | 13.75$ | 138$ | 11:23 | 1547.22 | 1551.74 | 1555.21 | 1531.24 | -0.54$ |
+| DOGE | SHORT 10x | 10.75$ | 108$ | 11:31 | 0.05007 | 0.05007 | 0.05037 | 0.04947 | -0.11$ |
 
 ## Son kapanan işlemler
 | Çıkış saati | Coin | Yön | Yatırılan (teminat) | İşlem büyüklüğü | Sebep | Çıkış fiyatı | K/Z |
 |---|---|---|---|---|---|---|---|
+| 20.12 11:31 | DOGE | SHORT 10x | 9.73$ | 97$ | STOP | 0.05007 | -0.68$ |
+| 20.12 11:31 | UNI | SHORT 10x | 5.71$ | 57$ | STOP | 4.4831 | -0.39$ |
 | 20.12 11:29 | HYPE | SHORT 10x | 10.03$ | 100$ | STOP | 66.5346 | -0.78$ |
 | 20.12 11:14 | BTC | SHORT 10x | 16.05$ | 160$ | STOP | 46644.7 | -0.86$ |
 | 20.12 10:49 | ETH | SHORT 10x | 16.05$ | 160$ | STOP | 1552.06 | -1.04$ |
@@ -33,8 +34,6 @@ Yatırılan: kasadan ayrılan para. İşlem büyüklüğü: yatırılan × kald�
 | 20.12 10:08 | TAO | SHORT 10x | 35.52$ | 355$ | SÜRE DOLDU (4s) | 174.5 | +3.27$ |
 | 20.12 09:34 | SOL | SHORT 10x | 7.52$ | 75$ | STOP | 59.6156 | -0.53$ |
 | 20.12 09:28 | BTC | SHORT 10x | 25.08$ | 251$ | STOP | 46698 | -1.50$ |
-| 20.12 09:13 | BNB | SHORT 10x | 29.26$ | 293$ | STOP | 451.404 | -1.60$ |
-| 20.12 06:36 | STRK | SHORT 10x | 2.09$ | 21$ | STOP | 0.04529 | -0.30$ |
 
 Komitenin son tartışmaları: tartisma.md
 
