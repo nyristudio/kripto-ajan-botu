@@ -1,11 +1,11 @@
-# Anlık durum — 20.12.2026 20:01
+# Anlık durum — 20.12.2026 20:04
 
-## 💰 200$ → 130.75$ (-69.25$)
+## 💰 200$ → 129.82$ (-70.18$)
 
-- **Bugün: -6.60$** (hedef en az +9-13$, günlük zarar sınırı −0$)
-- **Binance demo hesabı (gerçek emirler, sahte para):** bakiye 4,842.93 USDT · açık pozisyon 6 · gerçekleşmemiş K/Z +3.99$
+- **Bugün: -7.54$** (hedef en az +9-13$, günlük zarar sınırı −0$)
+- **Binance demo hesabı (gerçek emirler, sahte para):** bakiye 4,842.93 USDT · açık pozisyon 6 · gerçekleşmemiş K/Z +3.38$
 - Kapanan işlemler (294 adet): **-72.13$**
-- Açık pozisyonlar (6 adet, şu an kapatılsa): **+2.88$**
+- Açık pozisyonlar (6 adet, şu an kapatılsa): **+1.95$**
 - Kasa: 127.87$ · pozisyonlarda teminat: 127.87$ · boş: 0.00$
 
 ## Açık pozisyonlar
@@ -13,11 +13,11 @@ Yatırılan: kasadan ayrılan para. İşlem büyüklüğü: yatırılan × kald�
 | Coin | Yön | Yatırılan (teminat) | İşlem büyüklüğü | Giriş saati | Giriş | Şu an | Stop | İlk hedef | K/Z |
 |---|---|---|---|---|---|---|---|---|---|
 | TRX | SHORT 10x | 25.18$ | 252$ | 16:04 | 0.2816 | 0.2809 | 0.28265 | 0.2795 | +0.37$ |
-| NEAR | SHORT 10x | 33.13$ | 331$ | 17:00 | 2.352 | 2.319 | 2.38485 | 2.2863 | +4.32$ |
-| WLD | SHORT 10x | 1.34$ | 13$ | 17:00 | 0.2504 | 0.2466 | 0.2543 | 0.2426 | +0.19$ |
-| ETH | SHORT 10x | 29.86$ | 299$ | 18:30 | 1532.21 | 1545.71 | 1550.78 | 1495.07 | -2.93$ |
-| BNB | LONG 20x | 31.97$ | 639$ | 19:56 | 451.3 | 452.5 | 447.561 | 458.779 | +1.06$ |
-| XRP | LONG 20x | 6.39$ | 128$ | 20:01 | 0.7856 | 0.7856 | 0.7787 | 0.7994 | -0.13$ |
+| NEAR | SHORT 10x | 33.13$ | 331$ | 17:00 | 2.352 | 2.325 | 2.38485 | 2.2863 | +3.47$ |
+| WLD | SHORT 10x | 1.34$ | 13$ | 17:00 | 0.2504 | 0.2472 | 0.2543 | 0.2426 | +0.16$ |
+| ETH | SHORT 10x | 29.86$ | 299$ | 18:30 | 1532.21 | 1545.62 | 1550.78 | 1495.07 | -2.91$ |
+| BNB | LONG 20x | 31.97$ | 639$ | 19:56 | 451.3 | 452.4 | 447.561 | 458.779 | +0.92$ |
+| XRP | LONG 20x | 6.39$ | 128$ | 20:01 | 0.7856 | 0.786 | 0.7787 | 0.7994 | -0.06$ |
 
 ## Son kapanan işlemler
 | Çıkış saati | Coin | Yön | Yatırılan (teminat) | İşlem büyüklüğü | Sebep | Çıkış fiyatı | K/Z |
