@@ -183,3 +183,4 @@
 {"type": "close", "id": "INIT/USDT-20261221064005", "symbol": "INIT/USDT", "action": "SELL", "fill": 0.32374, "reason": "STOP", "pnl": -0.0787, "ts": "2026-12-21T06:54:55.994043+00:00"}
 {"type": "open", "id": "SUI/USDT-20261221065456", "symbol": "SUI/USDT", "action": "SELL", "qty": 130.4, "fill": 0.582, "margin": 7.59, "lev": 10, "ts": "2026-12-21T06:55:02.396432+00:00"}
 {"type": "close", "id": "BNB/USDT-20261221031339", "symbol": "BNB/USDT", "action": "SELL", "fill": 445.7, "reason": "SÜRE DOLDU (4s)", "pnl": -0.1827, "ts": "2026-12-21T07:15:04.277281+00:00"}
+{"type": "open", "id": "BTC/USDT-20261221072153", "symbol": "BTC/USDT", "action": "SELL", "qty": 0.0039, "fill": 45993.27, "margin": 18.23, "lev": 10, "ts": "2026-12-21T07:22:00.010352+00:00"}
