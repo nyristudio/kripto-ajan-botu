@@ -1,26 +1,26 @@
 # Sinyal Doğruluk Raporu
-Oluşturulma: 2026-12-21 23:14  |  Değerlendirme süresi: 4 saat
+Oluşturulma: 2026-12-21 23:40  |  Değerlendirme süresi: 4 saat
 Takip edilen coinler: BTC, ETH, SOL, XRP, HOME, ZEC, BNB, HYPE, ONDO, STRK, ENA, INIT, NEAR, ANTB, TRX, DOGE, UNI, PEPE, SUI, FRAX
-Toplam sinyal: 1107  |  Puanlanan: 1047  |  Bekleyen/açık: 60
+Toplam sinyal: 1110  |  Puanlanan: 1056  |  Bekleyen/açık: 54
 
-**Genel isabet: 465/1047 (%44)**
+**Genel isabet: 471/1056 (%45)**
 
 ## Sinyal türüne göre
 | Tür | Doğru | Yanlış | İsabet |
 |---|---|---|---|
-| BUY | 234 | 298 | %44 |
-| SELL | 231 | 284 | %45 |
+| BUY | 234 | 300 | %44 |
+| SELL | 237 | 285 | %45 |
 
 ## Ekip filtresi işe yaradı mı?
 Trader'ın AL/SAT önerileri hangi aşamada kaldı ve sonradan doğru mu çıktı:
 | Aşama | Doğru | Yanlış | İsabet |
 |---|---|---|---|
-| ONAYLANDI | 240 | 287 | %46 |
+| ONAYLANDI | 240 | 289 | %45 |
 | risk reddetti | 134 | 154 | %47 |
 | kırmızı takım veto | 12 | 6 | %67 |
-| yönetici iptal | 79 | 135 | %37 |
+| yönetici iptal | 85 | 136 | %38 |
 
-Engellenen 520 sinyalin 295 tanesi gerçekten yanlış çıktı. Yani filtreler bu sinyallerin bu kadarında haklıydı.
+Engellenen 527 sinyalin 296 tanesi gerçekten yanlış çıktı. Yani filtreler bu sinyallerin bu kadarında haklıydı.
 
 ## Coin bazında
 | Coin | Doğru | Yanlış | İsabet |
@@ -38,20 +38,20 @@ Engellenen 520 sinyalin 295 tanesi gerçekten yanlış çıktı. Yani filtreler 
 | FET/USDT | 12 | 9 | %57 |
 | FRAX/USDT | 0 | 1 | %0 |
 | HOME/USDT | 3 | 7 | %30 |
-| HYPE/USDT | 14 | 40 | %26 |
-| INIT/USDT | 31 | 63 | %33 |
+| HYPE/USDT | 16 | 40 | %29 |
+| INIT/USDT | 31 | 64 | %33 |
 | LINK/USDT | 6 | 4 | %60 |
 | LISTA/USDT | 5 | 13 | %28 |
-| LTC/USDT | 14 | 25 | %36 |
+| LTC/USDT | 15 | 25 | %38 |
 | MMT/USDT | 26 | 39 | %40 |
-| NEAR/USDT | 22 | 24 | %48 |
+| NEAR/USDT | 24 | 24 | %50 |
 | ONDO/USDT | 11 | 4 | %73 |
 | RESOLV/USDT | 5 | 8 | %38 |
-| SOL/USDT | 21 | 23 | %48 |
+| SOL/USDT | 22 | 23 | %49 |
 | STRK/USDT | 19 | 32 | %37 |
 | SUI/USDT | 22 | 24 | %48 |
 | TAO/USDT | 2 | 0 | %100 |
-| TRX/USDT | 12 | 27 | %31 |
+| TRX/USDT | 12 | 29 | %29 |
 | UNI/USDT | 24 | 20 | %55 |
 | WLD/USDT | 25 | 18 | %58 |
 | XRP/USDT | 25 | 22 | %53 |
@@ -61,12 +61,12 @@ Engellenen 520 sinyalin 295 tanesi gerçekten yanlış çıktı. Yani filtreler 
 Her sinyal, sanal 4600$ hesabın `size_pct` kadarı teminat olarak kullanılıp önerilen kaldıraçla açılmış gibi hesaplanır. Komisyon dahil, fonlama ücreti hariç. Fiyatlar spot piyasadan alınır.
 | Aşama | İşlem | Kârlı | Toplam K/Z ($) |
 |---|---|---|---|
-| ONAYLANDI | 527 | 235 | +339.11 |
+| ONAYLANDI | 529 | 235 | +274.87 |
 | risk reddetti | 288 | 131 | +7398.19 |
 | kırmızı takım veto | 18 | 11 | +320.88 |
-| yönetici iptal | 214 | 76 | -6020.18 |
+| yönetici iptal | 221 | 82 | -4865.47 |
 
-**Sadece onaylanan sinyaller uygulansaydı: 4600$ → 4939.11$ (+7.4%)**
+**Sadece onaylanan sinyaller uygulansaydı: 4600$ → 4874.87$ (+6.0%)**
 En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 10x → -319.43$
 
 ## Canlı işlem günlüğü (Binance'ten saatine bakarak kontrol et)
@@ -599,7 +599,9 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 21.12 20:35 | HOME/USDT | LONG (AL) | 9x | 0.00741 | 0.0072618 | 0.0077064 | 21.12 20:46 | 0.0077064 | HEDEF | +35.1% |
 | 21.12 20:47 | HOME/USDT | LONG (AL) | 10x | 0.00769 | 0.0075362 | 0.0079976 | 21.12 21:20 | 0.0075362 | STOP | -21.0% |
 | 21.12 21:20 | HOME/USDT | LONG (AL) | 9x | 0.00755 | 0.007399 | 0.007852 | 21.12 21:28 | 0.007399 | STOP | -18.9% |
-| 21.12 23:00 | TRX/USDT | LONG (AL) | 10x | 0.2796 | 0.27915 | 0.2805 | açık | - | - | - |
+| 21.12 23:00 | TRX/USDT | LONG (AL) | 10x | 0.2796 | 0.27915 | 0.2805 | 21.12 23:20 | 0.27915 | STOP | -2.6% |
+| 21.12 23:22 | TRX/USDT | LONG (AL) | 10x | 0.2792 | 0.27875 | 0.2801 | 21.12 23:34 | 0.27875 | STOP | -2.6% |
+| 21.12 23:35 | TRX/USDT | LONG (AL) | 10x | 0.279 | 0.27855 | 0.2799 | açık | - | - | - |
 
 ## Tüm sinyaller
 | Zaman | Coin | Sinyal | Kaldıraç | Fiyat | Aşama | Sonuç | Süre sonu hareket |
@@ -1641,15 +1643,15 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 21.12 18:45 | INIT/USDT | SELL | 10x | 0.25424 | yönetici iptal | YANLIŞ | -7.43% |
 | 21.12 18:54 | LTC/USDT | SELL | 10x | 41.61 | yönetici iptal | YANLIŞ | +0.00% |
 | 21.12 19:06 | ZEC/USDT | SELL | 10x | 627.7 | yönetici iptal | DOĞRU | -1.23% |
-| 21.12 19:15 | NEAR/USDT | SELL | 10x | 2.214 | yönetici iptal | BEKLİYOR | - |
+| 21.12 19:15 | NEAR/USDT | SELL | 10x | 2.214 | yönetici iptal | DOĞRU | -2.39% |
 | 21.12 19:18 | HOME/USDT | BUY | 9x | 0.00728 | ONAYLANDI | YANLIŞ | -2.00% |
-| 21.12 19:20 | HYPE/USDT | SELL | 10x | 66.27 | yönetici iptal | BEKLİYOR | - |
+| 21.12 19:20 | HYPE/USDT | SELL | 10x | 66.27 | yönetici iptal | DOĞRU | -2.73% |
 | 21.12 19:26 | HOME/USDT | BUY | 9x | 0.00717 | ONAYLANDI | DOĞRU | +4.00% |
-| 21.12 19:31 | SOL/USDT | SELL | 10x | 57.67 | yönetici iptal | BEKLİYOR | - |
-| 21.12 19:31 | HYPE/USDT | SELL | 10x | 66.18 | yönetici iptal | BEKLİYOR | - |
-| 21.12 19:31 | INIT/USDT | SELL | 10x | 0.24164 | yönetici iptal | BEKLİYOR | - |
-| 21.12 19:31 | NEAR/USDT | SELL | 10x | 2.211 | yönetici iptal | BEKLİYOR | - |
-| 21.12 19:31 | LTC/USDT | SELL | 10x | 41.64 | yönetici iptal | BEKLİYOR | - |
+| 21.12 19:31 | SOL/USDT | SELL | 10x | 57.67 | yönetici iptal | DOĞRU | -1.39% |
+| 21.12 19:31 | HYPE/USDT | SELL | 10x | 66.18 | yönetici iptal | DOĞRU | -2.95% |
+| 21.12 19:31 | INIT/USDT | SELL | 10x | 0.24164 | yönetici iptal | YANLIŞ | +0.75% |
+| 21.12 19:31 | NEAR/USDT | SELL | 10x | 2.211 | yönetici iptal | DOĞRU | -2.31% |
+| 21.12 19:31 | LTC/USDT | SELL | 10x | 41.64 | yönetici iptal | DOĞRU | -0.46% |
 | 21.12 19:39 | HOME/USDT | BUY | 9x | 0.00738 | ONAYLANDI | DOĞRU | +4.00% |
 | 21.12 19:45 | ZEC/USDT | SELL | 10x | 623.9 | yönetici iptal | BEKLİYOR | - |
 | 21.12 19:48 | ANTB/USDT | SELL | 9x | 142.35 | yönetici iptal | BEKLİYOR | - |
@@ -1710,6 +1712,9 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 21.12 22:51 | BTC/USDT | SELL | 10x | 44890.8 | yönetici iptal | BEKLİYOR | - |
 | 21.12 22:51 | ONDO/USDT | SELL | 9x | 0.1547 | yönetici iptal | BEKLİYOR | - |
 | 21.12 22:55 | NEAR/USDT | SELL | 10x | 2.173 | yönetici iptal | BEKLİYOR | - |
-| 21.12 23:00 | TRX/USDT | BUY | 10x | 0.2796 | ONAYLANDI | AÇIK | - |
+| 21.12 23:00 | TRX/USDT | BUY | 10x | 0.2796 | ONAYLANDI | YANLIŞ | -0.16% |
+| 21.12 23:22 | TRX/USDT | BUY | 10x | 0.2792 | ONAYLANDI | YANLIŞ | -0.16% |
+| 21.12 23:30 | STRK/USDT | SELL | 10x | 0.0492 | yönetici iptal | BEKLİYOR | - |
+| 21.12 23:35 | TRX/USDT | BUY | 10x | 0.279 | ONAYLANDI | AÇIK | - |
 
 _Not: Bir günlük sonuç istatistiksel olarak çok küçük bir örnektir; şansla da yüksek/düşük çıkabilir._
