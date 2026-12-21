@@ -132,3 +132,4 @@
 {"type": "open", "id": "HYPE/USDT-20261221023038", "symbol": "HYPE/USDT", "action": "BUY", "qty": 1.89, "fill": 67.78, "margin": 12.84, "lev": 10, "ts": "2026-12-21T02:30:41.874004+00:00"}
 {"type": "close", "id": "BTC/USDT-20261220223302", "symbol": "BTC/USDT", "action": "BUY", "fill": 45949.33, "reason": "SÜRE DOLDU (4s)", "pnl": -0.3308, "ts": "2026-12-21T02:37:40.743743+00:00"}
 {"type": "close", "id": "BNB/USDT-20261220223302", "symbol": "BNB/USDT", "action": "BUY", "fill": 446.8, "reason": "SÜRE DOLDU (4s)", "pnl": -0.3172, "ts": "2026-12-21T02:37:41.719557+00:00"}
+{"type": "close", "id": "RESOLV/USDT-20261221021416", "symbol": "RESOLV/USDT", "action": "SELL", "fill": 0.01062, "reason": "STOP", "pnl": -0.1821, "ts": "2026-12-21T02:55:06.253291+00:00"}
