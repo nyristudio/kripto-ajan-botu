@@ -1,30 +1,30 @@
-# Binance demo — ana botun aynası (21.12.2026 05:47)
+# Binance demo — ana botun aynası (21.12.2026 05:50)
 
 Ana sanal botun (4.600$) her işlemi demo hesapta aynı anda, 4.35% ölçekte (200$ bütçe) açılıp kapanır.
 
-## Ayna sonucu: -10.30$ (kapanan -12.36$, açık +2.06$)
+## Ayna sonucu: -11.31$ (kapanan -12.36$, açık +1.05$)
 - Binance demo bakiyesi: 4,847.20 USDT · açık pozisyon 17
 
 ## Açık (demo hesapta)
 | Coin | Yön | Yatırılan | İşlem büyüklüğü | Giriş | K/Z |
 |---|---|---|---|---|---|
-| NEAR | SHORT 10x | 8.12$ | 81$ | 2.307 | +0.10$ |
-| FET | SHORT 10x | 8.12$ | 81$ | 0.0804 | +1.59$ |
-| ZEC | SHORT 10x | 6.99$ | 70$ | 662.9 | -0.10$ |
-| XRP | SHORT 10x | 6.99$ | 70$ | 0.7773 | +0.84$ |
-| UNI | SHORT 10x | 6.99$ | 66$ | 4.41 | +0.30$ |
-| WLD | SHORT 10x | 6.99$ | 70$ | 0.2434 | +0.61$ |
-| ENA | SHORT 10x | 13.68$ | 137$ | 0.1256 | +0.22$ |
-| STRK | LONG 9x | 5.40$ | 49$ | 0.05357 | +0.36$ |
+| NEAR | SHORT 10x | 8.12$ | 81$ | 2.307 | +0.07$ |
+| FET | SHORT 10x | 8.12$ | 81$ | 0.0804 | +1.51$ |
+| ZEC | SHORT 10x | 6.99$ | 70$ | 662.9 | +0.06$ |
+| XRP | SHORT 10x | 6.99$ | 70$ | 0.7773 | +0.88$ |
+| UNI | SHORT 10x | 6.99$ | 66$ | 4.41 | +0.29$ |
+| WLD | SHORT 10x | 6.99$ | 70$ | 0.2434 | +0.64$ |
+| ENA | SHORT 10x | 13.68$ | 137$ | 0.1256 | +0.39$ |
+| STRK | LONG 9x | 5.40$ | 49$ | 0.05357 | +0.09$ |
 | SUI | SHORT 10x | 2.77$ | 28$ | 0.5852 | +0.01$ |
 | SOL | SHORT 10x | 10.47$ | 104$ | 58.98 | -0.04$ |
-| DOGE | SHORT 10x | 10.47$ | 105$ | 0.04819 | +0.17$ |
+| DOGE | SHORT 10x | 10.47$ | 105$ | 0.04819 | +0.16$ |
 | TRX | SHORT 10x | 10.47$ | 105$ | 0.2795 | -0.14$ |
-| LTC | SHORT 10x | 10.47$ | 105$ | 43.11 | -0.23$ |
-| ETH | SHORT 10x | 18.21$ | 182$ | 1517.54 | +1.48$ |
-| ONDO | SHORT 9x | 19.53$ | 176$ | 0.186 | -1.89$ |
-| RESOLV | SHORT 10x | 18.21$ | 182$ | 0.01062 | -0.84$ |
-| HYPE | LONG 10x | 12.84$ | 128$ | 67.78 | -0.38$ |
+| LTC | SHORT 10x | 10.47$ | 105$ | 43.11 | -0.21$ |
+| ETH | SHORT 10x | 18.21$ | 182$ | 1517.54 | +1.39$ |
+| ONDO | SHORT 9x | 19.53$ | 176$ | 0.186 | -2.46$ |
+| RESOLV | SHORT 10x | 18.21$ | 182$ | 0.01062 | -0.86$ |
+| HYPE | LONG 10x | 12.84$ | 128$ | 67.78 | -0.74$ |
 
 ## Son kapananlar
 | Saat | Coin | Yön | Sebep | K/Z |
