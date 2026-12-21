@@ -358,3 +358,5 @@
 {"type": "close", "id": "INIT/USDT-20261221213316", "symbol": "INIT/USDT", "action": "SELL", "fill": 0.243, "reason": "HEDEF", "pnl": 2.2492, "ts": "2026-12-21T21:39:22.203170+00:00"}
 {"type": "skip", "id": "BTC/USDT-20261221213922", "symbol": "BTC/USDT", "why": "işlem çok küçük (en az 50$ işlem büyüklüğü gerekiyor)", "ts": "2026-12-21T21:39:27.384913+00:00"}
 {"type": "open", "id": "SUI/USDT-20261221213922", "symbol": "SUI/USDT", "action": "SELL", "qty": 366.6, "fill": 0.56, "margin": 20.56, "lev": 10, "ts": "2026-12-21T21:39:28.408970+00:00"}
+{"type": "close", "id": "XRP/USDT-20261221204719", "symbol": "XRP/USDT", "action": "SELL", "fill": 0.7509, "reason": "STOP", "pnl": -0.8626, "ts": "2026-12-21T21:50:11.959184+00:00"}
+{"type": "open", "id": "INIT/USDT-20261221215018", "symbol": "INIT/USDT", "action": "SELL", "qty": 479.0, "fill": 0.2218, "margin": 12.9, "lev": 10, "ts": "2026-12-21T21:50:27.048198+00:00"}
