@@ -162,3 +162,4 @@
 {"type": "close", "id": "RESOLV/USDT-20261221042209", "symbol": "RESOLV/USDT", "action": "SELL", "fill": 0.01026, "reason": "STOP", "pnl": -0.0123, "ts": "2026-12-21T04:32:09.796624+00:00"}
 {"type": "open", "id": "RESOLV/USDT-20261221043211", "symbol": "RESOLV/USDT", "action": "SELL", "qty": 1022.0, "fill": 0.01047, "margin": 1.19, "lev": 9, "ts": "2026-12-21T04:32:17.736853+00:00"}
 {"type": "close", "id": "INIT/USDT-20261221030131", "symbol": "INIT/USDT", "action": "BUY", "fill": 0.32906, "reason": "STOP", "pnl": -0.5295, "ts": "2026-12-21T04:37:06.728590+00:00"}
+{"type": "close", "id": "RESOLV/USDT-20261221043211", "symbol": "RESOLV/USDT", "action": "SELL", "fill": 0.01047, "reason": "HEDEF", "pnl": -0.0107, "ts": "2026-12-21T05:24:28.733897+00:00"}
