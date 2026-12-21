@@ -1,7 +1,7 @@
 # Sinyal Doğruluk Raporu
-Oluşturulma: 2026-12-21 14:50  |  Değerlendirme süresi: 4 saat
-Takip edilen coinler: BTC, ETH, SOL, ZEC, XRP, BNB, STRK, HYPE, ENA, NEAR, ONDO, DOGE, TRX, UNI, INIT, PEPE, LTC, SUI, WLD, DODO
-Toplam sinyal: 975  |  Puanlanan: 931  |  Bekleyen/açık: 44
+Oluşturulma: 2026-12-21 14:54  |  Değerlendirme süresi: 4 saat
+Takip edilen coinler: BTC, ETH, SOL, ZEC, XRP, BNB, HYPE, STRK, ONDO, ENA, NEAR, DOGE, TRX, UNI, INIT, PEPE, SUI, LTC, HOME, WLD
+Toplam sinyal: 978  |  Puanlanan: 931  |  Bekleyen/açık: 47
 
 **Genel isabet: 402/931 (%43)**
 
@@ -1486,9 +1486,9 @@ En iyi işlem: INIT/USDT BUY 10x → +492.66$ · En kötü işlem: INIT/USDT BUY
 | 21.12 10:33 | SOL/USDT | SELL | 10x | 59.1 | ONAYLANDI | DOĞRU | +0.95% |
 | 21.12 10:33 | WLD/USDT | BUY | 10x | 0.2393 | yönetici iptal | YANLIŞ | -1.09% |
 | 21.12 10:42 | ZEC/USDT | SELL | 10x | 650.7 | ONAYLANDI | DOĞRU | +0.11% |
-| 21.12 10:48 | HYPE/USDT | BUY | 10x | 66.66 | yönetici iptal | YANLIŞ | -0.05% |
-| 21.12 10:48 | WLD/USDT | BUY | 10x | 0.2396 | yönetici iptal | YANLIŞ | -1.34% |
-| 21.12 10:48 | FET/USDT | SELL | 10x | 0.0793 | risk reddetti | YANLIŞ | -1.39% |
+| 21.12 10:48 | HYPE/USDT | BUY | 10x | 66.66 | yönetici iptal | YANLIŞ | -0.11% |
+| 21.12 10:48 | WLD/USDT | BUY | 10x | 0.2396 | yönetici iptal | YANLIŞ | -1.38% |
+| 21.12 10:48 | FET/USDT | SELL | 10x | 0.0793 | risk reddetti | YANLIŞ | -1.13% |
 | 21.12 11:03 | TRX/USDT | SELL | 10x | 0.2799 | risk reddetti | BEKLİYOR | - |
 | 21.12 11:11 | INIT/USDT | SELL | 10x | 0.3401 | risk reddetti | BEKLİYOR | - |
 | 21.12 11:14 | XRP/USDT | SELL | 10x | 0.7669 | risk reddetti | BEKLİYOR | - |
@@ -1543,5 +1543,8 @@ En iyi işlem: INIT/USDT BUY 10x → +492.66$ · En kötü işlem: INIT/USDT BUY
 | 21.12 14:43 | BTC/USDT | SELL | 10x | 45129.3 | ONAYLANDI | AÇIK | - |
 | 21.12 14:46 | SOL/USDT | SELL | 10x | 57.93 | risk reddetti | BEKLİYOR | - |
 | 21.12 14:46 | LTC/USDT | SELL | 10x | 41.48 | risk reddetti | BEKLİYOR | - |
+| 21.12 14:54 | SOL/USDT | SELL | 10x | 57.96 | risk reddetti | BEKLİYOR | - |
+| 21.12 14:54 | SUI/USDT | SELL | 10x | 0.5713 | risk reddetti | BEKLİYOR | - |
+| 21.12 14:54 | LTC/USDT | SELL | 10x | 41.43 | risk reddetti | BEKLİYOR | - |
 
 _Not: Bir günlük sonuç istatistiksel olarak çok küçük bir örnektir; şansla da yüksek/düşük çıkabilir._
