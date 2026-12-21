@@ -169,3 +169,6 @@
 {"type": "open", "id": "ONDO/USDT-20261221055108", "symbol": "ONDO/USDT", "action": "SELL", "qty": 1602.0, "fill": 0.187, "margin": 24.97, "lev": 12, "ts": "2026-12-21T05:51:17.310543+00:00"}
 {"type": "close", "id": "SOL/USDT-20261221015053", "symbol": "SOL/USDT", "action": "SELL", "fill": 58.98, "reason": "SÜRE DOLDU (4s)", "pnl": -0.1044, "ts": "2026-12-21T05:52:21.702854+00:00"}
 {"type": "open", "id": "INIT/USDT-20261221055228", "symbol": "INIT/USDT", "action": "SELL", "qty": 283.0, "fill": 0.31969, "margin": 10.09, "lev": 9, "ts": "2026-12-21T05:52:36.537534+00:00"}
+{"type": "close", "id": "ETH/USDT-20261221021416", "symbol": "ETH/USDT", "action": "SELL", "fill": 1517.54, "reason": "SÜRE DOLDU (4s)", "pnl": -0.1821, "ts": "2026-12-21T06:20:02.336936+00:00"}
+{"type": "open", "id": "ETH/USDT-20261221062007", "symbol": "ETH/USDT", "action": "SELL", "qty": 0.114, "fill": 1516.53, "margin": 17.42, "lev": 10, "ts": "2026-12-21T06:20:16.402388+00:00"}
+{"type": "open", "id": "RESOLV/USDT-20261221062007", "symbol": "RESOLV/USDT", "action": "SELL", "qty": 1068.0, "fill": 0.01018, "margin": 1.09, "lev": 10, "ts": "2026-12-21T06:20:16.807205+00:00"}
