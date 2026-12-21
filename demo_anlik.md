@@ -1,28 +1,29 @@
-# Binance demo — ana botun aynası (21.12.2026 10:39)
+# Binance demo — ana botun aynası (21.12.2026 10:42)
 
 Ana sanal botun (4.600$) her işlemi demo hesapta aynı anda, 4.35% ölçekte (200$ bütçe) açılıp kapanır.
 
-## Ayna sonucu: -11.55$ (kapanan -16.15$, açık +4.60$)
-- Binance demo bakiyesi: 4,820.07 USDT · açık pozisyon 11
+## Ayna sonucu: -14.75$ (kapanan -16.35$, açık +1.60$)
+- Binance demo bakiyesi: 4,822.17 USDT · açık pozisyon 11
 
 ## Açık (demo hesapta)
 | Coin | Yön | Yatırılan | İşlem büyüklüğü | Giriş | K/Z |
 |---|---|---|---|---|---|
-| ZEC | SHORT 10x | 20.37$ | 204$ | 659.2 | +2.70$ |
-| NEAR | SHORT 10x | 9.91$ | 98$ | 2.327 | +0.99$ |
+| NEAR | SHORT 10x | 9.91$ | 98$ | 2.327 | +1.06$ |
 | ONDO | SHORT 12x | 24.97$ | 300$ | 0.187 | +2.08$ |
-| RESOLV | SHORT 10x | 1.09$ | 11$ | 0.01018 | +0.20$ |
-| DOGE | SHORT 10x | 10.13$ | 101$ | 0.04858 | -0.04$ |
-| UNI | SHORT 10x | 20.73$ | 206$ | 4.469 | -0.78$ |
-| ETH | SHORT 10x | 16.62$ | 166$ | 1523.97 | +0.06$ |
-| SUI | SHORT 10x | 7.59$ | 76$ | 0.582 | -0.17$ |
+| RESOLV | SHORT 10x | 1.09$ | 11$ | 0.01018 | +0.21$ |
+| DOGE | SHORT 10x | 10.13$ | 101$ | 0.04858 | +0.00$ |
+| UNI | SHORT 10x | 20.73$ | 206$ | 4.469 | -0.92$ |
+| ETH | SHORT 10x | 16.62$ | 166$ | 1523.97 | +0.08$ |
+| SUI | SHORT 10x | 7.59$ | 76$ | 0.582 | -0.18$ |
 | BTC | SHORT 10x | 18.23$ | 179$ | 45993.3 | -0.57$ |
-| ENA | SHORT 10x | 11.16$ | 112$ | 0.1235 | +0.17$ |
-| SOL | SHORT 10x | 10.38$ | 103$ | 59.1 | -0.04$ |
+| ENA | SHORT 10x | 11.16$ | 112$ | 0.1235 | +0.09$ |
+| SOL | SHORT 10x | 10.38$ | 103$ | 59.1 | -0.02$ |
+| ZEC | SHORT 10x | 22.20$ | 222$ | 650.7 | -0.24$ |
 
 ## Son kapananlar
 | Saat | Coin | Yön | Sebep | K/Z |
 |---|---|---|---|---|
+| 21.12 10:41 | ZEC | SHORT | SÜRE DOLDU (4s) | -0.20$ |
 | 21.12 10:33 | WLD | SHORT | HEDEF | -0.09$ |
 | 21.12 10:26 | ENA | SHORT | HEDEF | -0.10$ |
 | 21.12 10:15 | BNB | SHORT | SÜRE DOLDU (4s) | -0.18$ |
@@ -37,6 +38,5 @@ Ana sanal botun (4.600$) her işlemi demo hesapta aynı anda, 4.35% ölçekte (2
 | 21.12 08:51 | TRX | SHORT | SÜRE DOLDU (4s) | -0.10$ |
 | 21.12 08:51 | DOGE | SHORT | SÜRE DOLDU (4s) | -0.10$ |
 | 21.12 08:24 | RESOLV | SHORT | HEDEF | -0.01$ |
-| 21.12 07:37 | INIT | LONG | STOP | -0.53$ |
 
 Demo'da açılamayanlar (son 5): MMT (bu coin demo vadelide yok); MMT (bu coin demo vadelide yok)
