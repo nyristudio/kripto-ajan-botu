@@ -242,3 +242,5 @@
 {"type": "open", "id": "ETH/USDT-20261221130135", "symbol": "ETH/USDT", "action": "SELL", "qty": 0.125, "fill": 1490.16, "margin": 18.68, "lev": 10, "ts": "2026-12-21T13:01:46.340088+00:00"}
 {"type": "open", "id": "ZEC/USDT-20261221130135", "symbol": "ZEC/USDT", "action": "SELL", "qty": 0.289, "fill": 645.8, "margin": 18.68, "lev": 10, "ts": "2026-12-21T13:01:46.670007+00:00"}
 {"type": "open", "id": "NEAR/USDT-20261221130135", "symbol": "NEAR/USDT", "action": "SELL", "qty": 51.0, "fill": 2.249, "margin": 11.47, "lev": 10, "ts": "2026-12-21T13:01:46.979881+00:00"}
+{"type": "close", "id": "WLD/USDT-20261221113150", "symbol": "WLD/USDT", "action": "SELL", "fill": 0.2325, "reason": "HEDEF", "pnl": 0.1559, "ts": "2026-12-21T13:31:35.932599+00:00"}
+{"type": "open", "id": "STRK/USDT-20261221133139", "symbol": "STRK/USDT", "action": "SELL", "qty": 217.6, "fill": 0.0503, "margin": 1.22, "lev": 9, "ts": "2026-12-21T13:31:50.012105+00:00"}
