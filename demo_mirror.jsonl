@@ -220,3 +220,5 @@
 {"type": "open", "id": "FET/USDT-20261221093211", "symbol": "FET/USDT", "action": "SELL", "qty": 1446.0, "fill": 0.0788, "margin": 11.4, "lev": 10, "ts": "2026-12-21T09:32:18.925860+00:00"}
 {"type": "close", "id": "DOGE/USDT-20261221082715", "symbol": "DOGE/USDT", "action": "SELL", "fill": 0.04797, "reason": "STOP", "pnl": -0.1094, "ts": "2026-12-21T09:42:14.666908+00:00"}
 {"type": "open", "id": "DOGE/USDT-20261221094219", "symbol": "DOGE/USDT", "action": "SELL", "qty": 2151.0, "fill": 0.04826, "margin": 10.38, "lev": 10, "ts": "2026-12-21T09:42:26.026340+00:00"}
+{"type": "close", "id": "ONDO/USDT-20261221055108", "symbol": "ONDO/USDT", "action": "SELL", "fill": 0.187, "reason": "HEDEF", "pnl": -0.2996, "ts": "2026-12-21T09:51:37.611552+00:00"}
+{"type": "open", "id": "ENA/USDT-20261221095142", "symbol": "ENA/USDT", "action": "SELL", "qty": 2555.0, "fill": 0.1232, "margin": 31.49, "lev": 10, "ts": "2026-12-21T09:51:48.759043+00:00"}

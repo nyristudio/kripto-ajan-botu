@@ -1,26 +1,26 @@
 # Sinyal Doğruluk Raporu
-Oluşturulma: 2026-12-21 12:46  |  Değerlendirme süresi: 4 saat
-Takip edilen coinler: BTC, ETH, SOL, ZEC, XRP, STRK, BNB, HYPE, NEAR, ENA, ONDO, DOGE, TRX, UNI, PEPE, INIT, WLD, LTC, FET, RESOLV
-Toplam sinyal: 957  |  Puanlanan: 906  |  Bekleyen/açık: 51
+Oluşturulma: 2026-12-21 12:51  |  Değerlendirme süresi: 4 saat
+Takip edilen coinler: BTC, ETH, SOL, ZEC, XRP, STRK, BNB, HYPE, NEAR, ENA, ONDO, DOGE, TRX, UNI, PEPE, INIT, LTC, SUI, WLD, FET
+Toplam sinyal: 962  |  Puanlanan: 908  |  Bekleyen/açık: 54
 
-**Genel isabet: 390/906 (%43)**
+**Genel isabet: 391/908 (%43)**
 
 ## Sinyal türüne göre
 | Tür | Doğru | Yanlış | İsabet |
 |---|---|---|---|
-| BUY | 231 | 277 | %45 |
-| SELL | 159 | 239 | %40 |
+| BUY | 231 | 278 | %45 |
+| SELL | 160 | 239 | %40 |
 
 ## Ekip filtresi işe yaradı mı?
 Trader'ın AL/SAT önerileri hangi aşamada kaldı ve sonradan doğru mu çıktı:
 | Aşama | Doğru | Yanlış | İsabet |
 |---|---|---|---|
-| ONAYLANDI | 211 | 265 | %44 |
+| ONAYLANDI | 212 | 265 | %44 |
 | risk reddetti | 89 | 125 | %42 |
 | kırmızı takım veto | 12 | 6 | %67 |
-| yönetici iptal | 78 | 120 | %39 |
+| yönetici iptal | 78 | 121 | %39 |
 
-Engellenen 430 sinyalin 251 tanesi gerçekten yanlış çıktı. Yani filtreler bu sinyallerin bu kadarında haklıydı.
+Engellenen 431 sinyalin 252 tanesi gerçekten yanlış çıktı. Yani filtreler bu sinyallerin bu kadarında haklıydı.
 
 ## Coin bazında
 | Coin | Doğru | Yanlış | İsabet |
@@ -35,14 +35,14 @@ Engellenen 430 sinyalin 251 tanesi gerçekten yanlış çıktı. Yani filtreler 
 | ENA/USDT | 22 | 28 | %44 |
 | ETH/USDT | 23 | 27 | %46 |
 | FET/USDT | 9 | 8 | %53 |
-| HYPE/USDT | 12 | 33 | %27 |
+| HYPE/USDT | 12 | 34 | %26 |
 | INIT/USDT | 27 | 52 | %34 |
 | LINK/USDT | 6 | 4 | %60 |
 | LISTA/USDT | 5 | 13 | %28 |
 | LTC/USDT | 13 | 18 | %42 |
 | MMT/USDT | 26 | 39 | %40 |
 | NEAR/USDT | 18 | 24 | %43 |
-| ONDO/USDT | 5 | 4 | %56 |
+| ONDO/USDT | 6 | 4 | %60 |
 | RESOLV/USDT | 4 | 7 | %36 |
 | SOL/USDT | 15 | 23 | %39 |
 | STRK/USDT | 16 | 27 | %37 |
@@ -58,12 +58,12 @@ Engellenen 430 sinyalin 251 tanesi gerçekten yanlış çıktı. Yani filtreler 
 Her sinyal, sanal 4600$ hesabın `size_pct` kadarı teminat olarak kullanılıp önerilen kaldıraçla açılmış gibi hesaplanır. Komisyon dahil, fonlama ücreti hariç. Fiyatlar spot piyasadan alınır.
 | Aşama | İşlem | Kârlı | Toplam K/Z ($) |
 |---|---|---|---|
-| ONAYLANDI | 476 | 207 | +725.22 |
+| ONAYLANDI | 477 | 208 | +939.47 |
 | risk reddetti | 214 | 87 | +2059.73 |
 | kırmızı takım veto | 18 | 11 | +320.88 |
-| yönetici iptal | 198 | 75 | -4098.30 |
+| yönetici iptal | 199 | 75 | -4270.12 |
 
-**Sadece onaylanan sinyaller uygulansaydı: 4600$ → 5325.22$ (+15.8%)**
+**Sadece onaylanan sinyaller uygulansaydı: 4600$ → 5539.47$ (+20.4%)**
 En iyi işlem: INIT/USDT BUY 10x → +492.66$ · En kötü işlem: INIT/USDT BUY 10x → -302.28$
 
 ## Canlı işlem günlüğü (Binance'ten saatine bakarak kontrol et)
@@ -529,7 +529,7 @@ En iyi işlem: INIT/USDT BUY 10x → +492.66$ · En kötü işlem: INIT/USDT BUY
 | 21.12 07:25 | ENA/USDT | SHORT (SAT) | 10x | 0.1259 | 0.1271 | 0.1235 | 21.12 10:25 | 0.1235 | HEDEF | +18.1% |
 | 21.12 07:25 | WLD/USDT | SHORT (SAT) | 10x | 0.2443 | 0.2467 | 0.2395 | 21.12 10:32 | 0.2395 | HEDEF | +18.6% |
 | 21.12 07:32 | RESOLV/USDT | SHORT (SAT) | 9x | 0.01047 | 0.0106794 | 0.0100512 | 21.12 08:24 | 0.0100512 | HEDEF | +35.1% |
-| 21.12 08:51 | ONDO/USDT | SHORT (SAT) | 12x | 0.187 | 0.19 | 0.181 | açık | - | - | - |
+| 21.12 08:51 | ONDO/USDT | SHORT (SAT) | 12x | 0.187 | 0.19 | 0.181 | 21.12 12:51 | 0.181 | HEDEF | +37.3% |
 | 21.12 08:52 | INIT/USDT | SHORT (SAT) | 9x | 0.31969 | 0.326084 | 0.306902 | 21.12 09:38 | 0.326084 | STOP | -18.9% |
 | 21.12 09:20 | ETH/USDT | SHORT (SAT) | 10x | 1516.53 | 1524.91 | 1499.78 | 21.12 09:32 | 1524.91 | STOP | -6.5% |
 | 21.12 09:20 | RESOLV/USDT | SHORT (SAT) | 10x | 0.01018 | 0.0103836 | 0.0097728 | açık | - | - | - |
@@ -558,6 +558,7 @@ En iyi işlem: INIT/USDT BUY 10x → +492.66$ · En kötü işlem: INIT/USDT BUY
 | 21.12 12:19 | WLD/USDT | SHORT (SAT) | 10x | 0.2397 | 0.24165 | 0.2358 | açık | - | - | - |
 | 21.12 12:32 | FET/USDT | SHORT (SAT) | 10x | 0.0788 | 0.0797 | 0.077 | açık | - | - | - |
 | 21.12 12:42 | DOGE/USDT | SHORT (SAT) | 10x | 0.04826 | 0.04856 | 0.04766 | açık | - | - | - |
+| 21.12 12:51 | ENA/USDT | SHORT (SAT) | 10x | 0.1232 | 0.12425 | 0.1211 | açık | - | - | - |
 
 ## Tüm sinyaller
 | Zaman | Coin | Sinyal | Kaldıraç | Fiyat | Aşama | Sonuç | Süre sonu hareket |
@@ -1452,8 +1453,8 @@ En iyi işlem: INIT/USDT BUY 10x → +492.66$ · En kötü işlem: INIT/USDT BUY
 | 21.12 08:44 | ONDO/USDT | SELL | 11x | 0.1861 | risk reddetti | DOĞRU | -2.42% |
 | 21.12 08:44 | INIT/USDT | SELL | 10x | 0.31861 | risk reddetti | YANLIŞ | +8.94% |
 | 21.12 08:44 | FET/USDT | SELL | 10x | 0.0792 | risk reddetti | YANLIŞ | +0.00% |
-| 21.12 08:49 | HYPE/USDT | BUY | 10x | 67.39 | yönetici iptal | BEKLİYOR | - |
-| 21.12 08:51 | ONDO/USDT | SELL | 12x | 0.187 | ONAYLANDI | AÇIK | - |
+| 21.12 08:49 | HYPE/USDT | BUY | 10x | 67.39 | yönetici iptal | YANLIŞ | -1.53% |
+| 21.12 08:51 | ONDO/USDT | SELL | 12x | 0.187 | ONAYLANDI | DOĞRU | +3.21% |
 | 21.12 08:52 | INIT/USDT | SELL | 9x | 0.31969 | ONAYLANDI | YANLIŞ | -2.00% |
 | 21.12 09:01 | UNI/USDT | SELL | 10x | 4.433 | risk reddetti | BEKLİYOR | - |
 | 21.12 09:06 | RESOLV/USDT | SELL | 10x | 0.01004 | risk reddetti | BEKLİYOR | - |
@@ -1519,5 +1520,10 @@ En iyi işlem: INIT/USDT BUY 10x → +492.66$ · En kötü işlem: INIT/USDT BUY
 | 21.12 12:32 | ENA/USDT | SELL | 10x | 0.1227 | risk reddetti | BEKLİYOR | - |
 | 21.12 12:32 | FET/USDT | SELL | 10x | 0.0788 | ONAYLANDI | AÇIK | - |
 | 21.12 12:42 | DOGE/USDT | SELL | 10x | 0.04826 | ONAYLANDI | AÇIK | - |
+| 21.12 12:51 | ENA/USDT | SELL | 10x | 0.1232 | ONAYLANDI | AÇIK | - |
+| 21.12 12:51 | TRX/USDT | SELL | 10x | 0.2785 | risk reddetti | BEKLİYOR | - |
+| 21.12 12:51 | UNI/USDT | BUY | 10x | 4.441 | yönetici iptal | BEKLİYOR | - |
+| 21.12 12:51 | INIT/USDT | BUY | 10x | 0.341 | yönetici iptal | BEKLİYOR | - |
+| 21.12 12:51 | SUI/USDT | SELL | 10x | 0.5772 | risk reddetti | BEKLİYOR | - |
 
 _Not: Bir günlük sonuç istatistiksel olarak çok küçük bir örnektir; şansla da yüksek/düşük çıkabilir._
