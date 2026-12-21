@@ -108,3 +108,4 @@
 {"type": "open", "id": "RESOLV/USDT-20261221001955", "symbol": "RESOLV/USDT", "action": "SELL", "qty": 4767.0, "fill": 0.01062, "margin": 5.06, "lev": 10, "ts": "2026-12-21T00:19:56.999420+00:00"}
 {"type": "close", "id": "TRX/USDT-20261220203124", "symbol": "TRX/USDT", "action": "SELL", "fill": 0.2809, "reason": "SÜRE DOLDU (4s)", "pnl": -0.0565, "ts": "2026-12-21T00:32:47.680826+00:00"}
 {"type": "close", "id": "INIT/USDT-20261220233804", "symbol": "INIT/USDT", "action": "BUY", "fill": 0.33303, "reason": "STOP", "pnl": -0.0486, "ts": "2026-12-21T00:42:26.941550+00:00"}
+{"type": "open", "id": "INIT/USDT-20261221004345", "symbol": "INIT/USDT", "action": "BUY", "qty": 991.0, "fill": 0.33043, "margin": 36.39, "lev": 9, "ts": "2026-12-21T00:43:50.398414+00:00"}
