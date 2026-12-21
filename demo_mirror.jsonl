@@ -153,3 +153,9 @@
 {"type": "close", "id": "HYPE/USDT-20261221023038", "symbol": "HYPE/USDT", "action": "BUY", "fill": 67.78, "reason": "STOP", "pnl": -0.1281, "ts": "2026-12-21T04:17:07.869699+00:00"}
 {"type": "close", "id": "RESOLV/USDT-20261221040036", "symbol": "RESOLV/USDT", "action": "SELL", "fill": 0.01054, "reason": "STOP", "pnl": -0.0256, "ts": "2026-12-21T04:17:11.775477+00:00"}
 {"type": "open", "id": "RESOLV/USDT-20261221042209", "symbol": "RESOLV/USDT", "action": "SELL", "qty": 1203.0, "fill": 0.01026, "margin": 1.37, "lev": 9, "ts": "2026-12-21T04:22:16.422409+00:00"}
+{"type": "close", "id": "UNI/USDT-20261221031339", "symbol": "UNI/USDT", "action": "SELL", "fill": 4.368, "reason": "STOP", "pnl": -0.214, "ts": "2026-12-21T04:25:51.294026+00:00"}
+{"type": "close", "id": "FET/USDT-20261221031339", "symbol": "FET/USDT", "action": "SELL", "fill": 0.0792, "reason": "STOP", "pnl": -0.2184, "ts": "2026-12-21T04:25:52.021461+00:00"}
+{"type": "open", "id": "BTC/USDT-20261221042553", "symbol": "BTC/USDT", "action": "SELL", "qty": 0.0023, "fill": 45545.06, "margin": 10.73, "lev": 10, "ts": "2026-12-21T04:26:01.656416+00:00"}
+{"type": "open", "id": "NEAR/USDT-20261221042553", "symbol": "NEAR/USDT", "action": "SELL", "qty": 42.0, "fill": 2.327, "margin": 9.91, "lev": 10, "ts": "2026-12-21T04:26:02.109049+00:00"}
+{"type": "open", "id": "ENA/USDT-20261221042553", "symbol": "ENA/USDT", "action": "SELL", "qty": 787.0, "fill": 0.1259, "margin": 9.91, "lev": 10, "ts": "2026-12-21T04:26:02.568212+00:00"}
+{"type": "open", "id": "WLD/USDT-20261221042553", "symbol": "WLD/USDT", "action": "SELL", "qty": 375.0, "fill": 0.2443, "margin": 9.18, "lev": 10, "ts": "2026-12-21T04:26:02.975880+00:00"}
