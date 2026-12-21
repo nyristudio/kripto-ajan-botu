@@ -1,8 +1,8 @@
-# Binance demo — ana botun aynası (21.12.2026 16:03)
+# Binance demo — ana botun aynası (21.12.2026 16:05)
 
 Ana sanal botun (4.600$) her işlemi demo hesapta aynı anda, 4.35% ölçekte (200$ bütçe) açılıp kapanır.
 
-## Ayna sonucu: -16.98$ (kapanan -19.63$, açık +2.66$)
+## Ayna sonucu: -17.64$ (kapanan -19.63$, açık +1.99$)
 - Binance demo bakiyesi: 4,846.09 USDT · açık pozisyon 11
 
 ## Açık (demo hesapta)
@@ -10,15 +10,15 @@ Ana sanal botun (4.600$) her işlemi demo hesapta aynı anda, 4.35% ölçekte (2
 |---|---|---|---|---|---|
 | FET | SHORT 10x | 11.40$ | 114$ | 0.0788 | -0.29$ |
 | ENA | SHORT 10x | 31.49$ | 315$ | 0.1232 | +3.32$ |
-| HYPE | SHORT 10x | 12.19$ | 121$ | 66.29 | +0.19$ |
-| TRX | SHORT 10x | 1.33$ | 13$ | 0.2785 | -0.00$ |
-| DOGE | SHORT 10x | 31.30$ | 313$ | 0.04777 | -0.85$ |
-| WLD | SHORT 10x | 1.10$ | 11$ | 0.2358 | +0.09$ |
-| BTC | SHORT 10x | 22.21$ | 221$ | 45129.3 | +0.06$ |
-| SOL | SHORT 10x | 13.43$ | 134$ | 57.86 | +0.30$ |
-| ETH | SHORT 10x | 18.68$ | 186$ | 1490.16 | -0.01$ |
-| ZEC | SHORT 10x | 18.68$ | 187$ | 645.8 | +0.01$ |
-| NEAR | SHORT 10x | 11.47$ | 115$ | 2.249 | -0.15$ |
+| HYPE | SHORT 10x | 12.19$ | 121$ | 66.29 | +0.03$ |
+| TRX | SHORT 10x | 1.33$ | 13$ | 0.2785 | -0.01$ |
+| DOGE | SHORT 10x | 31.30$ | 313$ | 0.04777 | -0.94$ |
+| WLD | SHORT 10x | 1.10$ | 11$ | 0.2358 | +0.10$ |
+| BTC | SHORT 10x | 22.21$ | 221$ | 45129.3 | -0.15$ |
+| SOL | SHORT 10x | 13.43$ | 134$ | 57.86 | +0.21$ |
+| ETH | SHORT 10x | 18.68$ | 186$ | 1490.16 | -0.06$ |
+| ZEC | SHORT 10x | 18.68$ | 187$ | 645.8 | -0.06$ |
+| NEAR | SHORT 10x | 11.47$ | 115$ | 2.249 | -0.16$ |
 
 ## Son kapananlar
 | Saat | Coin | Yön | Sebep | K/Z |
