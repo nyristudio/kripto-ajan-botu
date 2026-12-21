@@ -1,7 +1,7 @@
 # Sinyal Doğruluk Raporu
-Oluşturulma: 2026-12-21 16:16  |  Değerlendirme süresi: 4 saat
-Takip edilen coinler: BTC, ETH, SOL, ZEC, XRP, BNB, HYPE, STRK, ONDO, ENA, NEAR, HOME, DOGE, INIT, TRX, UNI, PEPE, SUI, LTC, FRAX
-Toplam sinyal: 999  |  Puanlanan: 954  |  Bekleyen/açık: 45
+Oluşturulma: 2026-12-21 16:23  |  Değerlendirme süresi: 4 saat
+Takip edilen coinler: BTC, ETH, SOL, ZEC, XRP, BNB, HYPE, STRK, ONDO, HOME, ENA, NEAR, DOGE, INIT, TRX, UNI, PEPE, SUI, LTC, FRAX
+Toplam sinyal: 1002  |  Puanlanan: 954  |  Bekleyen/açık: 48
 
 **Genel isabet: 415/954 (%44)**
 
@@ -1571,5 +1571,8 @@ En iyi işlem: INIT/USDT BUY 10x → +492.66$ · En kötü işlem: INIT/USDT BUY
 | 21.12 16:16 | ONDO/USDT | SELL | 10x | 0.1748 | risk reddetti | BEKLİYOR | - |
 | 21.12 16:16 | INIT/USDT | SELL | 9x | 0.26266 | risk reddetti | BEKLİYOR | - |
 | 21.12 16:16 | LTC/USDT | SELL | 10x | 41.5 | risk reddetti | BEKLİYOR | - |
+| 21.12 16:23 | STRK/USDT | SELL | 10x | 0.05083 | risk reddetti | BEKLİYOR | - |
+| 21.12 16:23 | ONDO/USDT | SELL | 10x | 0.1747 | risk reddetti | BEKLİYOR | - |
+| 21.12 16:23 | INIT/USDT | SELL | 10x | 0.25884 | risk reddetti | BEKLİYOR | - |
 
 _Not: Bir günlük sonuç istatistiksel olarak çok küçük bir örnektir; şansla da yüksek/düşük çıkabilir._
