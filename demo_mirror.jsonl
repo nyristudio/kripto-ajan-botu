@@ -159,3 +159,5 @@
 {"type": "open", "id": "NEAR/USDT-20261221042553", "symbol": "NEAR/USDT", "action": "SELL", "qty": 42.0, "fill": 2.327, "margin": 9.91, "lev": 10, "ts": "2026-12-21T04:26:02.109049+00:00"}
 {"type": "open", "id": "ENA/USDT-20261221042553", "symbol": "ENA/USDT", "action": "SELL", "qty": 787.0, "fill": 0.1259, "margin": 9.91, "lev": 10, "ts": "2026-12-21T04:26:02.568212+00:00"}
 {"type": "open", "id": "WLD/USDT-20261221042553", "symbol": "WLD/USDT", "action": "SELL", "qty": 375.0, "fill": 0.2443, "margin": 9.18, "lev": 10, "ts": "2026-12-21T04:26:02.975880+00:00"}
+{"type": "close", "id": "RESOLV/USDT-20261221042209", "symbol": "RESOLV/USDT", "action": "SELL", "fill": 0.01026, "reason": "STOP", "pnl": -0.0123, "ts": "2026-12-21T04:32:09.796624+00:00"}
+{"type": "open", "id": "RESOLV/USDT-20261221043211", "symbol": "RESOLV/USDT", "action": "SELL", "qty": 1022.0, "fill": 0.01047, "margin": 1.19, "lev": 9, "ts": "2026-12-21T04:32:17.736853+00:00"}
