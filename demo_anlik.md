@@ -1,12 +1,12 @@
-# Kripto demo hesabı — 21.12.2026 21:19
+# Kripto demo hesabı — 21.12.2026 21:21
 
-## 💰 200$ → 193.02$ (-6.98$, %-3.5)
+## 💰 200$ → 183.25$ (-16.75$, %-8.4)
 
-- **Bugün: +1.93$**
-- Kapanan işlemler (147 adet; Binance'e göre 102 kârlı, 93 zararlı kapanış): **-5.55$** (komisyon dahil)
-- Açık pozisyonlar (6 adet, şu an kapatılsa): **-1.42$**
-- Kasa: 194.45$ · pozisyonlarda: 140.46$ · boş: 53.99$
-- Binance demo hesabındaki gerçek bakiye: 4,837.01 USDT · açık pozisyon 6
+- **Bugün: -7.84$**
+- Kapanan işlemler (148 adet; Binance'e göre 102 kârlı, 94 zararlı kapanış): **-16.17$** (komisyon dahil)
+- Açık pozisyonlar (6 adet, şu an kapatılsa): **-0.58$**
+- Kasa: 183.83$ · pozisyonlarda: 137.38$ · boş: 46.45$
+- Binance demo hesabındaki gerçek bakiye: 4,826.39 USDT · açık pozisyon 6
 
 _Rakamlar Binance demo hesabının kendi kayıtlarından (gerçekleşen kâr/zarar, komisyon, fonlama) alınır._
 _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a göre küçültülür (×0.0435). İşlemler Binance demo hesabında gerçek emirle açılıp kapanır._
@@ -14,16 +14,17 @@ _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a gö
 ## Açık (demo hesapta)
 | Coin | Yön | Yatırılan | İşlem büyüklüğü | Giriş | K/Z |
 |---|---|---|---|---|---|
-| ETH | SHORT 10x | 20.01$ | 200$ | 1478.41 | -0.10$ |
-| UNI | SHORT 10x | 11.98$ | 117$ | 4.323 | +1.12$ |
-| SUI | SHORT 10x | 31.46$ | 314$ | 0.566302 | +2.28$ |
-| TRX | SHORT 10x | 3.62$ | 36$ | 0.2803 | +0.10$ |
-| ENA | SHORT 10x | 14.66$ | 146$ | 0.1211 | +0.36$ |
-| HOME | LONG 10x | 58.73$ | 588$ | 0.0077 | -5.18$ |
+| ETH | SHORT 10x | 20.01$ | 200$ | 1478.41 | -0.21$ |
+| UNI | SHORT 10x | 11.98$ | 117$ | 4.323 | +1.07$ |
+| SUI | SHORT 10x | 31.46$ | 314$ | 0.566302 | +2.20$ |
+| TRX | SHORT 10x | 3.62$ | 36$ | 0.2803 | +0.09$ |
+| ENA | SHORT 10x | 14.66$ | 146$ | 0.1211 | +0.12$ |
+| HOME | LONG 9x | 55.65$ | 502$ | 0.007567 | -3.85$ |
 
 ## Son kapananlar
 | Saat | Coin | Yön | Sebep | K/Z |
 |---|---|---|---|---|
+| 21.12 21:20 | HOME | LONG | STOP | -10.66$ |
 | 21.12 20:47 | HOME | LONG | HEDEF | +17.67$ |
 | 21.12 20:35 | HOME | LONG | STOP | -7.78$ |
 | 21.12 20:35 | STRK | SHORT | SÜRE DOLDU (4s) | +0.38$ |
@@ -38,6 +39,5 @@ _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a gö
 | 21.12 19:26 | HOME | LONG | STOP | -16.14$ |
 | 21.12 19:18 | FRAX | LONG | STOP | -8.70$ |
 | 21.12 19:15 | NEAR | SHORT | HEDEF | +1.27$ |
-| 21.12 18:50 | BNB | SHORT | STOP | -0.05$ |
 
 Demo'da açılamayanlar (son 5): MMT (bu coin demo vadelide yok); MMT (bu coin demo vadelide yok)
