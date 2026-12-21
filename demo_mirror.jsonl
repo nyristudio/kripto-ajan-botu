@@ -265,3 +265,6 @@
 {"type": "open", "id": "FRAX/USDT-20261221150410", "symbol": "FRAX/USDT", "action": "BUY", "qty": 1684.0, "fill": 0.3701, "margin": 62.43, "lev": 10, "ts": "2026-12-21T15:04:19.318268+00:00"}
 {"type": "close", "id": "DOGE/USDT-20261221110611", "symbol": "DOGE/USDT", "action": "SELL", "fill": 0.04769, "reason": "SÜRE DOLDU (4s)", "pnl": -0.1504, "ts": "2026-12-21T15:07:50.320582+00:00"}
 {"type": "open", "id": "DOGE/USDT-20261221150756", "symbol": "DOGE/USDT", "action": "SELL", "qty": 6545.0, "fill": 0.04766, "margin": 31.22, "lev": 10, "ts": "2026-12-21T15:08:03.945555+00:00"}
+{"type": "close", "id": "ZEC/USDT-20261221130135", "symbol": "ZEC/USDT", "action": "SELL", "fill": 629.57, "reason": "HEDEF", "pnl": 4.4203, "ts": "2026-12-21T15:30:06.577100+00:00"}
+{"type": "open", "id": "INIT/USDT-20261221153010", "symbol": "INIT/USDT", "action": "SELL", "qty": 605.0, "fill": 0.1970516, "margin": 16.81, "lev": 9, "ts": "2026-12-21T15:30:18.334766+00:00"}
+{"type": "open", "id": "TRX/USDT-20261221153010", "symbol": "TRX/USDT", "action": "SELL", "qty": 128.0, "fill": 0.2803, "margin": 3.62, "lev": 10, "ts": "2026-12-21T15:30:19.577756+00:00"}
