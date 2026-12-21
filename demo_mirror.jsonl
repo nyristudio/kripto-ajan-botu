@@ -136,3 +136,12 @@
 {"type": "close", "id": "XRP/USDT-20261220231202", "symbol": "XRP/USDT", "action": "SELL", "fill": 0.7773, "reason": "HEDEF", "pnl": -0.0699, "ts": "2026-12-21T02:56:15.544112+00:00"}
 {"type": "close", "id": "ONDO/USDT-20261221021416", "symbol": "ONDO/USDT", "action": "SELL", "fill": 0.186, "reason": "STOP", "pnl": -0.1758, "ts": "2026-12-21T02:58:55.766380+00:00"}
 {"type": "open", "id": "INIT/USDT-20261221030131", "symbol": "INIT/USDT", "action": "BUY", "qty": 1609.0, "fill": 0.32906, "margin": 58.84, "lev": 9, "ts": "2026-12-21T03:01:38.731636+00:00"}
+{"type": "close", "id": "NEAR/USDT-20261220231044", "symbol": "NEAR/USDT", "action": "SELL", "fill": 2.307, "reason": "SÜRE DOLDU (4s)", "pnl": -0.0807, "ts": "2026-12-21T03:13:29.490646+00:00"}
+{"type": "close", "id": "FET/USDT-20261220231044", "symbol": "FET/USDT", "action": "SELL", "fill": 0.0804, "reason": "SÜRE DOLDU (4s)", "pnl": -0.0811, "ts": "2026-12-21T03:13:30.321044+00:00"}
+{"type": "close", "id": "ZEC/USDT-20261220231202", "symbol": "ZEC/USDT", "action": "SELL", "fill": 662.9, "reason": "SÜRE DOLDU (4s)", "pnl": -0.0696, "ts": "2026-12-21T03:13:31.139653+00:00"}
+{"type": "close", "id": "UNI/USDT-20261220231202", "symbol": "UNI/USDT", "action": "SELL", "fill": 4.41, "reason": "SÜRE DOLDU (4s)", "pnl": -0.0662, "ts": "2026-12-21T03:13:31.964331+00:00"}
+{"type": "close", "id": "WLD/USDT-20261220231202", "symbol": "WLD/USDT", "action": "SELL", "fill": 0.2434, "reason": "SÜRE DOLDU (4s)", "pnl": -0.0699, "ts": "2026-12-21T03:13:32.841684+00:00"}
+{"type": "open", "id": "XRP/USDT-20261221031339", "symbol": "XRP/USDT", "action": "SELL", "qty": 284.2, "fill": 0.7682, "margin": 21.84, "lev": 10, "ts": "2026-12-21T03:13:49.145138+00:00"}
+{"type": "open", "id": "BNB/USDT-20261221031339", "symbol": "BNB/USDT", "action": "SELL", "qty": 0.41, "fill": 445.7, "margin": 18.72, "lev": 10, "ts": "2026-12-21T03:13:49.584246+00:00"}
+{"type": "open", "id": "UNI/USDT-20261221031339", "symbol": "UNI/USDT", "action": "SELL", "qty": 49.0, "fill": 4.368, "margin": 21.84, "lev": 10, "ts": "2026-12-21T03:13:50.085393+00:00"}
+{"type": "open", "id": "FET/USDT-20261221031339", "symbol": "FET/USDT", "action": "SELL", "qty": 2757.0, "fill": 0.0792, "margin": 21.84, "lev": 10, "ts": "2026-12-21T03:13:50.612355+00:00"}
