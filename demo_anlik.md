@@ -1,10 +1,10 @@
-# Kripto demo hesabı — 22.12.2026 00:06
+# Kripto demo hesabı — 22.12.2026 00:09
 
-## 💰 200$ → 152.69$ (-47.31$, %-23.7)
+## 💰 200$ → 151.66$ (-48.34$, %-24.2)
 
-- **Bugün: -9.86$**
+- **Bugün: -10.89$**
 - Kapanan işlemler (161 adet; Binance'e göre 106 kârlı, 105 zararlı kapanış): **-42.92$** (komisyon dahil)
-- Açık pozisyonlar (13 adet, şu an kapatılsa): **-4.39$**
+- Açık pozisyonlar (13 adet, şu an kapatılsa): **-5.42$**
 - Kasa: 157.08$ · pozisyonlarda: 197.65$ · boş: 0.00$
 - Binance demo hesabındaki gerçek bakiye: 4,799.64 USDT · açık pozisyon 13
 
@@ -14,19 +14,19 @@ _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a gö
 ## Açık (demo hesapta)
 | Coin | Yön | Yatırılan | İşlem büyüklüğü | Giriş | K/Z |
 |---|---|---|---|---|---|
-| TRX | LONG 10x | 52.99$ | 529$ | 0.27873 | +0.23$ |
-| SOL | SHORT 10x | 13.51$ | 135$ | 56.86 | -0.83$ |
-| XRP | SHORT 10x | 13.51$ | 135$ | 0.7468 | -0.39$ |
-| ZEC | SHORT 10x | 13.51$ | 135$ | 617.08 | -0.66$ |
-| STRK | SHORT 10x | 13.51$ | 135$ | 0.0485 | -0.20$ |
-| DOGE | SHORT 10x | 13.51$ | 135$ | 0.04722 | -0.50$ |
-| UNI | SHORT 10x | 13.51$ | 132$ | 4.252 | -0.71$ |
+| TRX | LONG 10x | 52.99$ | 529$ | 0.27873 | +0.30$ |
+| SOL | SHORT 10x | 13.51$ | 135$ | 56.86 | -1.00$ |
+| XRP | SHORT 10x | 13.51$ | 135$ | 0.7468 | -0.49$ |
+| ZEC | SHORT 10x | 13.51$ | 135$ | 617.08 | -0.79$ |
+| STRK | SHORT 10x | 13.51$ | 135$ | 0.0485 | -0.55$ |
+| DOGE | SHORT 10x | 13.51$ | 135$ | 0.04722 | -0.54$ |
+| UNI | SHORT 10x | 13.51$ | 132$ | 4.252 | -0.79$ |
 | SUI | SHORT 10x | 13.51$ | 134$ | 0.5564 | -1.01$ |
-| NEAR | SHORT 10x | 16.96$ | 169$ | 2.168 | -0.18$ |
-| FRAX | SHORT 9x | 7.47$ | 67$ | 0.3664 | -0.02$ |
-| BNB | SHORT 10x | 11.55$ | 114$ | 438.541 | -0.08$ |
-| HYPE | SHORT 10x | 11.55$ | 115$ | 64.853 | -0.03$ |
-| ONDO | SHORT 9x | 2.56$ | 23$ | 0.1557 | +0.00$ |
+| NEAR | SHORT 10x | 16.96$ | 169$ | 2.168 | -0.25$ |
+| FRAX | SHORT 9x | 7.47$ | 67$ | 0.3664 | -0.07$ |
+| BNB | SHORT 10x | 11.55$ | 114$ | 438.541 | -0.13$ |
+| HYPE | SHORT 10x | 11.55$ | 115$ | 64.853 | -0.07$ |
+| ONDO | SHORT 9x | 2.56$ | 23$ | 0.1557 | -0.01$ |
 
 ## Son kapananlar
 | Saat | Coin | Yön | Sebep | K/Z |
