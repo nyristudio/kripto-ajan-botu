@@ -1,7 +1,7 @@
 # Sinyal Doğruluk Raporu
-Oluşturulma: 2026-12-21 13:49  |  Değerlendirme süresi: 4 saat
-Takip edilen coinler: BTC, ETH, SOL, ZEC, XRP, STRK, BNB, HYPE, NEAR, ENA, ONDO, DOGE, TRX, UNI, PEPE, INIT, LTC, SUI, WLD, FET
-Toplam sinyal: 966  |  Puanlanan: 917  |  Bekleyen/açık: 49
+Oluşturulma: 2026-12-21 13:53  |  Değerlendirme süresi: 4 saat
+Takip edilen coinler: BTC, ETH, SOL, ZEC, XRP, BNB, STRK, HYPE, ENA, NEAR, ONDO, DOGE, TRX, UNI, INIT, PEPE, LTC, SUI, WLD, DODO
+Toplam sinyal: 968  |  Puanlanan: 917  |  Bekleyen/açık: 51
 
 **Genel isabet: 394/917 (%43)**
 
@@ -1469,8 +1469,8 @@ En iyi işlem: INIT/USDT BUY 10x → +492.66$ · En kötü işlem: INIT/USDT BUY
 | 21.12 09:32 | UNI/USDT | SELL | 10x | 4.469 | ONAYLANDI | DOĞRU | +1.42% |
 | 21.12 09:33 | ETH/USDT | SELL | 10x | 1523.97 | ONAYLANDI | DOĞRU | +1.04% |
 | 21.12 09:40 | INIT/USDT | SELL | 9x | 0.32374 | ONAYLANDI | YANLIŞ | -2.00% |
-| 21.12 09:47 | STRK/USDT | BUY | 9x | 0.05088 | yönetici iptal | YANLIŞ | -0.69% |
-| 21.12 09:47 | SUI/USDT | SELL | 10x | 0.5819 | risk reddetti | DOĞRU | -1.67% |
+| 21.12 09:47 | STRK/USDT | BUY | 9x | 0.05088 | yönetici iptal | YANLIŞ | -0.94% |
+| 21.12 09:47 | SUI/USDT | SELL | 10x | 0.5819 | risk reddetti | DOĞRU | -1.72% |
 | 21.12 09:54 | SUI/USDT | SELL | 10x | 0.582 | ONAYLANDI | DOĞRU | +1.29% |
 | 21.12 10:00 | INIT/USDT | SELL | 10x | 0.32305 | risk reddetti | BEKLİYOR | - |
 | 21.12 10:05 | STRK/USDT | SELL | 10x | 0.05056 | risk reddetti | BEKLİYOR | - |
@@ -1531,5 +1531,7 @@ En iyi işlem: INIT/USDT BUY 10x → +492.66$ · En kötü işlem: INIT/USDT BUY
 | 21.12 13:00 | LTC/USDT | SELL | 10x | 41.63 | risk reddetti | BEKLİYOR | - |
 | 21.12 13:01 | ONDO/USDT | SELL | 10x | 0.1804 | risk reddetti | BEKLİYOR | - |
 | 21.12 13:22 | TRX/USDT | SELL | 10x | 0.2785 | ONAYLANDI | AÇIK | - |
+| 21.12 13:53 | SUI/USDT | SELL | 10x | 0.5721 | risk reddetti | BEKLİYOR | - |
+| 21.12 13:53 | DODO/USDT | BUY | 10x | 0.04002 | yönetici iptal | BEKLİYOR | - |
 
 _Not: Bir günlük sonuç istatistiksel olarak çok küçük bir örnektir; şansla da yüksek/düşük çıkabilir._
