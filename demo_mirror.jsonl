@@ -129,3 +129,4 @@
 {"type": "open", "id": "ONDO/USDT-20261221021416", "symbol": "ONDO/USDT", "action": "SELL", "qty": 945.0, "fill": 0.186, "margin": 19.53, "lev": 9, "ts": "2026-12-21T02:14:21.295087+00:00"}
 {"type": "open", "id": "RESOLV/USDT-20261221021416", "symbol": "RESOLV/USDT", "action": "SELL", "qty": 17149.0, "fill": 0.01062, "margin": 18.21, "lev": 10, "ts": "2026-12-21T02:14:21.690027+00:00"}
 {"type": "close", "id": "HYPE/USDT-20261221015053", "symbol": "HYPE/USDT", "action": "BUY", "fill": 66.83, "reason": "HEDEF", "pnl": -0.1076, "ts": "2026-12-21T02:18:00.332886+00:00"}
+{"type": "open", "id": "HYPE/USDT-20261221023038", "symbol": "HYPE/USDT", "action": "BUY", "qty": 1.89, "fill": 67.78, "margin": 12.84, "lev": 10, "ts": "2026-12-21T02:30:41.874004+00:00"}
