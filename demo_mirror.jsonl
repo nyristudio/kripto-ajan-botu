@@ -375,3 +375,4 @@
 {"type": "close", "id": "INIT/USDT-20261221222033", "symbol": "INIT/USDT", "action": "SELL", "fill": 0.165, "reason": "HEDEF", "pnl": 6.555, "ts": "2026-12-21T22:30:42.563535+00:00"}
 {"type": "open", "id": "INIT/USDT-20261221223042", "symbol": "INIT/USDT", "action": "SELL", "qty": 2396.0, "fill": 0.1646, "margin": 52.48, "lev": 10, "ts": "2026-12-21T22:30:52.310186+00:00"}
 {"type": "close", "id": "FRAX/USDT-20261221210259", "symbol": "FRAX/USDT", "action": "SELL", "fill": 0.3522656, "reason": "HEDEF", "pnl": 2.5208, "ts": "2026-12-21T22:33:12.576665+00:00"}
+{"type": "close", "id": "DOGE/USDT-20261221212434", "symbol": "DOGE/USDT", "action": "SELL", "fill": 0.04784, "reason": "STOP", "pnl": -1.6127, "ts": "2026-12-21T22:36:59.745083+00:00"}
