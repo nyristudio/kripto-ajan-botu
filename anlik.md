@@ -1,21 +1,17 @@
-# Anlık durum — 21.12.2026 22:36
+# Anlık durum — 21.12.2026 22:43
 
 ## 💰 4,600$ → 4,939.09$ (+339.09$)
 
 - **Bugün: -431.80$** (hedef en az +200-300$, günlük zarar sınırı −0$)
-- Kapanan işlemler (526 adet): **+336.90$**
-- Açık pozisyonlar (1 adet, şu an kapatılsa): **+2.19$**
-- Kasa: 4,936.90$ · pozisyonlarda teminat: 337.09$ · boş: 4,599.81$
+- Kapanan işlemler (527 adet): **+339.09$**
+- Açık pozisyonlar (0 adet, şu an kapatılsa): **+0.00$**
+- Kasa: 4,939.09$ · pozisyonlarda teminat: 0.00$ · boş: 4,939.09$
 
-## Açık pozisyonlar
-Yatırılan: kasadan ayrılan para. İşlem büyüklüğü: yatırılan × kaldıraç.
-| Coin | Yön | Yatırılan (teminat) | İşlem büyüklüğü | Giriş saati | Giriş | Şu an | Stop | İlk hedef | K/Z |
-|---|---|---|---|---|---|---|---|---|---|
-| ENA | SHORT 10x | 337.09$ | 3,371$ | 18:38 | 0.1213 | 0.1211 | 0.12265 | 0.1186 | +2.19$ |
 
 ## Son kapanan işlemler
 | Çıkış saati | Coin | Yön | Yatırılan (teminat) | İşlem büyüklüğü | Sebep | Çıkış fiyatı | K/Z |
 |---|---|---|---|---|---|---|---|
+| 21.12 22:39 | ENA | SHORT 10x | 337.09$ | 3,371$ | SÜRE DOLDU (4s) | 0.1211 | +2.19$ |
 | 21.12 22:31 | TRX | SHORT 10x | 83.15$ | 832$ | SÜRE DOLDU (4s) | 0.2796 | +1.84$ |
 | 21.12 21:58 | SUI | SHORT 10x | 723.49$ | 7,235$ | SÜRE DOLDU (4s) | 0.563 | +43.80$ |
 | 21.12 21:38 | UNI | SHORT 10x | 275.65$ | 2,756$ | SÜRE DOLDU (4s) | 4.287 | +21.46$ |
@@ -25,7 +21,6 @@ Yatırılan: kasadan ayrılan para. İşlem büyüklüğü: yatırılan × kald�
 | 21.12 20:46 | HOME | LONG 9x | 1,241.86$ | 11,177$ | HEDEF | 0.0077064 | +435.89$ |
 | 21.12 20:32 | STRK | SHORT 9x | 28.00$ | 252$ | SÜRE DOLDU (4s) | 0.04847 | +9.11$ |
 | 21.12 20:30 | HOME | LONG 9x | 1,301.06$ | 11,710$ | STOP | 0.0073402 | -245.90$ |
-| 21.12 20:03 | HOME | LONG 10x | 1,373.15$ | 13,732$ | STOP | 0.0074088 | -288.36$ |
 
 Komitenin son tartışmaları: tartisma.md
 

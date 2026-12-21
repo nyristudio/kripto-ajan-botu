@@ -308,3 +308,4 @@
 {"type": "close", "id": "UNI/USDT-20261221143711", "symbol": "UNI/USDT", "action": "SELL", "fill": 4.295, "reason": "SÜRE DOLDU (4s)", "pnl": 0.6513, "ts": "2026-12-21T18:39:28.737687+00:00"}
 {"type": "close", "id": "SUI/USDT-20261221145707", "symbol": "SUI/USDT", "action": "SELL", "fill": 0.563, "reason": "SÜRE DOLDU (4s)", "pnl": 1.5494, "ts": "2026-12-21T18:58:28.532609+00:00"}
 {"type": "close", "id": "TRX/USDT-20261221153010", "symbol": "TRX/USDT", "action": "SELL", "fill": 0.27944, "reason": "SÜRE DOLDU (4s)", "pnl": 0.0778, "ts": "2026-12-21T19:31:53.352236+00:00"}
+{"type": "close", "id": "ENA/USDT-20261221153841", "symbol": "ENA/USDT", "action": "SELL", "fill": 0.1207, "reason": "SÜRE DOLDU (4s)", "pnl": 0.3372, "ts": "2026-12-21T19:43:34.823668+00:00"}
