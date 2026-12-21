@@ -1,21 +1,21 @@
 # Sinyal Doğruluk Raporu
-Oluşturulma: 2026-12-21 04:30  |  Değerlendirme süresi: 4 saat
-Takip edilen coinler: BTC, ETH, SOL, ZEC, XRP, STRK, ENA, NEAR, BNB, HYPE, DOGE, ONDO, TRX, RESOLV, UNI, PEPE, WLD, INIT, FET, LTC
-Toplam sinyal: 841  |  Puanlanan: 822  |  Bekleyen/açık: 19
+Oluşturulma: 2026-12-21 04:35  |  Değerlendirme süresi: 4 saat
+Takip edilen coinler: BTC, ETH, SOL, ZEC, XRP, STRK, ENA, NEAR, BNB, DOGE, HYPE, ONDO, TRX, PEPE, RESOLV, UNI, WLD, INIT, FET, LTC
+Toplam sinyal: 846  |  Puanlanan: 823  |  Bekleyen/açık: 23
 
-**Genel isabet: 347/822 (%42)**
+**Genel isabet: 347/823 (%42)**
 
 ## Sinyal türüne göre
 | Tür | Doğru | Yanlış | İsabet |
 |---|---|---|---|
-| BUY | 226 | 271 | %45 |
+| BUY | 226 | 272 | %45 |
 | SELL | 121 | 204 | %37 |
 
 ## Ekip filtresi işe yaradı mı?
 Trader'ın AL/SAT önerileri hangi aşamada kaldı ve sonradan doğru mu çıktı:
 | Aşama | Doğru | Yanlış | İsabet |
 |---|---|---|---|
-| ONAYLANDI | 182 | 241 | %43 |
+| ONAYLANDI | 182 | 242 | %43 |
 | risk reddetti | 80 | 118 | %40 |
 | kırmızı takım veto | 11 | 6 | %65 |
 | yönetici iptal | 74 | 110 | %40 |
@@ -36,7 +36,7 @@ Engellenen 399 sinyalin 234 tanesi gerçekten yanlış çıktı. Yani filtreler 
 | ETH/USDT | 19 | 26 | %42 |
 | FET/USDT | 6 | 6 | %50 |
 | HYPE/USDT | 11 | 30 | %27 |
-| INIT/USDT | 27 | 44 | %38 |
+| INIT/USDT | 27 | 45 | %38 |
 | LINK/USDT | 6 | 4 | %60 |
 | LISTA/USDT | 5 | 13 | %28 |
 | LTC/USDT | 10 | 18 | %36 |
@@ -58,13 +58,13 @@ Engellenen 399 sinyalin 234 tanesi gerçekten yanlış çıktı. Yani filtreler 
 Her sinyal, sanal 4600$ hesabın `size_pct` kadarı teminat olarak kullanılıp önerilen kaldıraçla açılmış gibi hesaplanır. Komisyon dahil, fonlama ücreti hariç. Fiyatlar spot piyasadan alınır.
 | Aşama | İşlem | Kârlı | Toplam K/Z ($) |
 |---|---|---|---|
-| ONAYLANDI | 423 | 179 | +1157.73 |
+| ONAYLANDI | 424 | 179 | +855.45 |
 | risk reddetti | 198 | 78 | +1556.03 |
 | kırmızı takım veto | 17 | 11 | +326.38 |
 | yönetici iptal | 184 | 72 | -3325.42 |
 
-**Sadece onaylanan sinyaller uygulansaydı: 4600$ → 5757.73$ (+25.2%)**
-En iyi işlem: INIT/USDT BUY 10x → +492.66$ · En kötü işlem: INIT/USDT BUY 10x → -294.40$
+**Sadece onaylanan sinyaller uygulansaydı: 4600$ → 5455.45$ (+18.6%)**
+En iyi işlem: INIT/USDT BUY 10x → +492.66$ · En kötü işlem: INIT/USDT BUY 10x → -302.28$
 
 ## Canlı işlem günlüğü (Binance'ten saatine bakarak kontrol et)
 | Giriş | Coin | Yön | Kaldıraç | Giriş fiyatı | Stop | Hedef | Çıkış | Çıkış fiyatı | Sebep | Teminat getirisi |
@@ -505,7 +505,7 @@ En iyi işlem: INIT/USDT BUY 10x → +492.66$ · En kötü işlem: INIT/USDT BUY
 | 21.12 03:07 | RESOLV/USDT | SHORT (SAT) | 9x | 0.01086 | 0.0110772 | 0.0104256 | 21.12 03:16 | 0.0104256 | HEDEF | +35.1% |
 | 21.12 03:19 | RESOLV/USDT | SHORT (SAT) | 10x | 0.01062 | 0.0108324 | 0.0101952 | açık | - | - | - |
 | 21.12 03:43 | INIT/USDT | LONG (AL) | 9x | 0.33043 | 0.323821 | 0.343647 | 21.12 03:52 | 0.323821 | STOP | -18.9% |
-| 21.12 04:21 | INIT/USDT | LONG (AL) | 10x | 0.33065 | 0.324037 | 0.343876 | açık | - | - | - |
+| 21.12 04:21 | INIT/USDT | LONG (AL) | 10x | 0.33065 | 0.324037 | 0.343876 | 21.12 04:34 | 0.324037 | STOP | -21.0% |
 
 ## Tüm sinyaller
 | Zaman | Coin | Sinyal | Kaldıraç | Fiyat | Aşama | Sonuç | Süre sonu hareket |
@@ -1350,6 +1350,11 @@ En iyi işlem: INIT/USDT BUY 10x → +492.66$ · En kötü işlem: INIT/USDT BUY
 | 21.12 04:09 | DOGE/USDT | SELL | 10x | 0.04811 | yönetici iptal | BEKLİYOR | - |
 | 21.12 04:18 | LTC/USDT | SELL | 10x | 43.07 | yönetici iptal | BEKLİYOR | - |
 | 21.12 04:21 | TRX/USDT | SELL | 10x | 0.2796 | yönetici iptal | BEKLİYOR | - |
-| 21.12 04:21 | INIT/USDT | BUY | 10x | 0.33065 | ONAYLANDI | AÇIK | - |
+| 21.12 04:21 | INIT/USDT | BUY | 10x | 0.33065 | ONAYLANDI | YANLIŞ | -2.00% |
+| 21.12 04:35 | SOL/USDT | SELL | 10x | 58.84 | yönetici iptal | BEKLİYOR | - |
+| 21.12 04:35 | DOGE/USDT | SELL | 10x | 0.04811 | yönetici iptal | BEKLİYOR | - |
+| 21.12 04:35 | ONDO/USDT | SELL | 10x | 0.1828 | yönetici iptal | BEKLİYOR | - |
+| 21.12 04:35 | TRX/USDT | SELL | 10x | 0.2796 | yönetici iptal | BEKLİYOR | - |
+| 21.12 04:35 | LTC/USDT | SELL | 10x | 42.9 | yönetici iptal | BEKLİYOR | - |
 
 _Not: Bir günlük sonuç istatistiksel olarak çok küçük bir örnektir; şansla da yüksek/düşük çıkabilir._
