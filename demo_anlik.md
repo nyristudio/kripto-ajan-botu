@@ -1,10 +1,10 @@
-# Kripto demo hesabı — 21.12.2026 16:52
+# Kripto demo hesabı — 21.12.2026 16:54
 
-## 💰 200$ → 208.16$ (+8.16$, %+4.1)
+## 💰 200$ → 208.06$ (+8.06$, %+4.0)
 
-- **Bugün: +17.07$**
+- **Bugün: +16.97$**
 - Kapanan işlemler (119 adet; Binance'e göre 90 kârlı, 73 zararlı kapanış): **+5.75$** (komisyon dahil)
-- Açık pozisyonlar (11 adet, şu an kapatılsa): **+2.41$**
+- Açık pozisyonlar (11 adet, şu an kapatılsa): **+2.31$**
 - Kasa: 205.75$ · pozisyonlarda: 175.82$ · boş: 29.93$
 - Binance demo hesabındaki gerçek bakiye: 4,848.31 USDT · açık pozisyon 11
 
@@ -14,17 +14,17 @@ _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a gö
 ## Açık (demo hesapta)
 | Coin | Yön | Yatırılan | İşlem büyüklüğü | Giriş | K/Z |
 |---|---|---|---|---|---|
-| HYPE | SHORT 10x | 12.19$ | 121$ | 66.29 | +0.97$ |
-| DOGE | SHORT 10x | 31.30$ | 313$ | 0.04777 | -0.42$ |
-| BTC | SHORT 10x | 22.21$ | 221$ | 45129.3 | +0.06$ |
-| SOL | SHORT 10x | 13.43$ | 134$ | 57.86 | +0.42$ |
-| ETH | SHORT 10x | 18.68$ | 186$ | 1490.16 | +0.78$ |
-| ZEC | SHORT 10x | 18.68$ | 187$ | 645.8 | +0.66$ |
-| NEAR | SHORT 10x | 11.47$ | 115$ | 2.249 | +0.41$ |
-| STRK | SHORT 9x | 1.22$ | 11$ | 0.0503 | +0.02$ |
-| XRP | SHORT 10x | 11.93$ | 119$ | 0.7539 | +0.06$ |
-| BNB | SHORT 10x | 1.29$ | 9$ | 438.96 | +0.00$ |
-| ENA | SHORT 10x | 33.42$ | 334$ | 0.121815 | -0.56$ |
+| HYPE | SHORT 10x | 12.19$ | 121$ | 66.29 | +0.88$ |
+| DOGE | SHORT 10x | 31.30$ | 313$ | 0.04777 | -0.34$ |
+| BTC | SHORT 10x | 22.21$ | 221$ | 45129.3 | +0.08$ |
+| SOL | SHORT 10x | 13.43$ | 134$ | 57.86 | +0.40$ |
+| ETH | SHORT 10x | 18.68$ | 186$ | 1490.16 | +0.74$ |
+| ZEC | SHORT 10x | 18.68$ | 187$ | 645.8 | +0.64$ |
+| NEAR | SHORT 10x | 11.47$ | 115$ | 2.249 | +0.37$ |
+| STRK | SHORT 9x | 1.22$ | 11$ | 0.0503 | +0.03$ |
+| XRP | SHORT 10x | 11.93$ | 119$ | 0.7539 | +0.07$ |
+| BNB | SHORT 10x | 1.29$ | 9$ | 438.96 | +0.01$ |
+| ENA | SHORT 10x | 33.42$ | 334$ | 0.121815 | -0.57$ |
 
 ## Son kapananlar
 | Saat | Coin | Yön | Sebep | K/Z |
