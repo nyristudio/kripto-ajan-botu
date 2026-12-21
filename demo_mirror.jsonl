@@ -134,3 +134,4 @@
 {"type": "close", "id": "BNB/USDT-20261220223302", "symbol": "BNB/USDT", "action": "BUY", "fill": 446.8, "reason": "SÜRE DOLDU (4s)", "pnl": -0.3172, "ts": "2026-12-21T02:37:41.719557+00:00"}
 {"type": "close", "id": "RESOLV/USDT-20261221021416", "symbol": "RESOLV/USDT", "action": "SELL", "fill": 0.01062, "reason": "STOP", "pnl": -0.1821, "ts": "2026-12-21T02:55:06.253291+00:00"}
 {"type": "close", "id": "XRP/USDT-20261220231202", "symbol": "XRP/USDT", "action": "SELL", "fill": 0.7773, "reason": "HEDEF", "pnl": -0.0699, "ts": "2026-12-21T02:56:15.544112+00:00"}
+{"type": "close", "id": "ONDO/USDT-20261221021416", "symbol": "ONDO/USDT", "action": "SELL", "fill": 0.186, "reason": "STOP", "pnl": -0.1758, "ts": "2026-12-21T02:58:55.766380+00:00"}
