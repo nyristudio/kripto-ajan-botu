@@ -1,7 +1,7 @@
 # Sinyal Doğruluk Raporu
-Oluşturulma: 2026-12-21 04:04  |  Değerlendirme süresi: 4 saat
+Oluşturulma: 2026-12-21 04:30  |  Değerlendirme süresi: 4 saat
 Takip edilen coinler: BTC, ETH, SOL, ZEC, XRP, STRK, ENA, NEAR, BNB, HYPE, DOGE, ONDO, TRX, RESOLV, UNI, PEPE, WLD, INIT, FET, LTC
-Toplam sinyal: 837  |  Puanlanan: 822  |  Bekleyen/açık: 15
+Toplam sinyal: 841  |  Puanlanan: 822  |  Bekleyen/açık: 19
 
 **Genel isabet: 347/822 (%42)**
 
@@ -505,6 +505,7 @@ En iyi işlem: INIT/USDT BUY 10x → +492.66$ · En kötü işlem: INIT/USDT BUY
 | 21.12 03:07 | RESOLV/USDT | SHORT (SAT) | 9x | 0.01086 | 0.0110772 | 0.0104256 | 21.12 03:16 | 0.0104256 | HEDEF | +35.1% |
 | 21.12 03:19 | RESOLV/USDT | SHORT (SAT) | 10x | 0.01062 | 0.0108324 | 0.0101952 | açık | - | - | - |
 | 21.12 03:43 | INIT/USDT | LONG (AL) | 9x | 0.33043 | 0.323821 | 0.343647 | 21.12 03:52 | 0.323821 | STOP | -18.9% |
+| 21.12 04:21 | INIT/USDT | LONG (AL) | 10x | 0.33065 | 0.324037 | 0.343876 | açık | - | - | - |
 
 ## Tüm sinyaller
 | Zaman | Coin | Sinyal | Kaldıraç | Fiyat | Aşama | Sonuç | Süre sonu hareket |
@@ -1346,5 +1347,9 @@ En iyi işlem: INIT/USDT BUY 10x → +492.66$ · En kötü işlem: INIT/USDT BUY
 | 21.12 03:43 | INIT/USDT | BUY | 9x | 0.33043 | ONAYLANDI | YANLIŞ | -2.00% |
 | 21.12 04:04 | SOL/USDT | SELL | 10x | 58.59 | yönetici iptal | BEKLİYOR | - |
 | 21.12 04:04 | ONDO/USDT | SELL | 9x | 0.1824 | yönetici iptal | BEKLİYOR | - |
+| 21.12 04:09 | DOGE/USDT | SELL | 10x | 0.04811 | yönetici iptal | BEKLİYOR | - |
+| 21.12 04:18 | LTC/USDT | SELL | 10x | 43.07 | yönetici iptal | BEKLİYOR | - |
+| 21.12 04:21 | TRX/USDT | SELL | 10x | 0.2796 | yönetici iptal | BEKLİYOR | - |
+| 21.12 04:21 | INIT/USDT | BUY | 10x | 0.33065 | ONAYLANDI | AÇIK | - |
 
 _Not: Bir günlük sonuç istatistiksel olarak çok küçük bir örnektir; şansla da yüksek/düşük çıkabilir._
