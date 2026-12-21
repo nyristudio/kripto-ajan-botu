@@ -150,3 +150,5 @@
 {"type": "open", "id": "ZEC/USDT-20261221034015", "symbol": "ZEC/USDT", "action": "SELL", "qty": 0.309, "fill": 659.2, "margin": 20.37, "lev": 10, "ts": "2026-12-21T03:41:44.554630+00:00"}
 {"type": "close", "id": "SUI/USDT-20261220235947", "symbol": "SUI/USDT", "action": "SELL", "fill": 0.5852, "reason": "SÜRE DOLDU (4s)", "pnl": -0.0277, "ts": "2026-12-21T04:00:29.778762+00:00"}
 {"type": "open", "id": "RESOLV/USDT-20261221040036", "symbol": "RESOLV/USDT", "action": "SELL", "qty": 2428.0, "fill": 0.01054, "margin": 2.84, "lev": 9, "ts": "2026-12-21T04:00:43.141847+00:00"}
+{"type": "close", "id": "HYPE/USDT-20261221023038", "symbol": "HYPE/USDT", "action": "BUY", "fill": 67.78, "reason": "STOP", "pnl": -0.1281, "ts": "2026-12-21T04:17:07.869699+00:00"}
+{"type": "close", "id": "RESOLV/USDT-20261221040036", "symbol": "RESOLV/USDT", "action": "SELL", "fill": 0.01054, "reason": "STOP", "pnl": -0.0256, "ts": "2026-12-21T04:17:11.775477+00:00"}
