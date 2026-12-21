@@ -203,3 +203,12 @@
 {"type": "open", "id": "DOGE/USDT-20261221082715", "symbol": "DOGE/USDT", "action": "SELL", "qty": 2280.0, "fill": 0.04797, "margin": 10.94, "lev": 10, "ts": "2026-12-21T08:27:21.064462+00:00"}
 {"type": "close", "id": "SUI/USDT-20261221065456", "symbol": "SUI/USDT", "action": "SELL", "fill": 0.582, "reason": "HEDEF", "pnl": -0.0759, "ts": "2026-12-21T08:56:29.949411+00:00"}
 {"type": "open", "id": "STRK/USDT-20261221085635", "symbol": "STRK/USDT", "action": "SELL", "qty": 1599.7, "fill": 0.05142, "margin": 8.23, "lev": 10, "ts": "2026-12-21T08:56:43.489771+00:00"}
+{"type": "close", "id": "UNI/USDT-20261221063235", "symbol": "UNI/USDT", "action": "SELL", "fill": 4.469, "reason": "HEDEF", "pnl": -0.2056, "ts": "2026-12-21T09:00:21.122040+00:00"}
+{"type": "close", "id": "ETH/USDT-20261221081744", "symbol": "ETH/USDT", "action": "SELL", "fill": 1507.81, "reason": "HEDEF", "pnl": -0.1221, "ts": "2026-12-21T09:00:23.239122+00:00"}
+{"type": "close", "id": "SOL/USDT-20261221081744", "symbol": "SOL/USDT", "action": "SELL", "fill": 58.58, "reason": "HEDEF", "pnl": -0.123, "ts": "2026-12-21T09:00:24.055285+00:00"}
+{"type": "close", "id": "XRP/USDT-20261221081744", "symbol": "XRP/USDT", "action": "SELL", "fill": 0.7663, "reason": "HEDEF", "pnl": -0.0407, "ts": "2026-12-21T09:00:24.998510+00:00"}
+{"type": "open", "id": "ETH/USDT-20261221090027", "symbol": "ETH/USDT", "action": "SELL", "qty": 0.087, "fill": 1494.05, "margin": 13.05, "lev": 10, "ts": "2026-12-21T09:00:37.849945+00:00"}
+{"type": "open", "id": "XRP/USDT-20261221090027", "symbol": "XRP/USDT", "action": "SELL", "qty": 171.2, "fill": 0.7618, "margin": 13.05, "lev": 10, "ts": "2026-12-21T09:00:38.236843+00:00"}
+{"type": "open", "id": "HYPE/USDT-20261221090027", "symbol": "HYPE/USDT", "action": "SELL", "qty": 1.98, "fill": 65.89, "margin": 13.05, "lev": 10, "ts": "2026-12-21T09:00:38.661938+00:00"}
+{"type": "open", "id": "NEAR/USDT-20261221090027", "symbol": "NEAR/USDT", "action": "SELL", "qty": 57.0, "fill": 2.274, "margin": 13.05, "lev": 10, "ts": "2026-12-21T09:00:39.065080+00:00"}
+{"type": "open", "id": "INIT/USDT-20261221090027", "symbol": "INIT/USDT", "action": "SELL", "qty": 33.0, "fill": 0.34386, "margin": 1.16, "lev": 10, "ts": "2026-12-21T09:00:39.425042+00:00"}
