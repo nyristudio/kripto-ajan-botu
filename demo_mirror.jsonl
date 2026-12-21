@@ -364,3 +364,4 @@
 {"type": "close", "id": "INIT/USDT-20261221215018", "symbol": "INIT/USDT", "action": "SELL", "fill": 0.2024749, "reason": "HEDEF", "pnl": 9.1551, "ts": "2026-12-21T21:59:15.411682+00:00"}
 {"type": "open", "id": "ENA/USDT-20261221220142", "symbol": "ENA/USDT", "action": "SELL", "qty": 4488.0, "fill": 0.1209, "margin": 27.13, "lev": 20, "ts": "2026-12-21T22:01:50.224869+00:00"}
 {"type": "close", "id": "BNB/USDT-20261221210532", "symbol": "BNB/USDT", "action": "SELL", "fill": 440.74, "reason": "STOP", "pnl": -0.6746, "ts": "2026-12-21T22:02:56.184026+00:00"}
+{"type": "open", "id": "INIT/USDT-20261221221142", "symbol": "INIT/USDT", "action": "SELL", "qty": 519.0, "fill": 0.1749, "margin": 12.42, "lev": 10, "ts": "2026-12-21T22:11:50.480049+00:00"}
