@@ -1,29 +1,30 @@
-# Binance demo — ana botun aynası (21.12.2026 15:25)
+# Binance demo — ana botun aynası (21.12.2026 15:30)
 
 Ana sanal botun (4.600$) her işlemi demo hesapta aynı anda, 4.35% ölçekte (200$ bütçe) açılıp kapanır.
 
-## Ayna sonucu: -15.66$ (kapanan -19.03$, açık +3.37$)
-- Binance demo bakiyesi: 4,843.77 USDT · açık pozisyon 12
+## Ayna sonucu: -17.45$ (kapanan -19.16$, açık +1.71$)
+- Binance demo bakiyesi: 4,844.56 USDT · açık pozisyon 12
 
 ## Açık (demo hesapta)
 | Coin | Yön | Yatırılan | İşlem büyüklüğü | Giriş | K/Z |
 |---|---|---|---|---|---|
-| BNB | SHORT 10x | 12.91$ | 129$ | 443.2 | +0.90$ |
-| STRK | SHORT 10x | 8.23$ | 82$ | 0.05142 | -0.34$ |
-| ETH | SHORT 10x | 13.05$ | 130$ | 1494.05 | +0.00$ |
-| XRP | SHORT 10x | 13.05$ | 130$ | 0.7618 | +0.45$ |
-| NEAR | SHORT 10x | 13.05$ | 130$ | 2.274 | +0.57$ |
-| FET | SHORT 10x | 11.40$ | 114$ | 0.0788 | +0.29$ |
+| STRK | SHORT 10x | 8.23$ | 82$ | 0.05142 | -0.33$ |
+| ETH | SHORT 10x | 13.05$ | 130$ | 1494.05 | +0.12$ |
+| XRP | SHORT 10x | 13.05$ | 130$ | 0.7618 | +0.51$ |
+| NEAR | SHORT 10x | 13.05$ | 130$ | 2.274 | +0.37$ |
+| FET | SHORT 10x | 11.40$ | 114$ | 0.0788 | -0.29$ |
 | ENA | SHORT 10x | 31.49$ | 315$ | 0.1232 | +2.04$ |
-| HYPE | SHORT 10x | 12.19$ | 121$ | 66.29 | +0.62$ |
+| HYPE | SHORT 10x | 12.19$ | 121$ | 66.29 | +0.41$ |
 | TRX | SHORT 10x | 1.33$ | 13$ | 0.2785 | -0.01$ |
-| DOGE | SHORT 10x | 31.30$ | 313$ | 0.04777 | -1.38$ |
-| WLD | SHORT 10x | 1.10$ | 11$ | 0.2358 | -0.03$ |
-| BTC | SHORT 10x | 22.21$ | 221$ | 45129.3 | +0.24$ |
+| DOGE | SHORT 10x | 31.30$ | 313$ | 0.04777 | -1.32$ |
+| WLD | SHORT 10x | 1.10$ | 11$ | 0.2358 | -0.04$ |
+| BTC | SHORT 10x | 22.21$ | 221$ | 45129.3 | +0.26$ |
+| SOL | SHORT 10x | 13.43$ | 134$ | 57.86 | -0.02$ |
 
 ## Son kapananlar
 | Saat | Coin | Yön | Sebep | K/Z |
 |---|---|---|---|---|
+| 21.12 15:29 | BNB | SHORT | SÜRE DOLDU (4s) | -0.13$ |
 | 21.12 14:43 | ZEC | SHORT | SÜRE DOLDU (4s) | -0.22$ |
 | 21.12 14:31 | WLD | SHORT | HEDEF | -0.01$ |
 | 21.12 14:06 | DOGE | SHORT | HEDEF | -0.10$ |
@@ -38,6 +39,5 @@ Ana sanal botun (4.600$) her işlemi demo hesapta aynı anda, 4.35% ölçekte (2
 | 21.12 12:00 | XRP | SHORT | HEDEF | -0.04$ |
 | 21.12 12:00 | SOL | SHORT | HEDEF | -0.12$ |
 | 21.12 12:00 | ETH | SHORT | HEDEF | -0.12$ |
-| 21.12 12:00 | UNI | SHORT | HEDEF | -0.21$ |
 
 Demo'da açılamayanlar (son 5): MMT (bu coin demo vadelide yok); MMT (bu coin demo vadelide yok)
