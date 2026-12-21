@@ -1,26 +1,26 @@
 # Sinyal Doğruluk Raporu
-Oluşturulma: 2026-12-21 17:58  |  Değerlendirme süresi: 4 saat
+Oluşturulma: 2026-12-21 18:25  |  Değerlendirme süresi: 4 saat
 Takip edilen coinler: BTC, ETH, SOL, XRP, ZEC, HOME, STRK, BNB, ONDO, HYPE, ENA, NEAR, DOGE, INIT, TRX, UNI, SUI, PEPE, LTC, FRAX
-Toplam sinyal: 1024  |  Puanlanan: 974  |  Bekleyen/açık: 50
+Toplam sinyal: 1026  |  Puanlanan: 977  |  Bekleyen/açık: 49
 
-**Genel isabet: 425/974 (%44)**
+**Genel isabet: 427/977 (%44)**
 
 ## Sinyal türüne göre
 | Tür | Doğru | Yanlış | İsabet |
 |---|---|---|---|
-| BUY | 231 | 288 | %45 |
-| SELL | 194 | 261 | %43 |
+| BUY | 231 | 289 | %44 |
+| SELL | 196 | 261 | %43 |
 
 ## Ekip filtresi işe yaradı mı?
 Trader'ın AL/SAT önerileri hangi aşamada kaldı ve sonradan doğru mu çıktı:
 | Aşama | Doğru | Yanlış | İsabet |
 |---|---|---|---|
-| ONAYLANDI | 227 | 271 | %46 |
-| risk reddetti | 108 | 141 | %43 |
+| ONAYLANDI | 228 | 271 | %46 |
+| risk reddetti | 109 | 141 | %44 |
 | kırmızı takım veto | 12 | 6 | %67 |
-| yönetici iptal | 78 | 131 | %37 |
+| yönetici iptal | 78 | 132 | %37 |
 
-Engellenen 476 sinyalin 278 tanesi gerçekten yanlış çıktı. Yani filtreler bu sinyallerin bu kadarında haklıydı.
+Engellenen 478 sinyalin 279 tanesi gerçekten yanlış çıktı. Yani filtreler bu sinyallerin bu kadarında haklıydı.
 
 ## Coin bazında
 | Coin | Doğru | Yanlış | İsabet |
@@ -29,15 +29,15 @@ Engellenen 476 sinyalin 278 tanesi gerçekten yanlış çıktı. Yani filtreler 
 | ADA/USDT | 7 | 6 | %54 |
 | ANTB/USDT | 3 | 4 | %43 |
 | BNB/USDT | 18 | 13 | %58 |
-| BTC/USDT | 20 | 18 | %53 |
+| BTC/USDT | 21 | 18 | %54 |
 | DODO/USDT | 0 | 1 | %0 |
-| DOGE/USDT | 26 | 27 | %49 |
+| DOGE/USDT | 27 | 27 | %50 |
 | EDEN/USDT | 15 | 20 | %43 |
 | ENA/USDT | 24 | 29 | %45 |
 | ETH/USDT | 25 | 27 | %48 |
 | FET/USDT | 12 | 9 | %57 |
 | HYPE/USDT | 14 | 39 | %26 |
-| INIT/USDT | 27 | 57 | %32 |
+| INIT/USDT | 27 | 58 | %32 |
 | LINK/USDT | 6 | 4 | %60 |
 | LISTA/USDT | 5 | 13 | %28 |
 | LTC/USDT | 14 | 19 | %42 |
@@ -59,12 +59,12 @@ Engellenen 476 sinyalin 278 tanesi gerçekten yanlış çıktı. Yani filtreler 
 Her sinyal, sanal 4600$ hesabın `size_pct` kadarı teminat olarak kullanılıp önerilen kaldıraçla açılmış gibi hesaplanır. Komisyon dahil, fonlama ücreti hariç. Fiyatlar spot piyasadan alınır.
 | Aşama | İşlem | Kârlı | Toplam K/Z ($) |
 |---|---|---|---|
-| ONAYLANDI | 498 | 223 | +1143.16 |
-| risk reddetti | 249 | 106 | +2527.70 |
+| ONAYLANDI | 499 | 223 | +1140.50 |
+| risk reddetti | 250 | 107 | +2577.76 |
 | kırmızı takım veto | 18 | 11 | +320.88 |
-| yönetici iptal | 209 | 75 | -5584.34 |
+| yönetici iptal | 210 | 75 | -5714.32 |
 
-**Sadece onaylanan sinyaller uygulansaydı: 4600$ → 5743.16$ (+24.9%)**
+**Sadece onaylanan sinyaller uygulansaydı: 4600$ → 5740.50$ (+24.8%)**
 En iyi işlem: INIT/USDT BUY 10x → +492.66$ · En kötü işlem: INIT/USDT BUY 10x → -302.28$
 
 ## Canlı işlem günlüğü (Binance'ten saatine bakarak kontrol et)
@@ -562,7 +562,7 @@ En iyi işlem: INIT/USDT BUY 10x → +492.66$ · En kötü işlem: INIT/USDT BUY
 | 21.12 12:51 | ENA/USDT | SHORT (SAT) | 10x | 0.1232 | 0.12425 | 0.1211 | 21.12 16:52 | 0.122 | SÜRE DOLDU (4s) | +8.7% |
 | 21.12 12:56 | HYPE/USDT | SHORT (SAT) | 10x | 66.29 | 66.8321 | 65.2058 | 21.12 16:57 | 65.79 | SÜRE DOLDU (4s) | +6.5% |
 | 21.12 13:22 | TRX/USDT | SHORT (SAT) | 10x | 0.2785 | 0.27925 | 0.277 | 21.12 16:35 | 0.27925 | STOP | -3.7% |
-| 21.12 14:06 | DOGE/USDT | SHORT (SAT) | 10x | 0.04777 | 0.04807 | 0.04717 | açık | - | - | - |
+| 21.12 14:06 | DOGE/USDT | SHORT (SAT) | 10x | 0.04777 | 0.04807 | 0.04717 | 21.12 18:07 | 0.04774 | SÜRE DOLDU (4s) | -0.4% |
 | 21.12 14:31 | WLD/USDT | SHORT (SAT) | 10x | 0.2358 | 0.23775 | 0.2319 | 21.12 16:31 | 0.2319 | HEDEF | +15.5% |
 | 21.12 14:43 | BTC/USDT | SHORT (SAT) | 10x | 45129.3 | 45432.9 | 44522.3 | açık | - | - | - |
 | 21.12 15:29 | SOL/USDT | SHORT (SAT) | 10x | 57.86 | 58.1771 | 57.2258 | açık | - | - | - |
@@ -579,6 +579,8 @@ En iyi işlem: INIT/USDT BUY 10x → +492.66$ · En kötü işlem: INIT/USDT BUY
 | 21.12 17:43 | HYPE/USDT | SHORT (SAT) | 10x | 66.01 | 66.6046 | 64.8208 | 21.12 17:55 | 66.6046 | STOP | -10.0% |
 | 21.12 17:55 | XRP/USDT | SHORT (SAT) | 10x | 0.7497 | 0.75405 | 0.741 | açık | - | - | - |
 | 21.12 17:57 | SUI/USDT | SHORT (SAT) | 10x | 0.567 | 0.5712 | 0.5586 | açık | - | - | - |
+| 21.12 18:04 | FRAX/USDT | LONG (AL) | 10x | 0.3706 | 0.363188 | 0.385424 | açık | - | - | - |
+| 21.12 18:07 | DOGE/USDT | SHORT (SAT) | 10x | 0.0477 | 0.048 | 0.0471 | açık | - | - | - |
 
 ## Tüm sinyaller
 | Zaman | Coin | Sinyal | Kaldıraç | Fiyat | Aşama | Sonuç | Süre sonu hareket |
@@ -1551,9 +1553,9 @@ En iyi işlem: INIT/USDT BUY 10x → +492.66$ · En kötü işlem: INIT/USDT BUY
 | 21.12 13:22 | TRX/USDT | SELL | 10x | 0.2785 | ONAYLANDI | YANLIŞ | -0.27% |
 | 21.12 13:53 | SUI/USDT | SELL | 10x | 0.5721 | risk reddetti | DOĞRU | -0.72% |
 | 21.12 13:53 | DODO/USDT | BUY | 10x | 0.04002 | yönetici iptal | YANLIŞ | -1.02% |
-| 21.12 14:05 | INIT/USDT | BUY | 9x | 0.33826 | yönetici iptal | BEKLİYOR | - |
-| 21.12 14:06 | DOGE/USDT | SELL | 10x | 0.04777 | ONAYLANDI | AÇIK | - |
-| 21.12 14:22 | BTC/USDT | SELL | 10x | 45265.7 | risk reddetti | BEKLİYOR | - |
+| 21.12 14:05 | INIT/USDT | BUY | 9x | 0.33826 | yönetici iptal | YANLIŞ | -29.72% |
+| 21.12 14:06 | DOGE/USDT | SELL | 10x | 0.04777 | ONAYLANDI | DOĞRU | +0.06% |
+| 21.12 14:22 | BTC/USDT | SELL | 10x | 45265.7 | risk reddetti | DOĞRU | -0.48% |
 | 21.12 14:31 | WLD/USDT | SELL | 10x | 0.2358 | ONAYLANDI | DOĞRU | +1.65% |
 | 21.12 14:43 | BTC/USDT | SELL | 10x | 45129.3 | ONAYLANDI | AÇIK | - |
 | 21.12 14:46 | SOL/USDT | SELL | 10x | 57.93 | risk reddetti | BEKLİYOR | - |
@@ -1607,5 +1609,7 @@ En iyi işlem: INIT/USDT BUY 10x → +492.66$ · En kötü işlem: INIT/USDT BUY
 | 21.12 17:54 | INIT/USDT | SELL | 10x | 0.23853 | risk reddetti | BEKLİYOR | - |
 | 21.12 17:55 | XRP/USDT | SELL | 10x | 0.7497 | ONAYLANDI | AÇIK | - |
 | 21.12 17:57 | SUI/USDT | SELL | 10x | 0.567 | ONAYLANDI | AÇIK | - |
+| 21.12 18:04 | FRAX/USDT | BUY | 10x | 0.3706 | ONAYLANDI | AÇIK | - |
+| 21.12 18:07 | DOGE/USDT | SELL | 10x | 0.0477 | ONAYLANDI | AÇIK | - |
 
 _Not: Bir günlük sonuç istatistiksel olarak çok küçük bir örnektir; şansla da yüksek/düşük çıkabilir._
