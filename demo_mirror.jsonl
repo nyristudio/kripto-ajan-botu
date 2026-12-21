@@ -179,3 +179,4 @@
 {"type": "close", "id": "ETH/USDT-20261221062007", "symbol": "ETH/USDT", "action": "SELL", "fill": 1516.53, "reason": "STOP", "pnl": -0.1729, "ts": "2026-12-21T06:33:49.255511+00:00"}
 {"type": "open", "id": "ETH/USDT-20261221063350", "symbol": "ETH/USDT", "action": "SELL", "qty": 0.109, "fill": 1523.97, "margin": 16.62, "lev": 10, "ts": "2026-12-21T06:33:58.224202+00:00"}
 {"type": "close", "id": "INIT/USDT-20261221055228", "symbol": "INIT/USDT", "action": "SELL", "fill": 0.31969, "reason": "STOP", "pnl": -0.0905, "ts": "2026-12-21T06:38:47.780765+00:00"}
+{"type": "open", "id": "INIT/USDT-20261221064005", "symbol": "INIT/USDT", "action": "SELL", "qty": 243.0, "fill": 0.32374, "margin": 8.75, "lev": 9, "ts": "2026-12-21T06:40:12.777942+00:00"}
