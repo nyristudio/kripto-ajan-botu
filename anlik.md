@@ -1,21 +1,22 @@
-# Anlık durum — 21.12.2026 23:14
+# Anlık durum — 21.12.2026 23:23
 
-## 💰 4,600$ → 4,922.32$ (+322.32$)
+## 💰 4,600$ → 4,898.99$ (+298.99$)
 
-- **Bugün: -448.56$** (hedef en az +200-300$, günlük zarar sınırı −0$)
-- Kapanan işlemler (527 adet): **+339.09$**
-- Açık pozisyonlar (1 adet, şu an kapatılsa): **-16.76$**
-- Kasa: 4,939.09$ · pozisyonlarda teminat: 1,234.77$ · boş: 3,704.32$
+- **Bugün: -471.89$** (hedef en az +200-300$, günlük zarar sınırı −0$)
+- Kapanan işlemler (528 adet): **+306.87$**
+- Açık pozisyonlar (1 adet, şu an kapatılsa): **-7.87$**
+- Kasa: 4,906.87$ · pozisyonlarda teminat: 1,226.72$ · boş: 3,680.15$
 
 ## Açık pozisyonlar
 Yatırılan: kasadan ayrılan para. İşlem büyüklüğü: yatırılan × kaldıraç.
 | Coin | Yön | Yatırılan (teminat) | İşlem büyüklüğü | Giriş saati | Giriş | Şu an | Stop | İlk hedef | K/Z |
 |---|---|---|---|---|---|---|---|---|---|
-| TRX | LONG 10x | 1,234.77$ | 12,348$ | 23:00 | 0.2796 | 0.2795 | 0.27915 | 0.2805 | -16.76$ |
+| TRX | LONG 10x | 1,226.72$ | 12,267$ | 23:22 | 0.2792 | 0.2793 | 0.27875 | 0.2801 | -7.87$ |
 
 ## Son kapanan işlemler
 | Çıkış saati | Coin | Yön | Yatırılan (teminat) | İşlem büyüklüğü | Sebep | Çıkış fiyatı | K/Z |
 |---|---|---|---|---|---|---|---|
+| 21.12 23:20 | TRX | LONG 10x | 1,234.77$ | 12,348$ | STOP | 0.27915 | -32.22$ |
 | 21.12 22:39 | ENA | SHORT 10x | 337.09$ | 3,371$ | SÜRE DOLDU (4s) | 0.1211 | +2.19$ |
 | 21.12 22:31 | TRX | SHORT 10x | 83.15$ | 832$ | SÜRE DOLDU (4s) | 0.2796 | +1.84$ |
 | 21.12 21:58 | SUI | SHORT 10x | 723.49$ | 7,235$ | SÜRE DOLDU (4s) | 0.563 | +43.80$ |
@@ -25,7 +26,6 @@ Yatırılan: kasadan ayrılan para. İşlem büyüklüğü: yatırılan × kald�
 | 21.12 21:20 | HOME | LONG 10x | 1,350.84$ | 13,508$ | STOP | 0.0075362 | -283.68$ |
 | 21.12 20:46 | HOME | LONG 9x | 1,241.86$ | 11,177$ | HEDEF | 0.0077064 | +435.89$ |
 | 21.12 20:32 | STRK | SHORT 9x | 28.00$ | 252$ | SÜRE DOLDU (4s) | 0.04847 | +9.11$ |
-| 21.12 20:30 | HOME | LONG 9x | 1,301.06$ | 11,710$ | STOP | 0.0073402 | -245.90$ |
 
 Komitenin son tartışmaları: tartisma.md
 
