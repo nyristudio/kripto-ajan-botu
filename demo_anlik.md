@@ -1,12 +1,12 @@
-# Kripto demo hesabı — 21.12.2026 21:56
+# Kripto demo hesabı — 21.12.2026 21:58
 
-## 💰 200$ → 164.43$ (-35.57$, %-17.8)
+## 💰 200$ → 164.74$ (-35.26$, %-17.6)
 
-- **Bugün: -26.66$**
-- Kapanan işlemler (151 adet; Binance'e göre 103 kârlı, 96 zararlı kapanış): **-36.79$** (komisyon dahil)
-- Açık pozisyonlar (3 adet, şu an kapatılsa): **+1.22$**
-- Kasa: 163.21$ · pozisyonlarda: 49.74$ · boş: 113.47$
-- Binance demo hesabındaki gerçek bakiye: 4,805.77 USDT · açık pozisyon 3
+- **Bugün: -26.35$**
+- Kapanan işlemler (152 adet; Binance'e göre 104 kârlı, 96 zararlı kapanış): **-35.08$** (komisyon dahil)
+- Açık pozisyonlar (2 adet, şu an kapatılsa): **-0.18$**
+- Kasa: 164.92$ · pozisyonlarda: 18.28$ · boş: 146.64$
+- Binance demo hesabındaki gerçek bakiye: 4,807.48 USDT · açık pozisyon 2
 
 _Rakamlar Binance demo hesabının kendi kayıtlarından (gerçekleşen kâr/zarar, komisyon, fonlama) alınır._
 _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a göre küçültülür (×0.0435). İşlemler Binance demo hesabında gerçek emirle açılıp kapanır._
@@ -14,13 +14,13 @@ _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a gö
 ## Açık (demo hesapta)
 | Coin | Yön | Yatırılan | İşlem büyüklüğü | Giriş | K/Z |
 |---|---|---|---|---|---|
-| SUI | SHORT 10x | 31.46$ | 314$ | 0.566302 | +1.72$ |
-| TRX | SHORT 10x | 3.62$ | 36$ | 0.2803 | +0.10$ |
-| ENA | SHORT 10x | 14.66$ | 146$ | 0.1211 | -0.60$ |
+| TRX | SHORT 10x | 3.62$ | 36$ | 0.2803 | +0.11$ |
+| ENA | SHORT 10x | 14.66$ | 146$ | 0.1211 | -0.29$ |
 
 ## Son kapananlar
 | Saat | Coin | Yön | Sebep | K/Z |
 |---|---|---|---|---|
+| 21.12 21:58 | SUI | SHORT | SÜRE DOLDU (4s) | +1.55$ |
 | 21.12 21:39 | UNI | SHORT | SÜRE DOLDU (4s) | +0.65$ |
 | 21.12 21:39 | ETH | SHORT | SÜRE DOLDU (4s) | -0.35$ |
 | 21.12 21:29 | HOME | LONG | STOP | -21.32$ |
@@ -35,6 +35,5 @@ _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a gö
 | 21.12 19:52 | DOGE | SHORT | STOP | -2.18$ |
 | 21.12 19:45 | XRP | SHORT | STOP | -0.84$ |
 | 21.12 19:39 | HOME | LONG | HEDEF | +17.77$ |
-| 21.12 19:31 | SOL | SHORT | SÜRE DOLDU (4s) | +0.16$ |
 
 Demo'da açılamayanlar (son 5): MMT (bu coin demo vadelide yok); MMT (bu coin demo vadelide yok)
