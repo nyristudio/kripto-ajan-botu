@@ -186,3 +186,5 @@
 {"type": "open", "id": "BTC/USDT-20261221072153", "symbol": "BTC/USDT", "action": "SELL", "qty": 0.0039, "fill": 45993.27, "margin": 18.23, "lev": 10, "ts": "2026-12-21T07:22:00.010352+00:00"}
 {"type": "close", "id": "ENA/USDT-20261221042553", "symbol": "ENA/USDT", "action": "SELL", "fill": 0.1259, "reason": "HEDEF", "pnl": -0.0991, "ts": "2026-12-21T07:26:35.914865+00:00"}
 {"type": "open", "id": "ENA/USDT-20261221072639", "symbol": "ENA/USDT", "action": "SELL", "qty": 903.0, "fill": 0.1235, "margin": 11.16, "lev": 10, "ts": "2026-12-21T07:26:45.018563+00:00"}
+{"type": "close", "id": "WLD/USDT-20261221042553", "symbol": "WLD/USDT", "action": "SELL", "fill": 0.2443, "reason": "HEDEF", "pnl": -0.0916, "ts": "2026-12-21T07:33:42.316867+00:00"}
+{"type": "open", "id": "SOL/USDT-20261221073345", "symbol": "SOL/USDT", "action": "SELL", "qty": 1.75, "fill": 59.1, "margin": 10.38, "lev": 10, "ts": "2026-12-21T07:33:51.427172+00:00"}
