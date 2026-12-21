@@ -1,15 +1,15 @@
 # Sinyal Doğruluk Raporu
-Oluşturulma: 2026-12-21 07:42  |  Değerlendirme süresi: 4 saat
+Oluşturulma: 2026-12-21 08:13  |  Değerlendirme süresi: 4 saat
 Takip edilen coinler: BTC, ETH, SOL, ZEC, XRP, STRK, NEAR, ENA, BNB, HYPE, DOGE, ONDO, TRX, RESOLV, PEPE, UNI, INIT, WLD, FET, SUI
-Toplam sinyal: 884  |  Puanlanan: 846  |  Bekleyen/açık: 38
+Toplam sinyal: 885  |  Puanlanan: 849  |  Bekleyen/açık: 36
 
-**Genel isabet: 359/846 (%42)**
+**Genel isabet: 359/849 (%42)**
 
 ## Sinyal türüne göre
 | Tür | Doğru | Yanlış | İsabet |
 |---|---|---|---|
 | BUY | 230 | 274 | %46 |
-| SELL | 129 | 213 | %38 |
+| SELL | 129 | 216 | %37 |
 
 ## Ekip filtresi işe yaradı mı?
 Trader'ın AL/SAT önerileri hangi aşamada kaldı ve sonradan doğru mu çıktı:
@@ -18,9 +18,9 @@ Trader'ın AL/SAT önerileri hangi aşamada kaldı ve sonradan doğru mu çıkt�
 | ONAYLANDI | 194 | 253 | %43 |
 | risk reddetti | 80 | 118 | %40 |
 | kırmızı takım veto | 11 | 6 | %65 |
-| yönetici iptal | 74 | 110 | %40 |
+| yönetici iptal | 74 | 113 | %40 |
 
-Engellenen 399 sinyalin 234 tanesi gerçekten yanlış çıktı. Yani filtreler bu sinyallerin bu kadarında haklıydı.
+Engellenen 402 sinyalin 237 tanesi gerçekten yanlış çıktı. Yani filtreler bu sinyallerin bu kadarında haklıydı.
 
 ## Coin bazında
 | Coin | Doğru | Yanlış | İsabet |
@@ -30,7 +30,7 @@ Engellenen 399 sinyalin 234 tanesi gerçekten yanlış çıktı. Yani filtreler 
 | ANTB/USDT | 3 | 4 | %43 |
 | BNB/USDT | 15 | 12 | %56 |
 | BTC/USDT | 17 | 17 | %50 |
-| DOGE/USDT | 24 | 22 | %52 |
+| DOGE/USDT | 24 | 23 | %51 |
 | EDEN/USDT | 15 | 20 | %43 |
 | ENA/USDT | 20 | 26 | %43 |
 | ETH/USDT | 20 | 26 | %43 |
@@ -42,9 +42,9 @@ Engellenen 399 sinyalin 234 tanesi gerçekten yanlış çıktı. Yani filtreler 
 | LTC/USDT | 10 | 18 | %36 |
 | MMT/USDT | 26 | 39 | %40 |
 | NEAR/USDT | 17 | 24 | %41 |
-| ONDO/USDT | 2 | 2 | %50 |
+| ONDO/USDT | 2 | 3 | %40 |
 | RESOLV/USDT | 2 | 6 | %25 |
-| SOL/USDT | 13 | 20 | %39 |
+| SOL/USDT | 13 | 21 | %38 |
 | STRK/USDT | 15 | 26 | %37 |
 | SUI/USDT | 11 | 24 | %31 |
 | TAO/USDT | 2 | 0 | %100 |
@@ -61,7 +61,7 @@ Her sinyal, sanal 4600$ hesabın `size_pct` kadarı teminat olarak kullanılıp 
 | ONAYLANDI | 447 | 190 | +465.37 |
 | risk reddetti | 198 | 78 | +1556.03 |
 | kırmızı takım veto | 17 | 11 | +326.38 |
-| yönetici iptal | 184 | 72 | -3325.42 |
+| yönetici iptal | 187 | 72 | -3742.62 |
 
 **Sadece onaylanan sinyaller uygulansaydı: 4600$ → 5065.37$ (+10.1%)**
 En iyi işlem: INIT/USDT BUY 10x → +492.66$ · En kötü işlem: INIT/USDT BUY 10x → -302.28$
@@ -1368,9 +1368,9 @@ En iyi işlem: INIT/USDT BUY 10x → +492.66$ · En kötü işlem: INIT/USDT BUY
 | 21.12 03:07 | RESOLV/USDT | SELL | 9x | 0.01086 | ONAYLANDI | DOĞRU | +4.00% |
 | 21.12 03:19 | RESOLV/USDT | SELL | 10x | 0.01062 | ONAYLANDI | YANLIŞ | -2.00% |
 | 21.12 03:43 | INIT/USDT | BUY | 9x | 0.33043 | ONAYLANDI | YANLIŞ | -2.00% |
-| 21.12 04:04 | SOL/USDT | SELL | 10x | 58.59 | yönetici iptal | BEKLİYOR | - |
-| 21.12 04:04 | ONDO/USDT | SELL | 9x | 0.1824 | yönetici iptal | BEKLİYOR | - |
-| 21.12 04:09 | DOGE/USDT | SELL | 10x | 0.04811 | yönetici iptal | BEKLİYOR | - |
+| 21.12 04:04 | SOL/USDT | SELL | 10x | 58.59 | yönetici iptal | YANLIŞ | +0.94% |
+| 21.12 04:04 | ONDO/USDT | SELL | 9x | 0.1824 | yönetici iptal | YANLIŞ | +2.80% |
+| 21.12 04:09 | DOGE/USDT | SELL | 10x | 0.04811 | yönetici iptal | YANLIŞ | +0.15% |
 | 21.12 04:18 | LTC/USDT | SELL | 10x | 43.07 | yönetici iptal | BEKLİYOR | - |
 | 21.12 04:21 | TRX/USDT | SELL | 10x | 0.2796 | yönetici iptal | BEKLİYOR | - |
 | 21.12 04:21 | INIT/USDT | BUY | 10x | 0.33065 | ONAYLANDI | YANLIŞ | -2.00% |
@@ -1417,5 +1417,6 @@ En iyi işlem: INIT/USDT BUY 10x → +492.66$ · En kötü işlem: INIT/USDT BUY
 | 21.12 07:42 | INIT/USDT | SELL | 10x | 0.3242 | risk reddetti | BEKLİYOR | - |
 | 21.12 07:42 | FET/USDT | SELL | 10x | 0.0804 | risk reddetti | BEKLİYOR | - |
 | 21.12 07:42 | SUI/USDT | SELL | 10x | 0.5852 | risk reddetti | BEKLİYOR | - |
+| 21.12 07:48 | STRK/USDT | BUY | 10x | 0.05582 | yönetici iptal | BEKLİYOR | - |
 
 _Not: Bir günlük sonuç istatistiksel olarak çok küçük bir örnektir; şansla da yüksek/düşük çıkabilir._
