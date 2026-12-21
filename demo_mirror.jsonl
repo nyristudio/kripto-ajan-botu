@@ -276,3 +276,4 @@
 {"type": "close", "id": "INIT/USDT-20261221153609", "symbol": "INIT/USDT", "action": "SELL", "fill": 0.2059, "reason": "STOP", "pnl": -0.3451, "ts": "2026-12-21T15:38:39.993334+00:00"}
 {"type": "close", "id": "ENA/USDT-20261221153726", "symbol": "ENA/USDT", "action": "SELL", "fill": 0.1212, "reason": "STOP", "pnl": -1.5197, "ts": "2026-12-21T15:38:41.507609+00:00"}
 {"type": "open", "id": "ENA/USDT-20261221153841", "symbol": "ENA/USDT", "action": "SELL", "qty": 1208.0, "fill": 0.1211, "margin": 14.66, "lev": 10, "ts": "2026-12-21T15:38:47.530310+00:00"}
+{"type": "close", "id": "BTC/USDT-20261221114338", "symbol": "BTC/USDT", "action": "SELL", "fill": 45133.1, "reason": "SÜRE DOLDU (4s)", "pnl": -0.3808, "ts": "2026-12-21T15:44:37.374629+00:00"}
