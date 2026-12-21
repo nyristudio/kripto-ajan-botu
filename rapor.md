@@ -1,7 +1,7 @@
 # Sinyal Doğruluk Raporu
-Oluşturulma: 2026-12-21 07:38  |  Değerlendirme süresi: 4 saat
-Takip edilen coinler: BTC, ETH, SOL, ZEC, XRP, STRK, NEAR, ENA, BNB, DOGE, ONDO, HYPE, TRX, RESOLV, PEPE, UNI, INIT, WLD, FET, SUI
-Toplam sinyal: 879  |  Puanlanan: 846  |  Bekleyen/açık: 33
+Oluşturulma: 2026-12-21 07:42  |  Değerlendirme süresi: 4 saat
+Takip edilen coinler: BTC, ETH, SOL, ZEC, XRP, STRK, NEAR, ENA, BNB, HYPE, DOGE, ONDO, TRX, RESOLV, PEPE, UNI, INIT, WLD, FET, SUI
+Toplam sinyal: 884  |  Puanlanan: 846  |  Bekleyen/açık: 38
 
 **Genel isabet: 359/846 (%42)**
 
@@ -1412,5 +1412,10 @@ En iyi işlem: INIT/USDT BUY 10x → +492.66$ · En kötü işlem: INIT/USDT BUY
 | 21.12 07:37 | ONDO/USDT | SELL | 10x | 0.1899 | risk reddetti | BEKLİYOR | - |
 | 21.12 07:37 | INIT/USDT | SELL | 9x | 0.32175 | risk reddetti | BEKLİYOR | - |
 | 21.12 07:37 | SUI/USDT | SELL | 10x | 0.5846 | risk reddetti | BEKLİYOR | - |
+| 21.12 07:42 | HYPE/USDT | BUY | 10x | 67.57 | yönetici iptal | BEKLİYOR | - |
+| 21.12 07:42 | ONDO/USDT | SELL | 10x | 0.1897 | risk reddetti | BEKLİYOR | - |
+| 21.12 07:42 | INIT/USDT | SELL | 10x | 0.3242 | risk reddetti | BEKLİYOR | - |
+| 21.12 07:42 | FET/USDT | SELL | 10x | 0.0804 | risk reddetti | BEKLİYOR | - |
+| 21.12 07:42 | SUI/USDT | SELL | 10x | 0.5852 | risk reddetti | BEKLİYOR | - |
 
 _Not: Bir günlük sonuç istatistiksel olarak çok küçük bir örnektir; şansla da yüksek/düşük çıkabilir._
