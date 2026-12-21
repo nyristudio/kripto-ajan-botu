@@ -81,10 +81,19 @@ def status_md():
     ps = {p["symbol"]: p for p in api.positions()}
     unreal = sum(float(p.get("unRealizedProfit", 0)) for p in ps.values())
     now = dt.datetime.now().astimezone()
-    L = [f"# Binance demo — ana botun aynası ({now:%d.%m.%Y %H:%M})", "",
-         f"Ana sanal botun (4.600$) her işlemi demo hesapta aynı anda, {SCALE * 100:.2f}% ölçekte (200$ bütçe) açılıp kapanır.", "",
-         f"## Ayna sonucu: {realized + unreal:+.2f}$ (kapanan {realized:+.2f}$, açık {unreal:+.2f}$)",
-         f"- Binance demo bakiyesi: {bal:,.2f} USDT · açık pozisyon {len(ps)}", ""]
+    start = float(os.getenv("MIRROR_CASH", "200"))
+    today = sum(r["pnl"] for r in cl if dt.datetime.fromisoformat(r["ts"]).astimezone().date() == now.date()) + unreal
+    wins = sum(r["pnl"] > 0 for r in cl)
+    used = sum(o["margin"] for o in OPEN.values())
+    total = start + realized + unreal
+    L = [f"# Kripto demo hesabı — {now:%d.%m.%Y %H:%M}", "",
+         f"## 💰 {start:,.0f}$ → {total:,.2f}$ ({total - start:+.2f}$, %{(total / start - 1) * 100:+.1f})", "",
+         f"- **Bugün: {today:+.2f}$**",
+         f"- Kapanan işlemler ({len(cl)} adet, {wins} kârlı): **{realized:+.2f}$**",
+         f"- Açık pozisyonlar ({len(OPEN)} adet, şu an kapatılsa): **{unreal:+.2f}$**",
+         f"- Kasa: {start + realized:,.2f}$ · pozisyonlarda: {used:,.2f}$ · boş: {max(start + realized - used, 0):,.2f}$",
+         f"- Binance demo hesabındaki gerçek bakiye: {bal:,.2f} USDT · açık pozisyon {len(ps)}", "",
+         f"_Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a göre küçültülür (×{SCALE:.4f}). İşlemler Binance demo hesabında gerçek emirle açılıp kapanır._", ""]
     if OPEN:
         L += ["## Açık (demo hesapta)", "| Coin | Yön | Yatırılan | İşlem büyüklüğü | Giriş | K/Z |", "|---|---|---|---|---|---|"]
         for o in OPEN.values():
