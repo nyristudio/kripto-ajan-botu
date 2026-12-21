@@ -331,3 +331,8 @@
 {"type": "open", "id": "NEAR/USDT-20261221210259", "symbol": "NEAR/USDT", "action": "SELL", "qty": 78.0, "fill": 2.168, "margin": 16.96, "lev": 10, "ts": "2026-12-21T21:03:06.190103+00:00"}
 {"type": "open", "id": "FRAX/USDT-20261221210259", "symbol": "FRAX/USDT", "action": "SELL", "qty": 183.0, "fill": 0.3664, "margin": 7.47, "lev": 9, "ts": "2026-12-21T21:03:07.387567+00:00"}
 {"type": "close", "id": "ETH/USDT-20261221204719", "symbol": "ETH/USDT", "action": "SELL", "fill": 1475.04, "reason": "STOP", "pnl": -0.7697, "ts": "2026-12-21T21:04:11.391086+00:00"}
+{"type": "close", "id": "BNB/USDT-20261221204719", "symbol": "BNB/USDT", "action": "SELL", "fill": 438.57, "reason": "STOP", "pnl": -0.4902, "ts": "2026-12-21T21:05:27.791272+00:00"}
+{"type": "close", "id": "HYPE/USDT-20261221204719", "symbol": "HYPE/USDT", "action": "SELL", "fill": 64.859, "reason": "STOP", "pnl": -0.1164, "ts": "2026-12-21T21:05:29.410130+00:00"}
+{"type": "open", "id": "BNB/USDT-20261221210532", "symbol": "BNB/USDT", "action": "SELL", "qty": 0.26, "fill": 438.54077, "margin": 11.55, "lev": 10, "ts": "2026-12-21T21:05:40.935780+00:00"}
+{"type": "open", "id": "HYPE/USDT-20261221210532", "symbol": "HYPE/USDT", "action": "SELL", "qty": 1.77, "fill": 64.853, "margin": 11.55, "lev": 10, "ts": "2026-12-21T21:05:42.041737+00:00"}
+{"type": "open", "id": "ONDO/USDT-20261221210532", "symbol": "ONDO/USDT", "action": "SELL", "qty": 147.0, "fill": 0.1557, "margin": 2.56, "lev": 9, "ts": "2026-12-21T21:05:43.105242+00:00"}
