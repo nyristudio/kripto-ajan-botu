@@ -231,3 +231,5 @@
 {"type": "open", "id": "DOGE/USDT-20261221110611", "symbol": "DOGE/USDT", "action": "SELL", "qty": 6552.0, "fill": 0.04777, "margin": 31.3, "lev": 10, "ts": "2026-12-21T11:06:17.152627+00:00"}
 {"type": "close", "id": "WLD/USDT-20261221091932", "symbol": "WLD/USDT", "action": "SELL", "fill": 0.2397, "reason": "HEDEF", "pnl": -0.0098, "ts": "2026-12-21T11:31:48.703753+00:00"}
 {"type": "open", "id": "WLD/USDT-20261221113150", "symbol": "WLD/USDT", "action": "SELL", "qty": 46.0, "fill": 0.2358, "margin": 1.1, "lev": 10, "ts": "2026-12-21T11:31:55.980121+00:00"}
+{"type": "close", "id": "ZEC/USDT-20261221074204", "symbol": "ZEC/USDT", "action": "SELL", "fill": 650.7, "reason": "SÜRE DOLDU (4s)", "pnl": -0.2219, "ts": "2026-12-21T11:43:34.393473+00:00"}
+{"type": "open", "id": "BTC/USDT-20261221114338", "symbol": "BTC/USDT", "action": "SELL", "qty": 0.0049, "fill": 45129.34, "margin": 22.21, "lev": 10, "ts": "2026-12-21T11:43:44.029840+00:00"}
