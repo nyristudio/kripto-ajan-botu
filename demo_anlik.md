@@ -1,10 +1,10 @@
-# Kripto demo hesabı — 21.12.2026 18:10
+# Kripto demo hesabı — 21.12.2026 18:13
 
-## 💰 200$ → 219.09$ (+19.09$, %+9.5)
+## 💰 200$ → 218.78$ (+18.78$, %+9.4)
 
-- **Bugün: +28.00$**
+- **Bugün: +27.69$**
 - Kapanan işlemler (126 adet; Binance'e göre 94 kârlı, 76 zararlı kapanış): **+3.29$** (komisyon dahil)
-- Açık pozisyonlar (12 adet, şu an kapatılsa): **+15.80$**
+- Açık pozisyonlar (12 adet, şu an kapatılsa): **+15.49$**
 - Kasa: 203.29$ · pozisyonlarda: 237.13$ · boş: 0.00$
 - Binance demo hesabındaki gerçek bakiye: 4,845.85 USDT · açık pozisyon 12
 
@@ -14,18 +14,18 @@ _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a gö
 ## Açık (demo hesapta)
 | Coin | Yön | Yatırılan | İşlem büyüklüğü | Giriş | K/Z |
 |---|---|---|---|---|---|
-| BTC | SHORT 10x | 22.21$ | 221$ | 45129.3 | -0.15$ |
+| BTC | SHORT 10x | 22.21$ | 221$ | 45129.3 | -0.48$ |
 | SOL | SHORT 10x | 13.43$ | 134$ | 57.86 | +0.33$ |
-| ZEC | SHORT 10x | 18.68$ | 187$ | 645.8 | +1.14$ |
-| NEAR | SHORT 10x | 11.47$ | 115$ | 2.249 | +0.11$ |
-| STRK | SHORT 9x | 1.22$ | 11$ | 0.0503 | -0.11$ |
+| ZEC | SHORT 10x | 18.68$ | 187$ | 645.8 | +0.83$ |
+| NEAR | SHORT 10x | 11.47$ | 115$ | 2.249 | -0.04$ |
+| STRK | SHORT 9x | 1.22$ | 11$ | 0.0503 | -0.04$ |
 | BNB | SHORT 10x | 1.29$ | 9$ | 438.96 | -0.01$ |
-| ETH | SHORT 10x | 20.01$ | 200$ | 1478.41 | +0.03$ |
-| UNI | SHORT 10x | 11.98$ | 117$ | 4.323 | +0.24$ |
-| XRP | SHORT 10x | 11.73$ | 117$ | 0.7492 | +0.23$ |
-| SUI | SHORT 10x | 31.46$ | 314$ | 0.566302 | -0.33$ |
-| FRAX | LONG 10x | 62.43$ | 623$ | 0.3701 | +14.46$ |
-| DOGE | SHORT 10x | 31.22$ | 312$ | 0.04766 | -0.13$ |
+| ETH | SHORT 10x | 20.01$ | 200$ | 1478.41 | -0.27$ |
+| UNI | SHORT 10x | 11.98$ | 117$ | 4.323 | +0.22$ |
+| XRP | SHORT 10x | 11.73$ | 117$ | 0.7492 | +0.12$ |
+| SUI | SHORT 10x | 31.46$ | 314$ | 0.566302 | -0.61$ |
+| FRAX | LONG 10x | 62.43$ | 623$ | 0.3701 | +16.23$ |
+| DOGE | SHORT 10x | 31.22$ | 312$ | 0.04766 | -0.79$ |
 
 ## Son kapananlar
 | Saat | Coin | Yön | Sebep | K/Z |
