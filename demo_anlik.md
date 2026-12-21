@@ -1,10 +1,10 @@
-# Kripto demo hesabı — 22.12.2026 00:43
+# Kripto demo hesabı — 22.12.2026 00:44
 
-## 💰 200$ → 149.36$ (-50.64$, %-25.3)
+## 💰 200$ → 149.00$ (-51.00$, %-25.5)
 
-- **Bugün: -13.19$**
+- **Bugün: -13.55$**
 - Kapanan işlemler (172 adet; Binance'e göre 109 kârlı, 115 zararlı kapanış): **-51.03$** (komisyon dahil)
-- Açık pozisyonlar (12 adet, şu an kapatılsa): **+0.39$**
+- Açık pozisyonlar (12 adet, şu an kapatılsa): **+0.03$**
 - Kasa: 148.97$ · pozisyonlarda: 163.66$ · boş: 0.00$
 - Binance demo hesabındaki gerçek bakiye: 4,791.53 USDT · açık pozisyon 12
 
@@ -14,18 +14,18 @@ _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a gö
 ## Açık (demo hesapta)
 | Coin | Yön | Yatırılan | İşlem büyüklüğü | Giriş | K/Z |
 |---|---|---|---|---|---|
-| XRP | SHORT 10x | 13.51$ | 135$ | 0.7468 | -0.45$ |
+| XRP | SHORT 10x | 13.51$ | 135$ | 0.7468 | -0.53$ |
 | ZEC | SHORT 10x | 13.51$ | 135$ | 617.08 | -0.43$ |
-| STRK | SHORT 10x | 13.51$ | 135$ | 0.0485 | +0.98$ |
-| NEAR | SHORT 10x | 16.96$ | 169$ | 2.168 | +0.47$ |
-| FRAX | SHORT 9x | 7.47$ | 67$ | 0.3664 | +0.40$ |
+| STRK | SHORT 10x | 13.51$ | 135$ | 0.0485 | +1.04$ |
+| NEAR | SHORT 10x | 16.96$ | 169$ | 2.168 | +0.28$ |
+| FRAX | SHORT 9x | 7.47$ | 67$ | 0.3664 | +0.34$ |
 | BNB | SHORT 10x | 11.55$ | 114$ | 438.541 | -0.12$ |
-| HYPE | SHORT 10x | 11.55$ | 115$ | 64.853 | -0.41$ |
-| ONDO | SHORT 9x | 2.56$ | 23$ | 0.1557 | +0.53$ |
-| DOGE | SHORT 10x | 20.02$ | 200$ | 0.0475 | +0.13$ |
-| TRX | LONG 10x | 25.39$ | 254$ | 0.2789 | -0.52$ |
-| ETH | SHORT 10x | 7.07$ | 69$ | 1473.82 | +0.02$ |
-| SUI | SHORT 10x | 20.56$ | 205$ | 0.56 | -0.21$ |
+| HYPE | SHORT 10x | 11.55$ | 115$ | 64.853 | -0.43$ |
+| ONDO | SHORT 9x | 2.56$ | 23$ | 0.1557 | +0.47$ |
+| DOGE | SHORT 10x | 20.02$ | 200$ | 0.0475 | +0.04$ |
+| TRX | LONG 10x | 25.39$ | 254$ | 0.2789 | -0.46$ |
+| ETH | SHORT 10x | 7.07$ | 69$ | 1473.82 | +0.01$ |
+| SUI | SHORT 10x | 20.56$ | 205$ | 0.56 | -0.18$ |
 
 ## Son kapananlar
 | Saat | Coin | Yön | Sebep | K/Z |
