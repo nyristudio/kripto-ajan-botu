@@ -1,14 +1,14 @@
 # Sinyal Doğruluk Raporu
-Oluşturulma: 2026-12-21 11:45  |  Değerlendirme süresi: 4 saat
-Takip edilen coinler: BTC, ETH, SOL, ZEC, XRP, STRK, HYPE, BNB, NEAR, ENA, ONDO, DOGE, TRX, UNI, PEPE, RESOLV, INIT, WLD, FET, SUI
-Toplam sinyal: 934  |  Puanlanan: 891  |  Bekleyen/açık: 43
+Oluşturulma: 2026-12-21 11:49  |  Değerlendirme süresi: 4 saat
+Takip edilen coinler: BTC, ETH, SOL, ZEC, XRP, STRK, BNB, HYPE, NEAR, ENA, ONDO, DOGE, TRX, UNI, PEPE, INIT, WLD, LTC, FET, RESOLV
+Toplam sinyal: 940  |  Puanlanan: 892  |  Bekleyen/açık: 48
 
-**Genel isabet: 383/891 (%43)**
+**Genel isabet: 383/892 (%43)**
 
 ## Sinyal türüne göre
 | Tür | Doğru | Yanlış | İsabet |
 |---|---|---|---|
-| BUY | 231 | 276 | %46 |
+| BUY | 231 | 277 | %45 |
 | SELL | 152 | 232 | %40 |
 
 ## Ekip filtresi işe yaradı mı?
@@ -18,9 +18,9 @@ Trader'ın AL/SAT önerileri hangi aşamada kaldı ve sonradan doğru mu çıkt�
 | ONAYLANDI | 205 | 262 | %44 |
 | risk reddetti | 88 | 121 | %42 |
 | kırmızı takım veto | 12 | 6 | %67 |
-| yönetici iptal | 78 | 119 | %40 |
+| yönetici iptal | 78 | 120 | %39 |
 
-Engellenen 424 sinyalin 246 tanesi gerçekten yanlış çıktı. Yani filtreler bu sinyallerin bu kadarında haklıydı.
+Engellenen 425 sinyalin 247 tanesi gerçekten yanlış çıktı. Yani filtreler bu sinyallerin bu kadarında haklıydı.
 
 ## Coin bazında
 | Coin | Doğru | Yanlış | İsabet |
@@ -45,7 +45,7 @@ Engellenen 424 sinyalin 246 tanesi gerçekten yanlış çıktı. Yani filtreler 
 | ONDO/USDT | 4 | 4 | %50 |
 | RESOLV/USDT | 4 | 6 | %40 |
 | SOL/USDT | 14 | 23 | %38 |
-| STRK/USDT | 16 | 26 | %38 |
+| STRK/USDT | 16 | 27 | %37 |
 | SUI/USDT | 13 | 24 | %35 |
 | TAO/USDT | 2 | 0 | %100 |
 | TRX/USDT | 9 | 22 | %29 |
@@ -61,7 +61,7 @@ Her sinyal, sanal 4600$ hesabın `size_pct` kadarı teminat olarak kullanılıp 
 | ONAYLANDI | 467 | 201 | +591.91 |
 | risk reddetti | 209 | 86 | +2547.93 |
 | kırmızı takım veto | 18 | 11 | +320.88 |
-| yönetici iptal | 197 | 75 | -3987.21 |
+| yönetici iptal | 198 | 75 | -4098.30 |
 
 **Sadece onaylanan sinyaller uygulansaydı: 4600$ → 5191.91$ (+12.9%)**
 En iyi işlem: INIT/USDT BUY 10x → +492.66$ · En kötü işlem: INIT/USDT BUY 10x → -302.28$
@@ -1436,7 +1436,7 @@ En iyi işlem: INIT/USDT BUY 10x → +492.66$ · En kötü işlem: INIT/USDT BUY
 | 21.12 07:42 | INIT/USDT | SELL | 10x | 0.3242 | risk reddetti | YANLIŞ | +4.88% |
 | 21.12 07:42 | FET/USDT | SELL | 10x | 0.0804 | risk reddetti | DOĞRU | -0.50% |
 | 21.12 07:42 | SUI/USDT | SELL | 10x | 0.5852 | risk reddetti | DOĞRU | -1.06% |
-| 21.12 07:48 | STRK/USDT | BUY | 10x | 0.05582 | yönetici iptal | BEKLİYOR | - |
+| 21.12 07:48 | STRK/USDT | BUY | 10x | 0.05582 | yönetici iptal | YANLIŞ | -7.77% |
 | 21.12 08:20 | UNI/USDT | SELL | 10x | 4.386 | risk reddetti | BEKLİYOR | - |
 | 21.12 08:24 | RESOLV/USDT | SELL | 10x | 0.01023 | risk reddetti | BEKLİYOR | - |
 | 21.12 08:44 | ONDO/USDT | SELL | 11x | 0.1861 | risk reddetti | BEKLİYOR | - |
@@ -1486,5 +1486,11 @@ En iyi işlem: INIT/USDT BUY 10x → +492.66$ · En kötü işlem: INIT/USDT BUY
 | 21.12 11:26 | NEAR/USDT | SELL | 10x | 2.283 | risk reddetti | BEKLİYOR | - |
 | 21.12 11:27 | DOGE/USDT | SELL | 10x | 0.04797 | ONAYLANDI | AÇIK | - |
 | 21.12 11:30 | STRK/USDT | SELL | 9x | 0.05128 | risk reddetti | BEKLİYOR | - |
+| 21.12 11:49 | STRK/USDT | SELL | 10x | 0.0512 | risk reddetti | BEKLİYOR | - |
+| 21.12 11:49 | HYPE/USDT | SELL | 10x | 66.05 | risk reddetti | BEKLİYOR | - |
+| 21.12 11:49 | NEAR/USDT | SELL | 10x | 2.285 | risk reddetti | BEKLİYOR | - |
+| 21.12 11:49 | TRX/USDT | SELL | 10x | 0.2784 | risk reddetti | BEKLİYOR | - |
+| 21.12 11:49 | INIT/USDT | SELL | 9x | 0.33832 | risk reddetti | BEKLİYOR | - |
+| 21.12 11:49 | LTC/USDT | SELL | 10x | 42.11 | risk reddetti | BEKLİYOR | - |
 
 _Not: Bir günlük sonuç istatistiksel olarak çok küçük bir örnektir; şansla da yüksek/düşük çıkabilir._
