@@ -62,37 +62,61 @@ def closed(pid, reason):
     if not o:
         return
     try:
-        fill = demo_exec.close_position({"symbol": o["symbol"], "action": o["action"], "demo_qty": o["qty"]}) or o["fill"]
+        fill, oid = demo_exec.close_position({"symbol": o["symbol"], "action": o["action"], "demo_qty": o["qty"]})
+        fill = fill or o["fill"]
     except Exception as e:
         print(f"  !! ayna kapanış hatası {o['symbol']}: {e}")
         OPEN[pid] = o
         return
     sgn = 1 if o["action"] == "BUY" else -1
     pnl = sgn * (fill - o["fill"]) * o["qty"] - FEE * o["qty"] * (fill + o["fill"])
+    try:  # Binance'in kendi hesapladığı gerçekleşen kâr/zarar (kapanış emri, komisyon dahil)
+        pnl = demo_exec.trade_pnl(o["symbol"].replace("/", ""), oid) - FEE * o["qty"] * o["fill"]
+    except Exception:
+        pass
     _rec({"type": "close", "id": pid, "symbol": o["symbol"], "action": o["action"], "fill": fill,
           "reason": reason, "pnl": round(pnl, 4), "ts": dt.datetime.now(dt.timezone.utc).isoformat()})
+
+
+def income_since(ms):
+    """Binance demo hesabının gelir kaydı: gerçekleşen K/Z + komisyon + fonlama (sayfalı)."""
+    out, start = [], ms
+    while True:
+        rows = api.call("GET", "/fapi/v1/income", {"startTime": start, "limit": 1000}, signed=True)
+        out += rows
+        if len(rows) < 1000:
+            return out
+        start = int(rows[-1]["time"]) + 1
 
 
 def status_md():
     R = [json.loads(l) for l in open(FILE, encoding="utf-8")] if os.path.exists(FILE) else []
     cl = [r for r in R if r["type"] == "close"]
-    realized = sum(r["pnl"] for r in cl)
     bal, _ = api.usdt_balance()
+    reset = next((r for r in R if r["type"] == "reset"), None)
+    t0 = int(dt.datetime.fromisoformat(reset["ts"]).timestamp() * 1000) if reset else 0
+    midnight = int(dt.datetime.now().astimezone().replace(hour=0, minute=0, second=0, microsecond=0).timestamp() * 1000)
+    inc = income_since(max(t0, 0))
+    realized = sum(float(i["income"]) for i in inc if i["incomeType"] in ("REALIZED_PNL", "COMMISSION", "FUNDING_FEE"))
+    today_real = sum(float(i["income"]) for i in inc if int(i["time"]) >= midnight
+                     and i["incomeType"] in ("REALIZED_PNL", "COMMISSION", "FUNDING_FEE"))
+    wins = sum(1 for i in inc if i["incomeType"] == "REALIZED_PNL" and float(i["income"]) > 0)
+    losses = sum(1 for i in inc if i["incomeType"] == "REALIZED_PNL" and float(i["income"]) < 0)
     ps = {p["symbol"]: p for p in api.positions()}
     unreal = sum(float(p.get("unRealizedProfit", 0)) for p in ps.values())
     now = dt.datetime.now().astimezone()
     start = float(os.getenv("MIRROR_CASH", "200"))
-    today = sum(r["pnl"] for r in cl if dt.datetime.fromisoformat(r["ts"]).astimezone().date() == now.date()) + unreal
-    wins = sum(r["pnl"] > 0 for r in cl)
+    today = today_real + unreal
     used = sum(o["margin"] for o in OPEN.values())
     total = start + realized + unreal
     L = [f"# Kripto demo hesabı — {now:%d.%m.%Y %H:%M}", "",
          f"## 💰 {start:,.0f}$ → {total:,.2f}$ ({total - start:+.2f}$, %{(total / start - 1) * 100:+.1f})", "",
          f"- **Bugün: {today:+.2f}$**",
-         f"- Kapanan işlemler ({len(cl)} adet, {wins} kârlı): **{realized:+.2f}$**",
+         f"- Kapanan işlemler ({len(cl)} adet; Binance'e göre {wins} kârlı, {losses} zararlı kapanış): **{realized:+.2f}$** (komisyon dahil)",
          f"- Açık pozisyonlar ({len(OPEN)} adet, şu an kapatılsa): **{unreal:+.2f}$**",
          f"- Kasa: {start + realized:,.2f}$ · pozisyonlarda: {used:,.2f}$ · boş: {max(start + realized - used, 0):,.2f}$",
          f"- Binance demo hesabındaki gerçek bakiye: {bal:,.2f} USDT · açık pozisyon {len(ps)}", "",
+         "_Rakamlar Binance demo hesabının kendi kayıtlarından (gerçekleşen kâr/zarar, komisyon, fonlama) alınır._",
          f"_Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a göre küçültülür (×{SCALE:.4f}). İşlemler Binance demo hesabında gerçek emirle açılıp kapanır._", ""]
     if OPEN:
         L += ["## Açık (demo hesapta)", "| Coin | Yön | Yatırılan | İşlem büyüklüğü | Giriş | K/Z |", "|---|---|---|---|---|---|"]

@@ -1,6 +1,7 @@
 """Botun kararlarını Binance DEMO hesabında gerçekten uygular (sahte para).
 Açılış: kaldıracı ayarla, piyasa emriyle gir. Kapanış: ters yönde reduceOnly piyasa emri."""
 import math
+import time
 
 import demo_api as api
 
@@ -17,6 +18,24 @@ def _qty(sym, notional, price):
     return q
 
 
+def _fill(sym, o):
+    """Piyasa emrinin gerçek ortalama dolum fiyatı (cevapta 0 gelirse emri sorgula)."""
+    px = float(o.get("avgPrice") or 0)
+    tries = 0
+    while not px and tries < 5:
+        time.sleep(0.6)
+        q = api.call("GET", "/fapi/v1/order", {"symbol": sym, "orderId": o["orderId"]}, signed=True)
+        px = float(q.get("avgPrice") or 0)
+        tries += 1
+    return px or None
+
+
+def trade_pnl(sym, order_id):
+    """Bir emrin Binance'teki gerçekleşen kâr/zararı (komisyon düşülmüş)."""
+    ts = api.call("GET", "/fapi/v1/userTrades", {"symbol": sym, "orderId": order_id}, signed=True)
+    return sum(float(t["realizedPnl"]) - float(t["commission"]) for t in ts)
+
+
 def open_position(rec):
     """rec: onaylanan sinyal kaydı. Başarılıysa (qty, dolum fiyatı) döner, olmazsa hata fırlatır."""
     sym = rec["symbol"].replace("/", "")
@@ -26,7 +45,7 @@ def open_position(rec):
     o = api.call("POST", "/fapi/v1/order", {"symbol": sym, "side": "BUY" if rec["action"] == "BUY" else "SELL",
                                              "type": "MARKET", "quantity": qty, "newOrderRespType": "RESULT"},
                  signed=True)
-    fill = float(o.get("avgPrice") or 0) or rec["price"]
+    fill = _fill(sym, o) or rec["price"]
     return qty, fill, o.get("orderId")
 
 
@@ -38,7 +57,7 @@ def close_position(pos):
     o = api.call("POST", "/fapi/v1/order", {"symbol": sym, "side": "SELL" if pos["action"] == "BUY" else "BUY",
                                              "type": "MARKET", "quantity": pos["demo_qty"], "reduceOnly": "true",
                                              "newOrderRespType": "RESULT"}, signed=True)
-    return float(o.get("avgPrice") or 0) or None
+    return _fill(sym, o), o.get("orderId")
 
 
 def account_line():

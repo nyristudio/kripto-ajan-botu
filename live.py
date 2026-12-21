@@ -76,7 +76,7 @@ def close(pos, price, reason, when):
     if DEMO:
         try:
             import demo_exec
-            fill = demo_exec.close_position(pos)
+            fill, _ = demo_exec.close_position(pos) or (None, None)
             if fill:
                 price = fill  # demo hesaptaki gerçek dolum fiyatı
         except Exception as e:
