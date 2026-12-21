@@ -312,3 +312,5 @@
 {"type": "open", "id": "TRX/USDT-20261221200016", "symbol": "TRX/USDT", "action": "BUY", "qty": 1920.0, "fill": 0.27939, "margin": 53.69, "lev": 10, "ts": "2026-12-21T20:00:34.468779+00:00"}
 {"type": "close", "id": "TRX/USDT-20261221200016", "symbol": "TRX/USDT", "action": "BUY", "fill": 0.279, "reason": "STOP", "pnl": -1.2313, "ts": "2026-12-21T20:22:13.923465+00:00"}
 {"type": "open", "id": "TRX/USDT-20261221202213", "symbol": "TRX/USDT", "action": "BUY", "qty": 1910.0, "fill": 0.279, "margin": 53.34, "lev": 10, "ts": "2026-12-21T20:22:31.778910+00:00"}
+{"type": "close", "id": "TRX/USDT-20261221202213", "symbol": "TRX/USDT", "action": "BUY", "fill": 0.27877, "reason": "STOP", "pnl": -0.9187, "ts": "2026-12-21T20:35:22.311374+00:00"}
+{"type": "open", "id": "TRX/USDT-20261221203522", "symbol": "TRX/USDT", "action": "BUY", "qty": 1899.0, "fill": 0.27873, "margin": 52.99, "lev": 10, "ts": "2026-12-21T20:35:39.837763+00:00"}
