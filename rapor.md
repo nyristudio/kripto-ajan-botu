@@ -1,21 +1,21 @@
 # Sinyal Doğruluk Raporu
-Oluşturulma: 2026-12-22 19:39  |  Değerlendirme süresi: 4 saat
-Takip edilen coinler: BTC, ETH, SOL, ZEC, XRP, BNB, HOME, NEAR, HYPE, ONDO, TRX, ANTB, WLD, ENA, DOGE, INIT, STRK, BMT, UNI, PEPE
-Toplam sinyal: 1366  |  Puanlanan: 1350  |  Bekleyen/açık: 16
+Oluşturulma: 2026-12-22 19:44  |  Değerlendirme süresi: 4 saat
+Takip edilen coinler: BTC, ETH, SOL, ZEC, XRP, BNB, HOME, NEAR, HYPE, ONDO, TRX, ANTB, WLD, STRK, ENA, DOGE, INIT, BMT, UNI, MIRA
+Toplam sinyal: 1367  |  Puanlanan: 1351  |  Bekleyen/açık: 16
 
-**Genel isabet: 579/1350 (%43)**
+**Genel isabet: 579/1351 (%43)**
 
 ## Sinyal türüne göre
 | Tür | Doğru | Yanlış | İsabet |
 |---|---|---|---|
-| BUY | 250 | 325 | %43 |
+| BUY | 250 | 326 | %43 |
 | SELL | 329 | 446 | %42 |
 
 ## Ekip filtresi işe yaradı mı?
 Trader'ın AL/SAT önerileri hangi aşamada kaldı ve sonradan doğru mu çıktı:
 | Aşama | Doğru | Yanlış | İsabet |
 |---|---|---|---|
-| ONAYLANDI | 301 | 421 | %42 |
+| ONAYLANDI | 301 | 422 | %42 |
 | risk reddetti | 149 | 178 | %46 |
 | kırmızı takım veto | 14 | 7 | %67 |
 | yönetici iptal | 115 | 165 | %41 |
@@ -51,7 +51,7 @@ Engellenen 628 sinyalin 350 tanesi gerçekten yanlış çıktı. Yani filtreler 
 | STRK/USDT | 22 | 42 | %34 |
 | SUI/USDT | 26 | 31 | %46 |
 | TAO/USDT | 2 | 0 | %100 |
-| TRX/USDT | 15 | 38 | %28 |
+| TRX/USDT | 15 | 39 | %28 |
 | UNI/USDT | 28 | 27 | %51 |
 | WLD/USDT | 25 | 20 | %56 |
 | XRP/USDT | 32 | 28 | %53 |
@@ -61,12 +61,12 @@ Engellenen 628 sinyalin 350 tanesi gerçekten yanlış çıktı. Yani filtreler 
 Her sinyal, sanal 4600$ hesabın `size_pct` kadarı teminat olarak kullanılıp önerilen kaldıraçla açılmış gibi hesaplanır. Komisyon dahil, fonlama ücreti hariç. Fiyatlar spot piyasadan alınır.
 | Aşama | İşlem | Kârlı | Toplam K/Z ($) |
 |---|---|---|---|
-| ONAYLANDI | 722 | 296 | -1302.79 |
+| ONAYLANDI | 723 | 296 | -1307.17 |
 | risk reddetti | 327 | 145 | +8752.44 |
 | kırmızı takım veto | 21 | 13 | +322.64 |
 | yönetici iptal | 280 | 110 | -5178.68 |
 
-**Sadece onaylanan sinyaller uygulansaydı: 4600$ → 3297.21$ (-28.3%)**
+**Sadece onaylanan sinyaller uygulansaydı: 4600$ → 3292.83$ (-28.4%)**
 En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 10x → -319.43$
 
 ## Canlı işlem günlüğü (Binance'ten saatine bakarak kontrol et)
@@ -803,7 +803,7 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 22.12 19:18 | ETH/USDT | SHORT (SAT) | 10x | 1470.25 | 1481.92 | 1446.92 | açık | - | - | - |
 | 22.12 19:18 | HOME/USDT | SHORT (SAT) | 9x | 0.0066 | 0.006732 | 0.006336 | 22.12 19:28 | 0.006732 | STOP | -18.9% |
 | 22.12 19:18 | NEAR/USDT | SHORT (SAT) | 17x | 2.065 | 2.0881 | 2.0188 | açık | - | - | - |
-| 22.12 19:18 | TRX/USDT | LONG (AL) | 10x | 0.2793 | 0.2787 | 0.2805 | açık | - | - | - |
+| 22.12 19:18 | TRX/USDT | LONG (AL) | 10x | 0.2793 | 0.2787 | 0.2805 | 22.12 19:42 | 0.2787 | STOP | -3.1% |
 | 22.12 19:18 | INIT/USDT | LONG (AL) | 10x | 0.26134 | 0.256113 | 0.271794 | açık | - | - | - |
 | 22.12 19:20 | BTC/USDT | LONG (AL) | 10x | 45395.1 | 45081.6 | 46022.2 | açık | - | - | - |
 | 22.12 19:29 | WLD/USDT | SHORT (SAT) | 10x | 0.2381 | 0.24275 | 0.2288 | açık | - | - | - |
@@ -2171,11 +2171,12 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 22.12 19:18 | ETH/USDT | SELL | 10x | 1470.25 | ONAYLANDI | AÇIK | - |
 | 22.12 19:18 | HOME/USDT | SELL | 9x | 0.0066 | ONAYLANDI | YANLIŞ | -2.00% |
 | 22.12 19:18 | NEAR/USDT | SELL | 17x | 2.065 | ONAYLANDI | AÇIK | - |
-| 22.12 19:18 | TRX/USDT | BUY | 10x | 0.2793 | ONAYLANDI | AÇIK | - |
+| 22.12 19:18 | TRX/USDT | BUY | 10x | 0.2793 | ONAYLANDI | YANLIŞ | -0.21% |
 | 22.12 19:18 | WLD/USDT | SELL | 10x | 0.2369 | risk reddetti | BEKLİYOR | - |
 | 22.12 19:18 | INIT/USDT | BUY | 10x | 0.26134 | ONAYLANDI | AÇIK | - |
 | 22.12 19:20 | BTC/USDT | BUY | 10x | 45395.1 | ONAYLANDI | AÇIK | - |
 | 22.12 19:29 | WLD/USDT | SELL | 10x | 0.2381 | ONAYLANDI | AÇIK | - |
 | 22.12 19:31 | ONDO/USDT | SELL | 10x | 0.1491 | risk reddetti | BEKLİYOR | - |
+| 22.12 19:44 | ONDO/USDT | SELL | 10x | 0.1489 | risk reddetti | BEKLİYOR | - |
 
 _Not: Bir günlük sonuç istatistiksel olarak çok küçük bir örnektir; şansla da yüksek/düşük çıkabilir._
