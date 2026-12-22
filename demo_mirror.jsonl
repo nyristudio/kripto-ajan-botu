@@ -414,3 +414,6 @@
 {"type": "close", "id": "HOME/USDT-20261222004843", "symbol": "HOME/USDT", "action": "SELL", "fill": 0.006356, "reason": "STOP", "pnl": 1.6521, "ts": "2026-12-22T01:01:07.987150+00:00"}
 {"type": "open", "id": "STRK/USDT-20261222010107", "symbol": "STRK/USDT", "action": "SELL", "qty": 2626.6, "fill": 0.04817566, "margin": 12.68, "lev": 10, "ts": "2026-12-22T01:01:17.046076+00:00"}
 {"type": "open", "id": "ENA/USDT-20261222010107", "symbol": "ENA/USDT", "action": "SELL", "qty": 242.0, "fill": 0.1204, "margin": 2.93, "lev": 10, "ts": "2026-12-22T01:01:18.265734+00:00"}
+{"type": "close", "id": "NEAR/USDT-20261221210259", "symbol": "NEAR/USDT", "action": "SELL", "fill": 2.15, "reason": "SÜRE DOLDU (4s)", "pnl": 1.2524, "ts": "2026-12-22T01:06:32.278052+00:00"}
+{"type": "open", "id": "DOGE/USDT-20261222010636", "symbol": "DOGE/USDT", "action": "SELL", "qty": 3333.0, "fill": 0.04732, "margin": 15.79, "lev": 10, "ts": "2026-12-22T01:06:42.897735+00:00"}
+{"type": "open", "id": "NEAR/USDT-20261222010636", "symbol": "NEAR/USDT", "action": "SELL", "qty": 9.0, "fill": 2.15, "margin": 2.09, "lev": 10, "ts": "2026-12-22T01:06:43.998946+00:00"}
