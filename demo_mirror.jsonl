@@ -687,3 +687,4 @@
 {"type": "open", "id": "STRK/USDT-20261222155623", "symbol": "STRK/USDT", "action": "SELL", "qty": 4939.5, "fill": 0.0503, "margin": 27.73, "lev": 9, "ts": "2026-12-22T15:56:30.069050+00:00"}
 {"type": "close", "id": "TRX/USDT-20261222115730", "symbol": "TRX/USDT", "action": "BUY", "fill": 0.27965, "reason": "SÜRE DOLDU (4s)", "pnl": 0.3199, "ts": "2026-12-22T15:58:40.954422+00:00"}
 {"type": "close", "id": "ADA/USDT-20261222115730", "symbol": "ADA/USDT", "action": "SELL", "fill": 0.1241, "reason": "SÜRE DOLDU (4s)", "pnl": 0.3709, "ts": "2026-12-22T15:58:42.607821+00:00"}
+{"type": "skip", "id": "ANTB/USDT-20261222160229", "symbol": "ANTB/USDT", "why": "Binance demo 400: {\"code\":-1121,\"msg\":\"Invalid symbol.\"}", "ts": "2026-12-22T16:02:34.730140+00:00"}
