@@ -707,3 +707,10 @@
 {"type": "close", "id": "INIT/USDT-20261222161824", "symbol": "INIT/USDT", "action": "BUY", "fill": 0.1949, "reason": "STOP", "pnl": -1.3393, "ts": "2026-12-22T16:50:06.264899+00:00"}
 {"type": "open", "id": "SOL/USDT-20261222165007", "symbol": "SOL/USDT", "action": "BUY", "qty": 2.39, "fill": 57.57, "margin": 13.79, "lev": 10, "ts": "2026-12-22T16:50:14.069894+00:00"}
 {"type": "open", "id": "XRP/USDT-20261222165007", "symbol": "XRP/USDT", "action": "SELL", "qty": 178.5, "fill": 0.7407, "margin": 13.24, "lev": 10, "ts": "2026-12-22T16:50:15.125345+00:00"}
+{"type": "close", "id": "STRK/USDT-20261222155623", "symbol": "STRK/USDT", "action": "SELL", "fill": 0.0484, "reason": "HEDEF", "pnl": 9.1413, "ts": "2026-12-22T17:20:41.623336+00:00"}
+{"type": "open", "id": "ZEC/USDT-20261222172044", "symbol": "ZEC/USDT", "action": "SELL", "qty": 0.183, "fill": 602.79, "margin": 11.05, "lev": 10, "ts": "2026-12-22T17:20:50.763748+00:00"}
+{"type": "open", "id": "ONDO/USDT-20261222172044", "symbol": "ONDO/USDT", "action": "SELL", "qty": 746.0, "fill": 0.1477, "margin": 11.05, "lev": 10, "ts": "2026-12-22T17:20:51.872019+00:00"}
+{"type": "open", "id": "STRK/USDT-20261222172044", "symbol": "STRK/USDT", "action": "BUY", "qty": 1952.5, "fill": 0.0483, "margin": 10.44, "lev": 9, "ts": "2026-12-22T17:20:53.044278+00:00"}
+{"type": "open", "id": "INIT/USDT-20261222172044", "symbol": "INIT/USDT", "action": "BUY", "qty": 350.0, "fill": 0.2028, "margin": 10.44, "lev": 9, "ts": "2026-12-22T17:20:54.105951+00:00"}
+{"type": "open", "id": "MIRA/USDT-20261222172044", "symbol": "MIRA/USDT", "action": "BUY", "qty": 3235.0, "fill": 0.028, "margin": 10.44, "lev": 9, "ts": "2026-12-22T17:20:55.152664+00:00"}
+{"type": "close", "id": "INIT/USDT-20261222172044", "symbol": "INIT/USDT", "action": "BUY", "fill": 0.2001, "reason": "STOP", "pnl": -1.0155, "ts": "2026-12-22T17:22:07.763046+00:00"}
