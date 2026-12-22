@@ -1,10 +1,10 @@
-# Kripto demo hesabı — 22.12.2026 19:24
+# Kripto demo hesabı — 22.12.2026 19:26
 
-## 💰 200$ → 81.09$ (-118.91$, %-59.5)
+## 💰 200$ → 78.15$ (-121.85$, %-60.9)
 
-- **Bugün: -81.46$**
+- **Bugün: -84.39$**
 - Kapanan işlemler (337 adet; Binance'e göre 176 kârlı, 240 zararlı kapanış): **-115.40$** (komisyon dahil)
-- Açık pozisyonlar (13 adet, şu an kapatılsa): **-3.52$**
+- Açık pozisyonlar (13 adet, şu an kapatılsa): **-6.45$**
 - Kasa: 84.60$ · pozisyonlarda: 128.32$ · boş: 0.00$
 - Binance demo hesabındaki gerçek bakiye: 4,727.14 USDT · açık pozisyon 13
 
@@ -14,19 +14,19 @@ _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a gö
 ## Açık (demo hesapta)
 | Coin | Yön | Yatırılan | İşlem büyüklüğü | Giriş | K/Z |
 |---|---|---|---|---|---|
-| XRP | SHORT 10x | 16.41$ | 164$ | 0.7427 | +0.46$ |
-| ONDO | LONG 10x | 19.36$ | 193$ | 0.1517 | -2.29$ |
-| DOGE | SHORT 10x | 6.29$ | 63$ | 0.04749 | +0.26$ |
-| BMT | LONG 10x | 6.13$ | 61$ | 0.0156 | -0.35$ |
-| UNI | SHORT 10x | 8.38$ | 80$ | 4.223 | +0.43$ |
-| STRK | SHORT 9x | 27.73$ | 248$ | 0.0503 | +0.00$ |
-| ENA | SHORT 10x | 8.38$ | 83$ | 0.116571 | +0.38$ |
-| ETH | SHORT 10x | 5.87$ | 57$ | 1469.91 | +0.00$ |
-| HOME | SHORT 9x | 4.26$ | 38$ | 0.006596 | -0.02$ |
-| NEAR | SHORT 17x | 6.67$ | 111$ | 2.061 | -0.15$ |
-| TRX | LONG 10x | 6.04$ | 60$ | 0.27909 | -0.04$ |
-| INIT | LONG 10x | 6.04$ | 46$ | 0.2005 | -2.12$ |
-| BTC | LONG 10x | 6.76$ | 64$ | 45377.5 | -0.09$ |
+| XRP | SHORT 10x | 16.41$ | 164$ | 0.7427 | +0.22$ |
+| ONDO | LONG 10x | 19.36$ | 193$ | 0.1517 | -2.67$ |
+| DOGE | SHORT 10x | 6.29$ | 63$ | 0.04749 | +0.12$ |
+| BMT | LONG 10x | 6.13$ | 61$ | 0.0156 | -0.12$ |
+| UNI | SHORT 10x | 8.38$ | 80$ | 4.223 | +0.27$ |
+| STRK | SHORT 9x | 27.73$ | 248$ | 0.0503 | -0.58$ |
+| ENA | SHORT 10x | 8.38$ | 83$ | 0.116571 | +0.33$ |
+| ETH | SHORT 10x | 5.87$ | 57$ | 1469.91 | -0.03$ |
+| HOME | SHORT 9x | 4.26$ | 38$ | 0.006596 | -0.42$ |
+| NEAR | SHORT 17x | 6.67$ | 111$ | 2.061 | -0.51$ |
+| TRX | LONG 10x | 6.04$ | 60$ | 0.27909 | -0.01$ |
+| INIT | LONG 10x | 6.04$ | 46$ | 0.2005 | -2.98$ |
+| BTC | LONG 10x | 6.76$ | 64$ | 45377.5 | -0.07$ |
 
 ## Son kapananlar
 | Saat | Coin | Yön | Sebep | K/Z |
