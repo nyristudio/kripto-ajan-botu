@@ -1,7 +1,7 @@
 # Sinyal Doğruluk Raporu
-Oluşturulma: 2026-12-22 07:02  |  Değerlendirme süresi: 4 saat
-Takip edilen coinler: BTC, ETH, SOL, ZEC, HOME, XRP, BNB, ONDO, HYPE, STRK, INIT, ANTB, TRX, ENA, NEAR, DOGE, UNI, PEPE, FRAX, SUI
-Toplam sinyal: 1222  |  Puanlanan: 1205  |  Bekleyen/açık: 17
+Oluşturulma: 2026-12-22 07:07  |  Değerlendirme süresi: 4 saat
+Takip edilen coinler: BTC, ETH, SOL, ZEC, HOME, XRP, BNB, ONDO, HYPE, STRK, ANTB, INIT, TRX, ENA, NEAR, DOGE, UNI, PEPE, SUI, FRAX
+Toplam sinyal: 1226  |  Puanlanan: 1205  |  Bekleyen/açık: 21
 
 **Genel isabet: 528/1205 (%44)**
 
@@ -683,6 +683,9 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 22.12 05:55 | HOME/USDT | SHORT (SAT) | 9x | 0.00646 | 0.0065892 | 0.0062016 | 22.12 06:01 | 0.0065892 | STOP | -18.9% |
 | 22.12 06:05 | FRAX/USDT | SHORT (SAT) | 10x | 0.3462 | 0.353124 | 0.332352 | 22.12 06:06 | 0.353124 | STOP | -21.0% |
 | 22.12 06:30 | ONDO/USDT | SHORT (SAT) | 10x | 0.1564 | 0.159528 | 0.150144 | açık | - | - | - |
+| 22.12 07:07 | INIT/USDT | SHORT (SAT) | 10x | 0.2354 | 0.240108 | 0.225984 | açık | - | - | - |
+| 22.12 07:07 | TRX/USDT | SHORT (SAT) | 10x | 0.2785 | 0.2791 | 0.2773 | açık | - | - | - |
+| 22.12 07:07 | FRAX/USDT | SHORT (SAT) | 9x | 0.3474 | 0.354348 | 0.333504 | açık | - | - | - |
 
 ## Tüm sinyaller
 | Zaman | Coin | Sinyal | Kaldıraç | Fiyat | Aşama | Sonuç | Süre sonu hareket |
@@ -1909,5 +1912,9 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 22.12 06:05 | FRAX/USDT | SELL | 10x | 0.3462 | ONAYLANDI | YANLIŞ | -2.00% |
 | 22.12 06:30 | ONDO/USDT | SELL | 10x | 0.1564 | ONAYLANDI | AÇIK | - |
 | 22.12 06:45 | BNB/USDT | BUY | 10x | 446.1 | yönetici iptal | BEKLİYOR | - |
+| 22.12 07:07 | BNB/USDT | BUY | 10x | 446.3 | yönetici iptal | BEKLİYOR | - |
+| 22.12 07:07 | INIT/USDT | SELL | 10x | 0.2354 | ONAYLANDI | AÇIK | - |
+| 22.12 07:07 | TRX/USDT | SELL | 10x | 0.2785 | ONAYLANDI | AÇIK | - |
+| 22.12 07:07 | FRAX/USDT | SELL | 9x | 0.3474 | ONAYLANDI | AÇIK | - |
 
 _Not: Bir günlük sonuç istatistiksel olarak çok küçük bir örnektir; şansla da yüksek/düşük çıkabilir._
