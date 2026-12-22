@@ -598,3 +598,4 @@
 {"type": "close", "id": "ONDO/USDT-20261222103750", "symbol": "ONDO/USDT", "action": "BUY", "fill": 0.152, "reason": "STOP", "pnl": -1.5879, "ts": "2026-12-22T11:47:30.335595+00:00"}
 {"type": "open", "id": "HOME/USDT-20261222114733", "symbol": "HOME/USDT", "action": "SELL", "qty": 1285.0, "fill": 0.006291, "margin": 0.81, "lev": 10, "ts": "2026-12-22T11:47:39.085841+00:00"}
 {"type": "open", "id": "WLD/USDT-20261222114733", "symbol": "WLD/USDT", "action": "BUY", "qty": 84.0, "fill": 0.2539, "margin": 2.36, "lev": 9, "ts": "2026-12-22T11:47:40.453873+00:00"}
+{"type": "open", "id": "ONDO/USDT-20261222114854", "symbol": "ONDO/USDT", "action": "BUY", "qty": 100.0, "fill": 0.1549, "margin": 1.55, "lev": 10, "ts": "2026-12-22T11:48:58.292371+00:00"}
