@@ -515,3 +515,5 @@
 {"type": "open", "id": "HOME/USDT-20261222062308", "symbol": "HOME/USDT", "action": "SELL", "qty": 10968.0, "fill": 0.006576, "margin": 7.2, "lev": 10, "ts": "2026-12-22T06:23:14.974531+00:00"}
 {"type": "open", "id": "TRX/USDT-20261222062308", "symbol": "TRX/USDT", "action": "SELL", "qty": 258.0, "fill": 0.27776, "margin": 7.2, "lev": 10, "ts": "2026-12-22T06:23:16.264590+00:00"}
 {"type": "close", "id": "HOME/USDT-20261222062308", "symbol": "HOME/USDT", "action": "SELL", "fill": 0.006751, "reason": "STOP", "pnl": -1.9925, "ts": "2026-12-22T06:28:05.825717+00:00"}
+{"type": "skip", "id": "ANTB/USDT-20261222063039", "symbol": "ANTB/USDT", "why": "Binance demo 400: {\"code\":-1121,\"msg\":\"Invalid symbol.\"}", "ts": "2026-12-22T06:30:44.089323+00:00"}
+{"type": "open", "id": "STRK/USDT-20261222063039", "symbol": "STRK/USDT", "action": "SELL", "qty": 591.6, "fill": 0.0479, "margin": 2.84, "lev": 10, "ts": "2026-12-22T06:30:45.342900+00:00"}
