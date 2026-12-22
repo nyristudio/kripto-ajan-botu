@@ -674,3 +674,5 @@
 {"type": "close", "id": "ZEC/USDT-20261222103750", "symbol": "ZEC/USDT", "action": "SELL", "fill": 609.28, "reason": "SÜRE DOLDU (4s)", "pnl": 0.6231, "ts": "2026-12-22T14:45:37.792420+00:00"}
 {"type": "skip", "id": "ANTB/USDT-20261222144545", "symbol": "ANTB/USDT", "why": "Binance demo 400: {\"code\":-1121,\"msg\":\"Invalid symbol.\"}", "ts": "2026-12-22T14:45:52.428613+00:00"}
 {"type": "open", "id": "UNI/USDT-20261222144545", "symbol": "UNI/USDT", "action": "SELL", "qty": 19.0, "fill": 4.223, "margin": 8.38, "lev": 10, "ts": "2026-12-22T14:45:53.587493+00:00"}
+{"type": "close", "id": "BTC/USDT-20261222140050", "symbol": "BTC/USDT", "action": "BUY", "fill": 45488.7, "reason": "HEDEF", "pnl": 1.0553, "ts": "2026-12-22T15:15:35.666147+00:00"}
+{"type": "open", "id": "BTC/USDT-20261222151542", "symbol": "BTC/USDT", "action": "BUY", "qty": 0.004, "fill": 45491.6, "margin": 18.5, "lev": 10, "ts": "2026-12-22T15:15:49.704819+00:00"}
