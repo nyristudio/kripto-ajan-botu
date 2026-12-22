@@ -699,3 +699,5 @@
 {"type": "open", "id": "TRX/USDT-20261222161824", "symbol": "TRX/USDT", "action": "BUY", "qty": 216.0, "fill": 0.27909, "margin": 6.04, "lev": 10, "ts": "2026-12-22T16:18:36.066847+00:00"}
 {"type": "open", "id": "INIT/USDT-20261222161824", "symbol": "INIT/USDT", "action": "BUY", "qty": 231.0, "fill": 0.2005, "margin": 6.04, "lev": 10, "ts": "2026-12-22T16:18:37.147831+00:00"}
 {"type": "open", "id": "BTC/USDT-20261222162057", "symbol": "BTC/USDT", "action": "BUY", "qty": 0.0014, "fill": 45377.5, "margin": 6.76, "lev": 10, "ts": "2026-12-22T16:21:02.182472+00:00"}
+{"type": "close", "id": "HOME/USDT-20261222161824", "symbol": "HOME/USDT", "action": "SELL", "fill": 0.006702, "reason": "STOP", "pnl": -0.6539, "ts": "2026-12-22T16:29:02.567201+00:00"}
+{"type": "open", "id": "WLD/USDT-20261222162904", "symbol": "WLD/USDT", "action": "SELL", "qty": 145.0, "fill": 0.2377, "margin": 3.45, "lev": 10, "ts": "2026-12-22T16:29:08.847813+00:00"}
