@@ -807,3 +807,4 @@
 {"type": "open", "id": "ONDO/USDT-20261222222340", "symbol": "ONDO/USDT", "action": "BUY", "qty": 1640.0, "fill": 0.1605, "margin": 26.33, "lev": 10, "ts": "2026-12-22T22:23:52.012131+00:00"}
 {"type": "close", "id": "STRK/USDT-20261222215245", "symbol": "STRK/USDT", "action": "BUY", "fill": 0.0543, "reason": "STOP", "pnl": -4.8641, "ts": "2026-12-22T22:29:59.482918+00:00"}
 {"type": "open", "id": "STRK/USDT-20261222223001", "symbol": "STRK/USDT", "action": "BUY", "qty": 4592.9, "fill": 0.0544, "margin": 24.99, "lev": 10, "ts": "2026-12-22T22:30:14.322650+00:00"}
+{"type": "open", "id": "INIT/USDT-20261222223121", "symbol": "INIT/USDT", "action": "BUY", "qty": 37.0, "fill": 0.1816, "margin": 1.06, "lev": 9, "ts": "2026-12-22T22:31:32.042285+00:00"}
