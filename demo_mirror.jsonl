@@ -534,3 +534,8 @@
 {"type": "open", "id": "ENA/USDT-20261222080022", "symbol": "ENA/USDT", "action": "SELL", "qty": 436.0, "fill": 0.1186, "margin": 5.18, "lev": 10, "ts": "2026-12-22T08:00:27.450412+00:00"}
 {"type": "close", "id": "ONDO/USDT-20261222072949", "symbol": "ONDO/USDT", "action": "SELL", "fill": 0.1553, "reason": "STOP", "pnl": -3.6835, "ts": "2026-12-22T08:02:45.475049+00:00"}
 {"type": "open", "id": "BTC/USDT-20261222081005", "symbol": "BTC/USDT", "action": "BUY", "qty": 0.0033, "fill": 44883.7, "margin": 15.01, "lev": 10, "ts": "2026-12-22T08:10:10.540533+00:00"}
+{"type": "close", "id": "ZEC/USDT-20261222042818", "symbol": "ZEC/USDT", "action": "SELL", "fill": 603.15414, "reason": "SÜRE DOLDU (4s)", "pnl": 4.1922, "ts": "2026-12-22T08:30:03.753301+00:00"}
+{"type": "open", "id": "ZEC/USDT-20261222083011", "symbol": "ZEC/USDT", "action": "SELL", "qty": 0.097, "fill": 603.13, "margin": 5.86, "lev": 10, "ts": "2026-12-22T08:30:18.274496+00:00"}
+{"type": "open", "id": "INIT/USDT-20261222083011", "symbol": "INIT/USDT", "action": "SELL", "qty": 263.0, "fill": 0.1472, "margin": 5.86, "lev": 10, "ts": "2026-12-22T08:30:19.541826+00:00"}
+{"type": "open", "id": "TRX/USDT-20261222083011", "symbol": "TRX/USDT", "action": "SELL", "qty": 211.0, "fill": 0.27743, "margin": 5.86, "lev": 10, "ts": "2026-12-22T08:30:20.804651+00:00"}
+{"type": "open", "id": "ADA/USDT-20261222083011", "symbol": "ADA/USDT", "action": "SELL", "qty": 473.0, "fill": 0.1238, "margin": 5.86, "lev": 10, "ts": "2026-12-22T08:30:21.994326+00:00"}
