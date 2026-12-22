@@ -1,12 +1,12 @@
-# Kripto demo hesabı — 22.12.2026 15:23
+# Kripto demo hesabı — 22.12.2026 15:31
 
-## 💰 200$ → 97.26$ (-102.74$, %-51.4)
+## 💰 200$ → 95.61$ (-104.39$, %-52.2)
 
-- **Bugün: -65.29$**
-- Kapanan işlemler (290 adet; Binance'e göre 154 kârlı, 208 zararlı kapanış): **-107.21$** (komisyon dahil)
-- Açık pozisyonlar (18 adet, şu an kapatılsa): **+4.47$**
-- Kasa: 92.79$ · pozisyonlarda: 145.52$ · boş: 0.00$
-- Binance demo hesabındaki gerçek bakiye: 4,735.33 USDT · açık pozisyon 18
+- **Bugün: -66.94$**
+- Kapanan işlemler (291 adet; Binance'e göre 154 kârlı, 209 zararlı kapanış): **-107.24$** (komisyon dahil)
+- Açık pozisyonlar (18 adet, şu an kapatılsa): **+2.84$**
+- Kasa: 92.76$ · pozisyonlarda: 145.35$ · boş: 0.00$
+- Binance demo hesabındaki gerçek bakiye: 4,735.30 USDT · açık pozisyon 18
 
 _Rakamlar Binance demo hesabının kendi kayıtlarından (gerçekleşen kâr/zarar, komisyon, fonlama) alınır._
 _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a göre küçültülür (×0.0435). İşlemler Binance demo hesabında gerçek emirle açılıp kapanır._
@@ -14,28 +14,29 @@ _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a gö
 ## Açık (demo hesapta)
 | Coin | Yön | Yatırılan | İşlem büyüklüğü | Giriş | K/Z |
 |---|---|---|---|---|---|
-| BTC | LONG 10x | 39.24$ | 390$ | 45390.5 | -0.02$ |
-| STRK | SHORT 10x | 18.88$ | 189$ | 0.0476 | +7.07$ |
-| BNB | SHORT 10x | 2.30$ | 22$ | 444.98 | +0.08$ |
-| HYPE | SHORT 10x | 1.97$ | 19$ | 66.071 | +0.06$ |
-| ETH | SHORT 10x | 5.57$ | 55$ | 1474.37 | +0.10$ |
-| SOL | SHORT 10x | 5.15$ | 51$ | 57.82 | +0.42$ |
-| ZEC | SHORT 10x | 5.15$ | 51$ | 617.34 | +0.20$ |
-| XRP | SHORT 10x | 6.00$ | 60$ | 0.7512 | +0.56$ |
-| NEAR | SHORT 10x | 6.25$ | 62$ | 2.143 | +0.87$ |
-| DOGE | SHORT 10x | 6.00$ | 60$ | 0.04786 | +0.42$ |
-| SUI | SHORT 10x | 5.15$ | 51$ | 0.5596 | +0.36$ |
-| INIT | SHORT 9x | 5.10$ | 29$ | 0.1465 | -5.62$ |
-| HOME | SHORT 10x | 0.81$ | 8$ | 0.006291 | +0.11$ |
-| ONDO | LONG 10x | 1.55$ | 15$ | 0.1549 | -0.16$ |
-| TRX | LONG 10x | 9.47$ | 95$ | 0.27846 | +0.19$ |
-| UNI | SHORT 10x | 9.47$ | 93$ | 4.218 | -0.24$ |
-| ADA | SHORT 10x | 9.47$ | 95$ | 0.1247 | +0.15$ |
-| ENA | SHORT 10x | 7.99$ | 80$ | 0.1176 | -0.08$ |
+| BTC | LONG 10x | 39.24$ | 390$ | 45390.5 | +0.04$ |
+| STRK | SHORT 10x | 18.88$ | 189$ | 0.0476 | +6.75$ |
+| BNB | SHORT 10x | 2.30$ | 22$ | 444.98 | +0.06$ |
+| HYPE | SHORT 10x | 1.97$ | 19$ | 66.071 | +0.08$ |
+| ETH | SHORT 10x | 5.57$ | 55$ | 1474.37 | +0.12$ |
+| SOL | SHORT 10x | 5.15$ | 51$ | 57.82 | +0.37$ |
+| ZEC | SHORT 10x | 5.15$ | 51$ | 617.34 | +0.14$ |
+| XRP | SHORT 10x | 6.00$ | 60$ | 0.7512 | +0.49$ |
+| NEAR | SHORT 10x | 6.25$ | 62$ | 2.143 | +0.75$ |
+| DOGE | SHORT 10x | 6.00$ | 60$ | 0.04786 | +0.35$ |
+| SUI | SHORT 10x | 5.15$ | 51$ | 0.5596 | +0.31$ |
+| INIT | SHORT 9x | 5.10$ | 29$ | 0.1465 | -6.40$ |
+| ONDO | LONG 10x | 1.55$ | 15$ | 0.1549 | -0.22$ |
+| TRX | LONG 10x | 9.47$ | 95$ | 0.27846 | +0.17$ |
+| UNI | SHORT 10x | 9.47$ | 93$ | 4.218 | -0.41$ |
+| ADA | SHORT 10x | 9.47$ | 95$ | 0.1247 | +0.14$ |
+| ENA | SHORT 10x | 7.99$ | 80$ | 0.1176 | +0.10$ |
+| HOME | SHORT 10x | 0.64$ | 6$ | 0.006311 | -0.00$ |
 
 ## Son kapananlar
 | Saat | Coin | Yön | Sebep | K/Z |
 |---|---|---|---|---|
+| 22.12 15:30 | HOME | SHORT | STOP | -0.03$ |
 | 22.12 15:04 | WLD | LONG | STOP | -0.61$ |
 | 22.12 15:04 | ENA | SHORT | HEDEF | +1.01$ |
 | 22.12 14:57 | UNI | SHORT | HEDEF | +3.49$ |
@@ -50,6 +51,5 @@ _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a gö
 | 22.12 13:00 | HOME | SHORT | STOP | -1.35$ |
 | 22.12 12:58 | HOME | SHORT | STOP | -4.75$ |
 | 22.12 12:47 | HOME | SHORT | STOP | -3.28$ |
-| 22.12 12:46 | HOME | SHORT | HEDEF | +6.21$ |
 
 Demo'da açılamayanlar (son 5): ANTB (Binance demo 400: {"code":-1121,"msg":"Invalid symbol."}); BTC (işlem çok küçük (en az 50$ işlem büyüklüğü gerekiyor)); ANTB (Binance demo 400: {"code":-1121,"msg":"Invalid symbol."}); ANTB (Binance demo 400: {"code":-1121,"msg":"Invalid symbol."}); ANTB (Binance demo 400: {"code":-1121,"msg":"Invalid symbol."})
