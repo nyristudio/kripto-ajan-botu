@@ -1,10 +1,10 @@
-# Kripto demo hesabı — 22.12.2026 09:34
+# Kripto demo hesabı — 22.12.2026 09:36
 
-## 💰 200$ → 133.19$ (-66.81$, %-33.4)
+## 💰 200$ → 133.61$ (-66.39$, %-33.2)
 
-- **Bugün: -29.36$**
+- **Bugün: -28.94$**
 - Kapanan işlemler (248 adet; Binance'e göre 141 kârlı, 174 zararlı kapanış): **-73.24$** (komisyon dahil)
-- Açık pozisyonlar (15 adet, şu an kapatılsa): **+6.43$**
+- Açık pozisyonlar (15 adet, şu an kapatılsa): **+6.85$**
 - Kasa: 126.76$ · pozisyonlarda: 164.29$ · boş: 0.00$
 - Binance demo hesabındaki gerçek bakiye: 4,769.30 USDT · açık pozisyon 15
 
@@ -14,21 +14,21 @@ _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a gö
 ## Açık (demo hesapta)
 | Coin | Yön | Yatırılan | İşlem büyüklüğü | Giriş | K/Z |
 |---|---|---|---|---|---|
-| ZEC | SHORT 12x | 19.66$ | 236$ | 614.62 | +4.38$ |
-| NEAR | SHORT 10x | 5.16$ | 51$ | 2.113 | +0.27$ |
-| ONDO | SHORT 9x | 20.15$ | 180$ | 0.1496 | +0.60$ |
-| HYPE | SHORT 10x | 20.15$ | 201$ | 64.137 | +0.81$ |
-| ENA | SHORT 10x | 5.92$ | 59$ | 0.1174 | -0.21$ |
-| DOGE | SHORT 10x | 8.49$ | 85$ | 0.04713 | +0.00$ |
-| INIT | SHORT 9x | 3.00$ | 13$ | 0.1176 | -0.33$ |
+| ZEC | SHORT 12x | 19.66$ | 236$ | 614.62 | +3.67$ |
+| NEAR | SHORT 10x | 5.16$ | 51$ | 2.113 | +0.25$ |
+| ONDO | SHORT 9x | 20.15$ | 180$ | 0.1496 | +1.05$ |
+| HYPE | SHORT 10x | 20.15$ | 201$ | 64.137 | +0.84$ |
+| ENA | SHORT 10x | 5.92$ | 59$ | 0.1174 | -0.25$ |
+| DOGE | SHORT 10x | 8.49$ | 85$ | 0.04713 | +0.05$ |
+| INIT | SHORT 9x | 3.00$ | 13$ | 0.1176 | -0.03$ |
 | ETH | LONG 10x | 11.47$ | 114$ | 1457.83 | +0.15$ |
-| SOL | LONG 10x | 10.38$ | 104$ | 56.6553 | +0.40$ |
-| XRP | LONG 10x | 10.38$ | 104$ | 0.7409 | -0.14$ |
-| BNB | LONG 10x | 10.38$ | 101$ | 437.78 | +0.24$ |
-| UNI | LONG 10x | 10.38$ | 101$ | 4.1995 | -0.13$ |
-| SUI | SHORT 10x | 18.73$ | 187$ | 0.5514 | +0.20$ |
-| TRX | SHORT 10x | 7.20$ | 72$ | 0.27776 | +0.04$ |
-| STRK | SHORT 10x | 2.84$ | 28$ | 0.0479 | +0.15$ |
+| SOL | LONG 10x | 10.38$ | 104$ | 56.6553 | +0.42$ |
+| XRP | LONG 10x | 10.38$ | 104$ | 0.7409 | -0.01$ |
+| BNB | LONG 10x | 10.38$ | 101$ | 437.78 | +0.23$ |
+| UNI | LONG 10x | 10.38$ | 101$ | 4.1995 | -0.15$ |
+| SUI | SHORT 10x | 18.73$ | 187$ | 0.5514 | +0.32$ |
+| TRX | SHORT 10x | 7.20$ | 72$ | 0.27776 | +0.08$ |
+| STRK | SHORT 10x | 2.84$ | 28$ | 0.0479 | +0.24$ |
 
 ## Son kapananlar
 | Saat | Coin | Yön | Sebep | K/Z |
