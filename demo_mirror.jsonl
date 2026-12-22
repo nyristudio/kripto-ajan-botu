@@ -489,3 +489,9 @@
 {"type": "close", "id": "INIT/USDT-20261222051548", "symbol": "INIT/USDT", "action": "SELL", "fill": 0.1428, "reason": "STOP", "pnl": 0.7787, "ts": "2026-12-22T05:25:32.458612+00:00"}
 {"type": "open", "id": "INIT/USDT-20261222052532", "symbol": "INIT/USDT", "action": "SELL", "qty": 373.0, "fill": 0.1417, "margin": 9.78, "lev": 9, "ts": "2026-12-22T05:25:41.167692+00:00"}
 {"type": "close", "id": "BTC/USDT-20261222023403", "symbol": "BTC/USDT", "action": "BUY", "fill": 45322.74, "reason": "STOP", "pnl": -0.4139, "ts": "2026-12-22T05:26:43.703376+00:00"}
+{"type": "close", "id": "ONDO/USDT-20261222033046", "symbol": "ONDO/USDT", "action": "SELL", "fill": 0.1499, "reason": "HEDEF", "pnl": 6.8446, "ts": "2026-12-22T05:36:21.990976+00:00"}
+{"type": "close", "id": "ENA/USDT-20261222044402", "symbol": "ENA/USDT", "action": "SELL", "fill": 0.1175, "reason": "HEDEF", "pnl": 1.2008, "ts": "2026-12-22T05:36:24.786392+00:00"}
+{"type": "close", "id": "HYPE/USDT-20261222051548", "symbol": "HYPE/USDT", "action": "SELL", "fill": 64.265, "reason": "HEDEF", "pnl": 1.0574, "ts": "2026-12-22T05:36:26.262622+00:00"}
+{"type": "open", "id": "ONDO/USDT-20261222053627", "symbol": "ONDO/USDT", "action": "SELL", "qty": 1206.0, "fill": 0.1496, "margin": 20.15, "lev": 9, "ts": "2026-12-22T05:36:36.387756+00:00"}
+{"type": "open", "id": "HYPE/USDT-20261222053627", "symbol": "HYPE/USDT", "action": "SELL", "qty": 3.14, "fill": 64.137, "margin": 20.15, "lev": 10, "ts": "2026-12-22T05:36:37.445051+00:00"}
+{"type": "open", "id": "ENA/USDT-20261222053627", "symbol": "ENA/USDT", "action": "SELL", "qty": 503.0, "fill": 0.1174, "margin": 5.92, "lev": 10, "ts": "2026-12-22T05:36:38.458747+00:00"}
