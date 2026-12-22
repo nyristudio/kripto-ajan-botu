@@ -436,3 +436,11 @@
 {"type": "close", "id": "TRX/USDT-20261222011350", "symbol": "TRX/USDT", "action": "SELL", "fill": 0.27788, "reason": "STOP", "pnl": -0.0701, "ts": "2026-12-22T02:24:18.438783+00:00"}
 {"type": "close", "id": "ENA/USDT-20261222010107", "symbol": "ENA/USDT", "action": "SELL", "fill": 0.1213, "reason": "STOP", "pnl": -0.247, "ts": "2026-12-22T02:27:54.910724+00:00"}
 {"type": "close", "id": "DOGE/USDT-20261222010636", "symbol": "DOGE/USDT", "action": "SELL", "fill": 0.04762, "reason": "STOP", "pnl": -1.1422, "ts": "2026-12-22T02:27:56.473271+00:00"}
+{"type": "close", "id": "ZEC/USDT-20261221233901", "symbol": "ZEC/USDT", "action": "SELL", "fill": 613.36, "reason": "STOP", "pnl": -1.3214, "ts": "2026-12-22T02:33:55.185280+00:00"}
+{"type": "close", "id": "NEAR/USDT-20261222010636", "symbol": "NEAR/USDT", "action": "SELL", "fill": 2.161, "reason": "STOP", "pnl": -0.1165, "ts": "2026-12-22T02:33:58.095091+00:00"}
+{"type": "close", "id": "ETH/USDT-20261222011507", "symbol": "ETH/USDT", "action": "BUY", "fill": 1495.09979, "reason": "HEDEF", "pnl": 2.42, "ts": "2026-12-22T02:33:59.652949+00:00"}
+{"type": "close", "id": "HOME/USDT-20261222021823", "symbol": "HOME/USDT", "action": "SELL", "fill": 0.005953, "reason": "HEDEF", "pnl": 0.8868, "ts": "2026-12-22T02:34:03.050766+00:00"}
+{"type": "open", "id": "BTC/USDT-20261222023403", "symbol": "BTC/USDT", "action": "BUY", "qty": 0.0045, "fill": 45373.9, "margin": 20.53, "lev": 10, "ts": "2026-12-22T02:34:11.962937+00:00"}
+{"type": "open", "id": "ETH/USDT-20261222023403", "symbol": "ETH/USDT", "action": "BUY", "qty": 0.116, "fill": 1497.02, "margin": 17.48, "lev": 10, "ts": "2026-12-22T02:34:13.034515+00:00"}
+{"type": "open", "id": "ENA/USDT-20261222023403", "symbol": "ENA/USDT", "action": "BUY", "qty": 1480.0, "fill": 0.1216, "margin": 18.03, "lev": 10, "ts": "2026-12-22T02:34:14.204581+00:00"}
+{"type": "open", "id": "UNI/USDT-20261222023403", "symbol": "UNI/USDT", "action": "BUY", "qty": 41.0, "fill": 4.33, "margin": 18.03, "lev": 10, "ts": "2026-12-22T02:34:15.272817+00:00"}
