@@ -1,10 +1,10 @@
-# Kripto demo hesabı — 22.12.2026 09:52
+# Kripto demo hesabı — 22.12.2026 09:54
 
-## 💰 200$ → 132.24$ (-67.76$, %-33.9)
+## 💰 200$ → 130.23$ (-69.77$, %-34.9)
 
-- **Bugün: -30.30$**
+- **Bugün: -32.32$**
 - Kapanan işlemler (248 adet; Binance'e göre 141 kârlı, 174 zararlı kapanış): **-73.24$** (komisyon dahil)
-- Açık pozisyonlar (15 adet, şu an kapatılsa): **+5.48$**
+- Açık pozisyonlar (15 adet, şu an kapatılsa): **+3.47$**
 - Kasa: 126.76$ · pozisyonlarda: 164.29$ · boş: 0.00$
 - Binance demo hesabındaki gerçek bakiye: 4,769.30 USDT · açık pozisyon 15
 
@@ -14,19 +14,19 @@ _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a gö
 ## Açık (demo hesapta)
 | Coin | Yön | Yatırılan | İşlem büyüklüğü | Giriş | K/Z |
 |---|---|---|---|---|---|
-| ZEC | SHORT 12x | 19.66$ | 236$ | 614.62 | +4.00$ |
-| NEAR | SHORT 10x | 5.16$ | 51$ | 2.113 | +0.37$ |
-| ONDO | SHORT 9x | 20.15$ | 180$ | 0.1496 | +0.00$ |
-| HYPE | SHORT 10x | 20.15$ | 201$ | 64.137 | +1.31$ |
-| ENA | SHORT 10x | 5.92$ | 59$ | 0.1174 | -0.10$ |
-| DOGE | SHORT 10x | 8.49$ | 85$ | 0.04713 | +0.60$ |
-| INIT | SHORT 9x | 3.00$ | 13$ | 0.1176 | -0.17$ |
-| ETH | LONG 10x | 11.47$ | 114$ | 1457.83 | -0.53$ |
-| SOL | LONG 10x | 10.38$ | 104$ | 56.6553 | +0.04$ |
-| XRP | LONG 10x | 10.38$ | 104$ | 0.7409 | -0.33$ |
-| BNB | LONG 10x | 10.38$ | 101$ | 437.78 | -0.28$ |
+| ZEC | SHORT 12x | 19.66$ | 236$ | 614.62 | +3.83$ |
+| NEAR | SHORT 10x | 5.16$ | 51$ | 2.113 | +0.40$ |
+| ONDO | SHORT 9x | 20.15$ | 180$ | 0.1496 | -1.33$ |
+| HYPE | SHORT 10x | 20.15$ | 201$ | 64.137 | +1.10$ |
+| ENA | SHORT 10x | 5.92$ | 59$ | 0.1174 | -0.15$ |
+| DOGE | SHORT 10x | 8.49$ | 85$ | 0.04713 | +0.57$ |
+| INIT | SHORT 9x | 3.00$ | 13$ | 0.1176 | -0.48$ |
+| ETH | LONG 10x | 11.47$ | 114$ | 1457.83 | -0.41$ |
+| SOL | LONG 10x | 10.38$ | 104$ | 56.6553 | +0.06$ |
+| XRP | LONG 10x | 10.38$ | 104$ | 0.7409 | -0.26$ |
+| BNB | LONG 10x | 10.38$ | 101$ | 437.78 | -0.23$ |
 | UNI | LONG 10x | 10.38$ | 101$ | 4.1995 | -0.59$ |
-| SUI | SHORT 10x | 18.73$ | 187$ | 0.5514 | +0.99$ |
+| SUI | SHORT 10x | 18.73$ | 187$ | 0.5514 | +0.78$ |
 | TRX | SHORT 10x | 7.20$ | 72$ | 0.27776 | +0.11$ |
 | STRK | SHORT 10x | 2.84$ | 28$ | 0.0479 | +0.06$ |
 
