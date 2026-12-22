@@ -803,3 +803,5 @@
 {"type": "open", "id": "WLD/USDT-20261222220842", "symbol": "WLD/USDT", "action": "SELL", "qty": 224.0, "fill": 0.2493, "margin": 5.6, "lev": 10, "ts": "2026-12-22T22:08:54.445969+00:00"}
 {"type": "open", "id": "HOME/USDT-20261222221733", "symbol": "HOME/USDT", "action": "BUY", "qty": 7249.0, "fill": 0.007293, "margin": 5.28, "lev": 10, "ts": "2026-12-22T22:17:45.913888+00:00"}
 {"type": "close", "id": "NEAR/USDT-20261222212159", "symbol": "NEAR/USDT", "action": "SELL", "fill": 2.276, "reason": "STOP", "pnl": -4.02, "ts": "2026-12-22T22:21:05.282177+00:00"}
+{"type": "close", "id": "ONDO/USDT-20261222203048", "symbol": "ONDO/USDT", "action": "SELL", "fill": 0.1599, "reason": "STOP", "pnl": -2.48, "ts": "2026-12-22T22:23:38.290386+00:00"}
+{"type": "open", "id": "ONDO/USDT-20261222222340", "symbol": "ONDO/USDT", "action": "BUY", "qty": 1640.0, "fill": 0.1605, "margin": 26.33, "lev": 10, "ts": "2026-12-22T22:23:52.012131+00:00"}
