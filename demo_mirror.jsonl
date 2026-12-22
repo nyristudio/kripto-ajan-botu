@@ -749,3 +749,7 @@
 {"type": "open", "id": "DOGE/USDT-20261222195955", "symbol": "DOGE/USDT", "action": "SELL", "qty": 2111.0, "fill": 0.04822, "margin": 10.23, "lev": 10, "ts": "2026-12-22T20:00:15.662516+00:00"}
 {"type": "close", "id": "ZEC/USDT-20261222195955", "symbol": "ZEC/USDT", "action": "SELL", "fill": 671.92, "reason": "STOP", "pnl": -2.5556, "ts": "2026-12-22T20:01:27.555648+00:00"}
 {"type": "open", "id": "ZEC/USDT-20261222200129", "symbol": "ZEC/USDT", "action": "SELL", "qty": 0.125, "fill": 668.38, "margin": 9.36, "lev": 9, "ts": "2026-12-22T20:01:37.013679+00:00"}
+{"type": "close", "id": "ZEC/USDT-20261222200129", "symbol": "ZEC/USDT", "action": "SELL", "fill": 673.09, "reason": "STOP", "pnl": -0.6642, "ts": "2026-12-22T20:03:56.754727+00:00"}
+{"type": "open", "id": "ZEC/USDT-20261222200356", "symbol": "ZEC/USDT", "action": "SELL", "qty": 0.161, "fill": 671.99, "margin": 10.85, "lev": 10, "ts": "2026-12-22T20:04:04.800178+00:00"}
+{"type": "open", "id": "ONDO/USDT-20261222200356", "symbol": "ONDO/USDT", "action": "SELL", "qty": 603.0, "fill": 0.1549, "margin": 9.36, "lev": 10, "ts": "2026-12-22T20:04:06.006145+00:00"}
+{"type": "skip", "id": "ANTB/USDT-20261222200356", "symbol": "ANTB/USDT", "why": "Binance demo 400: {\"code\":-1121,\"msg\":\"Invalid symbol.\"}", "ts": "2026-12-22T20:04:06.219805+00:00"}
