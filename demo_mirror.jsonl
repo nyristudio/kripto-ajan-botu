@@ -565,3 +565,5 @@
 {"type": "close", "id": "SOL/USDT-20261222060133", "symbol": "SOL/USDT", "action": "BUY", "fill": 57.69, "reason": "HEDEF", "pnl": 1.7994, "ts": "2026-12-22T09:22:56.246290+00:00"}
 {"type": "close", "id": "UNI/USDT-20261222060133", "symbol": "UNI/USDT", "action": "BUY", "fill": 4.288, "reason": "HEDEF", "pnl": 2.0324, "ts": "2026-12-22T09:22:58.206438+00:00"}
 {"type": "open", "id": "UNI/USDT-20261222092301", "symbol": "UNI/USDT", "action": "SELL", "qty": 57.0, "fill": 4.288, "margin": 24.79, "lev": 10, "ts": "2026-12-22T09:23:08.847110+00:00"}
+{"type": "close", "id": "HYPE/USDT-20261222091509", "symbol": "HYPE/USDT", "action": "SELL", "fill": 65.485, "reason": "STOP", "pnl": -0.1887, "ts": "2026-12-22T09:32:57.398191+00:00"}
+{"type": "open", "id": "HYPE/USDT-20261222093257", "symbol": "HYPE/USDT", "action": "SELL", "qty": 0.31, "fill": 65.493, "margin": 2.1, "lev": 10, "ts": "2026-12-22T09:33:03.767867+00:00"}
