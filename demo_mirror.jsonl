@@ -417,3 +417,5 @@
 {"type": "close", "id": "NEAR/USDT-20261221210259", "symbol": "NEAR/USDT", "action": "SELL", "fill": 2.15, "reason": "SÜRE DOLDU (4s)", "pnl": 1.2524, "ts": "2026-12-22T01:06:32.278052+00:00"}
 {"type": "open", "id": "DOGE/USDT-20261222010636", "symbol": "DOGE/USDT", "action": "SELL", "qty": 3333.0, "fill": 0.04732, "margin": 15.79, "lev": 10, "ts": "2026-12-22T01:06:42.897735+00:00"}
 {"type": "open", "id": "NEAR/USDT-20261222010636", "symbol": "NEAR/USDT", "action": "SELL", "qty": 9.0, "fill": 2.15, "margin": 2.09, "lev": 10, "ts": "2026-12-22T01:06:43.998946+00:00"}
+{"type": "close", "id": "FRAX/USDT-20261221233901", "symbol": "FRAX/USDT", "action": "SELL", "fill": 0.3384, "reason": "HEDEF", "pnl": 1.6432, "ts": "2026-12-22T01:10:10.140486+00:00"}
+{"type": "open", "id": "UNI/USDT-20261222011013", "symbol": "UNI/USDT", "action": "SELL", "qty": 13.0, "fill": 4.266, "margin": 5.96, "lev": 10, "ts": "2026-12-22T01:10:19.209824+00:00"}
