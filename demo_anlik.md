@@ -1,10 +1,10 @@
-# Kripto demo hesabı — 22.12.2026 04:10
+# Kripto demo hesabı — 22.12.2026 04:12
 
-## 💰 200$ → 153.54$ (-46.46$, %-23.2)
+## 💰 200$ → 152.32$ (-47.68$, %-23.8)
 
-- **Bugün: -9.01$**
+- **Bugün: -10.23$**
 - Kapanan işlemler (202 adet; Binance'e göre 125 kârlı, 132 zararlı kapanış): **-53.78$** (komisyon dahil)
-- Açık pozisyonlar (12 adet, şu an kapatılsa): **+7.32$**
+- Açık pozisyonlar (12 adet, şu an kapatılsa): **+6.10$**
 - Kasa: 146.22$ · pozisyonlarda: 135.31$ · boş: 10.91$
 - Binance demo hesabındaki gerçek bakiye: 4,788.78 USDT · açık pozisyon 12
 
@@ -14,18 +14,18 @@ _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a gö
 ## Açık (demo hesapta)
 | Coin | Yön | Yatırılan | İşlem büyüklüğü | Giriş | K/Z |
 |---|---|---|---|---|---|
-| SOL | SHORT 10x | 43.50$ | 433$ | 57.93 | +2.61$ |
-| SUI | SHORT 10x | 17.97$ | 180$ | 0.5595 | +1.70$ |
-| ZEC | SHORT 10x | 18.40$ | 183$ | 609.52 | +0.93$ |
-| XRP | SHORT 10x | 5.05$ | 50$ | 0.7539 | +0.28$ |
-| BNB | SHORT 10x | 1.95$ | 18$ | 441.45 | +0.07$ |
-| HYPE | SHORT 20x | 7.62$ | 152$ | 65.096 | +1.92$ |
-| INIT | SHORT 9x | 1.37$ | 10$ | 0.1876 | +0.28$ |
-| STRK | SHORT 10x | 12.68$ | 127$ | 0.0481757 | -0.52$ |
-| ENA | SHORT 10x | 2.93$ | 29$ | 0.1204 | +0.00$ |
-| DOGE | SHORT 10x | 15.79$ | 158$ | 0.04732 | +0.03$ |
-| NEAR | SHORT 10x | 2.09$ | 19$ | 2.15 | +0.01$ |
-| UNI | SHORT 10x | 5.96$ | 55$ | 4.266 | +0.00$ |
+| SOL | SHORT 10x | 43.50$ | 433$ | 57.93 | +2.17$ |
+| SUI | SHORT 10x | 17.97$ | 180$ | 0.5595 | +1.54$ |
+| ZEC | SHORT 10x | 18.40$ | 183$ | 609.52 | +1.01$ |
+| XRP | SHORT 10x | 5.05$ | 50$ | 0.7539 | +0.21$ |
+| BNB | SHORT 10x | 1.95$ | 18$ | 441.45 | +0.04$ |
+| HYPE | SHORT 20x | 7.62$ | 152$ | 65.096 | +1.59$ |
+| INIT | SHORT 9x | 1.37$ | 10$ | 0.1876 | +0.36$ |
+| STRK | SHORT 10x | 12.68$ | 127$ | 0.0481757 | -0.59$ |
+| ENA | SHORT 10x | 2.93$ | 29$ | 0.1204 | -0.02$ |
+| DOGE | SHORT 10x | 15.79$ | 158$ | 0.04732 | -0.13$ |
+| NEAR | SHORT 10x | 2.09$ | 19$ | 2.15 | -0.03$ |
+| UNI | SHORT 10x | 5.96$ | 55$ | 4.266 | -0.05$ |
 
 ## Son kapananlar
 | Saat | Coin | Yön | Sebep | K/Z |
