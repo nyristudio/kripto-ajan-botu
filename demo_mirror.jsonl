@@ -698,3 +698,4 @@
 {"type": "open", "id": "NEAR/USDT-20261222161824", "symbol": "NEAR/USDT", "action": "SELL", "qty": 54.0, "fill": 2.061, "margin": 6.67, "lev": 17, "ts": "2026-12-22T16:18:34.793327+00:00"}
 {"type": "open", "id": "TRX/USDT-20261222161824", "symbol": "TRX/USDT", "action": "BUY", "qty": 216.0, "fill": 0.27909, "margin": 6.04, "lev": 10, "ts": "2026-12-22T16:18:36.066847+00:00"}
 {"type": "open", "id": "INIT/USDT-20261222161824", "symbol": "INIT/USDT", "action": "BUY", "qty": 231.0, "fill": 0.2005, "margin": 6.04, "lev": 10, "ts": "2026-12-22T16:18:37.147831+00:00"}
+{"type": "open", "id": "BTC/USDT-20261222162057", "symbol": "BTC/USDT", "action": "BUY", "qty": 0.0014, "fill": 45377.5, "margin": 6.76, "lev": 10, "ts": "2026-12-22T16:21:02.182472+00:00"}
