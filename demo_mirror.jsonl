@@ -465,3 +465,4 @@
 {"type": "close", "id": "STRK/USDT-20261222010107", "symbol": "STRK/USDT", "action": "SELL", "fill": 0.0488, "reason": "STOP", "pnl": -1.7672, "ts": "2026-12-22T03:15:10.304375+00:00"}
 {"type": "open", "id": "ONDO/USDT-20261222033046", "symbol": "ONDO/USDT", "action": "SELL", "qty": 1280.0, "fill": 0.1554, "margin": 20.03, "lev": 10, "ts": "2026-12-22T03:30:53.072004+00:00"}
 {"type": "close", "id": "SUI/USDT-20261221233130", "symbol": "SUI/USDT", "action": "SELL", "fill": 0.5625357, "reason": "SÜRE DOLDU (4s)", "pnl": -1.1368, "ts": "2026-12-22T03:33:02.796694+00:00"}
+{"type": "close", "id": "ENA/USDT-20261222023403", "symbol": "ENA/USDT", "action": "BUY", "fill": 0.1208, "reason": "STOP", "pnl": -1.3634, "ts": "2026-12-22T03:46:49.590861+00:00"}
