@@ -1,5 +1,5 @@
 # Sinyal Doğruluk Raporu
-Oluşturulma: 2026-12-23 02:05  |  Değerlendirme süresi: 4 saat
+Oluşturulma: 2026-12-23 02:35  |  Değerlendirme süresi: 4 saat
 Takip edilen coinler: BTC, ETH, ZEC, SOL, XRP, BNB, NEAR, HYPE, HOME, DOGE, STRK, TRX, ENA, ONDO, WLD, PEPE, ANTB, ADA, BMT, UNI
 Toplam sinyal: 1443  |  Puanlanan: 1425  |  Bekleyen/açık: 18
 
@@ -2260,7 +2260,7 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 22.12 21:39 | ENA/USDT | SELL | 10x | 0.1156 | ONAYLANDI | YANLIŞ | -0.91% |
 | 22.12 21:50 | BMT/USDT | SELL | 10x | 0.01553 | ONAYLANDI | YANLIŞ | -0.77% |
 | 22.12 21:50 | UNI/USDT | SELL | 10x | 4.206 | ONAYLANDI | YANLIŞ | -0.84% |
-| 22.12 22:02 | BTC/USDT | SELL | 10x | 45296.8 | risk reddetti | YANLIŞ | +6.88% |
+| 22.12 22:02 | BTC/USDT | SELL | 10x | 45296.8 | risk reddetti | YANLIŞ | +7.07% |
 | 22.12 22:59 | ETH/USDT | BUY | 10x | 1483.17 | ONAYLANDI | DOĞRU | +1.34% |
 | 22.12 22:59 | ZEC/USDT | SELL | 10x | 657.8 | ONAYLANDI | YANLIŞ | -2.00% |
 | 22.12 22:59 | HOME/USDT | BUY | 10x | 0.00686 | ONAYLANDI | DOĞRU | +4.00% |
