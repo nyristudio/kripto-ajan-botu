@@ -527,3 +527,4 @@
 {"type": "skip", "id": "ANTB/USDT-20261222073927", "symbol": "ANTB/USDT", "why": "Binance demo 400: {\"code\":-1121,\"msg\":\"Invalid symbol.\"}", "ts": "2026-12-22T07:39:31.185113+00:00"}
 {"type": "close", "id": "INIT/USDT-20261222073328", "symbol": "INIT/USDT", "action": "SELL", "fill": 0.184, "reason": "STOP", "pnl": -1.2806, "ts": "2026-12-22T07:41:48.459796+00:00"}
 {"type": "open", "id": "INIT/USDT-20261222074258", "symbol": "INIT/USDT", "action": "SELL", "qty": 96.0, "fill": 0.1867, "margin": 2.53, "lev": 9, "ts": "2026-12-22T07:43:03.114950+00:00"}
+{"type": "close", "id": "INIT/USDT-20261222074258", "symbol": "INIT/USDT", "action": "SELL", "fill": 0.194, "reason": "STOP", "pnl": -0.7191, "ts": "2026-12-22T07:44:14.517552+00:00"}
