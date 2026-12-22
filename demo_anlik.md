@@ -1,10 +1,10 @@
-# Kripto demo hesabı — 22.12.2026 17:25
+# Kripto demo hesabı — 22.12.2026 17:27
 
-## 💰 200$ → 96.39$ (-103.61$, %-51.8)
+## 💰 200$ → 93.09$ (-106.91$, %-53.5)
 
-- **Bugün: -66.16$**
+- **Bugün: -69.46$**
 - Kapanan işlemler (319 adet; Binance'e göre 167 kârlı, 231 zararlı kapanış): **-107.53$** (komisyon dahil)
-- Açık pozisyonlar (14 adet, şu an kapatılsa): **+3.92$**
+- Açık pozisyonlar (14 adet, şu an kapatılsa): **+0.62$**
 - Kasa: 92.47$ · pozisyonlarda: 145.46$ · boş: 0.00$
 - Binance demo hesabındaki gerçek bakiye: 4,735.00 USDT · açık pozisyon 14
 
@@ -14,20 +14,20 @@ _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a gö
 ## Açık (demo hesapta)
 | Coin | Yön | Yatırılan | İşlem büyüklüğü | Giriş | K/Z |
 |---|---|---|---|---|---|
-| HYPE | SHORT 10x | 1.97$ | 19$ | 66.071 | +0.07$ |
-| ETH | SHORT 10x | 5.57$ | 55$ | 1474.37 | +0.04$ |
-| SOL | SHORT 10x | 5.15$ | 51$ | 57.82 | +0.35$ |
+| HYPE | SHORT 10x | 1.97$ | 19$ | 66.071 | +0.09$ |
+| ETH | SHORT 10x | 5.57$ | 55$ | 1474.37 | +0.06$ |
+| SOL | SHORT 10x | 5.15$ | 51$ | 57.82 | +0.38$ |
 | ZEC | SHORT 10x | 5.15$ | 51$ | 617.34 | +0.52$ |
-| TRX | LONG 10x | 9.47$ | 95$ | 0.27846 | +0.12$ |
-| ADA | SHORT 10x | 9.47$ | 95$ | 0.1247 | +0.45$ |
-| ENA | SHORT 10x | 7.99$ | 80$ | 0.1176 | +0.00$ |
-| XRP | SHORT 10x | 16.41$ | 164$ | 0.7427 | +0.09$ |
-| NEAR | SHORT 10x | 11.37$ | 113$ | 2.1001 | -0.59$ |
-| BTC | LONG 10x | 17.08$ | 167$ | 45162.7 | +0.61$ |
-| ONDO | LONG 10x | 19.36$ | 193$ | 0.1517 | +0.67$ |
-| HOME | SHORT 9x | 23.89$ | 215$ | 0.0060171 | +1.46$ |
-| STRK | SHORT 10x | 6.29$ | 63$ | 0.0462422 | +0.20$ |
-| DOGE | SHORT 10x | 6.29$ | 63$ | 0.04749 | -0.06$ |
+| TRX | LONG 10x | 9.47$ | 95$ | 0.27846 | +0.15$ |
+| ADA | SHORT 10x | 9.47$ | 95$ | 0.1247 | +0.46$ |
+| ENA | SHORT 10x | 7.99$ | 80$ | 0.1176 | +0.07$ |
+| XRP | SHORT 10x | 16.41$ | 164$ | 0.7427 | +0.20$ |
+| NEAR | SHORT 10x | 11.37$ | 113$ | 2.1001 | -0.64$ |
+| BTC | LONG 10x | 17.08$ | 167$ | 45162.7 | +0.54$ |
+| ONDO | LONG 10x | 19.36$ | 193$ | 0.1517 | +0.54$ |
+| HOME | SHORT 9x | 23.89$ | 215$ | 0.0060171 | -1.64$ |
+| STRK | SHORT 10x | 6.29$ | 63$ | 0.0462422 | -0.08$ |
+| DOGE | SHORT 10x | 6.29$ | 63$ | 0.04749 | -0.03$ |
 
 ## Son kapananlar
 | Saat | Coin | Yön | Sebep | K/Z |
