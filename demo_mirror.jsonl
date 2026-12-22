@@ -638,3 +638,5 @@
 {"type": "close", "id": "BNB/USDT-20261222091509", "symbol": "BNB/USDT", "action": "SELL", "fill": 442.36, "reason": "SÜRE DOLDU (4s)", "pnl": 0.111, "ts": "2026-12-22T13:17:14.303343+00:00"}
 {"type": "close", "id": "HOME/USDT-20261222131602", "symbol": "HOME/USDT", "action": "SELL", "fill": 0.005803, "reason": "HEDEF", "pnl": 0.8709, "ts": "2026-12-22T13:18:33.105926+00:00"}
 {"type": "open", "id": "HOME/USDT-20261222131833", "symbol": "HOME/USDT", "action": "SELL", "qty": 14062.0, "fill": 0.005797, "margin": 8.16, "lev": 10, "ts": "2026-12-22T13:18:39.320170+00:00"}
+{"type": "close", "id": "HOME/USDT-20261222131833", "symbol": "HOME/USDT", "action": "SELL", "fill": 0.005951, "reason": "STOP", "pnl": -2.2481, "ts": "2026-12-22T13:21:02.024957+00:00"}
+{"type": "open", "id": "HOME/USDT-20261222132102", "symbol": "HOME/USDT", "action": "SELL", "qty": 11712.0, "fill": 0.005952, "margin": 6.96, "lev": 10, "ts": "2026-12-22T13:21:07.697577+00:00"}
