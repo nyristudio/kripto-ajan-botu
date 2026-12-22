@@ -720,3 +720,4 @@
 {"type": "open", "id": "INIT/USDT-20261222172546", "symbol": "INIT/USDT", "action": "BUY", "qty": 605.0, "fill": 0.2006, "margin": 17.85, "lev": 9, "ts": "2026-12-22T17:25:52.291668+00:00"}
 {"type": "open", "id": "UNI/USDT-20261222172546", "symbol": "UNI/USDT", "action": "SELL", "qty": 45.0, "fill": 4.166, "margin": 18.9, "lev": 10, "ts": "2026-12-22T17:25:53.461572+00:00"}
 {"type": "close", "id": "INIT/USDT-20261222172546", "symbol": "INIT/USDT", "action": "BUY", "fill": 0.1972, "reason": "STOP", "pnl": -2.1773, "ts": "2026-12-22T17:39:45.031686+00:00"}
+{"type": "close", "id": "BMT/USDT-20261222143730", "symbol": "BMT/USDT", "action": "BUY", "fill": 0.01521, "reason": "STOP", "pnl": -1.5888, "ts": "2026-12-22T17:46:51.693365+00:00"}
