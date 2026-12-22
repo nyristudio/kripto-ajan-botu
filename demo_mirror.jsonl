@@ -542,3 +542,9 @@
 {"type": "close", "id": "LTC/USDT-20261222075800", "symbol": "LTC/USDT", "action": "SELL", "fill": 41.61, "reason": "STOP", "pnl": -0.9105, "ts": "2026-12-22T08:35:10.810157+00:00"}
 {"type": "close", "id": "INIT/USDT-20261222083011", "symbol": "INIT/USDT", "action": "SELL", "fill": 0.1601, "reason": "STOP", "pnl": -3.4331, "ts": "2026-12-22T08:35:14.338870+00:00"}
 {"type": "open", "id": "INIT/USDT-20261222083515", "symbol": "INIT/USDT", "action": "SELL", "qty": 565.0, "fill": 0.1606, "margin": 12.74, "lev": 10, "ts": "2026-12-22T08:35:21.136221+00:00"}
+{"type": "close", "id": "HYPE/USDT-20261222053627", "symbol": "HYPE/USDT", "action": "SELL", "fill": 64.52, "reason": "STOP", "pnl": -1.4046, "ts": "2026-12-22T08:37:38.215751+00:00"}
+{"type": "close", "id": "DOGE/USDT-20261222053746", "symbol": "DOGE/USDT", "action": "SELL", "fill": 0.0476, "reason": "STOP", "pnl": -0.9232, "ts": "2026-12-22T08:37:39.982289+00:00"}
+{"type": "close", "id": "BNB/USDT-20261222060133", "symbol": "BNB/USDT", "action": "BUY", "fill": 443.67, "reason": "HEDEF", "pnl": 1.2635, "ts": "2026-12-22T08:37:43.514901+00:00"}
+{"type": "close", "id": "SUI/USDT-20261222062033", "symbol": "SUI/USDT", "action": "SELL", "fill": 0.5549, "reason": "STOP", "pnl": -1.3568, "ts": "2026-12-22T08:37:45.936863+00:00"}
+{"type": "close", "id": "BTC/USDT-20261222081005", "symbol": "BTC/USDT", "action": "BUY", "fill": 45388.5, "reason": "HEDEF", "pnl": 1.5319, "ts": "2026-12-22T08:37:48.828071+00:00"}
+{"type": "open", "id": "BTC/USDT-20261222083751", "symbol": "BTC/USDT", "action": "BUY", "qty": 0.0086, "fill": 45390.5, "margin": 39.24, "lev": 10, "ts": "2026-12-22T08:37:58.808122+00:00"}
