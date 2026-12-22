@@ -425,3 +425,8 @@
 {"type": "open", "id": "ETH/USDT-20261222011507", "symbol": "ETH/USDT", "action": "BUY", "qty": 0.187, "fill": 1480.82, "margin": 27.75, "lev": 10, "ts": "2026-12-22T01:15:12.676239+00:00"}
 {"type": "close", "id": "INIT/USDT-20261222011350", "symbol": "INIT/USDT", "action": "BUY", "fill": 0.1875, "reason": "HEDEF", "pnl": 8.5465, "ts": "2026-12-22T01:45:41.446675+00:00"}
 {"type": "skip", "id": "ANTB/USDT-20261222014542", "symbol": "ANTB/USDT", "why": "Binance demo 400: {\"code\":-1121,\"msg\":\"Invalid symbol.\"}", "ts": "2026-12-22T01:45:46.048085+00:00"}
+{"type": "close", "id": "UNI/USDT-20261222011013", "symbol": "UNI/USDT", "action": "SELL", "fill": 4.29, "reason": "STOP", "pnl": -0.362, "ts": "2026-12-22T02:02:54.773082+00:00"}
+{"type": "skip", "id": "BTC/USDT-20261222020256", "symbol": "BTC/USDT", "why": "işlem çok küçük (en az 50$ işlem büyüklüğü gerekiyor)", "ts": "2026-12-22T02:03:02.029861+00:00"}
+{"type": "open", "id": "HOME/USDT-20261222020256", "symbol": "HOME/USDT", "action": "SELL", "qty": 1915.0, "fill": 0.006476, "margin": 1.37, "lev": 9, "ts": "2026-12-22T02:03:03.228641+00:00"}
+{"type": "open", "id": "INIT/USDT-20261222020256", "symbol": "INIT/USDT", "action": "SELL", "qty": 59.0, "fill": 0.1922, "margin": 1.37, "lev": 10, "ts": "2026-12-22T02:03:04.403572+00:00"}
+{"type": "open", "id": "FRAX/USDT-20261222020256", "symbol": "FRAX/USDT", "action": "SELL", "qty": 36.0, "fill": 0.3379, "margin": 1.37, "lev": 9, "ts": "2026-12-22T02:03:05.517436+00:00"}
