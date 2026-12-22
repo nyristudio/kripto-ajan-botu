@@ -577,3 +577,4 @@
 {"type": "close", "id": "HOME/USDT-20261222095848", "symbol": "HOME/USDT", "action": "SELL", "fill": 0.006675, "reason": "STOP", "pnl": -1.354, "ts": "2026-12-22T10:00:09.001011+00:00"}
 {"type": "close", "id": "ETH/USDT-20261222060133", "symbol": "ETH/USDT", "action": "BUY", "fill": 1466.63, "reason": "SÜRE DOLDU (4s)", "pnl": 0.5839, "ts": "2026-12-22T10:02:28.857254+00:00"}
 {"type": "close", "id": "XRP/USDT-20261222060133", "symbol": "XRP/USDT", "action": "BUY", "fill": 0.7466, "reason": "SÜRE DOLDU (4s)", "pnl": 0.7048, "ts": "2026-12-22T10:02:30.288676+00:00"}
+{"type": "open", "id": "XRP/USDT-20261222101314", "symbol": "XRP/USDT", "action": "SELL", "qty": 307.9, "fill": 0.7469, "margin": 23.03, "lev": 10, "ts": "2026-12-22T10:13:21.041206+00:00"}
