@@ -562,3 +562,6 @@
 {"type": "close", "id": "NEAR/USDT-20261222052306", "symbol": "NEAR/USDT", "action": "SELL", "fill": 2.13, "reason": "STOP", "pnl": -0.4538, "ts": "2026-12-22T09:12:33.897086+00:00"}
 {"type": "open", "id": "BNB/USDT-20261222091509", "symbol": "BNB/USDT", "action": "SELL", "qty": 0.05, "fill": 444.98, "margin": 2.3, "lev": 10, "ts": "2026-12-22T09:15:18.288498+00:00"}
 {"type": "open", "id": "HYPE/USDT-20261222091509", "symbol": "HYPE/USDT", "action": "SELL", "qty": 0.35, "fill": 65.011, "margin": 2.3, "lev": 10, "ts": "2026-12-22T09:15:19.605083+00:00"}
+{"type": "close", "id": "SOL/USDT-20261222060133", "symbol": "SOL/USDT", "action": "BUY", "fill": 57.69, "reason": "HEDEF", "pnl": 1.7994, "ts": "2026-12-22T09:22:56.246290+00:00"}
+{"type": "close", "id": "UNI/USDT-20261222060133", "symbol": "UNI/USDT", "action": "BUY", "fill": 4.288, "reason": "HEDEF", "pnl": 2.0324, "ts": "2026-12-22T09:22:58.206438+00:00"}
+{"type": "open", "id": "UNI/USDT-20261222092301", "symbol": "UNI/USDT", "action": "SELL", "qty": 57.0, "fill": 4.288, "margin": 24.79, "lev": 10, "ts": "2026-12-22T09:23:08.847110+00:00"}
