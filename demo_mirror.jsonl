@@ -514,3 +514,4 @@
 {"type": "close", "id": "STRK/USDT-20261222062033", "symbol": "STRK/USDT", "action": "BUY", "fill": 0.0481, "reason": "STOP", "pnl": -3.3284, "ts": "2026-12-22T06:23:07.568293+00:00"}
 {"type": "open", "id": "HOME/USDT-20261222062308", "symbol": "HOME/USDT", "action": "SELL", "qty": 10968.0, "fill": 0.006576, "margin": 7.2, "lev": 10, "ts": "2026-12-22T06:23:14.974531+00:00"}
 {"type": "open", "id": "TRX/USDT-20261222062308", "symbol": "TRX/USDT", "action": "SELL", "qty": 258.0, "fill": 0.27776, "margin": 7.2, "lev": 10, "ts": "2026-12-22T06:23:16.264590+00:00"}
+{"type": "close", "id": "HOME/USDT-20261222062308", "symbol": "HOME/USDT", "action": "SELL", "fill": 0.006751, "reason": "STOP", "pnl": -1.9925, "ts": "2026-12-22T06:28:05.825717+00:00"}
