@@ -1,12 +1,12 @@
-# Kripto demo hesabı — 22.12.2026 17:37
+# Kripto demo hesabı — 22.12.2026 17:47
 
-## 💰 200$ → 87.55$ (-112.45$, %-56.2)
+## 💰 200$ → 90.25$ (-109.75$, %-54.9)
 
-- **Bugün: -75.00$**
-- Kapanan işlemler (322 adet; Binance'e göre 168 kârlı, 233 zararlı kapanış): **-114.34$** (komisyon dahil)
-- Açık pozisyonlar (16 adet, şu an kapatılsa): **+1.89$**
-- Kasa: 85.66$ · pozisyonlarda: 144.32$ · boş: 0.00$
-- Binance demo hesabındaki gerçek bakiye: 4,728.19 USDT · açık pozisyon 16
+- **Bugün: -72.30$**
+- Kapanan işlemler (325 adet; Binance'e göre 171 kârlı, 233 zararlı kapanış): **-113.48$** (komisyon dahil)
+- Açık pozisyonlar (14 adet, şu an kapatılsa): **+3.73$**
+- Kasa: 86.52$ · pozisyonlarda: 136.83$ · boş: 0.00$
+- Binance demo hesabındaki gerçek bakiye: 4,729.06 USDT · açık pozisyon 14
 
 _Rakamlar Binance demo hesabının kendi kayıtlarından (gerçekleşen kâr/zarar, komisyon, fonlama) alınır._
 _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a göre küçültülür (×0.0435). İşlemler Binance demo hesabında gerçek emirle açılıp kapanır._
@@ -14,26 +14,27 @@ _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a gö
 ## Açık (demo hesapta)
 | Coin | Yön | Yatırılan | İşlem büyüklüğü | Giriş | K/Z |
 |---|---|---|---|---|---|
-| ETH | SHORT 10x | 5.57$ | 55$ | 1474.37 | -0.05$ |
-| SOL | SHORT 10x | 5.15$ | 51$ | 57.82 | +0.26$ |
-| ZEC | SHORT 10x | 5.15$ | 51$ | 617.34 | +0.44$ |
-| TRX | LONG 10x | 9.47$ | 95$ | 0.27846 | +0.17$ |
-| ADA | SHORT 10x | 9.47$ | 95$ | 0.1247 | +0.48$ |
-| ENA | SHORT 10x | 7.99$ | 80$ | 0.1176 | -0.17$ |
-| XRP | SHORT 10x | 16.41$ | 164$ | 0.7427 | -0.04$ |
-| NEAR | SHORT 10x | 11.37$ | 113$ | 2.1001 | -0.35$ |
-| BTC | LONG 10x | 17.08$ | 167$ | 45162.7 | +0.91$ |
-| ONDO | LONG 10x | 19.36$ | 193$ | 0.1517 | +0.23$ |
-| DOGE | SHORT 10x | 6.29$ | 63$ | 0.04749 | -0.00$ |
-| BNB | LONG 10x | 6.13$ | 58$ | 444.098 | -0.02$ |
-| HOME | SHORT 9x | 6.49$ | 58$ | 0.006147 | +0.09$ |
-| HYPE | LONG 10x | 6.13$ | 61$ | 65.845 | -0.02$ |
-| WLD | LONG 10x | 6.13$ | 61$ | 0.2433 | +0.00$ |
-| BMT | LONG 10x | 6.13$ | 61$ | 0.0156 | -0.04$ |
+| TRX | LONG 10x | 9.47$ | 95$ | 0.27846 | +0.16$ |
+| ADA | SHORT 10x | 9.47$ | 95$ | 0.1247 | +0.61$ |
+| ENA | SHORT 10x | 7.99$ | 80$ | 0.1176 | +0.21$ |
+| XRP | SHORT 10x | 16.41$ | 164$ | 0.7427 | +0.07$ |
+| NEAR | SHORT 10x | 11.37$ | 113$ | 2.1001 | +0.39$ |
+| BTC | LONG 10x | 17.08$ | 167$ | 45162.7 | +0.75$ |
+| ONDO | LONG 10x | 19.36$ | 193$ | 0.1517 | +1.27$ |
+| DOGE | SHORT 10x | 6.29$ | 63$ | 0.04749 | +0.11$ |
+| BNB | LONG 10x | 6.13$ | 58$ | 444.098 | -0.05$ |
+| HOME | SHORT 9x | 6.49$ | 58$ | 0.006147 | +0.24$ |
+| HYPE | LONG 10x | 6.13$ | 61$ | 65.845 | -0.46$ |
+| WLD | LONG 10x | 6.13$ | 61$ | 0.2433 | -0.33$ |
+| BMT | LONG 10x | 6.13$ | 61$ | 0.0156 | +0.75$ |
+| UNI | SHORT 10x | 8.38$ | 80$ | 4.223 | +0.01$ |
 
 ## Son kapananlar
 | Saat | Coin | Yön | Sebep | K/Z |
 |---|---|---|---|---|
+| 22.12 17:45 | ZEC | SHORT | SÜRE DOLDU (4s) | +0.62$ |
+| 22.12 17:45 | SOL | SHORT | SÜRE DOLDU (4s) | +0.17$ |
+| 22.12 17:45 | ETH | SHORT | SÜRE DOLDU (4s) | +0.03$ |
 | 22.12 17:37 | STRK | SHORT | STOP | -1.23$ |
 | 22.12 17:37 | HOME | SHORT | STOP | -5.64$ |
 | 22.12 17:37 | HYPE | SHORT | SÜRE DOLDU (4s) | +0.05$ |
@@ -46,8 +47,5 @@ _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a gö
 | 22.12 16:49 | HOME | SHORT | STOP | -0.84$ |
 | 22.12 16:48 | HOME | SHORT | STOP | -1.33$ |
 | 22.12 16:40 | INIT | LONG | HEDEF | +8.04$ |
-| 22.12 16:22 | HOME | SHORT | STOP | -2.16$ |
-| 22.12 16:21 | HOME | SHORT | STOP | -2.25$ |
-| 22.12 16:18 | HOME | SHORT | HEDEF | +0.87$ |
 
-Demo'da açılamayanlar (son 5): BTC (işlem çok küçük (en az 50$ işlem büyüklüğü gerekiyor)); ANTB (Binance demo 400: {"code":-1121,"msg":"Invalid symbol."}); ANTB (Binance demo 400: {"code":-1121,"msg":"Invalid symbol."}); ANTB (Binance demo 400: {"code":-1121,"msg":"Invalid symbol."}); ANTB (Binance demo 400: {"code":-1121,"msg":"Invalid symbol."})
+Demo'da açılamayanlar (son 5): ANTB (Binance demo 400: {"code":-1121,"msg":"Invalid symbol."}); ANTB (Binance demo 400: {"code":-1121,"msg":"Invalid symbol."}); ANTB (Binance demo 400: {"code":-1121,"msg":"Invalid symbol."}); ANTB (Binance demo 400: {"code":-1121,"msg":"Invalid symbol."}); ANTB (Binance demo 400: {"code":-1121,"msg":"Invalid symbol."})

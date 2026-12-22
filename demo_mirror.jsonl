@@ -669,3 +669,8 @@
 {"type": "open", "id": "HYPE/USDT-20261222143730", "symbol": "HYPE/USDT", "action": "BUY", "qty": 0.93, "fill": 65.845, "margin": 6.13, "lev": 10, "ts": "2026-12-22T14:37:43.623815+00:00"}
 {"type": "open", "id": "WLD/USDT-20261222143730", "symbol": "WLD/USDT", "action": "BUY", "qty": 251.0, "fill": 0.2433, "margin": 6.13, "lev": 10, "ts": "2026-12-22T14:37:44.910949+00:00"}
 {"type": "open", "id": "BMT/USDT-20261222143730", "symbol": "BMT/USDT", "action": "BUY", "qty": 3919.0, "fill": 0.0156, "margin": 6.13, "lev": 10, "ts": "2026-12-22T14:37:46.155508+00:00"}
+{"type": "close", "id": "ETH/USDT-20261222103750", "symbol": "ETH/USDT", "action": "SELL", "fill": 1472.34, "reason": "SÜRE DOLDU (4s)", "pnl": 0.0259, "ts": "2026-12-22T14:45:33.956660+00:00"}
+{"type": "close", "id": "SOL/USDT-20261222103750", "symbol": "SOL/USDT", "action": "SELL", "fill": 57.58, "reason": "SÜRE DOLDU (4s)", "pnl": 0.1674, "ts": "2026-12-22T14:45:35.889712+00:00"}
+{"type": "close", "id": "ZEC/USDT-20261222103750", "symbol": "ZEC/USDT", "action": "SELL", "fill": 609.28, "reason": "SÜRE DOLDU (4s)", "pnl": 0.6231, "ts": "2026-12-22T14:45:37.792420+00:00"}
+{"type": "skip", "id": "ANTB/USDT-20261222144545", "symbol": "ANTB/USDT", "why": "Binance demo 400: {\"code\":-1121,\"msg\":\"Invalid symbol.\"}", "ts": "2026-12-22T14:45:52.428613+00:00"}
+{"type": "open", "id": "UNI/USDT-20261222144545", "symbol": "UNI/USDT", "action": "SELL", "qty": 19.0, "fill": 4.223, "margin": 8.38, "lev": 10, "ts": "2026-12-22T14:45:53.587493+00:00"}
