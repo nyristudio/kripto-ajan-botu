@@ -518,3 +518,4 @@
 {"type": "skip", "id": "ANTB/USDT-20261222063039", "symbol": "ANTB/USDT", "why": "Binance demo 400: {\"code\":-1121,\"msg\":\"Invalid symbol.\"}", "ts": "2026-12-22T06:30:44.089323+00:00"}
 {"type": "open", "id": "STRK/USDT-20261222063039", "symbol": "STRK/USDT", "action": "SELL", "qty": 591.6, "fill": 0.0479, "margin": 2.84, "lev": 10, "ts": "2026-12-22T06:30:45.342900+00:00"}
 {"type": "close", "id": "ONDO/USDT-20261222053627", "symbol": "ONDO/USDT", "action": "SELL", "fill": 0.1544, "reason": "STOP", "pnl": -5.9721, "ts": "2026-12-22T07:17:09.134444+00:00"}
+{"type": "open", "id": "ONDO/USDT-20261222072949", "symbol": "ONDO/USDT", "action": "SELL", "qty": 1247.0, "fill": 0.1525, "margin": 19.0, "lev": 10, "ts": "2026-12-22T07:29:54.918553+00:00"}
