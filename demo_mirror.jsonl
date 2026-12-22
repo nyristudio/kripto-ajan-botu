@@ -690,3 +690,4 @@
 {"type": "skip", "id": "ANTB/USDT-20261222160229", "symbol": "ANTB/USDT", "why": "Binance demo 400: {\"code\":-1121,\"msg\":\"Invalid symbol.\"}", "ts": "2026-12-22T16:02:34.730140+00:00"}
 {"type": "close", "id": "ENA/USDT-20261222120449", "symbol": "ENA/USDT", "action": "SELL", "fill": 0.1168, "reason": "SÜRE DOLDU (4s)", "pnl": 0.4629, "ts": "2026-12-22T16:05:51.104947+00:00"}
 {"type": "open", "id": "ENA/USDT-20261222160555", "symbol": "ENA/USDT", "action": "SELL", "qty": 716.0, "fill": 0.1165711, "margin": 8.38, "lev": 10, "ts": "2026-12-22T16:06:01.313143+00:00"}
+{"type": "close", "id": "WLD/USDT-20261222143730", "symbol": "WLD/USDT", "action": "BUY", "fill": 0.2388, "reason": "STOP", "pnl": -1.184, "ts": "2026-12-22T16:10:28.175123+00:00"}
