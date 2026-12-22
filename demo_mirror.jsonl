@@ -678,3 +678,4 @@
 {"type": "open", "id": "BTC/USDT-20261222151542", "symbol": "BTC/USDT", "action": "BUY", "qty": 0.004, "fill": 45491.6, "margin": 18.5, "lev": 10, "ts": "2026-12-22T15:15:49.704819+00:00"}
 {"type": "close", "id": "BNB/USDT-20261222143730", "symbol": "BNB/USDT", "action": "BUY", "fill": 443.68, "reason": "STOP", "pnl": -0.1063, "ts": "2026-12-22T15:20:34.965881+00:00"}
 {"type": "close", "id": "HYPE/USDT-20261222143730", "symbol": "HYPE/USDT", "action": "BUY", "fill": 65.498, "reason": "STOP", "pnl": -0.3838, "ts": "2026-12-22T15:20:37.994449+00:00"}
+{"type": "skip", "id": "ANTB/USDT-20261222152432", "symbol": "ANTB/USDT", "why": "Binance demo 400: {\"code\":-1121,\"msg\":\"Invalid symbol.\"}", "ts": "2026-12-22T15:24:40.140517+00:00"}
