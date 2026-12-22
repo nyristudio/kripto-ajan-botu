@@ -532,3 +532,4 @@
 {"type": "open", "id": "LTC/USDT-20261222075800", "symbol": "LTC/USDT", "action": "SELL", "qty": 2.182, "fill": 41.23, "margin": 9.02, "lev": 10, "ts": "2026-12-22T07:58:05.820234+00:00"}
 {"type": "close", "id": "ENA/USDT-20261222053627", "symbol": "ENA/USDT", "action": "SELL", "fill": 0.1187, "reason": "STOP", "pnl": -0.7133, "ts": "2026-12-22T08:00:18.276374+00:00"}
 {"type": "open", "id": "ENA/USDT-20261222080022", "symbol": "ENA/USDT", "action": "SELL", "qty": 436.0, "fill": 0.1186, "margin": 5.18, "lev": 10, "ts": "2026-12-22T08:00:27.450412+00:00"}
+{"type": "close", "id": "ONDO/USDT-20261222072949", "symbol": "ONDO/USDT", "action": "SELL", "fill": 0.1553, "reason": "STOP", "pnl": -3.6835, "ts": "2026-12-22T08:02:45.475049+00:00"}
