@@ -423,3 +423,5 @@
 {"type": "open", "id": "INIT/USDT-20261222011350", "symbol": "INIT/USDT", "action": "BUY", "qty": 1201.0, "fill": 0.1802, "margin": 30.38, "lev": 9, "ts": "2026-12-22T01:13:57.001389+00:00"}
 {"type": "open", "id": "TRX/USDT-20261222011350", "symbol": "TRX/USDT", "action": "SELL", "qty": 61.0, "fill": 0.27698, "margin": 1.71, "lev": 10, "ts": "2026-12-22T01:13:58.226101+00:00"}
 {"type": "open", "id": "ETH/USDT-20261222011507", "symbol": "ETH/USDT", "action": "BUY", "qty": 0.187, "fill": 1480.82, "margin": 27.75, "lev": 10, "ts": "2026-12-22T01:15:12.676239+00:00"}
+{"type": "close", "id": "INIT/USDT-20261222011350", "symbol": "INIT/USDT", "action": "BUY", "fill": 0.1875, "reason": "HEDEF", "pnl": 8.5465, "ts": "2026-12-22T01:45:41.446675+00:00"}
+{"type": "skip", "id": "ANTB/USDT-20261222014542", "symbol": "ANTB/USDT", "why": "Binance demo 400: {\"code\":-1121,\"msg\":\"Invalid symbol.\"}", "ts": "2026-12-22T01:45:46.048085+00:00"}
