@@ -1,10 +1,10 @@
-# Kripto demo hesabı — 22.12.2026 09:04
+# Kripto demo hesabı — 22.12.2026 09:06
 
-## 💰 200$ → 146.81$ (-53.19$, %-26.6)
+## 💰 200$ → 146.63$ (-53.37$, %-26.7)
 
-- **Bugün: -15.74$**
+- **Bugün: -15.91$**
 - Kapanan işlemler (244 adet; Binance'e göre 141 kârlı, 170 zararlı kapanış): **-62.16$** (komisyon dahil)
-- Açık pozisyonlar (14 adet, şu an kapatılsa): **+8.97$**
+- Açık pozisyonlar (14 adet, şu an kapatılsa): **+8.79$**
 - Kasa: 137.84$ · pozisyonlarda: 176.66$ · boş: 0.00$
 - Binance demo hesabındaki gerçek bakiye: 4,780.38 USDT · açık pozisyon 14
 
@@ -14,20 +14,20 @@ _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a gö
 ## Açık (demo hesapta)
 | Coin | Yön | Yatırılan | İşlem büyüklüğü | Giriş | K/Z |
 |---|---|---|---|---|---|
-| FRAX | SHORT 9x | 24.88$ | 223$ | 0.346 | +1.09$ |
-| ZEC | SHORT 12x | 19.66$ | 236$ | 614.62 | +5.48$ |
+| FRAX | SHORT 9x | 24.88$ | 223$ | 0.346 | +0.90$ |
+| ZEC | SHORT 12x | 19.66$ | 236$ | 614.62 | +5.38$ |
 | NEAR | SHORT 10x | 5.16$ | 51$ | 2.113 | +0.45$ |
-| ONDO | SHORT 9x | 20.15$ | 180$ | 0.1496 | +1.33$ |
-| HYPE | SHORT 10x | 20.15$ | 201$ | 64.137 | +1.88$ |
-| ENA | SHORT 10x | 5.92$ | 59$ | 0.1174 | -0.35$ |
-| DOGE | SHORT 10x | 8.49$ | 85$ | 0.04713 | +0.27$ |
-| INIT | SHORT 9x | 3.00$ | 13$ | 0.1176 | -0.74$ |
-| TRX | SHORT 10x | 16.26$ | 162$ | 0.27733 | +0.01$ |
-| ETH | LONG 10x | 11.47$ | 114$ | 1457.83 | -0.02$ |
-| SOL | LONG 10x | 10.38$ | 104$ | 56.6553 | -0.03$ |
-| XRP | LONG 10x | 10.38$ | 104$ | 0.7409 | -0.08$ |
-| BNB | LONG 10x | 10.38$ | 101$ | 437.78 | -0.10$ |
-| UNI | LONG 10x | 10.38$ | 101$ | 4.1995 | -0.22$ |
+| ONDO | SHORT 9x | 20.15$ | 180$ | 0.1496 | +1.45$ |
+| HYPE | SHORT 10x | 20.15$ | 201$ | 64.137 | +1.85$ |
+| ENA | SHORT 10x | 5.92$ | 59$ | 0.1174 | -0.30$ |
+| DOGE | SHORT 10x | 8.49$ | 85$ | 0.04713 | +0.23$ |
+| INIT | SHORT 9x | 3.00$ | 13$ | 0.1176 | -1.17$ |
+| TRX | SHORT 10x | 16.26$ | 162$ | 0.27733 | -0.04$ |
+| ETH | LONG 10x | 11.47$ | 114$ | 1457.83 | +0.17$ |
+| SOL | LONG 10x | 10.38$ | 104$ | 56.6553 | +0.06$ |
+| XRP | LONG 10x | 10.38$ | 104$ | 0.7409 | +0.03$ |
+| BNB | LONG 10x | 10.38$ | 101$ | 437.78 | -0.09$ |
+| UNI | LONG 10x | 10.38$ | 101$ | 4.1995 | -0.15$ |
 
 ## Son kapananlar
 | Saat | Coin | Yön | Sebep | K/Z |
