@@ -856,3 +856,11 @@
 {"type": "open", "id": "BTC/USDT-20261223020540", "symbol": "BTC/USDT", "action": "BUY", "qty": 0.0016, "fill": 47111.4, "margin": 4.22, "lev": 18, "ts": "2026-12-23T02:05:48.059407+00:00"}
 {"type": "close", "id": "BMT/USDT-20261223011354", "symbol": "BMT/USDT", "action": "SELL", "fill": 0.01502, "reason": "STOP", "pnl": -2.5196, "ts": "2026-12-23T02:09:31.110607+00:00"}
 {"type": "open", "id": "BMT/USDT-20261223020937", "symbol": "BMT/USDT", "action": "SELL", "qty": 14713.0, "fill": 0.01496, "margin": 22.23, "lev": 10, "ts": "2026-12-23T02:09:45.191843+00:00"}
+{"type": "close", "id": "STRK/USDT-20261223003301", "symbol": "STRK/USDT", "action": "BUY", "fill": 0.0541, "reason": "STOP", "pnl": -2.6608, "ts": "2026-12-23T02:26:44.146949+00:00"}
+{"type": "open", "id": "ETH/USDT-20261223022649", "symbol": "ETH/USDT", "action": "BUY", "qty": 0.015, "fill": 1510.44, "margin": 2.39, "lev": 10, "ts": "2026-12-23T02:26:55.461542+00:00"}
+{"type": "open", "id": "XRP/USDT-20261223022649", "symbol": "XRP/USDT", "action": "BUY", "qty": 31.3, "fill": 0.762, "margin": 2.39, "lev": 10, "ts": "2026-12-23T02:26:56.472183+00:00"}
+{"type": "open", "id": "STRK/USDT-20261223022649", "symbol": "STRK/USDT", "action": "BUY", "qty": 441.2, "fill": 0.0542, "margin": 2.39, "lev": 10, "ts": "2026-12-23T02:26:57.470903+00:00"}
+{"type": "open", "id": "HOME/USDT-20261223022649", "symbol": "HOME/USDT", "action": "BUY", "qty": 3076.0, "fill": 0.006987, "margin": 2.39, "lev": 9, "ts": "2026-12-23T02:26:58.533184+00:00"}
+{"type": "open", "id": "WLD/USDT-20261223022649", "symbol": "WLD/USDT", "action": "BUY", "qty": 53.0, "fill": 0.2403, "margin": 1.29, "lev": 10, "ts": "2026-12-23T02:26:59.538017+00:00"}
+{"type": "close", "id": "HOME/USDT-20261223022649", "symbol": "HOME/USDT", "action": "BUY", "fill": 0.006878, "reason": "STOP", "pnl": -0.3566, "ts": "2026-12-23T02:28:10.646085+00:00"}
+{"type": "open", "id": "HOME/USDT-20261223022811", "symbol": "HOME/USDT", "action": "BUY", "qty": 3008.0, "fill": 0.006882, "margin": 2.07, "lev": 10, "ts": "2026-12-23T02:28:14.378558+00:00"}
