@@ -1,19 +1,19 @@
-# Anlık durum — 23.12.2026 20:50
+# Anlık durum — 23.12.2026 20:58
 
-## 💰 4,600$ → 3,128.54$ (-1471.46$)
+## 💰 4,600$ → 3,110.04$ (-1489.96$)
 
-- **Bugün: +183.76$** (hedef en az +200-300$, günlük zarar sınırı −0$)
+- **Bugün: +165.26$** (hedef en az +200-300$, günlük zarar sınırı −0$)
 - Kapanan işlemler (888 adet): **-1643.94$**
-- Açık pozisyonlar (3 adet, şu an kapatılsa): **+172.48$**
+- Açık pozisyonlar (3 adet, şu an kapatılsa): **+153.98$**
 - Kasa: 2,956.06$ · pozisyonlarda teminat: 851.63$ · boş: 2,104.43$
 
 ## Açık pozisyonlar
 Yatırılan: kasadan ayrılan para. İşlem büyüklüğü: yatırılan × kaldıraç.
 | Coin | Yön | Yatırılan (teminat) | İşlem büyüklüğü | Giriş saati | Giriş | Şu an | Stop | İlk hedef | K/Z |
 |---|---|---|---|---|---|---|---|---|---|
-| UNI | LONG 10x | 303.64$ | 3,036$ | 19:29 | 4.289 | 4.366 | 4.2431 | 4.3808 | +51.48$ |
-| ENA | LONG 10x | 385.92$ | 3,859$ | 19:53 | 0.1238 | 0.1266 | 0.122 | 0.1274 | +83.42$ |
-| HOME | LONG 9x | 162.07$ | 1,459$ | 20:19 | 0.00822 | 0.00844 | 0.0080556 | 0.0085488 | +37.58$ |
+| UNI | LONG 10x | 303.64$ | 3,036$ | 19:29 | 4.289 | 4.365 | 4.2431 | 4.3808 | +50.77$ |
+| ENA | LONG 10x | 385.92$ | 3,859$ | 19:53 | 0.1238 | 0.1262 | 0.122 | 0.1274 | +70.96$ |
+| HOME | LONG 9x | 162.07$ | 1,459$ | 20:19 | 0.00822 | 0.00841 | 0.0080556 | 0.0085488 | +32.26$ |
 
 ## Son kapanan işlemler
 | Çıkış saati | Coin | Yön | Yatırılan (teminat) | İşlem büyüklüğü | Sebep | Çıkış fiyatı | K/Z |
