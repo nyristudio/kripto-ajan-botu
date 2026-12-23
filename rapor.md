@@ -1,6 +1,6 @@
 # Sinyal Doğruluk Raporu
-Oluşturulma: 2026-12-23 10:34  |  Değerlendirme süresi: 4 saat
-Takip edilen coinler: BTC, ETH, ZEC, SOL, XRP, BNB, NEAR, HYPE, STRK, DOGE, ENA, TRX, HOME, PEPE, WLD, ADA, ANTB, SUI, UNI, MIRA
+Oluşturulma: 2026-12-23 10:42  |  Değerlendirme süresi: 4 saat
+Takip edilen coinler: BTC, ETH, ZEC, SOL, XRP, BNB, NEAR, HYPE, STRK, DOGE, ENA, TRX, HOME, PEPE, ADA, WLD, SUI, ANTB, UNI, MIRA
 Toplam sinyal: 1508  |  Puanlanan: 1496  |  Bekleyen/açık: 12
 
 **Genel isabet: 627/1496 (%42)**
@@ -2408,7 +2408,7 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 23.12 05:54 | UNI/USDT | BUY | 10x | 4.231 | ONAYLANDI | YANLIŞ | -0.10% |
 | 23.12 06:21 | STRK/USDT | BUY | 9x | 0.05594 | ONAYLANDI | YANLIŞ | -2.00% |
 | 23.12 06:29 | ZEC/USDT | BUY | 9x | 717.5 | ONAYLANDI | YANLIŞ | -2.00% |
-| 23.12 06:31 | ONDO/USDT | BUY | 10x | 0.1527 | risk reddetti | DOĞRU | +2.55% |
+| 23.12 06:31 | ONDO/USDT | BUY | 10x | 0.1527 | risk reddetti | DOĞRU | +2.82% |
 | 23.12 06:40 | ONDO/USDT | BUY | 10x | 0.1527 | ONAYLANDI | DOĞRU | +3.34% |
 | 23.12 08:14 | TRX/USDT | BUY | 10x | 0.2839 | ONAYLANDI | AÇIK | - |
 | 23.12 08:31 | ZEC/USDT | BUY | 9x | 704.7 | ONAYLANDI | AÇIK | - |
