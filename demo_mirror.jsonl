@@ -918,3 +918,5 @@
 {"type": "open", "id": "ZEC/USDT-20261223101752", "symbol": "ZEC/USDT", "action": "SELL", "qty": 0.2, "fill": 713.17, "margin": 14.3, "lev": 10, "ts": "2026-12-23T10:18:06.461491+00:00"}
 {"type": "open", "id": "NEAR/USDT-20261223101752", "symbol": "NEAR/USDT", "action": "SELL", "qty": 25.0, "fill": 2.176, "margin": 5.59, "lev": 10, "ts": "2026-12-23T10:18:07.697262+00:00"}
 {"type": "open", "id": "STRK/USDT-20261223101752", "symbol": "STRK/USDT", "action": "SELL", "qty": 2379.5, "fill": 0.0541, "margin": 14.3, "lev": 9, "ts": "2026-12-23T10:18:08.900065+00:00"}
+{"type": "open", "id": "ENA/USDT-20261223103030", "symbol": "ENA/USDT", "action": "BUY", "qty": 842.0, "fill": 0.1207, "margin": 10.19, "lev": 10, "ts": "2026-12-23T10:30:41.593606+00:00"}
+{"type": "skip", "id": "ANTB/USDT-20261223103030", "symbol": "ANTB/USDT", "why": "Binance demo 400: {\"code\":-1121,\"msg\":\"Invalid symbol.\"}", "ts": "2026-12-23T10:30:41.797191+00:00"}
