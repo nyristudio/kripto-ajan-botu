@@ -1,7 +1,7 @@
 # Sinyal Doğruluk Raporu
-Oluşturulma: 2026-12-23 13:18  |  Değerlendirme süresi: 4 saat
+Oluşturulma: 2026-12-23 13:45  |  Değerlendirme süresi: 4 saat
 Takip edilen coinler: BTC, ETH, ZEC, SOL, XRP, BNB, NEAR, STRK, DOGE, HYPE, ENA, TRX, HOME, PEPE, ADA, WLD, SUI, ANTB, MIRA, UNI
-Toplam sinyal: 1519  |  Puanlanan: 1507  |  Bekleyen/açık: 12
+Toplam sinyal: 1524  |  Puanlanan: 1507  |  Bekleyen/açık: 17
 
 **Genel isabet: 630/1507 (%42)**
 
@@ -919,6 +919,8 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 23.12 13:17 | ZEC/USDT | SHORT (SAT) | 10x | 712.6 | 720.946 | 695.907 | açık | - | - | - |
 | 23.12 13:17 | NEAR/USDT | SHORT (SAT) | 10x | 2.177 | 2.19635 | 2.1383 | açık | - | - | - |
 | 23.12 13:17 | STRK/USDT | SHORT (SAT) | 9x | 0.05409 | 0.0551718 | 0.0519264 | açık | - | - | - |
+| 23.12 13:30 | ENA/USDT | LONG (AL) | 10x | 0.1209 | 0.11955 | 0.1236 | açık | - | - | - |
+| 23.12 13:30 | ANTB/USDT | LONG (AL) | 10x | 141.58 | 140.34 | 144.059 | açık | - | - | - |
 
 ## Tüm sinyaller
 | Zaman | Coin | Sinyal | Kaldıraç | Fiyat | Aşama | Sonuç | Süre sonu hareket |
@@ -2442,5 +2444,10 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 23.12 13:17 | NEAR/USDT | SELL | 10x | 2.177 | ONAYLANDI | AÇIK | - |
 | 23.12 13:17 | STRK/USDT | SELL | 9x | 0.05409 | ONAYLANDI | AÇIK | - |
 | 23.12 13:17 | ADA/USDT | SELL | 10x | 0.1281 | risk reddetti | BEKLİYOR | - |
+| 23.12 13:25 | BTC/USDT | SELL | 10x | 47264.4 | risk reddetti | BEKLİYOR | - |
+| 23.12 13:25 | BNB/USDT | SELL | 10x | 450.5 | risk reddetti | BEKLİYOR | - |
+| 23.12 13:28 | MIRA/USDT | SELL | 10x | 0.0256 | risk reddetti | BEKLİYOR | - |
+| 23.12 13:30 | ENA/USDT | BUY | 10x | 0.1209 | ONAYLANDI | AÇIK | - |
+| 23.12 13:30 | ANTB/USDT | BUY | 10x | 141.58 | ONAYLANDI | AÇIK | - |
 
 _Not: Bir günlük sonuç istatistiksel olarak çok küçük bir örnektir; şansla da yüksek/düşük çıkabilir._
