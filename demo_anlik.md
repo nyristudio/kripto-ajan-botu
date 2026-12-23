@@ -1,10 +1,10 @@
-# Kripto demo hesabı — 23.12.2026 21:10
+# Kripto demo hesabı — 23.12.2026 21:12
 
-## 💰 200$ → 30.89$ (-169.11$, %-84.6)
+## 💰 200$ → 30.73$ (-169.27$, %-84.6)
 
-- **Bugün: -14.35$**
+- **Bugün: -14.51$**
 - Kapanan işlemler (490 adet; Binance'e göre 237 kârlı, 377 zararlı kapanış): **-168.57$** (komisyon dahil)
-- Açık pozisyonlar (3 adet, şu an kapatılsa): **-0.54$**
+- Açık pozisyonlar (3 adet, şu an kapatılsa): **-0.70$**
 - Kasa: 31.43$ · pozisyonlarda: 43.67$ · boş: 0.00$
 - Binance demo hesabındaki gerçek bakiye: 4,673.96 USDT · açık pozisyon 2
 
@@ -15,8 +15,8 @@ _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a gö
 | Coin | Yön | Yatırılan | İşlem büyüklüğü | Giriş | K/Z |
 |---|---|---|---|---|---|
 | UNI | LONG 10x | 2.64$ | 25$ | 4.2313 | +0.00$ |
-| HOME | LONG 9x | 7.05$ | 64$ | 0.008281 | +0.27$ |
-| WLD | LONG 9x | 33.98$ | 307$ | 0.2599 | -0.80$ |
+| HOME | LONG 9x | 7.05$ | 64$ | 0.008281 | -1.29$ |
+| WLD | LONG 9x | 33.98$ | 307$ | 0.2599 | +0.59$ |
 
 ## Son kapananlar
 | Saat | Coin | Yön | Sebep | K/Z |
@@ -37,4 +37,4 @@ _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a gö
 | 23.12 18:19 | SOL | LONG | STOP | -0.08$ |
 | 23.12 18:17 | DIA | LONG | STOP | -6.52$ |
 
-Demo'da açılamayanlar (son 5): ANTB (Binance demo 400: {"code":-1121,"msg":"Invalid symbol."}); BTC (işlem çok küçük (en az 50$ işlem büyüklüğü gerekiyor)); SUI (işlem çok küçük (en az 5$ işlem büyüklüğü gerekiyor)); ANTB (Binance demo 400: {"code":-1121,"msg":"Invalid symbol."}); ANTB (Binance demo 400: {"code":-1121,"msg":"Invalid symbol."})
+Demo'da açılamayanlar (son 5): BTC (işlem çok küçük (en az 50$ işlem büyüklüğü gerekiyor)); SUI (işlem çok küçük (en az 5$ işlem büyüklüğü gerekiyor)); ANTB (Binance demo 400: {"code":-1121,"msg":"Invalid symbol."}); ANTB (Binance demo 400: {"code":-1121,"msg":"Invalid symbol."}); ANTB (Binance demo 400: {"code":-1121,"msg":"Invalid symbol."})
