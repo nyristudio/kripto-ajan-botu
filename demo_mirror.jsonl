@@ -1013,3 +1013,5 @@
 {"type": "skip", "id": "ANTB/USDT-20261223181118", "symbol": "ANTB/USDT", "why": "Binance demo 400: {\"code\":-1121,\"msg\":\"Invalid symbol.\"}", "ts": "2026-12-23T18:11:28.638419+00:00"}
 {"type": "close", "id": "HOME/USDT-20261223171955", "symbol": "HOME/USDT", "action": "BUY", "fill": 0.008066, "reason": "STOP", "pnl": -1.7218, "ts": "2026-12-23T18:13:46.608072+00:00"}
 {"type": "open", "id": "STRK/USDT-20261223183036", "symbol": "STRK/USDT", "action": "BUY", "qty": 4719.3, "fill": 0.0559, "margin": 26.25, "lev": 10, "ts": "2026-12-23T18:30:46.906026+00:00"}
+{"type": "close", "id": "WLD/USDT-20261223180513", "symbol": "WLD/USDT", "action": "BUY", "fill": 0.2536, "reason": "STOP", "pnl": -7.7136, "ts": "2026-12-23T19:16:26.965380+00:00"}
+{"type": "open", "id": "ENA/USDT-20261223191627", "symbol": "ENA/USDT", "action": "BUY", "qty": 2070.0, "fill": 0.1278, "margin": 29.49, "lev": 9, "ts": "2026-12-23T19:16:37.893109+00:00"}
