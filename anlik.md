@@ -1,10 +1,10 @@
-# Anlık durum — 23.12.2026 17:27
+# Anlık durum — 23.12.2026 17:29
 
-## 💰 4,600$ → 1,926.48$ (-2673.52$)
+## 💰 4,600$ → 1,918.77$ (-2681.23$)
 
-- **Bugün: -1,018.30$** (hedef en az +200-300$, günlük zarar sınırı −0$)
+- **Bugün: -1,026.02$** (hedef en az +200-300$, günlük zarar sınırı −0$)
 - Kapanan işlemler (868 adet): **-2714.70$**
-- Açık pozisyonlar (5 adet, şu an kapatılsa): **+41.18$**
+- Açık pozisyonlar (5 adet, şu an kapatılsa): **+33.47$**
 - Kasa: 1,885.30$ · pozisyonlarda teminat: 1,039.11$ · boş: 846.19$
 
 ## Açık pozisyonlar
@@ -12,10 +12,10 @@ Yatırılan: kasadan ayrılan para. İşlem büyüklüğü: yatırılan × kald�
 | Coin | Yön | Yatırılan (teminat) | İşlem büyüklüğü | Giriş saati | Giriş | Şu an | Stop | İlk hedef | K/Z |
 |---|---|---|---|---|---|---|---|---|---|
 | ADA | LONG 10x | 173.81$ | 1,738$ | 16:38 | 0.1254 | 0.1253 | 0.1245 | 0.1272 | -3.12$ |
-| HYPE | LONG 10x | 272.03$ | 2,720$ | 16:49 | 65.64 | 65.77 | 65.0625 | 66.795 | +2.67$ |
+| HYPE | LONG 10x | 272.03$ | 2,720$ | 16:49 | 65.64 | 65.71 | 65.0625 | 66.795 | +0.18$ |
 | XRP | LONG 10x | 368.96$ | 3,690$ | 16:52 | 0.7597 | 0.7592 | 0.75535 | 0.7684 | -6.12$ |
-| SOL | LONG 10x | 28.32$ | 283$ | 16:54 | 58.46 | 58.72 | 58.0604 | 59.2592 | +0.98$ |
-| HOME | LONG 10x | 195.99$ | 1,960$ | 17:05 | 0.00764 | 0.00783 | 0.0074872 | 0.0079456 | +46.78$ |
+| SOL | LONG 10x | 28.32$ | 283$ | 16:54 | 58.46 | 58.7 | 58.0604 | 59.2592 | +0.88$ |
+| HOME | LONG 10x | 195.99$ | 1,960$ | 17:05 | 0.00764 | 0.00781 | 0.0074872 | 0.0079456 | +41.65$ |
 
 ## Son kapanan işlemler
 | Çıkış saati | Coin | Yön | Yatırılan (teminat) | İşlem büyüklüğü | Sebep | Çıkış fiyatı | K/Z |
