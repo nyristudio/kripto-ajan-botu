@@ -1032,3 +1032,5 @@
 {"type": "open", "id": "ENA/USDT-20261223214459", "symbol": "ENA/USDT", "action": "BUY", "qty": 412.0, "fill": 0.1256, "margin": 5.19, "lev": 10, "ts": "2026-12-23T21:45:15.159390+00:00"}
 {"type": "open", "id": "TRX/USDT-20261223214459", "symbol": "TRX/USDT", "action": "BUY", "qty": 182.0, "fill": 0.28399, "margin": 5.19, "lev": 10, "ts": "2026-12-23T21:45:16.403195+00:00"}
 {"type": "open", "id": "HOME/USDT-20261223214459", "symbol": "HOME/USDT", "action": "BUY", "qty": 5656.0, "fill": 0.008292, "margin": 5.19, "lev": 9, "ts": "2026-12-23T21:45:17.566260+00:00"}
+{"type": "close", "id": "ETH/USDT-20261223211056", "symbol": "ETH/USDT", "action": "BUY", "fill": 1522.676, "reason": "HEDEF", "pnl": 0.9866, "ts": "2026-12-23T22:04:29.197845+00:00"}
+{"type": "open", "id": "UNI/USDT-20261223220433", "symbol": "UNI/USDT", "action": "BUY", "qty": 33.0, "fill": 4.361, "margin": 14.82, "lev": 10, "ts": "2026-12-23T22:04:43.449243+00:00"}
