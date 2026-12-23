@@ -871,3 +871,5 @@
 {"type": "open", "id": "HYPE/USDT-20261223023523", "symbol": "HYPE/USDT", "action": "BUY", "qty": 0.22, "fill": 66.027, "margin": 1.49, "lev": 10, "ts": "2026-12-23T02:35:28.854164+00:00"}
 {"type": "skip", "id": "ANTB/USDT-20261223023523", "symbol": "ANTB/USDT", "why": "Binance demo 400: {\"code\":-1121,\"msg\":\"Invalid symbol.\"}", "ts": "2026-12-23T02:35:28.984948+00:00"}
 {"type": "skip", "id": "SOL/USDT-20261223023640", "symbol": "SOL/USDT", "why": "işlem çok küçük (en az 5$ işlem büyüklüğü gerekiyor)", "ts": "2026-12-23T02:36:42.873038+00:00"}
+{"type": "close", "id": "HOME/USDT-20261223022811", "symbol": "HOME/USDT", "action": "BUY", "fill": 0.007104, "reason": "HEDEF", "pnl": 0.6467, "ts": "2026-12-23T02:54:36.280554+00:00"}
+{"type": "open", "id": "UNI/USDT-20261223025438", "symbol": "UNI/USDT", "action": "BUY", "qty": 6.0, "fill": 4.2313, "margin": 2.64, "lev": 10, "ts": "2026-12-23T02:54:42.472344+00:00"}
