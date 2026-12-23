@@ -1,23 +1,23 @@
-# Anlık durum — 23.12.2026 21:12
+# Anlık durum — 23.12.2026 21:15
 
-## 💰 4,600$ → 3,131.82$ (-1468.18$)
+## 💰 4,600$ → 3,145.73$ (-1454.27$)
 
-- **Bugün: +187.04$** (hedef en az +200-300$, günlük zarar sınırı −0$)
-- Kapanan işlemler (890 adet): **-1473.62$**
-- Açık pozisyonlar (3 adet, şu an kapatılsa): **+5.44$**
-- Kasa: 3,126.38$ · pozisyonlarda teminat: 1,725.25$ · boş: 1,401.13$
+- **Bugün: +200.95$** (hedef en az +200-300$, günlük zarar sınırı −0$)
+- Kapanan işlemler (891 adet): **-1504.25$**
+- Açık pozisyonlar (2 adet, şu an kapatılsa): **+49.99$**
+- Kasa: 3,095.75$ · pozisyonlarda teminat: 1,563.18$ · boş: 1,532.57$
 
 ## Açık pozisyonlar
 Yatırılan: kasadan ayrılan para. İşlem büyüklüğü: yatırılan × kaldıraç.
 | Coin | Yön | Yatırılan (teminat) | İşlem büyüklüğü | Giriş saati | Giriş | Şu an | Stop | İlk hedef | K/Z |
 |---|---|---|---|---|---|---|---|---|---|
-| HOME | LONG 9x | 162.07$ | 1,459$ | 20:19 | 0.00822 | 0.00812 | 0.0080556 | 0.0085488 | -19.20$ |
-| WLD | LONG 9x | 781.59$ | 7,034$ | 21:05 | 0.2589 | 0.2606 | 0.253722 | 0.269256 | +39.15$ |
-| ANTB | LONG 10x | 781.59$ | 7,816$ | 21:11 | 151.85 | 151.72 | 149.288 | 156.974 | -14.51$ |
+| WLD | LONG 9x | 781.59$ | 7,034$ | 21:05 | 0.2589 | 0.2614 | 0.253722 | 0.269256 | +60.89$ |
+| ANTB | LONG 10x | 781.59$ | 7,816$ | 21:11 | 151.85 | 151.79 | 149.288 | 156.974 | -10.90$ |
 
 ## Son kapanan işlemler
 | Çıkış saati | Coin | Yön | Yatırılan (teminat) | İşlem büyüklüğü | Sebep | Çıkış fiyatı | K/Z |
 |---|---|---|---|---|---|---|---|
+| 23.12 21:12 | HOME | LONG 9x | 162.07$ | 1,459$ | STOP | 0.0080556 | -30.63$ |
 | 23.12 21:00 | ENA | LONG 10x | 385.92$ | 3,859$ | HEDEF | 0.1274 | +108.36$ |
 | 23.12 20:59 | UNI | LONG 10x | 303.64$ | 3,036$ | HEDEF | 4.3808 | +61.95$ |
 | 23.12 20:49 | BTC | LONG 10x | 187.18$ | 1,872$ | HEDEF | 47124.8 | +27.61$ |
@@ -27,7 +27,6 @@ Yatırılan: kasadan ayrılan para. İşlem büyüklüğü: yatırılan × kald�
 | 23.12 19:46 | ENA | LONG 10x | 330.66$ | 3,307$ | HEDEF | 0.1236 | +78.95$ |
 | 23.12 19:37 | WLD | LONG 10x | 506.85$ | 5,068$ | HEDEF | 0.2557 | +167.09$ |
 | 23.12 19:24 | HYPE | LONG 10x | 272.03$ | 2,720$ | HEDEF | 66.795 | +45.15$ |
-| 23.12 18:37 | DIA | LONG 10x | 147.04$ | 1,470$ | HEDEF | 0.202904 | +57.35$ |
 
 Komitenin son tartışmaları: tartisma.md
 

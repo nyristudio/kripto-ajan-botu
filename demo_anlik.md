@@ -1,12 +1,12 @@
-# Kripto demo hesabı — 23.12.2026 21:12
+# Kripto demo hesabı — 23.12.2026 21:15
 
-## 💰 200$ → 30.73$ (-169.27$, %-84.6)
+## 💰 200$ → 31.86$ (-168.14$, %-84.1)
 
-- **Bugün: -14.51$**
-- Kapanan işlemler (490 adet; Binance'e göre 237 kârlı, 377 zararlı kapanış): **-168.57$** (komisyon dahil)
-- Açık pozisyonlar (3 adet, şu an kapatılsa): **-0.70$**
-- Kasa: 31.43$ · pozisyonlarda: 43.67$ · boş: 0.00$
-- Binance demo hesabındaki gerçek bakiye: 4,673.96 USDT · açık pozisyon 2
+- **Bugün: -13.38$**
+- Kapanan işlemler (491 adet; Binance'e göre 237 kârlı, 378 zararlı kapanış): **-170.26$** (komisyon dahil)
+- Açık pozisyonlar (2 adet, şu an kapatılsa): **+2.12$**
+- Kasa: 29.74$ · pozisyonlarda: 36.62$ · boş: 0.00$
+- Binance demo hesabındaki gerçek bakiye: 4,672.27 USDT · açık pozisyon 1
 
 _Rakamlar Binance demo hesabının kendi kayıtlarından (gerçekleşen kâr/zarar, komisyon, fonlama) alınır._
 _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a göre küçültülür (×0.0435). İşlemler Binance demo hesabında gerçek emirle açılıp kapanır._
@@ -15,12 +15,12 @@ _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a gö
 | Coin | Yön | Yatırılan | İşlem büyüklüğü | Giriş | K/Z |
 |---|---|---|---|---|---|
 | UNI | LONG 10x | 2.64$ | 25$ | 4.2313 | +0.00$ |
-| HOME | LONG 9x | 7.05$ | 64$ | 0.008281 | -1.29$ |
-| WLD | LONG 9x | 33.98$ | 307$ | 0.2599 | +0.59$ |
+| WLD | LONG 9x | 33.98$ | 307$ | 0.2599 | +2.12$ |
 
 ## Son kapananlar
 | Saat | Coin | Yön | Sebep | K/Z |
 |---|---|---|---|---|
+| 23.12 21:13 | HOME | LONG | STOP | -1.72$ |
 | 23.12 21:00 | ENA | LONG | HEDEF | +4.84$ |
 | 23.12 21:00 | UNI | LONG | HEDEF | +0.51$ |
 | 23.12 20:49 | WLD | LONG | HEDEF | +8.75$ |
@@ -35,6 +35,5 @@ _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a gö
 | 23.12 18:23 | DIA | LONG | HEDEF | +2.23$ |
 | 23.12 18:19 | BTC | LONG | STOP | -0.53$ |
 | 23.12 18:19 | SOL | LONG | STOP | -0.08$ |
-| 23.12 18:17 | DIA | LONG | STOP | -6.52$ |
 
 Demo'da açılamayanlar (son 5): BTC (işlem çok küçük (en az 50$ işlem büyüklüğü gerekiyor)); SUI (işlem çok küçük (en az 5$ işlem büyüklüğü gerekiyor)); ANTB (Binance demo 400: {"code":-1121,"msg":"Invalid symbol."}); ANTB (Binance demo 400: {"code":-1121,"msg":"Invalid symbol."}); ANTB (Binance demo 400: {"code":-1121,"msg":"Invalid symbol."})
