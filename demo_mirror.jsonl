@@ -940,3 +940,12 @@
 {"type": "close", "id": "BNB/USDT-20261223130759", "symbol": "BNB/USDT", "action": "BUY", "fill": 450.95, "reason": "STOP", "pnl": -0.7311, "ts": "2026-12-23T13:21:04.650378+00:00"}
 {"type": "skip", "id": "BTC/USDT-20261223132105", "symbol": "BTC/USDT", "why": "işlem çok küçük (en az 50$ işlem büyüklüğü gerekiyor)", "ts": "2026-12-23T13:21:16.580676+00:00"}
 {"type": "open", "id": "DOGE/USDT-20261223132105", "symbol": "DOGE/USDT", "action": "BUY", "qty": 2725.0, "fill": 0.04926, "margin": 13.42, "lev": 10, "ts": "2026-12-23T13:21:17.701756+00:00"}
+{"type": "close", "id": "HOME/USDT-20261223130759", "symbol": "HOME/USDT", "action": "BUY", "fill": 0.007571, "reason": "STOP", "pnl": 0.2169, "ts": "2026-12-23T13:38:49.905280+00:00"}
+{"type": "close", "id": "SOL/USDT-20261223131943", "symbol": "SOL/USDT", "action": "BUY", "fill": 58.61, "reason": "STOP", "pnl": -1.4041, "ts": "2026-12-23T13:38:51.854869+00:00"}
+{"type": "close", "id": "DOGE/USDT-20261223132105", "symbol": "DOGE/USDT", "action": "BUY", "fill": 0.04913, "reason": "STOP", "pnl": -0.4749, "ts": "2026-12-23T13:38:54.343153+00:00"}
+{"type": "open", "id": "BTC/USDT-20261223133854", "symbol": "BTC/USDT", "action": "BUY", "qty": 0.0015, "fill": 47161.8, "margin": 7.25, "lev": 10, "ts": "2026-12-23T13:39:07.618689+00:00"}
+{"type": "open", "id": "XRP/USDT-20261223133854", "symbol": "XRP/USDT", "action": "BUY", "qty": 92.3, "fill": 0.7637, "margin": 7.04, "lev": 10, "ts": "2026-12-23T13:39:08.928732+00:00"}
+{"type": "open", "id": "DOGE/USDT-20261223133854", "symbol": "DOGE/USDT", "action": "BUY", "qty": 1536.0, "fill": 0.04918, "margin": 7.56, "lev": 10, "ts": "2026-12-23T13:39:10.074838+00:00"}
+{"type": "open", "id": "HOME/USDT-20261223133854", "symbol": "HOME/USDT", "action": "BUY", "qty": 9969.0, "fill": 0.007581, "margin": 7.56, "lev": 10, "ts": "2026-12-23T13:39:11.179341+00:00"}
+{"type": "open", "id": "ADA/USDT-20261223133854", "symbol": "ADA/USDT", "action": "BUY", "qty": 602.0, "fill": 0.1254, "margin": 7.56, "lev": 10, "ts": "2026-12-23T13:39:12.398709+00:00"}
+{"type": "skip", "id": "SUI/USDT-20261223133854", "symbol": "SUI/USDT", "why": "işlem çok küçük (en az 5$ işlem büyüklüğü gerekiyor)", "ts": "2026-12-23T13:39:12.561682+00:00"}
