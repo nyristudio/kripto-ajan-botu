@@ -1,10 +1,10 @@
-# Kripto demo hesabı — 24.12.2026 00:18
+# Kripto demo hesabı — 24.12.2026 00:21
 
-## 💰 200$ → 16.44$ (-183.56$, %-91.8)
+## 💰 200$ → 16.15$ (-183.85$, %-91.9)
 
-- **Bugün: -4.50$**
+- **Bugün: -4.79$**
 - Kapanan işlemler (495 adet; Binance'e göre 238 kârlı, 381 zararlı kapanış): **-181.81$** (komisyon dahil)
-- Açık pozisyonlar (8 adet, şu an kapatılsa): **-1.74$**
+- Açık pozisyonlar (8 adet, şu an kapatılsa): **-2.04$**
 - Kasa: 18.19$ · pozisyonlarda: 86.85$ · boş: 0.00$
 - Binance demo hesabındaki gerçek bakiye: 4,660.72 USDT · açık pozisyon 7
 
@@ -15,13 +15,13 @@ _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a gö
 | Coin | Yön | Yatırılan | İşlem büyüklüğü | Giriş | K/Z |
 |---|---|---|---|---|---|
 | UNI | LONG 10x | 2.64$ | 25$ | 4.2313 | +0.00$ |
-| STRK | LONG 10x | 26.25$ | 264$ | 0.0559 | -3.83$ |
-| XRP | SHORT 10x | 19.77$ | 198$ | 0.773 | +0.82$ |
-| ZEC | SHORT 10x | 5.91$ | 59$ | 733.75 | +1.15$ |
+| STRK | LONG 10x | 26.25$ | 264$ | 0.0559 | -4.25$ |
+| XRP | SHORT 10x | 19.77$ | 198$ | 0.773 | +0.84$ |
+| ZEC | SHORT 10x | 5.91$ | 59$ | 733.75 | +1.10$ |
 | DOGE | SHORT 10x | 5.91$ | 59$ | 0.04956 | +0.18$ |
-| ETH | LONG 20x | 12.53$ | 250$ | 1515.33 | +0.05$ |
+| ETH | LONG 20x | 12.53$ | 250$ | 1515.33 | +0.17$ |
 | BNB | LONG 10x | 11.39$ | 113$ | 453.98 | -0.01$ |
-| WLD | LONG 10x | 2.45$ | 24$ | 0.2583 | -0.10$ |
+| WLD | LONG 10x | 2.45$ | 24$ | 0.2583 | -0.07$ |
 
 ## Son kapananlar
 | Saat | Coin | Yön | Sebep | K/Z |
