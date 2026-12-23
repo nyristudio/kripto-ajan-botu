@@ -1,10 +1,10 @@
-# Kripto demo hesabı — 23.12.2026 11:22
+# Kripto demo hesabı — 23.12.2026 11:24
 
-## 💰 200$ → 0.27$ (-199.73$, %-99.9)
+## 💰 200$ → -0.46$ (-200.46$, %-100.2)
 
-- **Bugün: -44.97$**
+- **Bugün: -45.70$**
 - Kapanan işlemler (439 adet; Binance'e göre 211 kârlı, 337 zararlı kapanış): **-200.74$** (komisyon dahil)
-- Açık pozisyonlar (7 adet, şu an kapatılsa): **+1.01$**
+- Açık pozisyonlar (7 adet, şu an kapatılsa): **+0.28$**
 - Kasa: -0.74$ · pozisyonlarda: 93.62$ · boş: 0.00$
 - Binance demo hesabındaki gerçek bakiye: 4,641.80 USDT · açık pozisyon 6
 
@@ -14,13 +14,13 @@ _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a gö
 ## Açık (demo hesapta)
 | Coin | Yön | Yatırılan | İşlem büyüklüğü | Giriş | K/Z |
 |---|---|---|---|---|---|
-| UNI | LONG 10x | 2.64$ | 25$ | 4.2313 | -0.63$ |
-| TRX | LONG 10x | 13.47$ | 135$ | 0.28427 | +0.17$ |
-| ZEC | LONG 9x | 9.79$ | 88$ | 705.995 | +1.01$ |
-| NEAR | SHORT 10x | 11.08$ | 109$ | 2.132 | -1.19$ |
-| BTC | LONG 20x | 20.79$ | 414$ | 47094.1 | +1.58$ |
-| UNI | SHORT 10x | 14.81$ | 144$ | 4.2252 | -0.63$ |
-| ETH | SHORT 10x | 21.04$ | 210$ | 1521.12 | +0.07$ |
+| UNI | LONG 10x | 2.64$ | 25$ | 4.2313 | -1.11$ |
+| TRX | LONG 10x | 13.47$ | 135$ | 0.28427 | +0.13$ |
+| ZEC | LONG 9x | 9.79$ | 88$ | 705.995 | +1.21$ |
+| NEAR | SHORT 10x | 11.08$ | 109$ | 2.132 | -1.55$ |
+| BTC | LONG 20x | 20.79$ | 414$ | 47094.1 | +1.81$ |
+| UNI | SHORT 10x | 14.81$ | 144$ | 4.2252 | -1.11$ |
+| ETH | SHORT 10x | 21.04$ | 210$ | 1521.12 | -0.22$ |
 
 ## Son kapananlar
 | Saat | Coin | Yön | Sebep | K/Z |
