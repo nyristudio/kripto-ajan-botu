@@ -1,12 +1,12 @@
-# Kripto demo hesabı — 23.12.2026 17:29
+# Kripto demo hesabı — 23.12.2026 17:32
 
-## 💰 200$ → -2.47$ (-202.47$, %-101.2)
+## 💰 200$ → -2.38$ (-202.38$, %-101.2)
 
-- **Bugün: -47.71$**
-- Kapanan işlemler (470 adet; Binance'e göre 220 kârlı, 370 zararlı kapanış): **-203.40$** (komisyon dahil)
-- Açık pozisyonlar (6 adet, şu an kapatılsa): **+0.93$**
-- Kasa: -3.40$ · pozisyonlarda: 47.82$ · boş: 0.00$
-- Binance demo hesabındaki gerçek bakiye: 4,639.13 USDT · açık pozisyon 6
+- **Bugün: -47.62$**
+- Kapanan işlemler (470 adet; Binance'e göre 220 kârlı, 370 zararlı kapanış): **-203.45$** (komisyon dahil)
+- Açık pozisyonlar (7 adet, şu an kapatılsa): **+1.07$**
+- Kasa: -3.45$ · pozisyonlarda: 60.02$ · boş: 0.00$
+- Binance demo hesabındaki gerçek bakiye: 4,639.08 USDT · açık pozisyon 7
 
 _Rakamlar Binance demo hesabının kendi kayıtlarından (gerçekleşen kâr/zarar, komisyon, fonlama) alınır._
 _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a göre küçültülür (×0.0435). İşlemler Binance demo hesabında gerçek emirle açılıp kapanır._
@@ -14,12 +14,13 @@ _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a gö
 ## Açık (demo hesapta)
 | Coin | Yön | Yatırılan | İşlem büyüklüğü | Giriş | K/Z |
 |---|---|---|---|---|---|
-| UNI | LONG 10x | 2.64$ | 25$ | 4.2313 | -0.22$ |
-| ADA | LONG 10x | 7.56$ | 75$ | 0.1254 | -0.06$ |
-| HYPE | LONG 10x | 11.83$ | 118$ | 65.621 | +0.12$ |
-| XRP | LONG 10x | 16.04$ | 160$ | 0.7595 | -0.10$ |
-| SOL | LONG 10x | 1.23$ | 12$ | 58.45 | +0.05$ |
-| HOME | LONG 10x | 8.52$ | 86$ | 0.0077108 | +1.15$ |
+| UNI | LONG 10x | 2.64$ | 25$ | 4.2313 | -0.08$ |
+| ADA | LONG 10x | 7.56$ | 75$ | 0.1254 | -0.22$ |
+| HYPE | LONG 10x | 11.83$ | 118$ | 65.621 | +0.01$ |
+| XRP | LONG 10x | 16.04$ | 160$ | 0.7595 | -0.44$ |
+| SOL | LONG 10x | 1.23$ | 12$ | 58.45 | +0.01$ |
+| HOME | LONG 10x | 8.52$ | 86$ | 0.0077108 | +2.12$ |
+| DIA | LONG 9x | 12.20$ | 101$ | 0.1838 | -0.33$ |
 
 ## Son kapananlar
 | Saat | Coin | Yön | Sebep | K/Z |

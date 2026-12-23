@@ -971,3 +971,4 @@
 {"type": "close", "id": "NEAR/USDT-20261223101752", "symbol": "NEAR/USDT", "action": "SELL", "fill": 2.159, "reason": "SÜRE DOLDU (4s)", "pnl": 0.3762, "ts": "2026-12-23T14:18:52.100868+00:00"}
 {"type": "close", "id": "STRK/USDT-20261223101752", "symbol": "STRK/USDT", "action": "SELL", "fill": 0.0533, "reason": "SÜRE DOLDU (4s)", "pnl": 1.7758, "ts": "2026-12-23T14:18:53.617418+00:00"}
 {"type": "close", "id": "BTC/USDT-20261223133854", "symbol": "BTC/USDT", "action": "BUY", "fill": 46808.8, "reason": "STOP", "pnl": -0.593, "ts": "2026-12-23T14:24:54.450623+00:00"}
+{"type": "open", "id": "DIA/USDT-20261223143058", "symbol": "DIA/USDT", "action": "BUY", "qty": 547.0, "fill": 0.1838, "margin": 12.2, "lev": 9, "ts": "2026-12-23T14:31:07.848468+00:00"}
