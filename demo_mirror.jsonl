@@ -906,3 +906,4 @@
 {"type": "close", "id": "HOME/USDT-20261223073139", "symbol": "HOME/USDT", "action": "SELL", "fill": 0.006949, "reason": "STOP", "pnl": -2.3827, "ts": "2026-12-23T08:03:28.467314+00:00"}
 {"type": "close", "id": "MIRA/USDT-20261223053136", "symbol": "MIRA/USDT", "action": "SELL", "fill": 0.0258, "reason": "STOP", "pnl": -1.4058, "ts": "2026-12-23T08:19:10.347666+00:00"}
 {"type": "open", "id": "ETH/USDT-20261223082023", "symbol": "ETH/USDT", "action": "SELL", "qty": 0.138, "fill": 1521.12, "margin": 21.04, "lev": 10, "ts": "2026-12-23T08:20:33.664928+00:00"}
+{"type": "close", "id": "NEAR/USDT-20261223053136", "symbol": "NEAR/USDT", "action": "SELL", "fill": 2.167, "reason": "STOP", "pnl": -1.8836, "ts": "2026-12-23T08:34:47.992087+00:00"}
