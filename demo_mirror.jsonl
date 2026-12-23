@@ -842,3 +842,5 @@
 {"type": "skip", "id": "BNB/USDT-20261223013642", "symbol": "BNB/USDT", "why": "işlem çok küçük (en az 5$ işlem büyüklüğü gerekiyor)", "ts": "2026-12-23T01:36:49.767672+00:00"}
 {"type": "skip", "id": "DOGE/USDT-20261223013642", "symbol": "DOGE/USDT", "why": "işlem çok küçük (en az 5$ işlem büyüklüğü gerekiyor)", "ts": "2026-12-23T01:36:49.991885+00:00"}
 {"type": "skip", "id": "UNI/USDT-20261223013642", "symbol": "UNI/USDT", "why": "işlem çok küçük (en az 5$ işlem büyüklüğü gerekiyor)", "ts": "2026-12-23T01:36:50.203118+00:00"}
+{"type": "close", "id": "WLD/USDT-20261222225131", "symbol": "WLD/USDT", "action": "SELL", "fill": 0.2436, "reason": "HEDEF", "pnl": 6.1822, "ts": "2026-12-23T01:39:09.390976+00:00"}
+{"type": "open", "id": "NEAR/USDT-20261223013917", "symbol": "NEAR/USDT", "action": "BUY", "qty": 45.0, "fill": 2.172, "margin": 9.79, "lev": 10, "ts": "2026-12-23T01:39:23.650640+00:00"}
