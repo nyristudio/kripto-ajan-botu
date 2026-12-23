@@ -1,7 +1,7 @@
 # Sinyal Doğruluk Raporu
-Oluşturulma: 2026-12-23 18:02  |  Değerlendirme süresi: 4 saat
-Takip edilen coinler: BTC, ETH, ZEC, SOL, XRP, BNB, NEAR, STRK, DOGE, HYPE, ENA, TRX, PEPE, HOME, ADA, SUI, DIA, ANTB, UNI, WLD
-Toplam sinyal: 1582  |  Puanlanan: 1552  |  Bekleyen/açık: 30
+Oluşturulma: 2026-12-23 18:08  |  Değerlendirme süresi: 4 saat
+Takip edilen coinler: BTC, ETH, ZEC, SOL, XRP, BNB, NEAR, STRK, DOGE, HYPE, ENA, PEPE, TRX, HOME, ADA, SUI, DIA, ANTB, UNI, WLD
+Toplam sinyal: 1586  |  Puanlanan: 1552  |  Bekleyen/açık: 34
 
 **Genel isabet: 643/1552 (%41)**
 
@@ -2542,5 +2542,9 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 23.12 18:01 | ENA/USDT | BUY | 10x | 0.1206 | ONAYLANDI | AÇIK | - |
 | 23.12 18:01 | HOME/USDT | BUY | 9x | 0.00785 | risk reddetti | BEKLİYOR | - |
 | 23.12 18:01 | ADA/USDT | SELL | 10x | 0.1254 | yönetici iptal | BEKLİYOR | - |
+| 23.12 18:08 | ETH/USDT | SELL | 10x | 1498.83 | kırmızı takım veto | BEKLİYOR | - |
+| 23.12 18:08 | ZEC/USDT | SELL | 9x | 699.9 | yönetici iptal | BEKLİYOR | - |
+| 23.12 18:08 | XRP/USDT | SELL | 10x | 0.7565 | yönetici iptal | BEKLİYOR | - |
+| 23.12 18:08 | BNB/USDT | SELL | 10x | 448.6 | yönetici iptal | BEKLİYOR | - |
 
 _Not: Bir günlük sonuç istatistiksel olarak çok küçük bir örnektir; şansla da yüksek/düşük çıkabilir._
