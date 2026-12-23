@@ -914,3 +914,4 @@
 {"type": "close", "id": "ZEC/USDT-20261223053136", "symbol": "ZEC/USDT", "action": "BUY", "fill": 712.66, "reason": "SÜRE DOLDU (4s)", "pnl": 0.7534, "ts": "2026-12-23T09:32:23.186850+00:00"}
 {"type": "close", "id": "ENA/USDT-20261223091551", "symbol": "ENA/USDT", "action": "SELL", "fill": 0.1209, "reason": "STOP", "pnl": -0.6388, "ts": "2026-12-23T09:55:08.495401+00:00"}
 {"type": "close", "id": "UNI/USDT-20261223073139", "symbol": "UNI/USDT", "action": "SELL", "fill": 4.264, "reason": "STOP", "pnl": -2.149, "ts": "2026-12-23T10:14:01.054341+00:00"}
+{"type": "close", "id": "BTC/USDT-20261223061302", "symbol": "BTC/USDT", "action": "BUY", "fill": 47337.9, "reason": "SÜRE DOLDU (4s)", "pnl": 1.7716, "ts": "2026-12-23T10:15:19.993697+00:00"}

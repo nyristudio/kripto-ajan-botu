@@ -1,24 +1,24 @@
-# Anlık durum — 23.12.2026 13:14
+# Anlık durum — 23.12.2026 13:16
 
-## 💰 4,600$ → 2,050.50$ (-2549.50$)
+## 💰 4,600$ → 2,054.88$ (-2545.12$)
 
-- **Bugün: -894.29$** (hedef en az +200-300$, günlük zarar sınırı −0$)
-- Kapanan işlemler (838 adet): **-2573.36$**
-- Açık pozisyonlar (4 adet, şu an kapatılsa): **+23.86$**
-- Kasa: 2,026.64$ · pozisyonlarda teminat: 1,318.44$ · boş: 708.20$
+- **Bugün: -889.90$** (hedef en az +200-300$, günlük zarar sınırı −0$)
+- Kapanan işlemler (839 adet): **-2537.94$**
+- Açık pozisyonlar (3 adet, şu an kapatılsa): **-7.18$**
+- Kasa: 2,062.06$ · pozisyonlarda teminat: 840.36$ · boş: 1,221.70$
 
 ## Açık pozisyonlar
 Yatırılan: kasadan ayrılan para. İşlem büyüklüğü: yatırılan × kaldıraç.
 | Coin | Yön | Yatırılan (teminat) | İşlem büyüklüğü | Giriş saati | Giriş | Şu an | Stop | İlk hedef | K/Z |
 |---|---|---|---|---|---|---|---|---|---|
-| BTC | LONG 20x | 478.08$ | 9,562$ | 09:13 | 47148.9 | 47370.7 | 46831.9 | 47783 | +35.42$ |
-| ETH | SHORT 10x | 483.89$ | 4,839$ | 11:20 | 1521.82 | 1521.47 | 1529.64 | 1506.18 | -3.73$ |
-| SOL | SHORT 10x | 173.14$ | 1,731$ | 12:15 | 59.14 | 59.22 | 59.4925 | 58.435 | -4.07$ |
+| ETH | SHORT 10x | 483.89$ | 4,839$ | 11:20 | 1521.82 | 1520.46 | 1529.64 | 1506.18 | -0.51$ |
+| SOL | SHORT 10x | 173.14$ | 1,731$ | 12:15 | 59.14 | 59.18 | 59.4925 | 58.435 | -2.90$ |
 | TRX | LONG 10x | 183.33$ | 1,833$ | 12:15 | 0.2843 | 0.284 | 0.28355 | 0.2858 | -3.77$ |
 
 ## Son kapanan işlemler
 | Çıkış saati | Coin | Yön | Yatırılan (teminat) | İşlem büyüklüğü | Sebep | Çıkış fiyatı | K/Z |
 |---|---|---|---|---|---|---|---|
+| 23.12 13:14 | BTC | LONG 20x | 478.08$ | 9,562$ | SÜRE DOLDU (4s) | 47370.7 | +35.42$ |
 | 23.12 13:12 | UNI | SHORT 10x | 340.70$ | 3,407$ | STOP | 4.26965 | -31.28$ |
 | 23.12 12:50 | ENA | SHORT 10x | 173.14$ | 1,731$ | STOP | 0.12145 | -21.19$ |
 | 23.12 12:32 | ZEC | LONG 9x | 225.27$ | 2,027$ | SÜRE DOLDU (4s) | 712.9 | +21.56$ |
@@ -28,7 +28,6 @@ Yatırılan: kasadan ayrılan para. İşlem büyüklüğü: yatırılan × kald�
 | 23.12 11:02 | HOME | SHORT 9x | 340.70$ | 3,066$ | STOP | 0.0069564 | -64.39$ |
 | 23.12 10:30 | STRK | LONG 9x | 152.06$ | 1,369$ | HEDEF | 0.0564928 | +53.37$ |
 | 23.12 10:26 | ONDO | LONG 10x | 60.61$ | 606$ | HEDEF | 0.1578 | +19.64$ |
-| 23.12 10:21 | SUI | SHORT 10x | 254.81$ | 2,548$ | STOP | 0.56485 | -27.83$ |
 
 Komitenin son tartışmaları: tartisma.md
 
