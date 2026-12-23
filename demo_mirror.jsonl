@@ -949,3 +949,5 @@
 {"type": "open", "id": "HOME/USDT-20261223133854", "symbol": "HOME/USDT", "action": "BUY", "qty": 9969.0, "fill": 0.007581, "margin": 7.56, "lev": 10, "ts": "2026-12-23T13:39:11.179341+00:00"}
 {"type": "open", "id": "ADA/USDT-20261223133854", "symbol": "ADA/USDT", "action": "BUY", "qty": 602.0, "fill": 0.1254, "margin": 7.56, "lev": 10, "ts": "2026-12-23T13:39:12.398709+00:00"}
 {"type": "skip", "id": "SUI/USDT-20261223133854", "symbol": "SUI/USDT", "why": "işlem çok küçük (en az 5$ işlem büyüklüğü gerekiyor)", "ts": "2026-12-23T13:39:12.561682+00:00"}
+{"type": "close", "id": "DOGE/USDT-20261223133854", "symbol": "DOGE/USDT", "action": "BUY", "fill": 0.048915, "reason": "STOP", "pnl": -0.4749, "ts": "2026-12-23T13:49:27.066631+00:00"}
+{"type": "open", "id": "HYPE/USDT-20261223134929", "symbol": "HYPE/USDT", "action": "BUY", "qty": 1.8, "fill": 65.621, "margin": 11.83, "lev": 10, "ts": "2026-12-23T13:49:39.284587+00:00"}
