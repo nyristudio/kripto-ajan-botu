@@ -1,12 +1,12 @@
-# Kripto demo hesabı — 23.12.2026 10:30
+# Kripto demo hesabı — 23.12.2026 10:33
 
-## 💰 200$ → 5.78$ (-194.22$, %-97.1)
+## 💰 200$ → 5.24$ (-194.76$, %-97.4)
 
-- **Bugün: -39.46$**
-- Kapanan işlemler (437 adet; Binance'e göre 211 kârlı, 335 zararlı kapanış): **-196.81$** (komisyon dahil)
-- Açık pozisyonlar (6 adet, şu an kapatılsa): **+2.58$**
-- Kasa: 3.19$ · pozisyonlarda: 68.85$ · boş: 0.00$
-- Binance demo hesabındaki gerçek bakiye: 4,645.73 USDT · açık pozisyon 6
+- **Bugün: -40.00$**
+- Kapanan işlemler (437 adet; Binance'e göre 211 kârlı, 335 zararlı kapanış): **-196.93$** (komisyon dahil)
+- Açık pozisyonlar (8 adet, şu an kapatılsa): **+2.17$**
+- Kasa: 3.07$ · pozisyonlarda: 98.47$ · boş: 0.00$
+- Binance demo hesabındaki gerçek bakiye: 4,645.61 USDT · açık pozisyon 7
 
 _Rakamlar Binance demo hesabının kendi kayıtlarından (gerçekleşen kâr/zarar, komisyon, fonlama) alınır._
 _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a göre küçültülür (×0.0435). İşlemler Binance demo hesabında gerçek emirle açılıp kapanır._
@@ -14,12 +14,14 @@ _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a gö
 ## Açık (demo hesapta)
 | Coin | Yön | Yatırılan | İşlem büyüklüğü | Giriş | K/Z |
 |---|---|---|---|---|---|
-| TRX | LONG 10x | 13.47$ | 135$ | 0.28427 | -0.06$ |
-| ZEC | LONG 9x | 9.79$ | 88$ | 705.995 | +1.19$ |
-| NEAR | SHORT 10x | 11.08$ | 109$ | 2.132 | -1.05$ |
+| TRX | LONG 10x | 13.47$ | 135$ | 0.28427 | +0.00$ |
+| ZEC | LONG 9x | 9.79$ | 88$ | 705.995 | +0.83$ |
+| NEAR | SHORT 10x | 11.08$ | 109$ | 2.132 | -1.12$ |
 | MIRA | SHORT 10x | 11.08$ | 110$ | 0.0255 | +1.30$ |
-| BTC | LONG 20x | 20.79$ | 414$ | 47094.1 | +2.47$ |
-| UNI | LONG 10x | 2.64$ | 25$ | 4.2313 | -1.27$ |
+| BTC | LONG 20x | 20.79$ | 414$ | 47094.1 | +2.07$ |
+| UNI | LONG 10x | 2.64$ | 25$ | 4.2313 | -1.26$ |
+| HOME | SHORT 9x | 14.81$ | 134$ | 0.006834 | +0.37$ |
+| UNI | SHORT 10x | 14.81$ | 144$ | 4.2252 | -1.26$ |
 
 ## Son kapananlar
 | Saat | Coin | Yön | Sebep | K/Z |

@@ -901,3 +901,5 @@
 {"type": "close", "id": "SUI/USDT-20261223053136", "symbol": "SUI/USDT", "action": "SELL", "fill": 0.5644, "reason": "STOP", "pnl": -0.0552, "ts": "2026-12-23T07:22:30.858104+00:00"}
 {"type": "close", "id": "ONDO/USDT-20261223034028", "symbol": "ONDO/USDT", "action": "BUY", "fill": 0.1567, "reason": "HEDEF", "pnl": -0.0131, "ts": "2026-12-23T07:26:25.483732+00:00"}
 {"type": "close", "id": "STRK/USDT-20261223062750", "symbol": "STRK/USDT", "action": "BUY", "fill": 0.05637387, "reason": "HEDEF", "pnl": -0.0297, "ts": "2026-12-23T07:30:21.916142+00:00"}
+{"type": "open", "id": "HOME/USDT-20261223073139", "symbol": "HOME/USDT", "action": "SELL", "qty": 19548.0, "fill": 0.006834, "margin": 14.81, "lev": 9, "ts": "2026-12-23T07:31:54.946176+00:00"}
+{"type": "open", "id": "UNI/USDT-20261223073139", "symbol": "UNI/USDT", "action": "SELL", "qty": 34.0, "fill": 4.2252, "margin": 14.81, "lev": 10, "ts": "2026-12-23T07:31:56.241426+00:00"}
