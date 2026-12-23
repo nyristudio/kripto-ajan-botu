@@ -890,3 +890,4 @@
 {"type": "open", "id": "MIRA/USDT-20261223053136", "symbol": "MIRA/USDT", "action": "SELL", "qty": 4317.0, "fill": 0.0255, "margin": 11.08, "lev": 10, "ts": "2026-12-23T05:31:49.119684+00:00"}
 {"type": "close", "id": "ENA/USDT-20261223015247", "symbol": "ENA/USDT", "action": "BUY", "fill": 0.1201, "reason": "SÜRE DOLDU (4s)", "pnl": 1.2359, "ts": "2026-12-23T05:54:07.919166+00:00"}
 {"type": "close", "id": "ADA/USDT-20261223015247", "symbol": "ADA/USDT", "action": "BUY", "fill": 0.1255, "reason": "SÜRE DOLDU (4s)", "pnl": -0.5504, "ts": "2026-12-23T05:54:09.694010+00:00"}
+{"type": "close", "id": "BTC/USDT-20261223020540", "symbol": "BTC/USDT", "action": "BUY", "fill": 47093.8, "reason": "SÜRE DOLDU (4s)", "pnl": -0.096, "ts": "2026-12-23T06:10:17.734006+00:00"}
