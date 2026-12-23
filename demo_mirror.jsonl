@@ -967,3 +967,4 @@
 {"type": "open", "id": "DIA/USDT-20261223140524", "symbol": "DIA/USDT", "action": "BUY", "qty": 189.0, "fill": 0.187, "margin": 4.01, "lev": 10, "ts": "2026-12-23T14:05:34.226666+00:00"}
 {"type": "close", "id": "DIA/USDT-20261223140524", "symbol": "DIA/USDT", "action": "BUY", "fill": 0.183, "reason": "STOP", "pnl": -0.791, "ts": "2026-12-23T14:11:41.774379+00:00"}
 {"type": "open", "id": "DIA/USDT-20261223141405", "symbol": "DIA/USDT", "action": "BUY", "qty": 163.0, "fill": 0.185, "margin": 3.42, "lev": 10, "ts": "2026-12-23T14:14:12.496444+00:00"}
+{"type": "close", "id": "DIA/USDT-20261223141405", "symbol": "DIA/USDT", "action": "BUY", "fill": 0.1848, "reason": "STOP", "pnl": -0.0627, "ts": "2026-12-23T14:17:42.439877+00:00"}
