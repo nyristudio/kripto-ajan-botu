@@ -911,3 +911,4 @@
 {"type": "open", "id": "SOL/USDT-20261223091551", "symbol": "SOL/USDT", "action": "SELL", "qty": 1.27, "fill": 59.09, "margin": 7.53, "lev": 10, "ts": "2026-12-23T09:16:02.474322+00:00"}
 {"type": "open", "id": "ENA/USDT-20261223091551", "symbol": "ENA/USDT", "action": "SELL", "qty": 626.0, "fill": 0.12, "margin": 7.53, "lev": 10, "ts": "2026-12-23T09:16:03.725373+00:00"}
 {"type": "open", "id": "TRX/USDT-20261223091551", "symbol": "TRX/USDT", "action": "BUY", "qty": 280.0, "fill": 0.28433, "margin": 7.97, "lev": 10, "ts": "2026-12-23T09:16:04.813285+00:00"}
+{"type": "close", "id": "ZEC/USDT-20261223053136", "symbol": "ZEC/USDT", "action": "BUY", "fill": 712.66, "reason": "SÜRE DOLDU (4s)", "pnl": 0.7534, "ts": "2026-12-23T09:32:23.186850+00:00"}
