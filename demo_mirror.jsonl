@@ -982,3 +982,4 @@
 {"type": "close", "id": "HOME/USDT-20261223143440", "symbol": "HOME/USDT", "action": "BUY", "fill": 0.00837, "reason": "HEDEF", "pnl": 5.3256, "ts": "2026-12-23T14:47:04.065970+00:00"}
 {"type": "close", "id": "DIA/USDT-20261223143058", "symbol": "DIA/USDT", "action": "BUY", "fill": 0.1817, "reason": "STOP", "pnl": -1.2487, "ts": "2026-12-23T14:49:29.330345+00:00"}
 {"type": "open", "id": "DIA/USDT-20261223144930", "symbol": "DIA/USDT", "action": "BUY", "qty": 1039.0, "fill": 0.1811, "margin": 22.28, "lev": 9, "ts": "2026-12-23T14:49:40.686867+00:00"}
+{"type": "open", "id": "BTC/USDT-20261223145156", "symbol": "BTC/USDT", "action": "BUY", "qty": 0.0017, "fill": 46534.4, "margin": 8.34, "lev": 10, "ts": "2026-12-23T14:52:05.537184+00:00"}
