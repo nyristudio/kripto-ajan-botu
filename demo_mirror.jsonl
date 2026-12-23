@@ -927,3 +927,4 @@
 {"type": "open", "id": "SUI/USDT-20261223122125", "symbol": "SUI/USDT", "action": "BUY", "qty": 87.7, "fill": 0.5653, "margin": 4.97, "lev": 10, "ts": "2026-12-23T12:21:35.848149+00:00"}
 {"type": "skip", "id": "ANTB/USDT-20261223122125", "symbol": "ANTB/USDT", "why": "Binance demo 400: {\"code\":-1121,\"msg\":\"Invalid symbol.\"}", "ts": "2026-12-23T12:21:36.003530+00:00"}
 {"type": "close", "id": "ZEC/USDT-20261223101752", "symbol": "ZEC/USDT", "action": "SELL", "fill": 719.06, "reason": "STOP", "pnl": -1.3068, "ts": "2026-12-23T12:26:03.344604+00:00"}
+{"type": "close", "id": "TRX/USDT-20261223091551", "symbol": "TRX/USDT", "action": "BUY", "fill": 0.2835, "reason": "STOP", "pnl": -0.304, "ts": "2026-12-23T12:33:06.538150+00:00"}
