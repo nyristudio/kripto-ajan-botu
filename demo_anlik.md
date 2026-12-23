@@ -1,12 +1,12 @@
-# Kripto demo hesabı — 23.12.2026 13:11
+# Kripto demo hesabı — 23.12.2026 13:14
 
-## 💰 200$ → -4.42$ (-204.42$, %-102.2)
+## 💰 200$ → -4.19$ (-204.19$, %-102.1)
 
-- **Bugün: -49.66$**
-- Kapanan işlemler (443 adet; Binance'e göre 213 kârlı, 339 zararlı kapanış): **-202.50$** (komisyon dahil)
-- Açık pozisyonlar (6 adet, şu an kapatılsa): **-1.92$**
-- Kasa: -2.50$ · pozisyonlarda: 74.78$ · boş: 0.00$
-- Binance demo hesabındaki gerçek bakiye: 4,640.04 USDT · açık pozisyon 5
+- **Bugün: -49.43$**
+- Kapanan işlemler (444 adet; Binance'e göre 213 kârlı, 340 zararlı kapanış): **-204.58$** (komisyon dahil)
+- Açık pozisyonlar (5 adet, şu an kapatılsa): **+0.39$**
+- Kasa: -4.58$ · pozisyonlarda: 59.97$ · boş: 0.00$
+- Binance demo hesabındaki gerçek bakiye: 4,637.96 USDT · açık pozisyon 5
 
 _Rakamlar Binance demo hesabının kendi kayıtlarından (gerçekleşen kâr/zarar, komisyon, fonlama) alınır._
 _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a göre küçültülür (×0.0435). İşlemler Binance demo hesabında gerçek emirle açılıp kapanır._
@@ -14,16 +14,16 @@ _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a gö
 ## Açık (demo hesapta)
 | Coin | Yön | Yatırılan | İşlem büyüklüğü | Giriş | K/Z |
 |---|---|---|---|---|---|
-| UNI | LONG 10x | 2.64$ | 25$ | 4.2313 | -3.16$ |
-| BTC | LONG 20x | 20.79$ | 414$ | 47094.1 | +1.29$ |
-| UNI | SHORT 10x | 14.81$ | 144$ | 4.2252 | -3.16$ |
-| ETH | SHORT 10x | 21.04$ | 210$ | 1521.12 | +0.11$ |
-| SOL | SHORT 10x | 7.53$ | 75$ | 59.09 | -0.09$ |
-| TRX | LONG 10x | 7.97$ | 80$ | 0.28433 | -0.07$ |
+| UNI | LONG 10x | 2.64$ | 25$ | 4.2313 | -1.32$ |
+| BTC | LONG 20x | 20.79$ | 414$ | 47094.1 | +1.97$ |
+| ETH | SHORT 10x | 21.04$ | 210$ | 1521.12 | -0.01$ |
+| SOL | SHORT 10x | 7.53$ | 75$ | 59.09 | -0.15$ |
+| TRX | LONG 10x | 7.97$ | 80$ | 0.28433 | -0.09$ |
 
 ## Son kapananlar
 | Saat | Coin | Yön | Sebep | K/Z |
 |---|---|---|---|---|
+| 23.12 13:14 | UNI | SHORT | STOP | -2.15$ |
 | 23.12 12:55 | ENA | SHORT | STOP | -0.64$ |
 | 23.12 12:32 | ZEC | LONG | SÜRE DOLDU (4s) | +0.75$ |
 | 23.12 12:15 | TRX | LONG | SÜRE DOLDU (4s) | -0.10$ |
@@ -38,6 +38,5 @@ _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a gö
 | 23.12 09:27 | WLD | LONG | SÜRE DOLDU (4s) | +0.14$ |
 | 23.12 09:27 | XRP | LONG | SÜRE DOLDU (4s) | +0.15$ |
 | 23.12 09:27 | ETH | LONG | SÜRE DOLDU (4s) | +0.18$ |
-| 23.12 09:10 | BTC | LONG | SÜRE DOLDU (4s) | -0.10$ |
 
 Demo'da açılamayanlar (son 5): BNB (işlem çok küçük (en az 5$ işlem büyüklüğü gerekiyor)); DOGE (işlem çok küçük (en az 5$ işlem büyüklüğü gerekiyor)); UNI (işlem çok küçük (en az 5$ işlem büyüklüğü gerekiyor)); ANTB (Binance demo 400: {"code":-1121,"msg":"Invalid symbol."}); SOL (işlem çok küçük (en az 5$ işlem büyüklüğü gerekiyor))
