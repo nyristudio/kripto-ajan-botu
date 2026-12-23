@@ -1026,3 +1026,4 @@
 {"type": "open", "id": "BNB/USDT-20261223211056", "symbol": "BNB/USDT", "action": "BUY", "qty": 0.25, "fill": 453.98, "margin": 11.39, "lev": 10, "ts": "2026-12-23T21:11:08.597729+00:00"}
 {"type": "close", "id": "DIA/USDT-20261223204755", "symbol": "DIA/USDT", "action": "SELL", "fill": 0.1793, "reason": "HEDEF", "pnl": 1.4402, "ts": "2026-12-23T21:14:30.950843+00:00"}
 {"type": "open", "id": "WLD/USDT-20261223211431", "symbol": "WLD/USDT", "action": "BUY", "qty": 94.0, "fill": 0.2583, "margin": 2.45, "lev": 10, "ts": "2026-12-23T21:14:42.975525+00:00"}
+{"type": "open", "id": "ADA/USDT-20261223212320", "symbol": "ADA/USDT", "action": "SELL", "qty": 437.0, "fill": 0.1265, "margin": 5.53, "lev": 10, "ts": "2026-12-23T21:23:30.774451+00:00"}
