@@ -1,10 +1,10 @@
-# Kripto demo hesabı — 23.12.2026 05:45
+# Kripto demo hesabı — 23.12.2026 05:47
 
-## 💰 200$ → -3.81$ (-203.81$, %-101.9)
+## 💰 200$ → -2.79$ (-202.79$, %-101.4)
 
-- **Bugün: -49.05$**
+- **Bugün: -48.03$**
 - Kapanan işlemler (418 adet; Binance'e göre 194 kârlı, 326 zararlı kapanış): **-201.94$** (komisyon dahil)
-- Açık pozisyonlar (14 adet, şu an kapatılsa): **-1.87$**
+- Açık pozisyonlar (14 adet, şu an kapatılsa): **-0.85$**
 - Kasa: -1.94$ · pozisyonlarda: 79.14$ · boş: 0.00$
 - Binance demo hesabındaki gerçek bakiye: 4,640.60 USDT · açık pozisyon 15
 
@@ -14,20 +14,20 @@ _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a gö
 ## Açık (demo hesapta)
 | Coin | Yön | Yatırılan | İşlem büyüklüğü | Giriş | K/Z |
 |---|---|---|---|---|---|
-| TRX | LONG 10x | 13.50$ | 135$ | 0.28376 | -0.03$ |
-| NEAR | LONG 10x | 9.79$ | 98$ | 2.172 | -1.07$ |
-| ENA | LONG 9x | 9.12$ | 82$ | 0.1182 | -1.04$ |
-| ADA | LONG 10x | 5.30$ | 53$ | 0.1267 | -0.59$ |
-| BTC | LONG 18x | 4.22$ | 75$ | 47111.4 | -0.18$ |
-| BMT | SHORT 10x | 22.23$ | 220$ | 0.01496 | +2.23$ |
-| ETH | LONG 10x | 2.39$ | 23$ | 1510.44 | +0.04$ |
-| XRP | LONG 10x | 2.39$ | 24$ | 0.762 | +0.02$ |
-| STRK | LONG 10x | 2.39$ | 24$ | 0.0542 | +0.00$ |
-| WLD | LONG 10x | 1.29$ | 13$ | 0.2403 | +0.00$ |
-| HOME | LONG 10x | 2.07$ | 21$ | 0.006882 | -0.02$ |
-| ZEC | LONG 10x | 1.47$ | 15$ | 732.28 | -0.18$ |
-| BNB | LONG 10x | 1.49$ | 13$ | 449.307 | +0.03$ |
-| HYPE | LONG 10x | 1.49$ | 15$ | 66.027 | +0.04$ |
+| TRX | LONG 10x | 13.50$ | 135$ | 0.28376 | +0.02$ |
+| NEAR | LONG 10x | 9.79$ | 98$ | 2.172 | -0.68$ |
+| ENA | LONG 9x | 9.12$ | 82$ | 0.1182 | -0.62$ |
+| ADA | LONG 10x | 5.30$ | 53$ | 0.1267 | -0.54$ |
+| BTC | LONG 18x | 4.22$ | 75$ | 47111.4 | +0.08$ |
+| BMT | SHORT 10x | 22.23$ | 220$ | 0.01496 | +2.06$ |
+| ETH | LONG 10x | 2.39$ | 23$ | 1510.44 | +0.16$ |
+| XRP | LONG 10x | 2.39$ | 24$ | 0.762 | +0.08$ |
+| STRK | LONG 10x | 2.39$ | 24$ | 0.0542 | +0.13$ |
+| WLD | LONG 10x | 1.29$ | 13$ | 0.2403 | +0.02$ |
+| HOME | LONG 10x | 2.07$ | 21$ | 0.006882 | +0.15$ |
+| ZEC | LONG 10x | 1.47$ | 15$ | 732.28 | -0.17$ |
+| BNB | LONG 10x | 1.49$ | 13$ | 449.307 | +0.04$ |
+| HYPE | LONG 10x | 1.49$ | 15$ | 66.027 | +0.05$ |
 
 ## Son kapananlar
 | Saat | Coin | Yön | Sebep | K/Z |
