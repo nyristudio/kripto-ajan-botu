@@ -1,7 +1,7 @@
 # Sinyal Doğruluk Raporu
-Oluşturulma: 2026-12-24 01:32  |  Değerlendirme süresi: 4 saat
-Takip edilen coinler: BTC, ETH, ZEC, SOL, XRP, BNB, HYPE, NEAR, ENA, DOGE, TRX, STRK, HOME, PEPE, ADA, DIA, SUI, WLD, UNI, PUMP
-Toplam sinyal: 1679  |  Puanlanan: 1645  |  Bekleyen/açık: 34
+Oluşturulma: 2026-12-24 01:41  |  Değerlendirme süresi: 4 saat
+Takip edilen coinler: BTC, ETH, ZEC, SOL, XRP, BNB, HYPE, NEAR, ENA, TRX, DOGE, STRK, HOME, DIA, PEPE, SUI, WLD, UNI, ANTB, ADA
+Toplam sinyal: 1681  |  Puanlanan: 1645  |  Bekleyen/açık: 36
 
 **Genel isabet: 676/1645 (%41)**
 
@@ -2630,7 +2630,7 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 23.12 21:23 | SUI/USDT | SELL | 10x | 0.5709 | yönetici iptal | YANLIŞ | +0.47% |
 | 23.12 21:23 | DIA/USDT | SELL | 9x | 0.186 | yönetici iptal | YANLIŞ | +9.25% |
 | 23.12 21:29 | DOGE/USDT | SELL | 10x | 0.04931 | yönetici iptal | YANLIŞ | +1.36% |
-| 23.12 21:30 | BNB/USDT | SELL | 10x | 452.5 | yönetici iptal | YANLIŞ | +0.51% |
+| 23.12 21:30 | BNB/USDT | SELL | 10x | 452.5 | yönetici iptal | YANLIŞ | +0.46% |
 | 23.12 21:30 | STRK/USDT | BUY | 10x | 0.05563 | ONAYLANDI | YANLIŞ | -2.00% |
 | 23.12 21:45 | BTC/USDT | SELL | 10x | 46962.4 | yönetici iptal | BEKLİYOR | - |
 | 23.12 21:45 | ETH/USDT | SELL | 10x | 1512.69 | kırmızı takım veto | BEKLİYOR | - |
@@ -2672,5 +2672,7 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 24.12 01:15 | STRK/USDT | BUY | 10x | 0.05541 | ONAYLANDI | AÇIK | - |
 | 24.12 01:15 | SUI/USDT | BUY | 10x | 0.5717 | ONAYLANDI | AÇIK | - |
 | 24.12 01:22 | ETH/USDT | BUY | 20x | 1526.38 | risk reddetti | BEKLİYOR | - |
+| 24.12 01:41 | ETH/USDT | BUY | 20x | 1523.18 | risk reddetti | BEKLİYOR | - |
+| 24.12 01:41 | DOGE/USDT | BUY | 10x | 0.04971 | risk reddetti | BEKLİYOR | - |
 
 _Not: Bir günlük sonuç istatistiksel olarak çok küçük bir örnektir; şansla da yüksek/düşük çıkabilir._
