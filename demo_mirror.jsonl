@@ -1021,3 +1021,6 @@
 {"type": "open", "id": "ZEC/USDT-20261223204755", "symbol": "ZEC/USDT", "action": "SELL", "qty": 0.08, "fill": 733.75, "margin": 5.91, "lev": 10, "ts": "2026-12-23T20:48:09.655228+00:00"}
 {"type": "open", "id": "DOGE/USDT-20261223204755", "symbol": "DOGE/USDT", "action": "SELL", "qty": 1190.0, "fill": 0.04956, "margin": 5.91, "lev": 10, "ts": "2026-12-23T20:48:10.843922+00:00"}
 {"type": "open", "id": "DIA/USDT-20261223204755", "symbol": "DIA/USDT", "action": "SELL", "qty": 261.0, "fill": 0.185, "margin": 5.91, "lev": 9, "ts": "2026-12-23T20:48:12.160225+00:00"}
+{"type": "close", "id": "ENA/USDT-20261223191627", "symbol": "ENA/USDT", "action": "BUY", "fill": 0.1259, "reason": "STOP", "pnl": -4.1956, "ts": "2026-12-23T21:10:54.432227+00:00"}
+{"type": "open", "id": "ETH/USDT-20261223211056", "symbol": "ETH/USDT", "action": "BUY", "qty": 0.165, "fill": 1515.33, "margin": 12.53, "lev": 20, "ts": "2026-12-23T21:11:07.332220+00:00"}
+{"type": "open", "id": "BNB/USDT-20261223211056", "symbol": "BNB/USDT", "action": "BUY", "qty": 0.25, "fill": 453.98, "margin": 11.39, "lev": 10, "ts": "2026-12-23T21:11:08.597729+00:00"}
