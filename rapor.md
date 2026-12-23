@@ -1,7 +1,7 @@
 # Sinyal Doğruluk Raporu
-Oluşturulma: 2026-12-23 05:10  |  Değerlendirme süresi: 4 saat
-Takip edilen coinler: BTC, ETH, ZEC, SOL, XRP, BNB, NEAR, HYPE, DOGE, HOME, STRK, ENA, TRX, PEPE, WLD, ADA, ANTB, ONDO, UNI, BMT
-Toplam sinyal: 1471  |  Puanlanan: 1452  |  Bekleyen/açık: 19
+Oluşturulma: 2026-12-23 05:18  |  Değerlendirme süresi: 4 saat
+Takip edilen coinler: BTC, ETH, ZEC, SOL, XRP, BNB, NEAR, HYPE, DOGE, STRK, ENA, HOME, TRX, PEPE, WLD, ADA, ANTB, UNI, ONDO, BMT
+Toplam sinyal: 1475  |  Puanlanan: 1452  |  Bekleyen/açık: 23
 
 **Genel isabet: 601/1452 (%41)**
 
@@ -2363,5 +2363,9 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 23.12 05:05 | XRP/USDT | BUY | 10x | 0.7617 | risk reddetti | BEKLİYOR | - |
 | 23.12 05:09 | WLD/USDT | BUY | 10x | 0.2424 | risk reddetti | BEKLİYOR | - |
 | 23.12 05:09 | BMT/USDT | SELL | 10x | 0.01511 | ONAYLANDI | AÇIK | - |
+| 23.12 05:18 | ETH/USDT | BUY | 10x | 1516.23 | risk reddetti | BEKLİYOR | - |
+| 23.12 05:18 | XRP/USDT | BUY | 10x | 0.7642 | risk reddetti | BEKLİYOR | - |
+| 23.12 05:18 | WLD/USDT | BUY | 10x | 0.2426 | risk reddetti | BEKLİYOR | - |
+| 23.12 05:18 | ONDO/USDT | BUY | 10x | 0.1537 | risk reddetti | BEKLİYOR | - |
 
 _Not: Bir günlük sonuç istatistiksel olarak çok küçük bir örnektir; şansla da yüksek/düşük çıkabilir._
