@@ -1,7 +1,7 @@
 # Sinyal Doğruluk Raporu
-Oluşturulma: 2026-12-23 19:06  |  Değerlendirme süresi: 4 saat
-Takip edilen coinler: BTC, ETH, ZEC, SOL, XRP, BNB, NEAR, STRK, DOGE, HYPE, ENA, PEPE, TRX, HOME, ADA, SUI, DIA, ANTB, UNI, WLD
-Toplam sinyal: 1601  |  Puanlanan: 1558  |  Bekleyen/açık: 43
+Oluşturulma: 2026-12-23 19:14  |  Değerlendirme süresi: 4 saat
+Takip edilen coinler: BTC, ETH, ZEC, SOL, XRP, BNB, NEAR, DOGE, STRK, HYPE, ENA, PEPE, TRX, HOME, ADA, SUI, DIA, ANTB, UNI, WLD
+Toplam sinyal: 1604  |  Puanlanan: 1558  |  Bekleyen/açık: 46
 
 **Genel isabet: 646/1558 (%41)**
 
@@ -2567,5 +2567,8 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 23.12 18:58 | ANTB/USDT | BUY | 10x | 149.33 | risk reddetti | BEKLİYOR | - |
 | 23.12 18:59 | DIA/USDT | BUY | 10x | 0.1924 | risk reddetti | BEKLİYOR | - |
 | 23.12 19:01 | NEAR/USDT | BUY | 10x | 2.14 | risk reddetti | BEKLİYOR | - |
+| 23.12 19:14 | XRP/USDT | SELL | 10x | 0.7619 | yönetici iptal | BEKLİYOR | - |
+| 23.12 19:14 | BNB/USDT | SELL | 10x | 449.7 | yönetici iptal | BEKLİYOR | - |
+| 23.12 19:14 | ANTB/USDT | BUY | 10x | 149.76 | risk reddetti | BEKLİYOR | - |
 
 _Not: Bir günlük sonuç istatistiksel olarak çok küçük bir örnektir; şansla da yüksek/düşük çıkabilir._
