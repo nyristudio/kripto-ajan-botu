@@ -992,3 +992,5 @@
 {"type": "close", "id": "DIA/USDT-20261223151706", "symbol": "DIA/USDT", "action": "BUY", "fill": 0.1777, "reason": "HEDEF", "pnl": 2.2273, "ts": "2026-12-23T15:23:41.936768+00:00"}
 {"type": "open", "id": "HOME/USDT-20261223152342", "symbol": "HOME/USDT", "action": "BUY", "qty": 20307.0, "fill": 0.007843, "margin": 17.69, "lev": 9, "ts": "2026-12-23T15:23:57.322715+00:00"}
 {"type": "open", "id": "DIA/USDT-20261223152342", "symbol": "DIA/USDT", "action": "BUY", "qty": 327.0, "fill": 0.1778, "margin": 6.39, "lev": 10, "ts": "2026-12-23T15:23:58.536642+00:00"}
+{"type": "close", "id": "HOME/USDT-20261223152342", "symbol": "HOME/USDT", "action": "BUY", "fill": 0.008117, "reason": "HEDEF", "pnl": 5.4021, "ts": "2026-12-23T15:30:14.220959+00:00"}
+{"type": "open", "id": "WLD/USDT-20261223153014", "symbol": "WLD/USDT", "action": "BUY", "qty": 891.0, "fill": 0.2474, "margin": 22.04, "lev": 10, "ts": "2026-12-23T15:30:27.810072+00:00"}
