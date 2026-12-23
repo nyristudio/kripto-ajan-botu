@@ -830,3 +830,4 @@
 {"type": "open", "id": "DOGE/USDT-20261223001934", "symbol": "DOGE/USDT", "action": "BUY", "qty": 309.0, "fill": 0.05081, "margin": 1.57, "lev": 10, "ts": "2026-12-23T00:19:52.495021+00:00"}
 {"type": "open", "id": "ADA/USDT-20261223001934", "symbol": "ADA/USDT", "action": "BUY", "qty": 121.0, "fill": 0.1291, "margin": 1.57, "lev": 10, "ts": "2026-12-23T00:19:53.769828+00:00"}
 {"type": "close", "id": "INIT/USDT-20261222225514", "symbol": "INIT/USDT", "action": "BUY", "fill": 0.1781, "reason": "HEDEF", "pnl": -2.3266, "ts": "2026-12-23T00:24:31.476496+00:00"}
+{"type": "open", "id": "ENA/USDT-20261223002550", "symbol": "ENA/USDT", "action": "BUY", "qty": 1262.0, "fill": 0.1213, "margin": 15.33, "lev": 10, "ts": "2026-12-23T00:25:59.018990+00:00"}
