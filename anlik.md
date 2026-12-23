@@ -1,21 +1,22 @@
-# Anlık durum — 23.12.2026 19:27
+# Anlık durum — 23.12.2026 19:30
 
-## 💰 4,600$ → 2,610.60$ (-1989.40$)
+## 💰 4,600$ → 2,622.77$ (-1977.23$)
 
-- **Bugün: -334.18$** (hedef en az +200-300$, günlük zarar sınırı −0$)
+- **Bugün: -322.01$** (hedef en az +200-300$, günlük zarar sınırı −0$)
 - Kapanan işlemler (882 adet): **-2196.88$**
-- Açık pozisyonlar (5 adet, şu an kapatılsa): **+207.48$**
-- Kasa: 2,403.12$ · pozisyonlarda teminat: 1,378.55$ · boş: 1,024.57$
+- Açık pozisyonlar (6 adet, şu an kapatılsa): **+219.65$**
+- Kasa: 2,403.12$ · pozisyonlarda teminat: 1,682.19$ · boş: 720.93$
 
 ## Açık pozisyonlar
 Yatırılan: kasadan ayrılan para. İşlem büyüklüğü: yatırılan × kaldıraç.
 | Coin | Yön | Yatırılan (teminat) | İşlem büyüklüğü | Giriş saati | Giriş | Şu an | Stop | İlk hedef | K/Z |
 |---|---|---|---|---|---|---|---|---|---|
-| SUI | LONG 10x | 145.49$ | 1,455$ | 17:34 | 0.5558 | 0.5632 | 0.551 | 0.5654 | +17.92$ |
+| SUI | LONG 10x | 145.49$ | 1,455$ | 17:34 | 0.5558 | 0.5635 | 0.551 | 0.5654 | +18.70$ |
 | ENA | LONG 10x | 330.66$ | 3,307$ | 18:01 | 0.1206 | 0.1223 | 0.1191 | 0.1236 | +43.30$ |
 | SOL | LONG 10x | 208.37$ | 2,084$ | 18:19 | 58.05 | 58.72 | 57.5314 | 59.0871 | +21.97$ |
-| WLD | LONG 10x | 506.85$ | 5,068$ | 18:30 | 0.2473 | 0.2528 | 0.2431 | 0.2557 | +107.66$ |
-| BTC | LONG 10x | 187.18$ | 1,872$ | 18:38 | 46394 | 46852.8 | 46028.6 | 47124.8 | +16.64$ |
+| WLD | LONG 10x | 506.85$ | 5,068$ | 18:30 | 0.2473 | 0.2536 | 0.2431 | 0.2557 | +124.05$ |
+| BTC | LONG 10x | 187.18$ | 1,872$ | 18:38 | 46394 | 46856.5 | 46028.6 | 47124.8 | +16.79$ |
+| UNI | LONG 10x | 303.64$ | 3,036$ | 19:29 | 4.289 | 4.286 | 4.2431 | 4.3808 | -5.16$ |
 
 ## Son kapanan işlemler
 | Çıkış saati | Coin | Yön | Yatırılan (teminat) | İşlem büyüklüğü | Sebep | Çıkış fiyatı | K/Z |
