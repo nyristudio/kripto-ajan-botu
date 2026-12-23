@@ -1,19 +1,19 @@
-# Anlık durum — 23.12.2026 22:01
+# Anlık durum — 23.12.2026 22:03
 
-## 💰 4,600$ → 2,979.15$ (-1620.85$)
+## 💰 4,600$ → 2,980.77$ (-1619.23$)
 
-- **Bugün: +34.36$** (hedef en az +200-300$, günlük zarar sınırı −0$)
+- **Bugün: +35.99$** (hedef en az +200-300$, günlük zarar sınırı −0$)
 - Kapanan işlemler (891 adet): **-1504.25$**
-- Açık pozisyonlar (3 adet, şu an kapatılsa): **-116.60$**
+- Açık pozisyonlar (3 adet, şu an kapatılsa): **-114.97$**
 - Kasa: 3,095.75$ · pozisyonlarda teminat: 2,167.02$ · boş: 928.73$
 
 ## Açık pozisyonlar
 Yatırılan: kasadan ayrılan para. İşlem büyüklüğü: yatırılan × kaldıraç.
 | Coin | Yön | Yatırılan (teminat) | İşlem büyüklüğü | Giriş saati | Giriş | Şu an | Stop | İlk hedef | K/Z |
 |---|---|---|---|---|---|---|---|---|---|
-| WLD | LONG 9x | 781.59$ | 7,034$ | 21:05 | 0.2589 | 0.2565 | 0.253722 | 0.269256 | -72.24$ |
-| ANTB | LONG 10x | 781.59$ | 7,816$ | 21:11 | 151.85 | 151.89 | 149.288 | 156.974 | -5.76$ |
-| STRK | LONG 10x | 603.84$ | 6,038$ | 21:30 | 0.05563 | 0.05533 | 0.0545174 | 0.0578552 | -38.60$ |
+| WLD | LONG 9x | 781.59$ | 7,034$ | 21:05 | 0.2589 | 0.2568 | 0.253722 | 0.269256 | -64.09$ |
+| ANTB | LONG 10x | 781.59$ | 7,816$ | 21:11 | 151.85 | 151.7 | 149.288 | 156.974 | -15.54$ |
+| STRK | LONG 10x | 603.84$ | 6,038$ | 21:30 | 0.05563 | 0.05536 | 0.0545174 | 0.0578552 | -35.35$ |
 
 ## Son kapanan işlemler
 | Çıkış saati | Coin | Yön | Yatırılan (teminat) | İşlem büyüklüğü | Sebep | Çıkış fiyatı | K/Z |
