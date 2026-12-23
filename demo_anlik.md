@@ -1,12 +1,12 @@
-# Kripto demo hesabı — 23.12.2026 16:17
+# Kripto demo hesabı — 23.12.2026 16:19
 
-## 💰 200$ → 4.60$ (-195.40$, %-97.7)
+## 💰 200$ → 3.92$ (-196.08$, %-98.0)
 
-- **Bugün: -40.64$**
-- Kapanan işlemler (452 adet; Binance'e göre 216 kârlı, 345 zararlı kapanış): **-199.14$** (komisyon dahil)
-- Açık pozisyonlar (8 adet, şu an kapatılsa): **+3.75$**
-- Kasa: 0.86$ · pozisyonlarda: 73.33$ · boş: 0.00$
-- Binance demo hesabındaki gerçek bakiye: 4,643.39 USDT · açık pozisyon 8
+- **Bugün: -41.32$**
+- Kapanan işlemler (452 adet; Binance'e göre 216 kârlı, 345 zararlı kapanış): **-199.22$** (komisyon dahil)
+- Açık pozisyonlar (9 adet, şu an kapatılsa): **+3.14$**
+- Kasa: 0.78$ · pozisyonlarda: 82.71$ · boş: 0.00$
+- Binance demo hesabındaki gerçek bakiye: 4,643.32 USDT · açık pozisyon 9
 
 _Rakamlar Binance demo hesabının kendi kayıtlarından (gerçekleşen kâr/zarar, komisyon, fonlama) alınır._
 _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a göre küçültülür (×0.0435). İşlemler Binance demo hesabında gerçek emirle açılıp kapanır._
@@ -14,14 +14,15 @@ _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a gö
 ## Açık (demo hesapta)
 | Coin | Yön | Yatırılan | İşlem büyüklüğü | Giriş | K/Z |
 |---|---|---|---|---|---|
-| UNI | LONG 10x | 2.64$ | 25$ | 4.2313 | -0.60$ |
-| NEAR | SHORT 10x | 5.59$ | 54$ | 2.176 | +0.23$ |
-| STRK | SHORT 9x | 14.30$ | 129$ | 0.0541 | +1.67$ |
-| ENA | LONG 10x | 10.19$ | 102$ | 0.1207 | +0.05$ |
-| WLD | LONG 10x | 7.88$ | 79$ | 0.2464 | +0.61$ |
-| BTC | LONG 20x | 5.45$ | 109$ | 47343.9 | -0.27$ |
-| BNB | LONG 10x | 14.01$ | 136$ | 452.98 | -0.44$ |
-| HOME | LONG 10x | 13.27$ | 132$ | 0.007551 | +2.50$ |
+| UNI | LONG 10x | 2.64$ | 25$ | 4.2313 | -0.62$ |
+| NEAR | SHORT 10x | 5.59$ | 54$ | 2.176 | +0.21$ |
+| STRK | SHORT 9x | 14.30$ | 129$ | 0.0541 | +1.99$ |
+| ENA | LONG 10x | 10.19$ | 102$ | 0.1207 | +0.00$ |
+| WLD | LONG 10x | 7.88$ | 79$ | 0.2464 | +0.83$ |
+| BTC | LONG 20x | 5.45$ | 109$ | 47343.9 | -0.22$ |
+| BNB | LONG 10x | 14.01$ | 136$ | 452.98 | -0.34$ |
+| HOME | LONG 10x | 13.27$ | 132$ | 0.007551 | +1.06$ |
+| SOL | LONG 20x | 9.38$ | 187$ | 59 | +0.22$ |
 
 ## Son kapananlar
 | Saat | Coin | Yön | Sebep | K/Z |
