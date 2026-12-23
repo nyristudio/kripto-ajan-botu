@@ -892,3 +892,7 @@
 {"type": "close", "id": "ADA/USDT-20261223015247", "symbol": "ADA/USDT", "action": "BUY", "fill": 0.1255, "reason": "SÜRE DOLDU (4s)", "pnl": -0.5504, "ts": "2026-12-23T05:54:09.694010+00:00"}
 {"type": "close", "id": "BTC/USDT-20261223020540", "symbol": "BTC/USDT", "action": "BUY", "fill": 47093.8, "reason": "SÜRE DOLDU (4s)", "pnl": -0.096, "ts": "2026-12-23T06:10:17.734006+00:00"}
 {"type": "open", "id": "BTC/USDT-20261223061302", "symbol": "BTC/USDT", "action": "BUY", "qty": 0.0088, "fill": 47094.1, "margin": 20.79, "lev": 20, "ts": "2026-12-23T06:13:09.795979+00:00"}
+{"type": "close", "id": "ETH/USDT-20261223022649", "symbol": "ETH/USDT", "action": "BUY", "fill": 1523.62, "reason": "SÜRE DOLDU (4s)", "pnl": 0.1772, "ts": "2026-12-23T06:27:39.230839+00:00"}
+{"type": "close", "id": "XRP/USDT-20261223022649", "symbol": "XRP/USDT", "action": "BUY", "fill": 0.7676, "reason": "SÜRE DOLDU (4s)", "pnl": 0.1537, "ts": "2026-12-23T06:27:41.142895+00:00"}
+{"type": "close", "id": "WLD/USDT-20261223022649", "symbol": "WLD/USDT", "action": "BUY", "fill": 0.2432, "reason": "SÜRE DOLDU (4s)", "pnl": 0.1422, "ts": "2026-12-23T06:27:42.996027+00:00"}
+{"type": "open", "id": "STRK/USDT-20261223062750", "symbol": "STRK/USDT", "action": "BUY", "qty": 1095.3, "fill": 0.0543, "margin": 6.61, "lev": 9, "ts": "2026-12-23T06:27:59.925839+00:00"}
