@@ -921,3 +921,8 @@
 {"type": "open", "id": "ENA/USDT-20261223103030", "symbol": "ENA/USDT", "action": "BUY", "qty": 842.0, "fill": 0.1207, "margin": 10.19, "lev": 10, "ts": "2026-12-23T10:30:41.593606+00:00"}
 {"type": "skip", "id": "ANTB/USDT-20261223103030", "symbol": "ANTB/USDT", "why": "Binance demo 400: {\"code\":-1121,\"msg\":\"Invalid symbol.\"}", "ts": "2026-12-23T10:30:41.797191+00:00"}
 {"type": "open", "id": "WLD/USDT-20261223120216", "symbol": "WLD/USDT", "action": "BUY", "qty": 319.0, "fill": 0.2464, "margin": 7.88, "lev": 10, "ts": "2026-12-23T12:02:26.034774+00:00"}
+{"type": "close", "id": "ETH/USDT-20261223082023", "symbol": "ETH/USDT", "action": "SELL", "fill": 1524.31, "reason": "SÜRE DOLDU (4s)", "pnl": -0.6293, "ts": "2026-12-23T12:21:22.902510+00:00"}
+{"type": "open", "id": "BTC/USDT-20261223122125", "symbol": "BTC/USDT", "action": "BUY", "qty": 0.0023, "fill": 47343.9, "margin": 5.45, "lev": 20, "ts": "2026-12-23T12:21:33.671712+00:00"}
+{"type": "open", "id": "HYPE/USDT-20261223122125", "symbol": "HYPE/USDT", "action": "BUY", "qty": 0.74, "fill": 66.829, "margin": 4.97, "lev": 10, "ts": "2026-12-23T12:21:34.675883+00:00"}
+{"type": "open", "id": "SUI/USDT-20261223122125", "symbol": "SUI/USDT", "action": "BUY", "qty": 87.7, "fill": 0.5653, "margin": 4.97, "lev": 10, "ts": "2026-12-23T12:21:35.848149+00:00"}
+{"type": "skip", "id": "ANTB/USDT-20261223122125", "symbol": "ANTB/USDT", "why": "Binance demo 400: {\"code\":-1121,\"msg\":\"Invalid symbol.\"}", "ts": "2026-12-23T12:21:36.003530+00:00"}
