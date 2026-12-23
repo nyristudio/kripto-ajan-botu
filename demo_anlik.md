@@ -1,4 +1,4 @@
-# Kripto demo hesabı — 23.12.2026 11:04
+# Kripto demo hesabı — 23.12.2026 11:07
 
 ## 💰 200$ → 2.61$ (-197.39$, %-98.7)
 
@@ -14,13 +14,13 @@ _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a gö
 ## Açık (demo hesapta)
 | Coin | Yön | Yatırılan | İşlem büyüklüğü | Giriş | K/Z |
 |---|---|---|---|---|---|
-| UNI | LONG 10x | 2.64$ | 25$ | 4.2313 | -2.25$ |
-| TRX | LONG 10x | 13.47$ | 135$ | 0.28427 | +0.06$ |
-| ZEC | LONG 9x | 9.79$ | 88$ | 705.995 | +0.69$ |
-| NEAR | SHORT 10x | 11.08$ | 109$ | 2.132 | -1.46$ |
-| MIRA | SHORT 10x | 11.08$ | 110$ | 0.0255 | +1.92$ |
-| BTC | LONG 20x | 20.79$ | 414$ | 47094.1 | +2.94$ |
-| UNI | SHORT 10x | 14.81$ | 144$ | 4.2252 | -2.25$ |
+| UNI | LONG 10x | 2.64$ | 25$ | 4.2313 | -1.92$ |
+| TRX | LONG 10x | 13.47$ | 135$ | 0.28427 | +0.05$ |
+| ZEC | LONG 9x | 9.79$ | 88$ | 705.995 | +0.65$ |
+| NEAR | SHORT 10x | 11.08$ | 109$ | 2.132 | -1.30$ |
+| MIRA | SHORT 10x | 11.08$ | 110$ | 0.0255 | +1.89$ |
+| BTC | LONG 20x | 20.79$ | 414$ | 47094.1 | +2.55$ |
+| UNI | SHORT 10x | 14.81$ | 144$ | 4.2252 | -1.92$ |
 
 ## Son kapananlar
 | Saat | Coin | Yön | Sebep | K/Z |
