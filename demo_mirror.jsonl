@@ -1082,3 +1082,5 @@
 {"type": "close", "id": "ETH/USDT-20261223224915", "symbol": "ETH/USDT", "action": "BUY", "fill": 1534.39, "reason": "SÜRE DOLDU (4s)", "pnl": 1.6429, "ts": "2026-12-24T02:50:11.686355+00:00"}
 {"type": "open", "id": "ETH/USDT-20261224025017", "symbol": "ETH/USDT", "action": "BUY", "qty": 0.071, "fill": 1534.96, "margin": 11.02, "lev": 10, "ts": "2026-12-24T02:50:26.652011+00:00"}
 {"type": "close", "id": "DOGE/USDT-20261223225030", "symbol": "DOGE/USDT", "action": "BUY", "fill": 0.04992, "reason": "SÜRE DOLDU (4s)", "pnl": 0.5091, "ts": "2026-12-24T02:51:33.076110+00:00"}
+{"type": "close", "id": "BTC/USDT-20261223231156", "symbol": "BTC/USDT", "action": "BUY", "fill": 47097.4, "reason": "SÜRE DOLDU (4s)", "pnl": 0.0042, "ts": "2026-12-24T03:12:03.880367+00:00"}
+{"type": "open", "id": "BTC/USDT-20261224031208", "symbol": "BTC/USDT", "action": "BUY", "qty": 0.0028, "fill": 47102.528571, "margin": 13.34, "lev": 10, "ts": "2026-12-24T03:12:17.938080+00:00"}
