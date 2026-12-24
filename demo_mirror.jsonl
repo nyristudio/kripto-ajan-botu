@@ -1124,3 +1124,5 @@
 {"type": "open", "id": "ZEC/USDT-20261224053158", "symbol": "ZEC/USDT", "action": "SELL", "qty": 0.187, "fill": 725.3, "margin": 13.65, "lev": 10, "ts": "2026-12-24T05:32:09.154579+00:00"}
 {"type": "open", "id": "STRK/USDT-20261224053158", "symbol": "STRK/USDT", "action": "SELL", "qty": 2429.4, "fill": 0.0561, "margin": 13.65, "lev": 10, "ts": "2026-12-24T05:32:10.246179+00:00"}
 {"type": "open", "id": "ADA/USDT-20261224053158", "symbol": "ADA/USDT", "action": "BUY", "qty": 1198.0, "fill": 0.1287, "margin": 15.44, "lev": 10, "ts": "2026-12-24T05:32:11.253242+00:00"}
+{"type": "close", "id": "ENA/USDT-20261224041634", "symbol": "ENA/USDT", "action": "SELL", "fill": 0.1258, "reason": "STOP", "pnl": -1.4438, "ts": "2026-12-24T05:35:32.576256+00:00"}
+{"type": "open", "id": "ENA/USDT-20261224053536", "symbol": "ENA/USDT", "action": "SELL", "qty": 1155.0, "fill": 0.1257, "margin": 14.53, "lev": 10, "ts": "2026-12-24T05:35:42.842360+00:00"}
