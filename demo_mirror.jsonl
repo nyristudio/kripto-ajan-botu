@@ -1137,3 +1137,4 @@
 {"type": "close", "id": "BTC/USDT-20261224054018", "symbol": "BTC/USDT", "action": "BUY", "fill": 47536.866667, "reason": "HEDEF", "pnl": 0.2476, "ts": "2026-12-24T05:51:37.707511+00:00"}
 {"type": "open", "id": "SOL/USDT-20261224055138", "symbol": "SOL/USDT", "action": "SELL", "qty": 2.01, "fill": 59.49, "margin": 12.05, "lev": 10, "ts": "2026-12-24T05:51:46.264512+00:00"}
 {"type": "open", "id": "NEAR/USDT-20261224055138", "symbol": "NEAR/USDT", "action": "SELL", "qty": 54.0, "fill": 2.21, "margin": 12.05, "lev": 10, "ts": "2026-12-24T05:51:47.361432+00:00"}
+{"type": "close", "id": "XRP/USDT-20261224043817", "symbol": "XRP/USDT", "action": "BUY", "fill": 0.7885, "reason": "HEDEF", "pnl": 0.3477, "ts": "2026-12-24T06:25:16.036164+00:00"}
