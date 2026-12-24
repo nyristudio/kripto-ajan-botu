@@ -1113,3 +1113,4 @@
 {"type": "open", "id": "SUI/USDT-20261224052002", "symbol": "SUI/USDT", "action": "SELL", "qty": 77.6, "fill": 0.569, "margin": 4.42, "lev": 10, "ts": "2026-12-24T05:20:07.994445+00:00"}
 {"type": "close", "id": "ZEC/USDT-20261224014533", "symbol": "ZEC/USDT", "action": "BUY", "fill": 716.58, "reason": "HEDEF", "pnl": 1.0411, "ts": "2026-12-24T05:25:44.774205+00:00"}
 {"type": "close", "id": "SUI/USDT-20261224052002", "symbol": "SUI/USDT", "action": "SELL", "fill": 0.5702, "reason": "STOP", "pnl": -0.1329, "ts": "2026-12-24T05:25:51.712305+00:00"}
+{"type": "close", "id": "NEAR/USDT-20261224050009", "symbol": "NEAR/USDT", "action": "SELL", "fill": 2.209, "reason": "STOP", "pnl": -0.0949, "ts": "2026-12-24T05:28:15.606191+00:00"}
