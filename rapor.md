@@ -1,21 +1,21 @@
 # Sinyal Doğruluk Raporu
-Oluşturulma: 2026-12-24 09:16  |  Değerlendirme süresi: 4 saat
+Oluşturulma: 2026-12-24 09:47  |  Değerlendirme süresi: 4 saat
 Takip edilen coinler: BTC, ETH, SOL, ZEC, XRP, HYPE, BNB, ENA, DOGE, NEAR, DIA, TRX, STRK, HOME, WLD, ANTB, PEPE, SUI, UNI, PUMP
-Toplam sinyal: 1742  |  Puanlanan: 1729  |  Bekleyen/açık: 13
+Toplam sinyal: 1743  |  Puanlanan: 1731  |  Bekleyen/açık: 12
 
-**Genel isabet: 709/1729 (%41)**
+**Genel isabet: 711/1731 (%41)**
 
 ## Sinyal türüne göre
 | Tür | Doğru | Yanlış | İsabet |
 |---|---|---|---|
-| BUY | 351 | 441 | %44 |
+| BUY | 353 | 441 | %44 |
 | SELL | 358 | 579 | %38 |
 
 ## Ekip filtresi işe yaradı mı?
 Trader'ın AL/SAT önerileri hangi aşamada kaldı ve sonradan doğru mu çıktı:
 | Aşama | Doğru | Yanlış | İsabet |
 |---|---|---|---|
-| ONAYLANDI | 383 | 568 | %40 |
+| ONAYLANDI | 385 | 568 | %40 |
 | risk reddetti | 184 | 221 | %45 |
 | kırmızı takım veto | 16 | 11 | %59 |
 | yönetici iptal | 126 | 220 | %36 |
@@ -27,7 +27,7 @@ Engellenen 778 sinyalin 452 tanesi gerçekten yanlış çıktı. Yani filtreler 
 |---|---|---|---|
 | AAVE/USDT | 4 | 3 | %57 |
 | ADA/USDT | 14 | 19 | %42 |
-| ANTB/USDT | 15 | 20 | %43 |
+| ANTB/USDT | 16 | 20 | %44 |
 | BMT/USDT | 1 | 4 | %20 |
 | BNB/USDT | 26 | 41 | %39 |
 | BTC/USDT | 36 | 41 | %47 |
@@ -57,19 +57,19 @@ Engellenen 778 sinyalin 452 tanesi gerçekten yanlış çıktı. Yani filtreler 
 | TRX/USDT | 22 | 44 | %33 |
 | UNI/USDT | 33 | 41 | %45 |
 | WLD/USDT | 33 | 31 | %52 |
-| XRP/USDT | 39 | 41 | %49 |
+| XRP/USDT | 40 | 41 | %49 |
 | ZEC/USDT | 31 | 43 | %42 |
 
 ## Kaldıraçlı sanal sonuç (gerçek işlem yok)
 Her sinyal, sanal 4600$ hesabın `size_pct` kadarı teminat olarak kullanılıp önerilen kaldıraçla açılmış gibi hesaplanır. Komisyon dahil, fonlama ücreti hariç. Fiyatlar spot piyasadan alınır.
 | Aşama | İşlem | Kârlı | Toplam K/Z ($) |
 |---|---|---|---|
-| ONAYLANDI | 951 | 375 | -2005.13 |
+| ONAYLANDI | 953 | 377 | -1993.10 |
 | risk reddetti | 405 | 179 | +6896.14 |
 | kırmızı takım veto | 27 | 15 | +177.99 |
 | yönetici iptal | 346 | 121 | -11096.88 |
 
-**Sadece onaylanan sinyaller uygulansaydı: 4600$ → 2594.87$ (-43.6%)**
+**Sadece onaylanan sinyaller uygulansaydı: 4600$ → 2606.90$ (-43.3%)**
 En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 10x → -319.43$
 
 ## Canlı işlem günlüğü (Binance'ten saatine bakarak kontrol et)
@@ -1017,11 +1017,11 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 24.12 06:41 | WLD/USDT | LONG (AL) | 10x | 0.2589 | 0.2565 | 0.2637 | 24.12 08:05 | 0.2565 | STOP | -10.3% |
 | 24.12 07:00 | ETH/USDT | LONG (AL) | 10x | 1529.74 | 1522.32 | 1544.59 | 24.12 08:31 | 1544.59 | HEDEF | +8.7% |
 | 24.12 07:16 | ENA/USDT | SHORT (SAT) | 10x | 0.125 | 0.12605 | 0.1229 | 24.12 08:34 | 0.12605 | STOP | -9.4% |
-| 24.12 07:21 | ANTB/USDT | LONG (AL) | 10x | 153.98 | 153.096 | 155.748 | açık | - | - | - |
+| 24.12 07:21 | ANTB/USDT | LONG (AL) | 10x | 153.98 | 153.096 | 155.748 | 24.12 09:42 | 155.748 | HEDEF | +10.5% |
 | 24.12 07:21 | ADA/USDT | LONG (AL) | 10x | 0.1277 | 0.1271 | 0.1289 | 24.12 08:31 | 0.1289 | HEDEF | +8.4% |
 | 24.12 07:22 | DIA/USDT | LONG (AL) | 9x | 0.2182 | 0.213836 | 0.226928 | 24.12 07:41 | 0.213836 | STOP | -18.9% |
 | 24.12 07:38 | SOL/USDT | SHORT (SAT) | 10x | 59.09 | 59.3269 | 58.6163 | 24.12 08:16 | 59.3269 | STOP | -5.0% |
-| 24.12 07:38 | XRP/USDT | LONG (AL) | 10x | 0.7809 | 0.77715 | 0.7884 | açık | - | - | - |
+| 24.12 07:38 | XRP/USDT | LONG (AL) | 10x | 0.7809 | 0.77715 | 0.7884 | 24.12 09:17 | 0.7884 | HEDEF | +8.6% |
 | 24.12 08:00 | NEAR/USDT | SHORT (SAT) | 10x | 2.2 | 2.21155 | 2.1769 | 24.12 08:28 | 2.21155 | STOP | -6.2% |
 | 24.12 08:13 | WLD/USDT | SHORT (SAT) | 10x | 0.2567 | 0.25925 | 0.2516 | 24.12 08:31 | 0.25925 | STOP | -10.9% |
 | 24.12 08:20 | SUI/USDT | SHORT (SAT) | 10x | 0.5693 | 0.5717 | 0.5645 | 24.12 08:25 | 0.5717 | STOP | -5.2% |
@@ -1036,6 +1036,7 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 24.12 08:50 | HOME/USDT | SHORT (SAT) | 10x | 0.00781 | 0.0079662 | 0.0074976 | açık | - | - | - |
 | 24.12 08:51 | SOL/USDT | SHORT (SAT) | 10x | 59.69 | 59.9706 | 59.1287 | açık | - | - | - |
 | 24.12 08:51 | NEAR/USDT | SHORT (SAT) | 10x | 2.226 | 2.2398 | 2.1984 | açık | - | - | - |
+| 24.12 09:46 | ENA/USDT | SHORT (SAT) | 10x | 0.1258 | 0.127 | 0.1234 | açık | - | - | - |
 
 ## Tüm sinyaller
 | Zaman | Coin | Sinyal | Kaldıraç | Fiyat | Aşama | Sonuç | Süre sonu hareket |
@@ -2763,11 +2764,11 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 24.12 06:53 | ADA/USDT | BUY | 10x | 0.1277 | risk reddetti | BEKLİYOR | - |
 | 24.12 07:00 | ETH/USDT | BUY | 10x | 1529.74 | ONAYLANDI | DOĞRU | +0.97% |
 | 24.12 07:16 | ENA/USDT | SELL | 10x | 0.125 | ONAYLANDI | YANLIŞ | -0.84% |
-| 24.12 07:21 | ANTB/USDT | BUY | 10x | 153.98 | ONAYLANDI | AÇIK | - |
+| 24.12 07:21 | ANTB/USDT | BUY | 10x | 153.98 | ONAYLANDI | DOĞRU | +1.15% |
 | 24.12 07:21 | ADA/USDT | BUY | 10x | 0.1277 | ONAYLANDI | DOĞRU | +0.94% |
 | 24.12 07:22 | DIA/USDT | BUY | 9x | 0.2182 | ONAYLANDI | YANLIŞ | -2.00% |
 | 24.12 07:38 | SOL/USDT | SELL | 10x | 59.09 | ONAYLANDI | YANLIŞ | -0.40% |
-| 24.12 07:38 | XRP/USDT | BUY | 10x | 0.7809 | ONAYLANDI | AÇIK | - |
+| 24.12 07:38 | XRP/USDT | BUY | 10x | 0.7809 | ONAYLANDI | DOĞRU | +0.96% |
 | 24.12 08:00 | NEAR/USDT | SELL | 10x | 2.2 | ONAYLANDI | YANLIŞ | -0.53% |
 | 24.12 08:13 | WLD/USDT | SELL | 10x | 0.2567 | ONAYLANDI | YANLIŞ | -0.99% |
 | 24.12 08:20 | SUI/USDT | SELL | 10x | 0.5693 | ONAYLANDI | YANLIŞ | -0.42% |
@@ -2782,5 +2783,6 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 24.12 08:50 | HOME/USDT | SELL | 10x | 0.00781 | ONAYLANDI | AÇIK | - |
 | 24.12 08:51 | SOL/USDT | SELL | 10x | 59.69 | ONAYLANDI | AÇIK | - |
 | 24.12 08:51 | NEAR/USDT | SELL | 10x | 2.226 | ONAYLANDI | AÇIK | - |
+| 24.12 09:46 | ENA/USDT | SELL | 10x | 0.1258 | ONAYLANDI | AÇIK | - |
 
 _Not: Bir günlük sonuç istatistiksel olarak çok küçük bir örnektir; şansla da yüksek/düşük çıkabilir._
