@@ -1249,3 +1249,4 @@
 {"type": "close", "id": "XRP/USDT-20261224202644", "symbol": "XRP/USDT", "action": "BUY", "fill": 0.8087, "reason": "HEDEF", "pnl": 0.8204, "ts": "2026-12-24T22:42:17.101854+00:00"}
 {"type": "open", "id": "ZEC/USDT-20261224224224", "symbol": "ZEC/USDT", "action": "BUY", "qty": 0.106, "fill": 795.12, "margin": 9.37, "lev": 9, "ts": "2026-12-24T22:42:34.751674+00:00"}
 {"type": "open", "id": "XRP/USDT-20261224224224", "symbol": "XRP/USDT", "action": "BUY", "qty": 115.7, "fill": 0.8088, "margin": 9.37, "lev": 10, "ts": "2026-12-24T22:42:36.141803+00:00"}
+{"type": "close", "id": "DOGE/USDT-20261224223058", "symbol": "DOGE/USDT", "action": "SELL", "fill": 0.04998, "reason": "HEDEF", "pnl": 0.3374, "ts": "2026-12-24T22:53:23.993145+00:00"}
