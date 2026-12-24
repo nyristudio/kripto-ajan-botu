@@ -1,12 +1,17 @@
-# Anlık durum — 24.12.2026 18:14
+# Anlık durum — 24.12.2026 18:16
 
-## 💰 4,600$ → 2,711.04$ (-1888.96$)
+## 💰 4,600$ → 2,733.34$ (-1866.66$)
 
-- **Bugün: -214.72$** (hedef en az +200-300$, günlük zarar sınırı −0$)
+- **Bugün: -192.42$** (hedef en az +200-300$, günlük zarar sınırı −0$)
 - Kapanan işlemler (986 adet): **-1888.96$**
-- Açık pozisyonlar (0 adet, şu an kapatılsa): **+0.00$**
-- Kasa: 2,711.04$ · pozisyonlarda teminat: 0.00$ · boş: 2,711.04$
+- Açık pozisyonlar (1 adet, şu an kapatılsa): **+22.30$**
+- Kasa: 2,711.04$ · pozisyonlarda teminat: 677.76$ · boş: 2,033.28$
 
+## Açık pozisyonlar
+Yatırılan: kasadan ayrılan para. İşlem büyüklüğü: yatırılan × kaldıraç.
+| Coin | Yön | Yatırılan (teminat) | İşlem büyüklüğü | Giriş saati | Giriş | Şu an | Stop | İlk hedef | K/Z |
+|---|---|---|---|---|---|---|---|---|---|
+| DOGE | SHORT 10x | 677.76$ | 6,778$ | 18:15 | 0.05128 | 0.05106 | 0.05173 | 0.05038 | +22.30$ |
 
 ## Son kapanan işlemler
 | Çıkış saati | Coin | Yön | Yatırılan (teminat) | İşlem büyüklüğü | Sebep | Çıkış fiyatı | K/Z |
