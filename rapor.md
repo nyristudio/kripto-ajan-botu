@@ -1,7 +1,7 @@
 # Sinyal Doğruluk Raporu
-Oluşturulma: 2026-12-24 23:19  |  Değerlendirme süresi: 4 saat
-Takip edilen coinler: BTC, ETH, SOL, ZEC, XRP, BNB, STRK, DOGE, ENA, NEAR, HYPE, PUMP, TRX, WLD, PEPE, UNI, ANTB, ADA, SUI, LTC
-Toplam sinyal: 1909  |  Puanlanan: 1860  |  Bekleyen/açık: 49
+Oluşturulma: 2026-12-24 23:27  |  Değerlendirme süresi: 4 saat
+Takip edilen coinler: BTC, ETH, SOL, ZEC, XRP, BNB, STRK, DOGE, ENA, NEAR, HYPE, PUMP, WLD, ANTB, UNI, PEPE, ADA, TRX, SUI, LTC
+Toplam sinyal: 1917  |  Puanlanan: 1860  |  Bekleyen/açık: 57
 
 **Genel isabet: 768/1860 (%41)**
 
@@ -1069,6 +1069,13 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 24.12 21:28 | NEAR/USDT | SHORT (SAT) | 10x | 2.203 | 2.23585 | 2.1373 | açık | - | - | - |
 | 24.12 22:22 | ENA/USDT | SHORT (SAT) | 10x | 0.1284 | 0.13035 | 0.1245 | açık | - | - | - |
 | 24.12 22:22 | WLD/USDT | SHORT (SAT) | 10x | 0.2588 | 0.2627 | 0.251 | açık | - | - | - |
+| 24.12 23:26 | BTC/USDT | LONG (AL) | 10x | 48368.3 | 47915.5 | 49273.8 | açık | - | - | - |
+| 24.12 23:26 | SOL/USDT | LONG (AL) | 10x | 59.97 | 59.4396 | 61.0308 | açık | - | - | - |
+| 24.12 23:26 | XRP/USDT | LONG (AL) | 10x | 0.7958 | 0.7871 | 0.8132 | açık | - | - | - |
+| 24.12 23:26 | BNB/USDT | LONG (AL) | 10x | 457.7 | 454.486 | 464.129 | açık | - | - | - |
+| 24.12 23:26 | STRK/USDT | LONG (AL) | 10x | 0.06449 | 0.0632002 | 0.0670696 | açık | - | - | - |
+| 24.12 23:26 | ADA/USDT | LONG (AL) | 10x | 0.1282 | 0.12685 | 0.1309 | açık | - | - | - |
+| 24.12 23:26 | SUI/USDT | LONG (AL) | 10x | 0.5714 | 0.56585 | 0.5825 | açık | - | - | - |
 
 ## Tüm sinyaller
 | Zaman | Coin | Sinyal | Kaldıraç | Fiyat | Aşama | Sonuç | Süre sonu hareket |
@@ -2982,5 +2989,13 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 24.12 22:29 | BNB/USDT | BUY | 10x | 458.7 | yönetici iptal | BEKLİYOR | - |
 | 24.12 22:29 | ANTB/USDT | BUY | 10x | 156.81 | yönetici iptal | BEKLİYOR | - |
 | 24.12 22:31 | BTC/USDT | BUY | 10x | 48396.5 | yönetici iptal | BEKLİYOR | - |
+| 24.12 23:26 | BTC/USDT | BUY | 10x | 48368.3 | ONAYLANDI | AÇIK | - |
+| 24.12 23:26 | SOL/USDT | BUY | 10x | 59.97 | ONAYLANDI | AÇIK | - |
+| 24.12 23:26 | XRP/USDT | BUY | 10x | 0.7958 | ONAYLANDI | AÇIK | - |
+| 24.12 23:26 | BNB/USDT | BUY | 10x | 457.7 | ONAYLANDI | AÇIK | - |
+| 24.12 23:26 | STRK/USDT | BUY | 10x | 0.06449 | ONAYLANDI | AÇIK | - |
+| 24.12 23:26 | ADA/USDT | BUY | 10x | 0.1282 | ONAYLANDI | AÇIK | - |
+| 24.12 23:26 | SUI/USDT | BUY | 10x | 0.5714 | ONAYLANDI | AÇIK | - |
+| 24.12 23:26 | LTC/USDT | SELL | 10x | 41.95 | risk reddetti | BEKLİYOR | - |
 
 _Not: Bir günlük sonuç istatistiksel olarak çok küçük bir örnektir; şansla da yüksek/düşük çıkabilir._
