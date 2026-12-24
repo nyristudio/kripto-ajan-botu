@@ -1240,3 +1240,9 @@
 {"type": "close", "id": "WLD/USDT-20261224192218", "symbol": "WLD/USDT", "action": "SELL", "fill": 0.2625, "reason": "STOP", "pnl": -1.4347, "ts": "2026-12-24T22:25:40.586081+00:00"}
 {"type": "close", "id": "LTC/USDT-20261224215519", "symbol": "LTC/USDT", "action": "SELL", "fill": 42.48, "reason": "STOP", "pnl": -0.583, "ts": "2026-12-24T22:27:02.529613+00:00"}
 {"type": "close", "id": "ADA/USDT-20261224202644", "symbol": "ADA/USDT", "action": "BUY", "fill": 0.1307, "reason": "HEDEF", "pnl": 0.9089, "ts": "2026-12-24T22:28:21.265164+00:00"}
+{"type": "skip", "id": "BTC/USDT-20261224223058", "symbol": "BTC/USDT", "why": "işlem çok küçük (en az 50$ işlem büyüklüğü gerekiyor)", "ts": "2026-12-24T22:31:09.623091+00:00"}
+{"type": "open", "id": "ETH/USDT-20261224223058", "symbol": "ETH/USDT", "action": "SELL", "qty": 0.03, "fill": 1563.59, "margin": 4.79, "lev": 10, "ts": "2026-12-24T22:31:11.000585+00:00"}
+{"type": "open", "id": "DOGE/USDT-20261224223058", "symbol": "DOGE/USDT", "action": "SELL", "qty": 951.0, "fill": 0.05038, "margin": 4.79, "lev": 10, "ts": "2026-12-24T22:31:12.357118+00:00"}
+{"type": "open", "id": "NEAR/USDT-20261224223058", "symbol": "NEAR/USDT", "action": "SELL", "qty": 21.0, "fill": 2.252, "margin": 4.79, "lev": 10, "ts": "2026-12-24T22:31:13.584593+00:00"}
+{"type": "open", "id": "UNI/USDT-20261224223058", "symbol": "UNI/USDT", "action": "SELL", "qty": 10.0, "fill": 4.468, "margin": 4.79, "lev": 10, "ts": "2026-12-24T22:31:14.940848+00:00"}
+{"type": "open", "id": "SUI/USDT-20261224223058", "symbol": "SUI/USDT", "action": "SELL", "qty": 81.8, "fill": 0.5849, "margin": 4.79, "lev": 10, "ts": "2026-12-24T22:31:16.145848+00:00"}
