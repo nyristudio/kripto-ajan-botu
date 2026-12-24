@@ -1,6 +1,6 @@
 # Sinyal Doğruluk Raporu
-Oluşturulma: 2026-12-25 00:24  |  Değerlendirme süresi: 4 saat
-Takip edilen coinler: BTC, ETH, SOL, ZEC, XRP, BNB, STRK, DOGE, ENA, NEAR, HYPE, PUMP, WLD, ANTB, UNI, PEPE, ADA, TRX, SUI, LTC
+Oluşturulma: 2026-12-25 00:34  |  Değerlendirme süresi: 4 saat
+Takip edilen coinler: BTC, ETH, SOL, XRP, ZEC, BNB, STRK, DOGE, ENA, NEAR, HYPE, PUMP, WLD, ADA, UNI, PEPE, ANTB, TRX, SUI, LTC
 Toplam sinyal: 1917  |  Puanlanan: 1876  |  Bekleyen/açık: 41
 
 **Genel isabet: 769/1876 (%41)**
