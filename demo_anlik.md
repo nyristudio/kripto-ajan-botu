@@ -1,10 +1,10 @@
-# Kripto demo hesabı — 24.12.2026 07:17
+# Kripto demo hesabı — 24.12.2026 07:20
 
-## 💰 200$ → 0.88$ (-199.12$, %-99.6)
+## 💰 200$ → 1.43$ (-198.57$, %-99.3)
 
-- **Bugün: -20.07$**
+- **Bugün: -19.51$**
 - Kapanan işlemler (526 adet; Binance'e göre 257 kârlı, 399 zararlı kapanış): **-200.62$** (komisyon dahil)
-- Açık pozisyonlar (14 adet, şu an kapatılsa): **+1.50$**
+- Açık pozisyonlar (14 adet, şu an kapatılsa): **+2.05$**
 - Kasa: -0.62$ · pozisyonlarda: 120.36$ · boş: 0.00$
 - Binance demo hesabındaki gerçek bakiye: 4,641.88 USDT · açık pozisyon 13
 
@@ -15,19 +15,19 @@ _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a gö
 | Coin | Yön | Yatırılan | İşlem büyüklüğü | Giriş | K/Z |
 |---|---|---|---|---|---|
 | UNI | LONG 10x | 2.64$ | 25$ | 4.2313 | +0.00$ |
-| XRP | LONG 10x | 3.68$ | 37$ | 0.774 | +0.31$ |
-| ZEC | LONG 10x | 7.10$ | 71$ | 705.53 | +0.29$ |
-| HYPE | LONG 10x | 7.10$ | 70$ | 68.363 | +0.10$ |
+| XRP | LONG 10x | 3.68$ | 37$ | 0.774 | +0.35$ |
+| ZEC | LONG 10x | 7.10$ | 71$ | 705.53 | +0.28$ |
+| HYPE | LONG 10x | 7.10$ | 70$ | 68.363 | +0.15$ |
 | TRX | LONG 10x | 7.10$ | 71$ | 0.28462 | +0.19$ |
 | BNB | LONG 10x | 7.82$ | 77$ | 454.535 | -0.09$ |
-| STRK | SHORT 10x | 23.19$ | 232$ | 0.0542 | +0.88$ |
+| STRK | SHORT 10x | 23.19$ | 232$ | 0.0542 | +1.10$ |
 | BTC | LONG 10x | 13.34$ | 132$ | 47102.5 | +0.22$ |
-| DOGE | LONG 10x | 4.93$ | 49$ | 0.04989 | +0.22$ |
-| DIA | LONG 10x | 2.46$ | 22$ | 0.2017 | -0.01$ |
-| HOME | SHORT 10x | 5.07$ | 51$ | 0.007955 | +0.18$ |
-| WLD | LONG 10x | 10.52$ | 105$ | 0.2588 | -0.53$ |
-| ETH | LONG 10x | 9.37$ | 93$ | 1529.18 | +0.11$ |
-| ENA | SHORT 10x | 16.04$ | 160$ | 0.1248 | -0.38$ |
+| DOGE | LONG 10x | 4.93$ | 49$ | 0.04989 | +0.24$ |
+| DIA | LONG 10x | 2.46$ | 22$ | 0.2017 | -0.02$ |
+| HOME | SHORT 10x | 5.07$ | 51$ | 0.007955 | +0.33$ |
+| WLD | LONG 10x | 10.52$ | 105$ | 0.2588 | -0.40$ |
+| ETH | LONG 10x | 9.37$ | 93$ | 1529.18 | +0.14$ |
+| ENA | SHORT 10x | 16.04$ | 160$ | 0.1248 | -0.44$ |
 
 ## Son kapananlar
 | Saat | Coin | Yön | Sebep | K/Z |
