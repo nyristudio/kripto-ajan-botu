@@ -1,10 +1,10 @@
-# Kripto demo hesabı — 24.12.2026 07:48
+# Kripto demo hesabı — 24.12.2026 07:51
 
-## 💰 200$ → -0.65$ (-200.65$, %-100.3)
+## 💰 200$ → 0.41$ (-199.59$, %-99.8)
 
-- **Bugün: -21.59$**
+- **Bugün: -20.53$**
 - Kapanan işlemler (530 adet; Binance'e göre 259 kârlı, 402 zararlı kapanış): **-200.53$** (komisyon dahil)
-- Açık pozisyonlar (14 adet, şu an kapatılsa): **-0.12$**
+- Açık pozisyonlar (14 adet, şu an kapatılsa): **+0.94$**
 - Kasa: -0.53$ · pozisyonlarda: 116.40$ · boş: 0.00$
 - Binance demo hesabındaki gerçek bakiye: 4,641.98 USDT · açık pozisyon 13
 
@@ -15,19 +15,19 @@ _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a gö
 | Coin | Yön | Yatırılan | İşlem büyüklüğü | Giriş | K/Z |
 |---|---|---|---|---|---|
 | UNI | LONG 10x | 2.64$ | 25$ | 4.2313 | +0.00$ |
-| ZEC | LONG 10x | 7.10$ | 71$ | 705.53 | +0.45$ |
-| HYPE | LONG 10x | 7.10$ | 70$ | 68.363 | +0.16$ |
+| ZEC | LONG 10x | 7.10$ | 71$ | 705.53 | +0.50$ |
+| HYPE | LONG 10x | 7.10$ | 70$ | 68.363 | +0.19$ |
 | BNB | LONG 10x | 7.82$ | 77$ | 454.535 | -0.09$ |
-| STRK | SHORT 10x | 23.19$ | 232$ | 0.0542 | -0.43$ |
-| BTC | LONG 10x | 13.34$ | 132$ | 47102.5 | +0.20$ |
-| DOGE | LONG 10x | 4.93$ | 49$ | 0.04989 | +0.11$ |
-| HOME | SHORT 10x | 5.07$ | 51$ | 0.007955 | -0.08$ |
-| WLD | LONG 10x | 10.52$ | 105$ | 0.2588 | -0.70$ |
-| ETH | LONG 10x | 9.37$ | 93$ | 1529.18 | +0.15$ |
-| ENA | SHORT 10x | 16.04$ | 160$ | 0.1248 | +0.19$ |
-| ADA | LONG 10x | 2.02$ | 20$ | 0.1277 | -0.04$ |
-| SOL | SHORT 10x | 3.63$ | 36$ | 59.1 | -0.01$ |
-| XRP | LONG 10x | 3.63$ | 36$ | 0.7803 | -0.03$ |
+| STRK | SHORT 10x | 23.19$ | 232$ | 0.0542 | -0.10$ |
+| BTC | LONG 10x | 13.34$ | 132$ | 47102.5 | +0.25$ |
+| DOGE | LONG 10x | 4.93$ | 49$ | 0.04989 | +0.16$ |
+| HOME | SHORT 10x | 5.07$ | 51$ | 0.007955 | +0.11$ |
+| WLD | LONG 10x | 10.52$ | 105$ | 0.2588 | -0.30$ |
+| ETH | LONG 10x | 9.37$ | 93$ | 1529.18 | +0.13$ |
+| ENA | SHORT 10x | 16.04$ | 160$ | 0.1248 | +0.13$ |
+| ADA | LONG 10x | 2.02$ | 20$ | 0.1277 | -0.03$ |
+| SOL | SHORT 10x | 3.63$ | 36$ | 59.1 | -0.02$ |
+| XRP | LONG 10x | 3.63$ | 36$ | 0.7803 | +0.01$ |
 
 ## Son kapananlar
 | Saat | Coin | Yön | Sebep | K/Z |
