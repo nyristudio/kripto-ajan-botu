@@ -1053,3 +1053,4 @@
 {"type": "close", "id": "XRP/USDT-20261223194221", "symbol": "XRP/USDT", "action": "SELL", "fill": 0.7757, "reason": "SÜRE DOLDU (4s)", "pnl": -0.8682, "ts": "2026-12-23T23:44:23.897657+00:00"}
 {"type": "open", "id": "SOL/USDT-20261223235832", "symbol": "SOL/USDT", "action": "BUY", "qty": 1.6, "fill": 59.221563, "margin": 9.52, "lev": 10, "ts": "2026-12-23T23:58:45.660464+00:00"}
 {"type": "skip", "id": "ANTB/USDT-20261223235832", "symbol": "ANTB/USDT", "why": "Binance demo 400: {\"code\":-1121,\"msg\":\"Invalid symbol.\"}", "ts": "2026-12-23T23:58:45.954860+00:00"}
+{"type": "close", "id": "DIA/USDT-20261223230449", "symbol": "DIA/USDT", "action": "SELL", "fill": 0.1873, "reason": "STOP", "pnl": -6.003, "ts": "2026-12-24T00:01:41.684814+00:00"}
