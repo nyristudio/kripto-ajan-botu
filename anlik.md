@@ -1,22 +1,23 @@
-# Anlık durum — 24.12.2026 15:10
+# Anlık durum — 24.12.2026 15:18
 
-## 💰 4,600$ → 2,505.89$ (-2094.11$)
+## 💰 4,600$ → 2,561.12$ (-2038.88$)
 
-- **Bugün: -419.87$** (hedef en az +200-300$, günlük zarar sınırı −0$)
-- Kapanan işlemler (981 adet): **-2248.68$**
-- Açık pozisyonlar (2 adet, şu an kapatılsa): **+154.58$**
-- Kasa: 2,351.32$ · pozisyonlarda teminat: 1,048.61$ · boş: 1,302.71$
+- **Bugün: -364.64$** (hedef en az +200-300$, günlük zarar sınırı −0$)
+- Kapanan işlemler (982 adet): **-2006.53$**
+- Açık pozisyonlar (2 adet, şu an kapatılsa): **-32.35$**
+- Kasa: 2,593.47$ · pozisyonlarda teminat: 1,076.07$ · boş: 1,517.40$
 
 ## Açık pozisyonlar
 Yatırılan: kasadan ayrılan para. İşlem büyüklüğü: yatırılan × kaldıraç.
 | Coin | Yön | Yatırılan (teminat) | İşlem büyüklüğü | Giriş saati | Giriş | Şu an | Stop | İlk hedef | K/Z |
 |---|---|---|---|---|---|---|---|---|---|
-| TRX | LONG 10x | 427.70$ | 4,277$ | 11:32 | 0.2858 | 0.2859 | 0.28535 | 0.2867 | -2.78$ |
-| DIA | SHORT 10x | 620.91$ | 6,209$ | 14:46 | 0.1936 | 0.1885 | 0.197472 | 0.185856 | +157.36$ |
+| TRX | LONG 10x | 427.70$ | 4,277$ | 11:32 | 0.2858 | 0.2858 | 0.28535 | 0.2867 | -4.28$ |
+| DIA | SHORT 9x | 648.37$ | 5,835$ | 15:16 | 0.1837 | 0.1844 | 0.187374 | 0.176352 | -28.07$ |
 
 ## Son kapanan işlemler
 | Çıkış saati | Coin | Yön | Yatırılan (teminat) | İşlem büyüklüğü | Sebep | Çıkış fiyatı | K/Z |
 |---|---|---|---|---|---|---|---|
+| 24.12 15:14 | DIA | SHORT 10x | 620.91$ | 6,209$ | HEDEF | 0.185856 | +242.16$ |
 | 24.12 15:05 | HOME | SHORT 9x | 602.03$ | 5,418$ | STOP | 0.0078846 | -113.78$ |
 | 24.12 14:47 | HYPE | LONG 10x | 299.35$ | 2,994$ | STOP | 68.95 | -18.54$ |
 | 24.12 14:46 | DIA | SHORT 10x | 655.31$ | 6,553$ | STOP | 0.190434 | -137.62$ |
@@ -26,7 +27,6 @@ Yatırılan: kasadan ayrılan para. İşlem büyüklüğü: yatırılan × kald�
 | 24.12 14:06 | HOME | SHORT 10x | 545.17$ | 5,452$ | HEDEF | 0.0079968 | +212.62$ |
 | 24.12 13:58 | XRP | LONG 10x | 157.92$ | 1,579$ | STOP | 0.7863 | -10.57$ |
 | 24.12 13:52 | HOME | SHORT 9x | 572.20$ | 5,150$ | STOP | 0.0084762 | -108.15$ |
-| 24.12 12:53 | HOME | SHORT 10x | 465.71$ | 4,657$ | STOP | 0.0079458 | -97.80$ |
 
 Komitenin son tartışmaları: tartisma.md
 
