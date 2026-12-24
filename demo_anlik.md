@@ -1,10 +1,10 @@
-# Kripto demo hesabı — 24.12.2026 03:10
+# Kripto demo hesabı — 24.12.2026 03:13
 
-## 💰 200$ → -1.88$ (-201.88$, %-100.9)
+## 💰 200$ → -1.80$ (-201.80$, %-100.9)
 
-- **Bugün: -22.82$**
+- **Bugün: -22.75$**
 - Kapanan işlemler (507 adet; Binance'e göre 242 kârlı, 391 zararlı kapanış): **-203.10$** (komisyon dahil)
-- Açık pozisyonlar (13 adet, şu an kapatılsa): **+1.22$**
+- Açık pozisyonlar (13 adet, şu an kapatılsa): **+1.30$**
 - Kasa: -3.10$ · pozisyonlarda: 78.42$ · boş: 0.00$
 - Binance demo hesabındaki gerçek bakiye: 4,639.41 USDT · açık pozisyon 12
 
@@ -14,19 +14,19 @@ _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a gö
 ## Açık (demo hesapta)
 | Coin | Yön | Yatırılan | İşlem büyüklüğü | Giriş | K/Z |
 |---|---|---|---|---|---|
-| UNI | LONG 10x | 2.64$ | 25$ | 4.2313 | -0.01$ |
+| UNI | LONG 10x | 2.64$ | 25$ | 4.2313 | -0.02$ |
 | BNB | LONG 10x | 11.39$ | 113$ | 453.98 | -0.01$ |
-| WLD | LONG 10x | 2.45$ | 24$ | 0.2583 | +0.03$ |
-| HYPE | LONG 10x | 5.19$ | 52$ | 67.937 | +0.06$ |
-| ENA | LONG 10x | 5.19$ | 52$ | 0.1256 | +0.13$ |
-| TRX | LONG 10x | 5.19$ | 52$ | 0.28399 | +0.11$ |
-| ADA | LONG 10x | 0.65$ | 6$ | 0.1273 | +0.02$ |
-| SUI | LONG 10x | 9.89$ | 99$ | 0.5712 | +0.14$ |
-| ETH | LONG 20x | 9.31$ | 185$ | 1519.55 | +0.74$ |
-| DOGE | LONG 10x | 7.10$ | 71$ | 0.04952 | +0.27$ |
-| BTC | LONG 10x | 5.70$ | 56$ | 47051.5 | -0.06$ |
-| SOL | LONG 10x | 9.52$ | 95$ | 59.2216 | -0.21$ |
-| UNI | LONG 10x | 4.20$ | 39$ | 4.361 | -0.01$ |
+| WLD | LONG 10x | 2.45$ | 24$ | 0.2583 | +0.07$ |
+| HYPE | LONG 10x | 5.19$ | 52$ | 67.937 | +0.16$ |
+| ENA | LONG 10x | 5.19$ | 52$ | 0.1256 | +0.14$ |
+| TRX | LONG 10x | 5.19$ | 52$ | 0.28399 | +0.13$ |
+| ADA | LONG 10x | 0.65$ | 6$ | 0.1273 | +0.03$ |
+| SUI | LONG 10x | 9.89$ | 99$ | 0.5712 | +0.08$ |
+| ETH | LONG 20x | 9.31$ | 185$ | 1519.55 | +0.72$ |
+| DOGE | LONG 10x | 7.10$ | 71$ | 0.04952 | +0.29$ |
+| BTC | LONG 10x | 5.70$ | 56$ | 47051.5 | -0.09$ |
+| SOL | LONG 10x | 9.52$ | 95$ | 59.2216 | -0.19$ |
+| UNI | LONG 10x | 4.20$ | 39$ | 4.361 | -0.02$ |
 
 ## Son kapananlar
 | Saat | Coin | Yön | Sebep | K/Z |
