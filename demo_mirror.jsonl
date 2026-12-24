@@ -1096,3 +1096,8 @@
 {"type": "close", "id": "UNI/USDT-20261224001023", "symbol": "UNI/USDT", "action": "BUY", "fill": 4.388, "reason": "SÜRE DOLDU (4s)", "pnl": 0.2076, "ts": "2026-12-24T04:16:26.137381+00:00"}
 {"type": "close", "id": "ENA/USDT-20261224033213", "symbol": "ENA/USDT", "action": "BUY", "fill": 0.1248, "reason": "STOP", "pnl": -0.634, "ts": "2026-12-24T04:16:31.899360+00:00"}
 {"type": "open", "id": "ENA/USDT-20261224041634", "symbol": "ENA/USDT", "action": "SELL", "qty": 1283.0, "fill": 0.1248, "margin": 16.04, "lev": 10, "ts": "2026-12-24T04:16:42.086907+00:00"}
+{"type": "close", "id": "XRP/USDT-20261224010706", "symbol": "XRP/USDT", "action": "BUY", "fill": 0.7815, "reason": "HEDEF", "pnl": 0.323, "ts": "2026-12-24T04:21:17.090363+00:00"}
+{"type": "skip", "id": "ANTB/USDT-20261224042123", "symbol": "ANTB/USDT", "why": "Binance demo 400: {\"code\":-1121,\"msg\":\"Invalid symbol.\"}", "ts": "2026-12-24T04:21:29.243724+00:00"}
+{"type": "open", "id": "ADA/USDT-20261224042123", "symbol": "ADA/USDT", "action": "BUY", "qty": 158.0, "fill": 0.1277, "margin": 2.02, "lev": 10, "ts": "2026-12-24T04:21:30.498683+00:00"}
+{"type": "close", "id": "DIA/USDT-20261224033213", "symbol": "DIA/USDT", "action": "BUY", "fill": 0.1993, "reason": "STOP", "pnl": -0.2887, "ts": "2026-12-24T04:22:39.047771+00:00"}
+{"type": "open", "id": "DIA/USDT-20261224042242", "symbol": "DIA/USDT", "action": "BUY", "qty": 80.0, "fill": 0.1998, "margin": 1.94, "lev": 9, "ts": "2026-12-24T04:22:48.313136+00:00"}
