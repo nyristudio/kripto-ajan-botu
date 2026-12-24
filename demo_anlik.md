@@ -1,10 +1,10 @@
-# Kripto demo hesabı — 25.12.2026 00:17
+# Kripto demo hesabı — 25.12.2026 00:19
 
-## 💰 200$ → -14.96$ (-214.96$, %-107.5)
+## 💰 200$ → -13.68$ (-213.68$, %-106.8)
 
-- **Bugün: +6.25$**
+- **Bugün: +7.53$**
 - Kapanan işlemler (585 adet; Binance'e göre 299 kârlı, 451 zararlı kapanış): **-221.21$** (komisyon dahil)
-- Açık pozisyonlar (13 adet, şu an kapatılsa): **+6.25$**
+- Açık pozisyonlar (13 adet, şu an kapatılsa): **+7.53$**
 - Kasa: -21.21$ · pozisyonlarda: 122.61$ · boş: 0.00$
 - Binance demo hesabındaki gerçek bakiye: 4,621.30 USDT · açık pozisyon 12
 
@@ -14,19 +14,19 @@ _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a gö
 ## Açık (demo hesapta)
 | Coin | Yön | Yatırılan | İşlem büyüklüğü | Giriş | K/Z |
 |---|---|---|---|---|---|
-| UNI | LONG 10x | 2.64$ | 25$ | 4.2313 | +3.58$ |
-| HYPE | SHORT 10x | 21.79$ | 218$ | 69.289 | +0.77$ |
-| UNI | SHORT 10x | 30.05$ | 299$ | 4.463 | +3.58$ |
-| NEAR | SHORT 10x | 2.83$ | 26$ | 2.207 | +0.20$ |
-| ENA | SHORT 10x | 21.77$ | 217$ | 0.1281 | -0.15$ |
-| WLD | SHORT 10x | 7.54$ | 75$ | 0.257804 | +0.15$ |
-| BTC | LONG 10x | 5.33$ | 53$ | 48385.6 | +0.09$ |
-| SOL | LONG 10x | 5.11$ | 51$ | 59.98 | +0.15$ |
-| XRP | LONG 10x | 5.11$ | 51$ | 0.7952 | +0.20$ |
-| BNB | LONG 10x | 5.11$ | 50$ | 457.68 | +0.22$ |
-| STRK | LONG 10x | 5.11$ | 51$ | 0.0644 | +0.48$ |
-| ADA | LONG 10x | 5.11$ | 51$ | 0.1283 | +0.26$ |
-| SUI | LONG 10x | 5.11$ | 51$ | 0.5709 | +0.30$ |
+| UNI | LONG 10x | 2.64$ | 25$ | 4.2313 | +4.23$ |
+| HYPE | SHORT 10x | 21.79$ | 218$ | 69.289 | +1.07$ |
+| UNI | SHORT 10x | 30.05$ | 299$ | 4.463 | +4.23$ |
+| NEAR | SHORT 10x | 2.83$ | 26$ | 2.207 | +0.26$ |
+| ENA | SHORT 10x | 21.77$ | 217$ | 0.1281 | +0.48$ |
+| WLD | SHORT 10x | 7.54$ | 75$ | 0.257804 | +0.18$ |
+| BTC | LONG 10x | 5.33$ | 53$ | 48385.6 | +0.07$ |
+| SOL | LONG 10x | 5.11$ | 51$ | 59.98 | +0.10$ |
+| XRP | LONG 10x | 5.11$ | 51$ | 0.7952 | +0.15$ |
+| BNB | LONG 10x | 5.11$ | 50$ | 457.68 | +0.18$ |
+| STRK | LONG 10x | 5.11$ | 51$ | 0.0644 | +0.40$ |
+| ADA | LONG 10x | 5.11$ | 51$ | 0.1283 | +0.21$ |
+| SUI | LONG 10x | 5.11$ | 51$ | 0.5709 | +0.21$ |
 
 ## Son kapananlar
 | Saat | Coin | Yön | Sebep | K/Z |
