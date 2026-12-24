@@ -1191,3 +1191,4 @@
 {"type": "close", "id": "DIA/USDT-20261224114624", "symbol": "DIA/USDT", "action": "SELL", "fill": 0.1779844, "reason": "HEDEF", "pnl": 4.7895, "ts": "2026-12-24T12:16:58.905973+00:00"}
 {"type": "open", "id": "DIA/USDT-20261224121658", "symbol": "DIA/USDT", "action": "SELL", "qty": 1381.0, "fill": 0.1778, "margin": 28.19, "lev": 9, "ts": "2026-12-24T12:17:09.347976+00:00"}
 {"type": "close", "id": "TRX/USDT-20261224083201", "symbol": "TRX/USDT", "action": "BUY", "fill": 0.28592, "reason": "SÜRE DOLDU (4s)", "pnl": -0.0697, "ts": "2026-12-24T12:33:46.704285+00:00"}
+{"type": "close", "id": "DIA/USDT-20261224121658", "symbol": "DIA/USDT", "action": "SELL", "fill": 0.1731, "reason": "HEDEF", "pnl": 6.2484, "ts": "2026-12-24T13:50:06.441428+00:00"}
