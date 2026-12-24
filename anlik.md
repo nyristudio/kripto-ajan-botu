@@ -1,21 +1,21 @@
-# Anlık durum — 24.12.2026 13:21
+# Anlık durum — 24.12.2026 13:23
 
-## 💰 4,600$ → 2,314.44$ (-2285.56$)
+## 💰 4,600$ → 2,318.25$ (-2281.75$)
 
-- **Bugün: -611.32$** (hedef en az +200-300$, günlük zarar sınırı −0$)
+- **Bugün: -607.51$** (hedef en az +200-300$, günlük zarar sınırı −0$)
 - Kapanan işlemler (972 adet): **-2311.19$**
-- Açık pozisyonlar (5 adet, şu an kapatılsa): **+25.63$**
+- Açık pozisyonlar (5 adet, şu an kapatılsa): **+29.44$**
 - Kasa: 2,288.81$ · pozisyonlarda teminat: 1,316.11$ · boş: 972.70$
 
 ## Açık pozisyonlar
 Yatırılan: kasadan ayrılan para. İşlem büyüklüğü: yatırılan × kaldıraç.
 | Coin | Yön | Yatırılan (teminat) | İşlem büyüklüğü | Giriş saati | Giriş | Şu an | Stop | İlk hedef | K/Z |
 |---|---|---|---|---|---|---|---|---|---|
-| HYPE | LONG 10x | 299.35$ | 2,994$ | 11:05 | 69.31 | 69.51 | 68.95 | 70.03 | +5.64$ |
-| DOGE | LONG 10x | 299.35$ | 2,994$ | 11:05 | 0.05027 | 0.0504 | 0.04997 | 0.05087 | +4.75$ |
+| HYPE | LONG 10x | 299.35$ | 2,994$ | 11:05 | 69.31 | 69.59 | 68.95 | 70.03 | +9.10$ |
+| DOGE | LONG 10x | 299.35$ | 2,994$ | 11:05 | 0.05027 | 0.05041 | 0.04997 | 0.05087 | +5.34$ |
 | TRX | LONG 10x | 427.70$ | 4,277$ | 11:32 | 0.2858 | 0.2862 | 0.28535 | 0.2867 | +1.71$ |
-| XRP | LONG 10x | 157.92$ | 1,579$ | 11:48 | 0.7908 | 0.789 | 0.7863 | 0.7998 | -5.17$ |
-| DIA | SHORT 9x | 131.79$ | 1,186$ | 12:29 | 0.2028 | 0.1994 | 0.206856 | 0.194688 | +18.70$ |
+| XRP | LONG 10x | 157.92$ | 1,579$ | 11:48 | 0.7908 | 0.788 | 0.7863 | 0.7998 | -7.17$ |
+| DIA | SHORT 9x | 131.79$ | 1,186$ | 12:29 | 0.2028 | 0.1991 | 0.206856 | 0.194688 | +20.45$ |
 
 ## Son kapanan işlemler
 | Çıkış saati | Coin | Yön | Yatırılan (teminat) | İşlem büyüklüğü | Sebep | Çıkış fiyatı | K/Z |
