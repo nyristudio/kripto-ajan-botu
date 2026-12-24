@@ -1,24 +1,26 @@
-# Anlık durum — 24.12.2026 22:12
+# Anlık durum — 24.12.2026 22:22
 
-## 💰 4,600$ → 2,930.71$ (-1669.29$)
+## 💰 4,600$ → 2,899.31$ (-1700.69$)
 
-- **Bugün: +4.95$** (hedef en az +200-300$, günlük zarar sınırı −0$)
-- Kapanan işlemler (988 adet): **-1835.50$**
-- Açık pozisyonlar (4 adet, şu an kapatılsa): **+166.21$**
-- Kasa: 2,764.50$ · pozisyonlarda teminat: 1,935.15$ · boş: 829.35$
+- **Bugün: -26.45$** (hedef en az +200-300$, günlük zarar sınırı −0$)
+- Kapanan işlemler (989 adet): **-1840.67$**
+- Açık pozisyonlar (5 adet, şu an kapatılsa): **+139.98$**
+- Kasa: 2,759.33$ · pozisyonlarda teminat: 1,931.53$ · boş: 827.80$
 
 ## Açık pozisyonlar
 Yatırılan: kasadan ayrılan para. İşlem büyüklüğü: yatırılan × kaldıraç.
 | Coin | Yön | Yatırılan (teminat) | İşlem büyüklüğü | Giriş saati | Giriş | Şu an | Stop | İlk hedef | K/Z |
 |---|---|---|---|---|---|---|---|---|---|
-| LTC | SHORT 10x | 677.76$ | 6,778$ | 18:17 | 42.13 | 42.13 | 42.5457 | 41.2987 | -6.78$ |
-| HYPE | SHORT 10x | 501.11$ | 5,011$ | 20:53 | 69.22 | 68.38 | 69.8864 | 67.8871 | +55.80$ |
-| UNI | SHORT 10x | 691.12$ | 6,911$ | 20:54 | 4.467 | 4.39 | 4.52415 | 4.3527 | +112.22$ |
-| NEAR | SHORT 10x | 65.16$ | 652$ | 21:28 | 2.203 | 2.184 | 2.23585 | 2.1373 | +4.97$ |
+| HYPE | SHORT 10x | 501.11$ | 5,011$ | 20:53 | 69.22 | 68.64 | 69.8864 | 67.8871 | +36.98$ |
+| UNI | SHORT 10x | 691.12$ | 6,911$ | 20:54 | 4.467 | 4.397 | 4.52415 | 4.3527 | +101.39$ |
+| NEAR | SHORT 10x | 65.16$ | 652$ | 21:28 | 2.203 | 2.188 | 2.23585 | 2.1373 | +3.79$ |
+| ENA | SHORT 10x | 500.65$ | 5,006$ | 22:22 | 0.1284 | 0.1283 | 0.13035 | 0.1245 | -1.11$ |
+| WLD | SHORT 10x | 173.49$ | 1,735$ | 22:22 | 0.2588 | 0.2587 | 0.2627 | 0.251 | -1.06$ |
 
 ## Son kapanan işlemler
 | Çıkış saati | Coin | Yön | Yatırılan (teminat) | İşlem büyüklüğü | Sebep | Çıkış fiyatı | K/Z |
 |---|---|---|---|---|---|---|---|
+| 24.12 22:18 | LTC | SHORT 10x | 677.76$ | 6,778$ | SÜRE DOLDU (4s) | 42.12 | -5.17$ |
 | 24.12 20:53 | DOGE | SHORT 10x | 677.76$ | 6,778$ | HEDEF | 0.05038 | +112.17$ |
 | 24.12 20:07 | HYPE | SHORT 10x | 542.21$ | 5,422$ | STOP | 69.7893 | -58.72$ |
 | 24.12 17:58 | LTC | SHORT 10x | 704.94$ | 7,049$ | STOP | 42.2019 | -59.53$ |
@@ -28,7 +30,6 @@ Yatırılan: kasadan ayrılan para. İşlem büyüklüğü: yatırılan × kald�
 | 24.12 15:14 | DIA | SHORT 10x | 620.91$ | 6,209$ | HEDEF | 0.185856 | +242.16$ |
 | 24.12 15:05 | HOME | SHORT 9x | 602.03$ | 5,418$ | STOP | 0.0078846 | -113.78$ |
 | 24.12 14:47 | HYPE | LONG 10x | 299.35$ | 2,994$ | STOP | 68.95 | -18.54$ |
-| 24.12 14:46 | DIA | SHORT 10x | 655.31$ | 6,553$ | STOP | 0.190434 | -137.62$ |
 
 Komitenin son tartışmaları: tartisma.md
 
