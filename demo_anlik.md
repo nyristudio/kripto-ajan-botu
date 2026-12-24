@@ -1,10 +1,10 @@
-# Kripto demo hesabı — 24.12.2026 07:27
+# Kripto demo hesabı — 24.12.2026 07:29
 
-## 💰 200$ → 0.72$ (-199.28$, %-99.6)
+## 💰 200$ → 1.15$ (-198.85$, %-99.4)
 
-- **Bugün: -20.22$**
+- **Bugün: -19.79$**
 - Kapanan işlemler (528 adet; Binance'e göre 258 kârlı, 400 zararlı kapanış): **-200.58$** (komisyon dahil)
-- Açık pozisyonlar (14 adet, şu an kapatılsa): **+1.30$**
+- Açık pozisyonlar (14 adet, şu an kapatılsa): **+1.73$**
 - Kasa: -0.58$ · pozisyonlarda: 118.18$ · boş: 0.00$
 - Binance demo hesabındaki gerçek bakiye: 4,641.93 USDT · açık pozisyon 13
 
@@ -15,19 +15,19 @@ _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a gö
 | Coin | Yön | Yatırılan | İşlem büyüklüğü | Giriş | K/Z |
 |---|---|---|---|---|---|
 | UNI | LONG 10x | 2.64$ | 25$ | 4.2313 | +0.00$ |
-| ZEC | LONG 10x | 7.10$ | 71$ | 705.53 | +0.12$ |
-| HYPE | LONG 10x | 7.10$ | 70$ | 68.363 | +0.14$ |
-| TRX | LONG 10x | 7.10$ | 71$ | 0.28462 | +0.22$ |
-| BNB | LONG 10x | 7.82$ | 77$ | 454.535 | -0.13$ |
-| STRK | SHORT 10x | 23.19$ | 232$ | 0.0542 | +0.40$ |
-| BTC | LONG 10x | 13.34$ | 132$ | 47102.5 | +0.22$ |
-| DOGE | LONG 10x | 4.93$ | 49$ | 0.04989 | +0.14$ |
-| HOME | SHORT 10x | 5.07$ | 51$ | 0.007955 | +0.61$ |
-| WLD | LONG 10x | 10.52$ | 105$ | 0.2588 | -0.36$ |
-| ETH | LONG 10x | 9.37$ | 93$ | 1529.18 | +0.15$ |
-| ENA | SHORT 10x | 16.04$ | 160$ | 0.1248 | -0.26$ |
-| ADA | LONG 10x | 2.02$ | 20$ | 0.1277 | -0.02$ |
-| DIA | LONG 9x | 1.94$ | 16$ | 0.1998 | +0.06$ |
+| ZEC | LONG 10x | 7.10$ | 71$ | 705.53 | +0.27$ |
+| HYPE | LONG 10x | 7.10$ | 70$ | 68.363 | +0.21$ |
+| TRX | LONG 10x | 7.10$ | 71$ | 0.28462 | +0.21$ |
+| BNB | LONG 10x | 7.82$ | 77$ | 454.535 | -0.03$ |
+| STRK | SHORT 10x | 23.19$ | 232$ | 0.0542 | +0.34$ |
+| BTC | LONG 10x | 13.34$ | 132$ | 47102.5 | +0.28$ |
+| DOGE | LONG 10x | 4.93$ | 49$ | 0.04989 | +0.25$ |
+| HOME | SHORT 10x | 5.07$ | 51$ | 0.007955 | +0.42$ |
+| WLD | LONG 10x | 10.52$ | 105$ | 0.2588 | -0.20$ |
+| ETH | LONG 10x | 9.37$ | 93$ | 1529.18 | +0.24$ |
+| ENA | SHORT 10x | 16.04$ | 160$ | 0.1248 | -0.40$ |
+| ADA | LONG 10x | 2.02$ | 20$ | 0.1277 | +0.02$ |
+| DIA | LONG 9x | 1.94$ | 16$ | 0.1998 | +0.13$ |
 
 ## Son kapananlar
 | Saat | Coin | Yön | Sebep | K/Z |
