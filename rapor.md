@@ -1,7 +1,7 @@
 # Sinyal Doğruluk Raporu
-Oluşturulma: 2026-12-24 03:14  |  Değerlendirme süresi: 4 saat
+Oluşturulma: 2026-12-24 03:41  |  Değerlendirme süresi: 4 saat
 Takip edilen coinler: BTC, ETH, ZEC, SOL, XRP, HYPE, BNB, NEAR, ENA, TRX, DOGE, STRK, HOME, DIA, PEPE, SUI, WLD, ANTB, UNI, ADA
-Toplam sinyal: 1694  |  Puanlanan: 1666  |  Bekleyen/açık: 28
+Toplam sinyal: 1695  |  Puanlanan: 1666  |  Bekleyen/açık: 29
 
 **Genel isabet: 679/1666 (%41)**
 
@@ -996,6 +996,7 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 24.12 02:58 | SOL/USDT | LONG (AL) | 10x | 59.2 | 58.72 | 60.16 | açık | - | - | - |
 | 24.12 02:58 | ANTB/USDT | LONG (AL) | 10x | 154.45 | 153.151 | 157.047 | açık | - | - | - |
 | 24.12 03:10 | UNI/USDT | LONG (AL) | 10x | 4.361 | 4.32545 | 4.4321 | açık | - | - | - |
+| 24.12 03:38 | HOME/USDT | SHORT (SAT) | 10x | 0.0081 | 0.00825 | 0.0078 | açık | - | - | - |
 
 ## Tüm sinyaller
 | Zaman | Coin | Sinyal | Kaldıraç | Fiyat | Aşama | Sonuç | Süre sonu hareket |
@@ -2694,5 +2695,6 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 24.12 03:01 | UNI/USDT | BUY | 10x | 4.363 | risk reddetti | BEKLİYOR | - |
 | 24.12 03:10 | STRK/USDT | BUY | 10x | 0.05442 | risk reddetti | BEKLİYOR | - |
 | 24.12 03:10 | UNI/USDT | BUY | 10x | 4.361 | ONAYLANDI | AÇIK | - |
+| 24.12 03:38 | HOME/USDT | SELL | 10x | 0.0081 | ONAYLANDI | AÇIK | - |
 
 _Not: Bir günlük sonuç istatistiksel olarak çok küçük bir örnektir; şansla da yüksek/düşük çıkabilir._
