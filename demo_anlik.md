@@ -1,12 +1,12 @@
-# Kripto demo hesabı — 24.12.2026 19:58
+# Kripto demo hesabı — 24.12.2026 20:09
 
-## 💰 200$ → -22.94$ (-222.94$, %-111.5)
+## 💰 200$ → -24.07$ (-224.07$, %-112.0)
 
-- **Bugün: -43.89$**
-- Kapanan işlemler (582 adet; Binance'e göre 298 kârlı, 448 zararlı kapanış): **-222.30$** (komisyon dahil)
-- Açık pozisyonlar (4 adet, şu an kapatılsa): **-0.64$**
-- Kasa: -22.30$ · pozisyonlarda: 85.15$ · boş: 0.00$
-- Binance demo hesabındaki gerçek bakiye: 4,620.20 USDT · açık pozisyon 3
+- **Bugün: -45.01$**
+- Kapanan işlemler (583 adet; Binance'e göre 298 kârlı, 450 zararlı kapanış): **-224.94$** (komisyon dahil)
+- Açık pozisyonlar (3 adet, şu an kapatılsa): **+0.87$**
+- Kasa: -24.94$ · pozisyonlarda: 61.58$ · boş: 0.00$
+- Binance demo hesabındaki gerçek bakiye: 4,617.57 USDT · açık pozisyon 2
 
 _Rakamlar Binance demo hesabının kendi kayıtlarından (gerçekleşen kâr/zarar, komisyon, fonlama) alınır._
 _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a göre küçültülür (×0.0435). İşlemler Binance demo hesabında gerçek emirle açılıp kapanır._
@@ -15,13 +15,13 @@ _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a gö
 | Coin | Yön | Yatırılan | İşlem büyüklüğü | Giriş | K/Z |
 |---|---|---|---|---|---|
 | UNI | LONG 10x | 2.64$ | 25$ | 4.2313 | +0.00$ |
-| DOGE | SHORT 10x | 29.47$ | 294$ | 0.05125 | +2.31$ |
-| LTC | SHORT 10x | 29.47$ | 294$ | 42.0727 | -1.16$ |
-| HYPE | SHORT 10x | 23.57$ | 235$ | 69.057 | -1.79$ |
+| DOGE | SHORT 10x | 29.47$ | 294$ | 0.05125 | +2.74$ |
+| LTC | SHORT 10x | 29.47$ | 294$ | 42.0727 | -1.87$ |
 
 ## Son kapananlar
 | Saat | Coin | Yön | Sebep | K/Z |
 |---|---|---|---|---|
+| 24.12 20:08 | HYPE | SHORT | STOP | -2.75$ |
 | 24.12 18:04 | LTC | SHORT | STOP | -3.42$ |
 | 24.12 17:54 | DOGE | SHORT | STOP | -3.09$ |
 | 24.12 16:50 | DIA | SHORT | HEDEF | +6.25$ |
@@ -36,6 +36,5 @@ _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a gö
 | 24.12 14:06 | HOME | SHORT | HEDEF | +10.07$ |
 | 24.12 13:58 | XRP | LONG | STOP | -0.39$ |
 | 24.12 13:52 | HOME | SHORT | STOP | -1.81$ |
-| 24.12 12:54 | HOME | SHORT | STOP | -4.44$ |
 
 Demo'da açılamayanlar (son 5): ANTB (Binance demo 400: {"code":-1121,"msg":"Invalid symbol."}); ANTB (Binance demo 400: {"code":-1121,"msg":"Invalid symbol."}); ANTB (Binance demo 400: {"code":-1121,"msg":"Invalid symbol."}); ANTB (Binance demo 400: {"code":-1121,"msg":"Invalid symbol."}); ANTB (Binance demo 400: {"code":-1121,"msg":"Invalid symbol."})

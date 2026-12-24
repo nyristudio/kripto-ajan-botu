@@ -1,23 +1,23 @@
-# Anlık durum — 24.12.2026 19:58
+# Anlık durum — 24.12.2026 20:09
 
-## 💰 4,600$ → 2,691.40$ (-1908.60$)
+## 💰 4,600$ → 2,667.56$ (-1932.44$)
 
-- **Bugün: -234.36$** (hedef en az +200-300$, günlük zarar sınırı −0$)
-- Kapanan işlemler (986 adet): **-1888.96$**
-- Açık pozisyonlar (3 adet, şu an kapatılsa): **-19.65$**
-- Kasa: 2,711.04$ · pozisyonlarda teminat: 1,897.73$ · boş: 813.31$
+- **Bugün: -258.20$** (hedef en az +200-300$, günlük zarar sınırı −0$)
+- Kapanan işlemler (987 adet): **-1947.68$**
+- Açık pozisyonlar (2 adet, şu an kapatılsa): **+15.24$**
+- Kasa: 2,652.32$ · pozisyonlarda teminat: 1,355.52$ · boş: 1,296.80$
 
 ## Açık pozisyonlar
 Yatırılan: kasadan ayrılan para. İşlem büyüklüğü: yatırılan × kaldıraç.
 | Coin | Yön | Yatırılan (teminat) | İşlem büyüklüğü | Giriş saati | Giriş | Şu an | Stop | İlk hedef | K/Z |
 |---|---|---|---|---|---|---|---|---|---|
-| DOGE | SHORT 10x | 677.76$ | 6,778$ | 18:15 | 0.05128 | 0.05086 | 0.05173 | 0.05038 | +48.73$ |
-| LTC | SHORT 10x | 677.76$ | 6,778$ | 18:17 | 42.13 | 42.25 | 42.5457 | 41.2987 | -26.08$ |
-| HYPE | SHORT 10x | 542.21$ | 5,422$ | 19:01 | 69.11 | 69.58 | 69.7893 | 67.7513 | -42.30$ |
+| DOGE | SHORT 10x | 677.76$ | 6,778$ | 18:15 | 0.05128 | 0.05077 | 0.05173 | 0.05038 | +60.63$ |
+| LTC | SHORT 10x | 677.76$ | 6,778$ | 18:17 | 42.13 | 42.37 | 42.5457 | 41.2987 | -45.39$ |
 
 ## Son kapanan işlemler
 | Çıkış saati | Coin | Yön | Yatırılan (teminat) | İşlem büyüklüğü | Sebep | Çıkış fiyatı | K/Z |
 |---|---|---|---|---|---|---|---|
+| 24.12 20:07 | HYPE | SHORT 10x | 542.21$ | 5,422$ | STOP | 69.7893 | -58.72$ |
 | 24.12 17:58 | LTC | SHORT 10x | 704.94$ | 7,049$ | STOP | 42.2019 | -59.53$ |
 | 24.12 17:50 | DOGE | SHORT 10x | 704.94$ | 7,049$ | STOP | 0.05048 | -49.19$ |
 | 24.12 16:48 | DIA | SHORT 9x | 648.37$ | 5,835$ | HEDEF | 0.176352 | +227.58$ |
@@ -27,7 +27,6 @@ Yatırılan: kasadan ayrılan para. İşlem büyüklüğü: yatırılan × kald�
 | 24.12 14:47 | HYPE | LONG 10x | 299.35$ | 2,994$ | STOP | 68.95 | -18.54$ |
 | 24.12 14:46 | DIA | SHORT 10x | 655.31$ | 6,553$ | STOP | 0.190434 | -137.62$ |
 | 24.12 14:37 | DIA | SHORT 9x | 607.24$ | 5,465$ | HEDEF | 0.186816 | +213.14$ |
-| 24.12 14:21 | DOGE | LONG 10x | 299.35$ | 2,994$ | STOP | 0.04997 | -20.86$ |
 
 Komitenin son tartışmaları: tartisma.md
 
