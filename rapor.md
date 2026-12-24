@@ -1,14 +1,14 @@
 # Sinyal Doğruluk Raporu
-Oluşturulma: 2026-12-24 21:47  |  Değerlendirme süresi: 4 saat
+Oluşturulma: 2026-12-24 22:13  |  Değerlendirme süresi: 4 saat
 Takip edilen coinler: BTC, ETH, SOL, XRP, ZEC, BNB, ENA, HYPE, STRK, DOGE, NEAR, PUMP, TRX, WLD, UNI, PEPE, ANTB, ADA, LTC, SUI
-Toplam sinyal: 1894  |  Puanlanan: 1834  |  Bekleyen/açık: 60
+Toplam sinyal: 1895  |  Puanlanan: 1846  |  Bekleyen/açık: 49
 
-**Genel isabet: 759/1834 (%41)**
+**Genel isabet: 765/1846 (%41)**
 
 ## Sinyal türüne göre
 | Tür | Doğru | Yanlış | İsabet |
 |---|---|---|---|
-| BUY | 394 | 478 | %45 |
+| BUY | 400 | 484 | %45 |
 | SELL | 365 | 597 | %38 |
 
 ## Ekip filtresi işe yaradı mı?
@@ -18,44 +18,44 @@ Trader'ın AL/SAT önerileri hangi aşamada kaldı ve sonradan doğru mu çıkt�
 | ONAYLANDI | 399 | 589 | %40 |
 | risk reddetti | 186 | 222 | %46 |
 | kırmızı takım veto | 19 | 13 | %59 |
-| yönetici iptal | 155 | 251 | %38 |
+| yönetici iptal | 161 | 257 | %39 |
 
-Engellenen 846 sinyalin 486 tanesi gerçekten yanlış çıktı. Yani filtreler bu sinyallerin bu kadarında haklıydı.
+Engellenen 858 sinyalin 492 tanesi gerçekten yanlış çıktı. Yani filtreler bu sinyallerin bu kadarında haklıydı.
 
 ## Coin bazında
 | Coin | Doğru | Yanlış | İsabet |
 |---|---|---|---|
 | AAVE/USDT | 4 | 3 | %57 |
-| ADA/USDT | 18 | 22 | %45 |
-| ANTB/USDT | 16 | 23 | %41 |
+| ADA/USDT | 19 | 22 | %46 |
+| ANTB/USDT | 16 | 24 | %40 |
 | BMT/USDT | 1 | 4 | %20 |
-| BNB/USDT | 27 | 44 | %38 |
+| BNB/USDT | 28 | 44 | %39 |
 | BTC/USDT | 39 | 43 | %48 |
 | DIA/USDT | 9 | 19 | %32 |
 | DODO/USDT | 0 | 1 | %0 |
 | DOGE/USDT | 39 | 54 | %42 |
 | EDEN/USDT | 15 | 20 | %43 |
-| ENA/USDT | 38 | 58 | %40 |
-| ETH/USDT | 45 | 47 | %49 |
+| ENA/USDT | 38 | 59 | %39 |
+| ETH/USDT | 46 | 47 | %49 |
 | FET/USDT | 12 | 9 | %57 |
 | FRAX/USDT | 4 | 7 | %36 |
-| HOME/USDT | 32 | 66 | %33 |
-| HYPE/USDT | 27 | 62 | %30 |
+| HOME/USDT | 33 | 66 | %33 |
+| HYPE/USDT | 27 | 63 | %30 |
 | INIT/USDT | 46 | 93 | %33 |
 | LINK/USDT | 6 | 4 | %60 |
 | LISTA/USDT | 5 | 13 | %28 |
 | LTC/USDT | 15 | 27 | %36 |
 | MIRA/USDT | 1 | 5 | %17 |
 | MMT/USDT | 26 | 39 | %40 |
-| NEAR/USDT | 33 | 43 | %43 |
+| NEAR/USDT | 33 | 44 | %43 |
 | ONDO/USDT | 18 | 20 | %47 |
 | RESOLV/USDT | 5 | 8 | %38 |
-| SOL/USDT | 36 | 36 | %50 |
-| STRK/USDT | 37 | 55 | %40 |
+| SOL/USDT | 37 | 36 | %51 |
+| STRK/USDT | 37 | 56 | %40 |
 | SUI/USDT | 30 | 39 | %43 |
 | TAO/USDT | 2 | 0 | %100 |
-| TRX/USDT | 24 | 46 | %34 |
-| UNI/USDT | 34 | 44 | %44 |
+| TRX/USDT | 25 | 46 | %35 |
+| UNI/USDT | 34 | 45 | %43 |
 | WLD/USDT | 36 | 34 | %51 |
 | XRP/USDT | 43 | 42 | %51 |
 | ZEC/USDT | 36 | 45 | %44 |
@@ -67,7 +67,7 @@ Her sinyal, sanal 4600$ hesabın `size_pct` kadarı teminat olarak kullanılıp 
 | ONAYLANDI | 988 | 390 | -1835.35 |
 | risk reddetti | 408 | 181 | +7120.68 |
 | kırmızı takım veto | 32 | 18 | +264.51 |
-| yönetici iptal | 406 | 150 | -9996.49 |
+| yönetici iptal | 418 | 156 | -9833.36 |
 
 **Sadece onaylanan sinyaller uygulansaydı: 4600$ → 2764.65$ (-39.9%)**
 En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 10x → -319.43$
@@ -2903,18 +2903,18 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 24.12 17:19 | ANTB/USDT | BUY | 10x | 155.91 | yönetici iptal | YANLIŞ | +0.56% |
 | 24.12 17:31 | DOGE/USDT | SELL | 10x | 0.05018 | ONAYLANDI | YANLIŞ | -0.60% |
 | 24.12 17:45 | LTC/USDT | SELL | 10x | 41.89 | ONAYLANDI | YANLIŞ | -0.74% |
-| 24.12 17:54 | ETH/USDT | BUY | 10x | 1575.95 | yönetici iptal | BEKLİYOR | - |
-| 24.12 17:54 | SOL/USDT | BUY | 10x | 61.13 | yönetici iptal | BEKLİYOR | - |
-| 24.12 17:54 | BNB/USDT | BUY | 10x | 465.6 | yönetici iptal | BEKLİYOR | - |
-| 24.12 17:54 | ANTB/USDT | BUY | 10x | 158.7 | yönetici iptal | BEKLİYOR | - |
-| 24.12 17:54 | ADA/USDT | BUY | 10x | 0.1314 | yönetici iptal | BEKLİYOR | - |
-| 24.12 18:04 | HYPE/USDT | BUY | 10x | 69.42 | yönetici iptal | BEKLİYOR | - |
-| 24.12 18:04 | NEAR/USDT | BUY | 10x | 2.26 | yönetici iptal | BEKLİYOR | - |
-| 24.12 18:04 | TRX/USDT | BUY | 10x | 0.2861 | yönetici iptal | BEKLİYOR | - |
-| 24.12 18:04 | HOME/USDT | BUY | 9x | 0.00803 | yönetici iptal | BEKLİYOR | - |
-| 24.12 18:06 | STRK/USDT | BUY | 10x | 0.06247 | yönetici iptal | BEKLİYOR | - |
-| 24.12 18:06 | UNI/USDT | BUY | 10x | 4.479 | yönetici iptal | BEKLİYOR | - |
-| 24.12 18:11 | ENA/USDT | BUY | 10x | 0.1331 | yönetici iptal | BEKLİYOR | - |
+| 24.12 17:54 | ETH/USDT | BUY | 10x | 1575.95 | yönetici iptal | DOĞRU | -1.88% |
+| 24.12 17:54 | SOL/USDT | BUY | 10x | 61.13 | yönetici iptal | DOĞRU | -1.54% |
+| 24.12 17:54 | BNB/USDT | BUY | 10x | 465.6 | yönetici iptal | DOĞRU | -0.95% |
+| 24.12 17:54 | ANTB/USDT | BUY | 10x | 158.7 | yönetici iptal | YANLIŞ | -0.85% |
+| 24.12 17:54 | ADA/USDT | BUY | 10x | 0.1314 | yönetici iptal | DOĞRU | -1.14% |
+| 24.12 18:04 | HYPE/USDT | BUY | 10x | 69.42 | yönetici iptal | YANLIŞ | -1.40% |
+| 24.12 18:04 | NEAR/USDT | BUY | 10x | 2.26 | yönetici iptal | YANLIŞ | -3.32% |
+| 24.12 18:04 | TRX/USDT | BUY | 10x | 0.2861 | yönetici iptal | DOĞRU | +0.28% |
+| 24.12 18:04 | HOME/USDT | BUY | 9x | 0.00803 | yönetici iptal | DOĞRU | +3.11% |
+| 24.12 18:06 | STRK/USDT | BUY | 10x | 0.06247 | yönetici iptal | YANLIŞ | +4.18% |
+| 24.12 18:06 | UNI/USDT | BUY | 10x | 4.479 | yönetici iptal | YANLIŞ | -2.03% |
+| 24.12 18:11 | ENA/USDT | BUY | 10x | 0.1331 | yönetici iptal | YANLIŞ | -3.91% |
 | 24.12 18:15 | DOGE/USDT | SELL | 10x | 0.05128 | ONAYLANDI | DOĞRU | +1.75% |
 | 24.12 18:16 | BTC/USDT | BUY | 10x | 49379.9 | kırmızı takım veto | BEKLİYOR | - |
 | 24.12 18:16 | ZEC/USDT | BUY | 10x | 771.5 | yönetici iptal | BEKLİYOR | - |
@@ -2965,5 +2965,6 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 24.12 21:30 | ADA/USDT | BUY | 10x | 0.1308 | yönetici iptal | BEKLİYOR | - |
 | 24.12 21:30 | SUI/USDT | BUY | 10x | 0.579 | yönetici iptal | BEKLİYOR | - |
 | 24.12 21:38 | BTC/USDT | BUY | 10x | 48601.4 | yönetici iptal | BEKLİYOR | - |
+| 24.12 21:56 | ENA/USDT | SELL | 10x | 0.1283 | risk reddetti | BEKLİYOR | - |
 
 _Not: Bir günlük sonuç istatistiksel olarak çok küçük bir örnektir; şansla da yüksek/düşük çıkabilir._
