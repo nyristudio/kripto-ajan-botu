@@ -1072,3 +1072,6 @@
 {"type": "open", "id": "TRX/USDT-20261224014533", "symbol": "TRX/USDT", "action": "BUY", "qty": 249.0, "fill": 0.28462, "margin": 7.1, "lev": 10, "ts": "2026-12-24T01:45:41.816023+00:00"}
 {"type": "open", "id": "STRK/USDT-20261224014533", "symbol": "STRK/USDT", "action": "BUY", "qty": 1287.8, "fill": 0.055, "margin": 7.1, "lev": 10, "ts": "2026-12-24T01:45:42.804032+00:00"}
 {"type": "skip", "id": "ANTB/USDT-20261224014533", "symbol": "ANTB/USDT", "why": "Binance demo 400: {\"code\":-1121,\"msg\":\"Invalid symbol.\"}", "ts": "2026-12-24T01:45:42.922900+00:00"}
+{"type": "close", "id": "ADA/USDT-20261223220557", "symbol": "ADA/USDT", "action": "BUY", "fill": 0.1277, "reason": "SÜRE DOLDU (4s)", "pnl": 0.0145, "ts": "2026-12-24T02:06:46.830785+00:00"}
+{"type": "close", "id": "HOME/USDT-20261224003847", "symbol": "HOME/USDT", "action": "SELL", "fill": 0.007858, "reason": "HEDEF", "pnl": 9.276, "ts": "2026-12-24T02:06:52.012077+00:00"}
+{"type": "open", "id": "BNB/USDT-20261224020655", "symbol": "BNB/USDT", "action": "BUY", "qty": 0.17, "fill": 454.53529, "margin": 7.82, "lev": 10, "ts": "2026-12-24T02:07:03.068099+00:00"}
