@@ -1194,3 +1194,4 @@
 {"type": "close", "id": "DIA/USDT-20261224121658", "symbol": "DIA/USDT", "action": "SELL", "fill": 0.1731, "reason": "HEDEF", "pnl": 6.2484, "ts": "2026-12-24T13:50:06.441428+00:00"}
 {"type": "open", "id": "DOGE/USDT-20261224143122", "symbol": "DOGE/USDT", "action": "SELL", "qty": 6107.0, "fill": 0.05018, "margin": 30.65, "lev": 10, "ts": "2026-12-24T14:31:33.781032+00:00"}
 {"type": "open", "id": "LTC/USDT-20261224144550", "symbol": "LTC/USDT", "action": "SELL", "qty": 7.316, "fill": 41.77, "margin": 30.65, "lev": 10, "ts": "2026-12-24T14:46:00.662567+00:00"}
+{"type": "close", "id": "DOGE/USDT-20261224143122", "symbol": "DOGE/USDT", "action": "SELL", "fill": 0.05064, "reason": "STOP", "pnl": -3.0861, "ts": "2026-12-24T14:54:26.016715+00:00"}
