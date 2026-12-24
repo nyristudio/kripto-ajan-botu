@@ -1140,3 +1140,4 @@
 {"type": "close", "id": "XRP/USDT-20261224043817", "symbol": "XRP/USDT", "action": "BUY", "fill": 0.7885, "reason": "HEDEF", "pnl": 0.3477, "ts": "2026-12-24T06:25:16.036164+00:00"}
 {"type": "open", "id": "ENA/USDT-20261224064657", "symbol": "ENA/USDT", "action": "SELL", "qty": 490.0, "fill": 0.1257, "margin": 6.17, "lev": 10, "ts": "2026-12-24T06:47:07.983894+00:00"}
 {"type": "close", "id": "ENA/USDT-20261224064657", "symbol": "ENA/USDT", "action": "SELL", "fill": 0.1271, "reason": "STOP", "pnl": -0.7479, "ts": "2026-12-24T07:28:25.207323+00:00"}
+{"type": "close", "id": "DOGE/USDT-20261224033213", "symbol": "DOGE/USDT", "action": "BUY", "fill": 0.0501, "reason": "SÜRE DOLDU (4s)", "pnl": 0.1629, "ts": "2026-12-24T07:33:11.402486+00:00"}
