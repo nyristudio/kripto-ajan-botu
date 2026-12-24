@@ -1064,3 +1064,11 @@
 {"type": "open", "id": "XRP/USDT-20261224010706", "symbol": "XRP/USDT", "action": "BUY", "qty": 47.5, "fill": 0.774, "margin": 3.68, "lev": 10, "ts": "2026-12-24T01:07:11.324143+00:00"}
 {"type": "close", "id": "BNB/USDT-20261223211056", "symbol": "BNB/USDT", "action": "BUY", "fill": 453.6132, "reason": "SÜRE DOLDU (4s)", "pnl": -0.1938, "ts": "2026-12-24T01:11:48.370842+00:00"}
 {"type": "close", "id": "WLD/USDT-20261223211431", "symbol": "WLD/USDT", "action": "BUY", "fill": 0.2577, "reason": "SÜRE DOLDU (4s)", "pnl": -0.0782, "ts": "2026-12-24T01:15:22.573300+00:00"}
+{"type": "close", "id": "HYPE/USDT-20261223214459", "symbol": "HYPE/USDT", "action": "BUY", "fill": 68.2389342, "reason": "SÜRE DOLDU (4s)", "pnl": 0.1777, "ts": "2026-12-24T01:45:26.791080+00:00"}
+{"type": "close", "id": "ENA/USDT-20261223214459", "symbol": "ENA/USDT", "action": "BUY", "fill": 0.1259, "reason": "SÜRE DOLDU (4s)", "pnl": 0.0718, "ts": "2026-12-24T01:45:28.179593+00:00"}
+{"type": "close", "id": "TRX/USDT-20261223214459", "symbol": "TRX/USDT", "action": "BUY", "fill": 0.28461, "reason": "SÜRE DOLDU (4s)", "pnl": 0.0663, "ts": "2026-12-24T01:45:29.597183+00:00"}
+{"type": "open", "id": "ZEC/USDT-20261224014533", "symbol": "ZEC/USDT", "action": "BUY", "qty": 0.1, "fill": 705.53, "margin": 7.1, "lev": 10, "ts": "2026-12-24T01:45:39.661462+00:00"}
+{"type": "open", "id": "HYPE/USDT-20261224014533", "symbol": "HYPE/USDT", "action": "BUY", "qty": 1.03, "fill": 68.363, "margin": 7.1, "lev": 10, "ts": "2026-12-24T01:45:40.773980+00:00"}
+{"type": "open", "id": "TRX/USDT-20261224014533", "symbol": "TRX/USDT", "action": "BUY", "qty": 249.0, "fill": 0.28462, "margin": 7.1, "lev": 10, "ts": "2026-12-24T01:45:41.816023+00:00"}
+{"type": "open", "id": "STRK/USDT-20261224014533", "symbol": "STRK/USDT", "action": "BUY", "qty": 1287.8, "fill": 0.055, "margin": 7.1, "lev": 10, "ts": "2026-12-24T01:45:42.804032+00:00"}
+{"type": "skip", "id": "ANTB/USDT-20261224014533", "symbol": "ANTB/USDT", "why": "Binance demo 400: {\"code\":-1121,\"msg\":\"Invalid symbol.\"}", "ts": "2026-12-24T01:45:42.922900+00:00"}
