@@ -1,14 +1,14 @@
 # Sinyal Doğruluk Raporu
-Oluşturulma: 2026-12-24 23:27  |  Değerlendirme süresi: 4 saat
+Oluşturulma: 2026-12-24 23:57  |  Değerlendirme süresi: 4 saat
 Takip edilen coinler: BTC, ETH, SOL, ZEC, XRP, BNB, STRK, DOGE, ENA, NEAR, HYPE, PUMP, WLD, ANTB, UNI, PEPE, ADA, TRX, SUI, LTC
-Toplam sinyal: 1917  |  Puanlanan: 1860  |  Bekleyen/açık: 57
+Toplam sinyal: 1917  |  Puanlanan: 1863  |  Bekleyen/açık: 54
 
-**Genel isabet: 768/1860 (%41)**
+**Genel isabet: 768/1863 (%41)**
 
 ## Sinyal türüne göre
 | Tür | Doğru | Yanlış | İsabet |
 |---|---|---|---|
-| BUY | 402 | 495 | %45 |
+| BUY | 402 | 498 | %45 |
 | SELL | 366 | 597 | %38 |
 
 ## Ekip filtresi işe yaradı mı?
@@ -18,19 +18,19 @@ Trader'ın AL/SAT önerileri hangi aşamada kaldı ve sonradan doğru mu çıkt�
 | ONAYLANDI | 400 | 589 | %40 |
 | risk reddetti | 186 | 222 | %46 |
 | kırmızı takım veto | 19 | 15 | %56 |
-| yönetici iptal | 163 | 266 | %38 |
+| yönetici iptal | 163 | 269 | %38 |
 
-Engellenen 871 sinyalin 503 tanesi gerçekten yanlış çıktı. Yani filtreler bu sinyallerin bu kadarında haklıydı.
+Engellenen 874 sinyalin 506 tanesi gerçekten yanlış çıktı. Yani filtreler bu sinyallerin bu kadarında haklıydı.
 
 ## Coin bazında
 | Coin | Doğru | Yanlış | İsabet |
 |---|---|---|---|
 | AAVE/USDT | 4 | 3 | %57 |
 | ADA/USDT | 19 | 23 | %45 |
-| ANTB/USDT | 16 | 24 | %40 |
+| ANTB/USDT | 16 | 25 | %39 |
 | BMT/USDT | 1 | 4 | %20 |
 | BNB/USDT | 28 | 45 | %38 |
-| BTC/USDT | 39 | 45 | %46 |
+| BTC/USDT | 39 | 46 | %46 |
 | DIA/USDT | 9 | 19 | %32 |
 | DODO/USDT | 0 | 1 | %0 |
 | DOGE/USDT | 39 | 54 | %42 |
@@ -56,7 +56,7 @@ Engellenen 871 sinyalin 503 tanesi gerçekten yanlış çıktı. Yani filtreler 
 | TAO/USDT | 2 | 0 | %100 |
 | TRX/USDT | 25 | 47 | %35 |
 | UNI/USDT | 34 | 46 | %42 |
-| WLD/USDT | 36 | 34 | %51 |
+| WLD/USDT | 36 | 35 | %51 |
 | XRP/USDT | 43 | 42 | %51 |
 | ZEC/USDT | 37 | 46 | %45 |
 
@@ -67,7 +67,7 @@ Her sinyal, sanal 4600$ hesabın `size_pct` kadarı teminat olarak kullanılıp 
 | ONAYLANDI | 989 | 390 | -1840.50 |
 | risk reddetti | 408 | 181 | +7120.68 |
 | kırmızı takım veto | 34 | 18 | +139.73 |
-| yönetici iptal | 429 | 158 | -10053.22 |
+| yönetici iptal | 432 | 158 | -10378.18 |
 
 **Sadece onaylanan sinyaller uygulansaydı: 4600$ → 2759.50$ (-40.0%)**
 En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 10x → -319.43$
@@ -2940,9 +2940,9 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 24.12 19:01 | ADA/USDT | BUY | 10x | 0.1331 | yönetici iptal | YANLIŞ | -3.83% |
 | 24.12 19:01 | SUI/USDT | BUY | 10x | 0.5902 | yönetici iptal | YANLIŞ | -3.46% |
 | 24.12 19:12 | STRK/USDT | BUY | 10x | 0.06328 | yönetici iptal | DOĞRU | +1.74% |
-| 24.12 19:27 | WLD/USDT | BUY | 10x | 0.2658 | yönetici iptal | BEKLİYOR | - |
-| 24.12 19:43 | BTC/USDT | BUY | 10x | 49766.6 | yönetici iptal | BEKLİYOR | - |
-| 24.12 19:43 | ANTB/USDT | BUY | 10x | 159.26 | yönetici iptal | BEKLİYOR | - |
+| 24.12 19:27 | WLD/USDT | BUY | 10x | 0.2658 | yönetici iptal | YANLIŞ | -2.48% |
+| 24.12 19:43 | BTC/USDT | BUY | 10x | 49766.6 | yönetici iptal | YANLIŞ | -2.70% |
+| 24.12 19:43 | ANTB/USDT | BUY | 10x | 159.26 | yönetici iptal | YANLIŞ | -1.27% |
 | 24.12 19:57 | UNI/USDT | SELL | 10x | 4.474 | risk reddetti | BEKLİYOR | - |
 | 24.12 20:08 | BTC/USDT | BUY | 10x | 49780.7 | yönetici iptal | BEKLİYOR | - |
 | 24.12 20:08 | ETH/USDT | BUY | 10x | 1582.77 | yönetici iptal | BEKLİYOR | - |
