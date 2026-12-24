@@ -1224,3 +1224,11 @@
 {"type": "skip", "id": "ANTB/USDT-20261224215519", "symbol": "ANTB/USDT", "why": "Binance demo 400: {\"code\":-1121,\"msg\":\"Invalid symbol.\"}", "ts": "2026-12-24T21:55:36.123646+00:00"}
 {"type": "open", "id": "TRX/USDT-20261224215519", "symbol": "TRX/USDT", "action": "BUY", "qty": 227.0, "fill": 0.286, "margin": 6.5, "lev": 10, "ts": "2026-12-24T21:55:37.397141+00:00"}
 {"type": "open", "id": "LTC/USDT-20261224215519", "symbol": "LTC/USDT", "action": "SELL", "qty": 1.584, "fill": 42.15, "margin": 6.69, "lev": 10, "ts": "2026-12-24T21:55:38.634901+00:00"}
+{"type": "close", "id": "NEAR/USDT-20261224182801", "symbol": "NEAR/USDT", "action": "SELL", "fill": 2.222, "reason": "STOP", "pnl": -0.2039, "ts": "2026-12-24T22:16:15.650991+00:00"}
+{"type": "close", "id": "ENA/USDT-20261224192218", "symbol": "ENA/USDT", "action": "SELL", "fill": 0.1293, "reason": "STOP", "pnl": -2.2521, "ts": "2026-12-24T22:16:17.756218+00:00"}
+{"type": "close", "id": "SOL/USDT-20261224202644", "symbol": "SOL/USDT", "action": "BUY", "fill": 60.67, "reason": "HEDEF", "pnl": 0.5404, "ts": "2026-12-24T22:16:20.903296+00:00"}
+{"type": "close", "id": "SUI/USDT-20261224202644", "symbol": "SUI/USDT", "action": "BUY", "fill": 0.5783, "reason": "HEDEF", "pnl": 0.6154, "ts": "2026-12-24T22:16:25.247557+00:00"}
+{"type": "close", "id": "ETH/USDT-20261224215519", "symbol": "ETH/USDT", "action": "SELL", "fill": 1556.31, "reason": "STOP", "pnl": -0.3972, "ts": "2026-12-24T22:16:27.619051+00:00"}
+{"type": "close", "id": "DOGE/USDT-20261224215519", "symbol": "DOGE/USDT", "action": "SELL", "fill": 0.0502, "reason": "STOP", "pnl": -0.7329, "ts": "2026-12-24T22:16:30.218014+00:00"}
+{"type": "close", "id": "UNI/USDT-20261224215519", "symbol": "UNI/USDT", "action": "SELL", "fill": 4.446, "reason": "STOP", "pnl": -0.5998, "ts": "2026-12-24T22:16:32.853041+00:00"}
+{"type": "open", "id": "SOL/USDT-20261224221634", "symbol": "SOL/USDT", "action": "SELL", "qty": 4.79, "fill": 60.67, "margin": 29.24, "lev": 10, "ts": "2026-12-24T22:16:43.769034+00:00"}
