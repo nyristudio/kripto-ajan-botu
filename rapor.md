@@ -1,14 +1,14 @@
 # Sinyal Doğruluk Raporu
-Oluşturulma: 2026-12-24 03:41  |  Değerlendirme süresi: 4 saat
-Takip edilen coinler: BTC, ETH, ZEC, SOL, XRP, HYPE, BNB, NEAR, ENA, TRX, DOGE, STRK, HOME, DIA, PEPE, SUI, WLD, ANTB, UNI, ADA
-Toplam sinyal: 1695  |  Puanlanan: 1666  |  Bekleyen/açık: 29
+Oluşturulma: 2026-12-24 03:54  |  Değerlendirme süresi: 4 saat
+Takip edilen coinler: BTC, ETH, SOL, ZEC, XRP, HYPE, BNB, NEAR, ENA, TRX, DOGE, STRK, DIA, HOME, PEPE, SUI, ANTB, WLD, ADA, UNI
+Toplam sinyal: 1696  |  Puanlanan: 1669  |  Bekleyen/açık: 27
 
-**Genel isabet: 679/1666 (%41)**
+**Genel isabet: 679/1669 (%41)**
 
 ## Sinyal türüne göre
 | Tür | Doğru | Yanlış | İsabet |
 |---|---|---|---|
-| BUY | 323 | 416 | %44 |
+| BUY | 323 | 419 | %44 |
 | SELL | 356 | 571 | %38 |
 
 ## Ekip filtresi işe yaradı mı?
@@ -16,11 +16,11 @@ Trader'ın AL/SAT önerileri hangi aşamada kaldı ve sonradan doğru mu çıkt�
 | Aşama | Doğru | Yanlış | İsabet |
 |---|---|---|---|
 | ONAYLANDI | 362 | 546 | %40 |
-| risk reddetti | 175 | 210 | %45 |
+| risk reddetti | 175 | 213 | %45 |
 | kırmızı takım veto | 16 | 11 | %59 |
 | yönetici iptal | 126 | 220 | %36 |
 
-Engellenen 758 sinyalin 441 tanesi gerçekten yanlış çıktı. Yani filtreler bu sinyallerin bu kadarında haklıydı.
+Engellenen 761 sinyalin 444 tanesi gerçekten yanlış çıktı. Yani filtreler bu sinyallerin bu kadarında haklıydı.
 
 ## Coin bazında
 | Coin | Doğru | Yanlış | İsabet |
@@ -40,7 +40,7 @@ Engellenen 758 sinyalin 441 tanesi gerçekten yanlış çıktı. Yani filtreler 
 | FET/USDT | 12 | 9 | %57 |
 | FRAX/USDT | 4 | 7 | %36 |
 | HOME/USDT | 27 | 58 | %32 |
-| HYPE/USDT | 24 | 58 | %29 |
+| HYPE/USDT | 24 | 59 | %29 |
 | INIT/USDT | 46 | 93 | %33 |
 | LINK/USDT | 6 | 4 | %60 |
 | LISTA/USDT | 5 | 13 | %28 |
@@ -52,10 +52,10 @@ Engellenen 758 sinyalin 441 tanesi gerçekten yanlış çıktı. Yani filtreler 
 | RESOLV/USDT | 5 | 8 | %38 |
 | SOL/USDT | 32 | 32 | %50 |
 | STRK/USDT | 32 | 51 | %39 |
-| SUI/USDT | 29 | 37 | %44 |
+| SUI/USDT | 29 | 38 | %43 |
 | TAO/USDT | 2 | 0 | %100 |
 | TRX/USDT | 19 | 44 | %30 |
-| UNI/USDT | 31 | 40 | %44 |
+| UNI/USDT | 31 | 41 | %43 |
 | WLD/USDT | 33 | 28 | %54 |
 | XRP/USDT | 36 | 41 | %47 |
 | ZEC/USDT | 30 | 42 | %42 |
@@ -65,7 +65,7 @@ Her sinyal, sanal 4600$ hesabın `size_pct` kadarı teminat olarak kullanılıp 
 | Aşama | İşlem | Kârlı | Toplam K/Z ($) |
 |---|---|---|---|
 | ONAYLANDI | 908 | 355 | -1991.43 |
-| risk reddetti | 385 | 170 | +7427.37 |
+| risk reddetti | 388 | 170 | +6950.58 |
 | kırmızı takım veto | 27 | 15 | +177.99 |
 | yönetici iptal | 346 | 121 | -11096.88 |
 
@@ -2657,11 +2657,11 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 23.12 22:42 | XRP/USDT | SELL | 10x | 0.7733 | ONAYLANDI | YANLIŞ | -0.27% |
 | 23.12 22:42 | BNB/USDT | SELL | 10x | 453.6 | ONAYLANDI | YANLIŞ | -0.42% |
 | 23.12 23:47 | ZEC/USDT | SELL | 10x | 732.6 | ONAYLANDI | DOĞRU | +2.85% |
-| 23.12 23:47 | HYPE/USDT | BUY | 10x | 68.58 | risk reddetti | BEKLİYOR | - |
+| 23.12 23:47 | HYPE/USDT | BUY | 10x | 68.58 | risk reddetti | YANLIŞ | -0.19% |
 | 23.12 23:47 | DOGE/USDT | SELL | 10x | 0.0496 | ONAYLANDI | YANLIŞ | -0.60% |
-| 23.12 23:47 | SUI/USDT | BUY | 10x | 0.5723 | risk reddetti | BEKLİYOR | - |
+| 23.12 23:47 | SUI/USDT | BUY | 10x | 0.5723 | risk reddetti | YANLIŞ | -0.40% |
 | 23.12 23:47 | DIA/USDT | SELL | 9x | 0.203 | ONAYLANDI | DOĞRU | +4.00% |
-| 23.12 23:47 | UNI/USDT | BUY | 10x | 4.378 | risk reddetti | BEKLİYOR | - |
+| 23.12 23:47 | UNI/USDT | BUY | 10x | 4.378 | risk reddetti | YANLIŞ | -0.18% |
 | 24.12 00:10 | ETH/USDT | BUY | 20x | 1515.82 | ONAYLANDI | DOĞRU | +1.01% |
 | 24.12 00:10 | BNB/USDT | BUY | 10x | 453.6 | ONAYLANDI | AÇIK | - |
 | 24.12 00:14 | WLD/USDT | BUY | 10x | 0.258 | ONAYLANDI | AÇIK | - |
@@ -2696,5 +2696,6 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 24.12 03:10 | STRK/USDT | BUY | 10x | 0.05442 | risk reddetti | BEKLİYOR | - |
 | 24.12 03:10 | UNI/USDT | BUY | 10x | 4.361 | ONAYLANDI | AÇIK | - |
 | 24.12 03:38 | HOME/USDT | SELL | 10x | 0.0081 | ONAYLANDI | AÇIK | - |
+| 24.12 03:54 | DIA/USDT | BUY | 10x | 0.2047 | risk reddetti | BEKLİYOR | - |
 
 _Not: Bir günlük sonuç istatistiksel olarak çok küçük bir örnektir; şansla da yüksek/düşük çıkabilir._
