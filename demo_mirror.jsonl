@@ -1159,3 +1159,4 @@
 {"type": "open", "id": "TRX/USDT-20261224083201", "symbol": "TRX/USDT", "action": "BUY", "qty": 650.0, "fill": 0.28577, "margin": 18.6, "lev": 10, "ts": "2026-12-24T08:32:11.581034+00:00"}
 {"type": "open", "id": "HOME/USDT-20261224083201", "symbol": "HOME/USDT", "action": "SELL", "qty": 24850.0, "fill": 0.007684, "margin": 19.13, "lev": 10, "ts": "2026-12-24T08:32:12.648852+00:00"}
 {"type": "open", "id": "DIA/USDT-20261224083201", "symbol": "DIA/USDT", "action": "SELL", "qty": 872.0, "fill": 0.1863, "margin": 19.13, "lev": 9, "ts": "2026-12-24T08:32:13.632662+00:00"}
+{"type": "close", "id": "ZEC/USDT-20261224053158", "symbol": "ZEC/USDT", "action": "SELL", "fill": 732.04, "reason": "STOP", "pnl": -1.383, "ts": "2026-12-24T08:34:23.475225+00:00"}
