@@ -1,10 +1,10 @@
-# Kripto demo hesabı — 24.12.2026 05:08
+# Kripto demo hesabı — 24.12.2026 05:10
 
-## 💰 200$ → 8.99$ (-191.01$, %-95.5)
+## 💰 200$ → 9.79$ (-190.21$, %-95.1)
 
-- **Bugün: -11.96$**
+- **Bugün: -11.15$**
 - Kapanan işlemler (516 adet; Binance'e göre 252 kârlı, 394 zararlı kapanış): **-193.38$** (komisyon dahil)
-- Açık pozisyonlar (13 adet, şu an kapatılsa): **+2.36$**
+- Açık pozisyonlar (13 adet, şu an kapatılsa): **+3.17$**
 - Kasa: 6.62$ · pozisyonlarda: 88.26$ · boş: 0.00$
 - Binance demo hesabındaki gerçek bakiye: 4,649.13 USDT · açık pozisyon 12
 
@@ -14,19 +14,19 @@ _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a gö
 ## Açık (demo hesapta)
 | Coin | Yön | Yatırılan | İşlem büyüklüğü | Giriş | K/Z |
 |---|---|---|---|---|---|
-| UNI | LONG 10x | 2.64$ | 25$ | 4.2313 | +0.23$ |
-| SUI | LONG 10x | 9.89$ | 99$ | 0.5712 | +0.05$ |
-| ETH | LONG 20x | 9.31$ | 185$ | 1519.55 | +1.69$ |
-| DOGE | LONG 10x | 7.10$ | 71$ | 0.04952 | +0.43$ |
-| BTC | LONG 10x | 5.70$ | 56$ | 47051.5 | +0.09$ |
-| SOL | LONG 10x | 9.52$ | 95$ | 59.2216 | -0.11$ |
-| UNI | LONG 10x | 4.20$ | 39$ | 4.361 | +0.23$ |
-| XRP | LONG 10x | 3.68$ | 37$ | 0.774 | +0.03$ |
-| ZEC | LONG 10x | 7.10$ | 71$ | 705.53 | +0.31$ |
-| HYPE | LONG 10x | 7.10$ | 70$ | 68.363 | +0.01$ |
+| UNI | LONG 10x | 2.64$ | 25$ | 4.2313 | +0.30$ |
+| SUI | LONG 10x | 9.89$ | 99$ | 0.5712 | +0.10$ |
+| ETH | LONG 20x | 9.31$ | 185$ | 1519.55 | +1.83$ |
+| DOGE | LONG 10x | 7.10$ | 71$ | 0.04952 | +0.57$ |
+| BTC | LONG 10x | 5.70$ | 56$ | 47051.5 | +0.20$ |
+| SOL | LONG 10x | 9.52$ | 95$ | 59.2216 | -0.00$ |
+| UNI | LONG 10x | 4.20$ | 39$ | 4.361 | +0.30$ |
+| XRP | LONG 10x | 3.68$ | 37$ | 0.774 | +0.08$ |
+| ZEC | LONG 10x | 7.10$ | 71$ | 705.53 | +0.41$ |
+| HYPE | LONG 10x | 7.10$ | 70$ | 68.363 | +0.08$ |
 | TRX | LONG 10x | 7.10$ | 71$ | 0.28462 | +0.03$ |
-| STRK | LONG 10x | 7.10$ | 71$ | 0.055 | -0.39$ |
-| BNB | LONG 10x | 7.82$ | 77$ | 454.535 | -0.01$ |
+| STRK | LONG 10x | 7.10$ | 71$ | 0.055 | -0.48$ |
+| BNB | LONG 10x | 7.82$ | 77$ | 454.535 | +0.05$ |
 
 ## Son kapananlar
 | Saat | Coin | Yön | Sebep | K/Z |
