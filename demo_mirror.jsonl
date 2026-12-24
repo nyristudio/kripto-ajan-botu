@@ -1201,3 +1201,5 @@
 {"type": "open", "id": "HYPE/USDT-20261224160127", "symbol": "HYPE/USDT", "action": "SELL", "qty": 3.41, "fill": 69.0570235, "margin": 23.57, "lev": 10, "ts": "2026-12-24T16:01:45.744563+00:00"}
 {"type": "close", "id": "HYPE/USDT-20261224160127", "symbol": "HYPE/USDT", "action": "SELL", "fill": 69.7939355, "reason": "STOP", "pnl": -2.7496, "ts": "2026-12-24T17:08:56.194859+00:00"}
 {"type": "open", "id": "HYPE/USDT-20261224175336", "symbol": "HYPE/USDT", "action": "SELL", "qty": 3.14, "fill": 69.289, "margin": 21.79, "lev": 10, "ts": "2026-12-24T17:53:52.878303+00:00"}
+{"type": "close", "id": "DOGE/USDT-20261224151518", "symbol": "DOGE/USDT", "action": "SELL", "fill": 0.0504, "reason": "HEDEF", "pnl": 4.621, "ts": "2026-12-24T17:54:58.354522+00:00"}
+{"type": "open", "id": "UNI/USDT-20261224175459", "symbol": "UNI/USDT", "action": "SELL", "qty": 67.0, "fill": 4.463, "margin": 30.05, "lev": 10, "ts": "2026-12-24T17:55:15.678904+00:00"}
