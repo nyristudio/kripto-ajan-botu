@@ -1,24 +1,24 @@
-# Anlık durum — 24.12.2026 14:19
+# Anlık durum — 24.12.2026 14:22
 
-## 💰 4,600$ → 2,408.53$ (-2191.47$)
+## 💰 4,600$ → 2,430.13$ (-2169.87$)
 
-- **Bugün: -517.23$** (hedef en az +200-300$, günlük zarar sınırı −0$)
-- Kapanan işlemler (976 adet): **-2171.02$**
-- Açık pozisyonlar (4 adet, şu an kapatılsa): **-20.44$**
-- Kasa: 2,428.98$ · pozisyonlarda teminat: 1,633.64$ · boş: 795.34$
+- **Bugün: -495.63$** (hedef en az +200-300$, günlük zarar sınırı −0$)
+- Kapanan işlemler (977 adet): **-2191.88$**
+- Açık pozisyonlar (3 adet, şu an kapatılsa): **+22.01$**
+- Kasa: 2,408.12$ · pozisyonlarda teminat: 1,334.29$ · boş: 1,073.83$
 
 ## Açık pozisyonlar
 Yatırılan: kasadan ayrılan para. İşlem büyüklüğü: yatırılan × kaldıraç.
 | Coin | Yön | Yatırılan (teminat) | İşlem büyüklüğü | Giriş saati | Giriş | Şu an | Stop | İlk hedef | K/Z |
 |---|---|---|---|---|---|---|---|---|---|
-| HYPE | LONG 10x | 299.35$ | 2,994$ | 11:05 | 69.31 | 69.63 | 68.95 | 70.03 | +10.83$ |
-| DOGE | LONG 10x | 299.35$ | 2,994$ | 11:05 | 0.05027 | 0.05005 | 0.04997 | 0.05087 | -16.09$ |
+| HYPE | LONG 10x | 299.35$ | 2,994$ | 11:05 | 69.31 | 69.59 | 68.95 | 70.03 | +9.10$ |
 | TRX | LONG 10x | 427.70$ | 4,277$ | 11:32 | 0.2858 | 0.286 | 0.28535 | 0.2867 | -1.28$ |
-| DIA | SHORT 9x | 607.24$ | 5,465$ | 14:13 | 0.1946 | 0.1949 | 0.198492 | 0.186816 | -13.89$ |
+| DIA | SHORT 9x | 607.24$ | 5,465$ | 14:13 | 0.1946 | 0.1939 | 0.198492 | 0.186816 | +14.19$ |
 
 ## Son kapanan işlemler
 | Çıkış saati | Coin | Yön | Yatırılan (teminat) | İşlem büyüklüğü | Sebep | Çıkış fiyatı | K/Z |
 |---|---|---|---|---|---|---|---|
+| 24.12 14:21 | DOGE | LONG 10x | 299.35$ | 2,994$ | STOP | 0.04997 | -20.86$ |
 | 24.12 14:10 | DIA | SHORT 9x | 131.79$ | 1,186$ | HEDEF | 0.194688 | +46.26$ |
 | 24.12 14:06 | HOME | SHORT 10x | 545.17$ | 5,452$ | HEDEF | 0.0079968 | +212.62$ |
 | 24.12 13:58 | XRP | LONG 10x | 157.92$ | 1,579$ | STOP | 0.7863 | -10.57$ |
@@ -28,7 +28,6 @@ Yatırılan: kasadan ayrılan para. İşlem büyüklüğü: yatırılan × kald�
 | 24.12 12:37 | STRK | LONG 10x | 39.89$ | 399$ | HEDEF | 0.0594464 | +15.56$ |
 | 24.12 12:33 | ZEC | LONG 10x | 157.92$ | 1,579$ | HEDEF | 742.757 | +29.55$ |
 | 24.12 12:23 | DIA | SHORT 9x | 162.50$ | 1,462$ | STOP | 0.205428 | -30.71$ |
-| 24.12 11:52 | HOME | SHORT 10x | 440.10$ | 4,401$ | STOP | 0.007854 | -92.42$ |
 
 Komitenin son tartışmaları: tartisma.md
 
