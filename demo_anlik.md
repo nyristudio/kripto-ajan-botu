@@ -1,12 +1,12 @@
-# Kripto demo hesabı — 24.12.2026 17:54
+# Kripto demo hesabı — 24.12.2026 18:06
 
-## 💰 200$ → -20.77$ (-220.77$, %-110.4)
+## 💰 200$ → -21.91$ (-221.91$, %-111.0)
 
-- **Bugün: -41.71$**
-- Kapanan işlemler (581 adet; Binance'e göre 298 kârlı, 447 zararlı kapanış): **-218.64$** (komisyon dahil)
-- Açık pozisyonlar (2 adet, şu an kapatılsa): **-2.12$**
-- Kasa: -18.64$ · pozisyonlarda: 33.29$ · boş: 0.00$
-- Binance demo hesabındaki gerçek bakiye: 4,623.86 USDT · açık pozisyon 1
+- **Bugün: -42.86$**
+- Kapanan işlemler (582 adet; Binance'e göre 298 kârlı, 448 zararlı kapanış): **-221.91$** (komisyon dahil)
+- Açık pozisyonlar (1 adet, şu an kapatılsa): **+0.00$**
+- Kasa: -21.91$ · pozisyonlarda: 2.64$ · boş: 0.00$
+- Binance demo hesabındaki gerçek bakiye: 4,620.59 USDT · açık pozisyon 0
 
 _Rakamlar Binance demo hesabının kendi kayıtlarından (gerçekleşen kâr/zarar, komisyon, fonlama) alınır._
 _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a göre küçültülür (×0.0435). İşlemler Binance demo hesabında gerçek emirle açılıp kapanır._
@@ -15,11 +15,11 @@ _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a gö
 | Coin | Yön | Yatırılan | İşlem büyüklüğü | Giriş | K/Z |
 |---|---|---|---|---|---|
 | UNI | LONG 10x | 2.64$ | 25$ | 4.2313 | +0.00$ |
-| LTC | SHORT 10x | 30.65$ | 306$ | 41.77 | -2.12$ |
 
 ## Son kapananlar
 | Saat | Coin | Yön | Sebep | K/Z |
 |---|---|---|---|---|
+| 24.12 18:04 | LTC | SHORT | STOP | -3.42$ |
 | 24.12 17:54 | DOGE | SHORT | STOP | -3.09$ |
 | 24.12 16:50 | DIA | SHORT | HEDEF | +6.25$ |
 | 24.12 15:33 | TRX | LONG | SÜRE DOLDU (4s) | -0.07$ |
@@ -34,6 +34,5 @@ _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a gö
 | 24.12 13:58 | XRP | LONG | STOP | -0.39$ |
 | 24.12 13:52 | HOME | SHORT | STOP | -1.81$ |
 | 24.12 12:54 | HOME | SHORT | STOP | -4.44$ |
-| 24.12 12:40 | WLD | LONG | HEDEF | +1.98$ |
 
 Demo'da açılamayanlar (son 5): ANTB (Binance demo 400: {"code":-1121,"msg":"Invalid symbol."}); ANTB (Binance demo 400: {"code":-1121,"msg":"Invalid symbol."}); ANTB (Binance demo 400: {"code":-1121,"msg":"Invalid symbol."}); ANTB (Binance demo 400: {"code":-1121,"msg":"Invalid symbol."}); ANTB (Binance demo 400: {"code":-1121,"msg":"Invalid symbol."})
