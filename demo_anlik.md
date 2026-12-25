@@ -1,10 +1,10 @@
-# Kripto demo hesabı — 25.12.2026 03:33
+# Kripto demo hesabı — 25.12.2026 03:35
 
-## 💰 200$ → -20.38$ (-220.38$, %-110.2)
+## 💰 200$ → -20.84$ (-220.84$, %-110.4)
 
-- **Bugün: +0.83$**
+- **Bugün: +0.37$**
 - Kapanan işlemler (604 adet; Binance'e göre 311 kârlı, 460 zararlı kapanış): **-219.64$** (komisyon dahil)
-- Açık pozisyonlar (13 adet, şu an kapatılsa): **-0.74$**
+- Açık pozisyonlar (13 adet, şu an kapatılsa): **-1.19$**
 - Kasa: -19.64$ · pozisyonlarda: 118.06$ · boş: 0.00$
 - Binance demo hesabındaki gerçek bakiye: 4,622.86 USDT · açık pozisyon 12
 
@@ -14,19 +14,19 @@ _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a gö
 ## Açık (demo hesapta)
 | Coin | Yön | Yatırılan | İşlem büyüklüğü | Giriş | K/Z |
 |---|---|---|---|---|---|
-| UNI | LONG 10x | 2.64$ | 25$ | 4.2313 | +0.23$ |
-| TRX | LONG 10x | 6.50$ | 65$ | 0.286 | +0.00$ |
-| SOL | SHORT 10x | 29.24$ | 291$ | 60.67 | -2.11$ |
-| HYPE | SHORT 10x | 30.04$ | 299$ | 70.129 | -0.26$ |
-| ETH | SHORT 10x | 4.79$ | 47$ | 1563.59 | +0.19$ |
-| NEAR | SHORT 10x | 4.79$ | 47$ | 2.252 | +0.17$ |
-| UNI | SHORT 10x | 4.79$ | 45$ | 4.468 | +0.23$ |
-| SUI | SHORT 10x | 4.79$ | 48$ | 0.5849 | +0.32$ |
-| ZEC | LONG 9x | 9.37$ | 84$ | 795.12 | +1.19$ |
-| XRP | LONG 10x | 9.37$ | 94$ | 0.8088 | +0.00$ |
-| ENA | SHORT 10x | 5.66$ | 56$ | 0.130249 | -0.46$ |
-| STRK | LONG 10x | 3.04$ | 30$ | 0.0658 | +0.00$ |
-| LTC | LONG 10x | 3.04$ | 30$ | 42.5 | -0.01$ |
+| UNI | LONG 10x | 2.64$ | 25$ | 4.2313 | +0.25$ |
+| TRX | LONG 10x | 6.50$ | 65$ | 0.286 | +0.01$ |
+| SOL | SHORT 10x | 29.24$ | 291$ | 60.67 | -3.00$ |
+| HYPE | SHORT 10x | 30.04$ | 299$ | 70.129 | -0.36$ |
+| ETH | SHORT 10x | 4.79$ | 47$ | 1563.59 | +0.10$ |
+| NEAR | SHORT 10x | 4.79$ | 47$ | 2.252 | +0.08$ |
+| UNI | SHORT 10x | 4.79$ | 45$ | 4.468 | +0.25$ |
+| SUI | SHORT 10x | 4.79$ | 48$ | 0.5849 | +0.29$ |
+| ZEC | LONG 9x | 9.37$ | 84$ | 795.12 | +1.40$ |
+| XRP | LONG 10x | 9.37$ | 94$ | 0.8088 | +0.39$ |
+| ENA | SHORT 10x | 5.66$ | 56$ | 0.130249 | -0.40$ |
+| STRK | LONG 10x | 3.04$ | 30$ | 0.0658 | +0.05$ |
+| LTC | LONG 10x | 3.04$ | 30$ | 42.5 | +0.01$ |
 
 ## Son kapananlar
 | Saat | Coin | Yön | Sebep | K/Z |
