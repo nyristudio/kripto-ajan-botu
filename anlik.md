@@ -1,22 +1,25 @@
-# Anlık durum — 25.12.2026 16:03
+# Anlık durum — 25.12.2026 16:16
 
-## 💰 4,600$ → 2,627.70$ (-1972.30$)
+## 💰 4,600$ → 2,702.18$ (-1897.82$)
 
-- **Bugün: -131.62$** (hedef en az +200-300$, günlük zarar sınırı −0$)
-- Kapanan işlemler (1080 adet): **-1973.18$**
-- Açık pozisyonlar (2 adet, şu an kapatılsa): **+0.88$**
-- Kasa: 2,626.82$ · pozisyonlarda teminat: 797.62$ · boş: 1,829.20$
+- **Bugün: -57.15$** (hedef en az +200-300$, günlük zarar sınırı −0$)
+- Kapanan işlemler (1081 adet): **-1955.78$**
+- Açık pozisyonlar (4 adet, şu an kapatılsa): **+57.96$**
+- Kasa: 2,644.22$ · pozisyonlarda teminat: 2,468.44$ · boş: 175.78$
 
 ## Açık pozisyonlar
 Yatırılan: kasadan ayrılan para. İşlem büyüklüğü: yatırılan × kaldıraç.
 | Coin | Yön | Yatırılan (teminat) | İşlem büyüklüğü | Giriş saati | Giriş | Şu an | Stop | İlk hedef | K/Z |
 |---|---|---|---|---|---|---|---|---|---|
-| HYPE | SHORT 10x | 140.91$ | 1,409$ | 13:50 | 69.98 | 69.54 | 70.4471 | 69.0458 | +7.45$ |
-| ENA | SHORT 10x | 656.71$ | 6,567$ | 16:03 | 0.1311 | 0.1311 | 0.13245 | 0.1284 | -6.57$ |
+| ENA | SHORT 10x | 656.71$ | 6,567$ | 16:03 | 0.1311 | 0.1303 | 0.13245 | 0.1284 | +33.51$ |
+| STRK | SHORT 10x | 661.06$ | 6,611$ | 16:14 | 0.06308 | 0.06265 | 0.06413 | 0.06098 | +38.45$ |
+| HYPE | SHORT 10x | 533.19$ | 5,332$ | 16:14 | 69.14 | 69.05 | 69.6254 | 68.1692 | +1.61$ |
+| ADA | LONG 10x | 617.48$ | 6,175$ | 16:14 | 0.1309 | 0.1307 | 0.12985 | 0.133 | -15.61$ |
 
 ## Son kapanan işlemler
 | Çıkış saati | Coin | Yön | Yatırılan (teminat) | İşlem büyüklüğü | Sebep | Çıkış fiyatı | K/Z |
 |---|---|---|---|---|---|---|---|
+| 25.12 16:13 | HYPE | SHORT 10x | 140.91$ | 1,409$ | HEDEF | 69.0458 | +17.40$ |
 | 25.12 16:01 | XRP | LONG 10x | 205.50$ | 2,055$ | STOP | 0.82205 | -16.58$ |
 | 25.12 16:01 | DOGE | LONG 10x | 205.50$ | 2,055$ | STOP | 0.05071 | -20.13$ |
 | 25.12 16:01 | BTC | LONG 10x | 321.09$ | 3,211$ | STOP | 49956.3 | -26.27$ |
@@ -26,7 +29,6 @@ Yatırılan: kasadan ayrılan para. İşlem büyüklüğü: yatırılan × kald�
 | 25.12 16:01 | ADA | LONG 10x | 142.53$ | 1,425$ | STOP | 0.13185 | -12.69$ |
 | 25.12 16:01 | UNI | LONG 10x | 132.90$ | 1,329$ | STOP | 4.5072 | -13.25$ |
 | 25.12 16:01 | SUI | LONG 10x | 132.90$ | 1,329$ | STOP | 0.59355 | -11.66$ |
-| 25.12 16:01 | ETH | LONG 10x | 85.34$ | 853$ | STOP | 1599.01 | -7.00$ |
 
 Komitenin son tartışmaları: tartisma.md
 
