@@ -1,10 +1,10 @@
-# Kripto demo hesabı — 25.12.2026 15:21
+# Kripto demo hesabı — 25.12.2026 15:24
 
-## 💰 200$ → -32.33$ (-232.33$, %-116.2)
+## 💰 200$ → -32.22$ (-232.22$, %-116.1)
 
-- **Bugün: -11.12$**
+- **Bugün: -11.01$**
 - Kapanan işlemler (656 adet; Binance'e göre 344 kârlı, 505 zararlı kapanış): **-233.17$** (komisyon dahil)
-- Açık pozisyonlar (15 adet, şu an kapatılsa): **+0.84$**
+- Açık pozisyonlar (15 adet, şu an kapatılsa): **+0.95$**
 - Kasa: -33.17$ · pozisyonlarda: 116.97$ · boş: 0.00$
 - Binance demo hesabındaki gerçek bakiye: 4,609.34 USDT · açık pozisyon 14
 
@@ -14,21 +14,21 @@ _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a gö
 ## Açık (demo hesapta)
 | Coin | Yön | Yatırılan | İşlem büyüklüğü | Giriş | K/Z |
 |---|---|---|---|---|---|
-| UNI | LONG 10x | 2.64$ | 25$ | 4.2313 | -0.08$ |
-| TRX | SHORT 10x | 16.51$ | 165$ | 0.28566 | -0.19$ |
-| STRK | SHORT 10x | 13.83$ | 138$ | 0.0645 | +1.95$ |
-| XRP | LONG 10x | 8.93$ | 89$ | 0.8275 | +0.13$ |
-| DOGE | LONG 10x | 8.93$ | 89$ | 0.05115 | -0.30$ |
-| LINK | LONG 10x | 5.16$ | 52$ | 8.05325 | -0.25$ |
-| HYPE | SHORT 10x | 6.13$ | 61$ | 69.87 | +0.18$ |
-| BTC | LONG 10x | 13.96$ | 136$ | 50268 | -0.04$ |
-| SOL | LONG 10x | 5.78$ | 57$ | 62.35 | -0.13$ |
-| ZEC | LONG 10x | 5.78$ | 58$ | 821.88 | -0.06$ |
-| BNB | LONG 10x | 5.78$ | 57$ | 471.68 | -0.05$ |
-| ADA | LONG 10x | 6.20$ | 62$ | 0.1329 | -0.09$ |
-| UNI | LONG 10x | 5.78$ | 55$ | 4.568 | -0.08$ |
-| SUI | LONG 10x | 5.78$ | 58$ | 0.599088 | -0.05$ |
-| WLD | LONG 10x | 5.78$ | 58$ | 0.2646 | -0.19$ |
+| UNI | LONG 10x | 2.64$ | 25$ | 4.2313 | -0.12$ |
+| TRX | SHORT 10x | 16.51$ | 165$ | 0.28566 | -0.22$ |
+| STRK | SHORT 10x | 13.83$ | 138$ | 0.0645 | +2.14$ |
+| XRP | LONG 10x | 8.93$ | 89$ | 0.8275 | +0.14$ |
+| DOGE | LONG 10x | 8.93$ | 89$ | 0.05115 | -0.29$ |
+| LINK | LONG 10x | 5.16$ | 52$ | 8.05325 | -0.26$ |
+| HYPE | SHORT 10x | 6.13$ | 61$ | 69.87 | +0.19$ |
+| BTC | LONG 10x | 13.96$ | 136$ | 50268 | -0.09$ |
+| SOL | LONG 10x | 5.78$ | 57$ | 62.35 | -0.11$ |
+| ZEC | LONG 10x | 5.78$ | 58$ | 821.88 | -0.07$ |
+| BNB | LONG 10x | 5.78$ | 57$ | 471.68 | -0.02$ |
+| ADA | LONG 10x | 6.20$ | 62$ | 0.1329 | -0.07$ |
+| UNI | LONG 10x | 5.78$ | 55$ | 4.568 | -0.12$ |
+| SUI | LONG 10x | 5.78$ | 58$ | 0.599088 | -0.02$ |
+| WLD | LONG 10x | 5.78$ | 58$ | 0.2646 | -0.24$ |
 
 ## Son kapananlar
 | Saat | Coin | Yön | Sebep | K/Z |
