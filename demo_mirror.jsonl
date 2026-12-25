@@ -1367,3 +1367,4 @@
 {"type": "close", "id": "STRK/USDT-20261225082825", "symbol": "STRK/USDT", "action": "SELL", "fill": 0.0638, "reason": "SÜRE DOLDU (4s)", "pnl": 1.3595, "ts": "2026-12-25T12:36:52.785968+00:00"}
 {"type": "open", "id": "ETH/USDT-20261225123658", "symbol": "ETH/USDT", "action": "BUY", "qty": 0.023, "fill": 1609.55, "margin": 3.71, "lev": 10, "ts": "2026-12-25T12:37:04.172526+00:00"}
 {"type": "open", "id": "ENA/USDT-20261225123811", "symbol": "ENA/USDT", "action": "SELL", "qty": 2171.0, "fill": 0.1327, "margin": 28.83, "lev": 10, "ts": "2026-12-25T12:38:16.203749+00:00"}
+{"type": "close", "id": "LINK/USDT-20261225103049", "symbol": "LINK/USDT", "action": "BUY", "fill": 7.99148, "reason": "STOP", "pnl": -0.4422, "ts": "2026-12-25T12:49:36.899670+00:00"}
