@@ -1467,3 +1467,5 @@
 {"type": "open", "id": "BTC/USDT-20261225213006", "symbol": "BTC/USDT", "action": "SELL", "qty": 0.0046, "fill": 49686.7, "margin": 23.06, "lev": 10, "ts": "2026-12-25T21:30:20.513216+00:00"}
 {"type": "open", "id": "ETH/USDT-20261225213006", "symbol": "ETH/USDT", "action": "SELL", "qty": 0.172, "fill": 1583.42, "margin": 27.37, "lev": 10, "ts": "2026-12-25T21:30:21.882397+00:00"}
 {"type": "open", "id": "STRK/USDT-20261225213006", "symbol": "STRK/USDT", "action": "SELL", "qty": 4352.6, "fill": 0.0628, "margin": 27.37, "lev": 10, "ts": "2026-12-25T21:30:23.173133+00:00"}
+{"type": "close", "id": "ADA/USDT-20261225193909", "symbol": "ADA/USDT", "action": "SELL", "fill": 0.1297, "reason": "STOP", "pnl": -0.2805, "ts": "2026-12-25T21:32:46.796661+00:00"}
+{"type": "open", "id": "LTC/USDT-20261225213250", "symbol": "LTC/USDT", "action": "SELL", "qty": 1.371, "fill": 41.49, "margin": 5.73, "lev": 10, "ts": "2026-12-25T21:33:03.803322+00:00"}
