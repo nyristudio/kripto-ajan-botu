@@ -1298,3 +1298,5 @@
 {"type": "open", "id": "LTC/USDT-20261225060420", "symbol": "LTC/USDT", "action": "BUY", "qty": 1.637, "fill": 42.52, "margin": 6.97, "lev": 10, "ts": "2026-12-25T06:04:26.861316+00:00"}
 {"type": "close", "id": "WLD/USDT-20261225060147", "symbol": "WLD/USDT", "action": "BUY", "fill": 0.2609, "reason": "STOP", "pnl": -0.1962, "ts": "2026-12-25T06:15:10.510648+00:00"}
 {"type": "open", "id": "ENA/USDT-20261225061510", "symbol": "ENA/USDT", "action": "BUY", "qty": 153.0, "fill": 0.1342, "margin": 2.06, "lev": 10, "ts": "2026-12-25T06:15:17.285471+00:00"}
+{"type": "close", "id": "HYPE/USDT-20261225022538", "symbol": "HYPE/USDT", "action": "BUY", "fill": 70.717, "reason": "SÜRE DOLDU (4s)", "pnl": 1.0834, "ts": "2026-12-25T06:26:59.241546+00:00"}
+{"type": "open", "id": "HYPE/USDT-20261225062703", "symbol": "HYPE/USDT", "action": "BUY", "qty": 3.21, "fill": 70.785, "margin": 22.77, "lev": 10, "ts": "2026-12-25T06:27:11.700410+00:00"}
