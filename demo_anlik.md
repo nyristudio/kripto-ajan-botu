@@ -1,10 +1,10 @@
-# Kripto demo hesabı — 25.12.2026 08:36
+# Kripto demo hesabı — 25.12.2026 08:38
 
-## 💰 200$ → -24.66$ (-224.66$, %-112.3)
+## 💰 200$ → -25.19$ (-225.19$, %-112.6)
 
-- **Bugün: -3.45$**
+- **Bugün: -3.97$**
 - Kapanan işlemler (621 adet; Binance'e göre 316 kârlı, 485 zararlı kapanış): **-229.60$** (komisyon dahil)
-- Açık pozisyonlar (12 adet, şu an kapatılsa): **+4.93$**
+- Açık pozisyonlar (12 adet, şu an kapatılsa): **+4.41$**
 - Kasa: -29.60$ · pozisyonlarda: 97.39$ · boş: 0.00$
 - Binance demo hesabındaki gerçek bakiye: 4,612.91 USDT · açık pozisyon 11
 
@@ -14,18 +14,18 @@ _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a gö
 ## Açık (demo hesapta)
 | Coin | Yön | Yatırılan | İşlem büyüklüğü | Giriş | K/Z |
 |---|---|---|---|---|---|
-| UNI | LONG 10x | 2.64$ | 25$ | 4.2313 | +1.76$ |
-| UNI | LONG 10x | 15.02$ | 148$ | 4.4836 | +1.76$ |
-| TRX | SHORT 10x | 14.60$ | 146$ | 0.28579 | -0.00$ |
-| HYPE | LONG 10x | 21.81$ | 218$ | 70.297 | +0.46$ |
-| BTC | LONG 20x | 8.68$ | 173$ | 49494.1 | +0.71$ |
-| ZEC | LONG 10x | 8.01$ | 79$ | 809.22 | +0.40$ |
-| ETH | LONG 10x | 6.54$ | 64$ | 1563.6 | +0.41$ |
-| BNB | LONG 10x | 6.26$ | 60$ | 464.44 | +0.41$ |
-| NEAR | LONG 10x | 3.95$ | 38$ | 2.261 | +0.32$ |
-| ADA | LONG 10x | 2.59$ | 26$ | 0.1313 | +0.20$ |
-| XRP | LONG 10x | 2.90$ | 29$ | 0.8125 | +0.19$ |
-| SOL | LONG 10x | 4.39$ | 44$ | 61.62 | +0.09$ |
+| UNI | LONG 10x | 2.64$ | 25$ | 4.2313 | +1.38$ |
+| UNI | LONG 10x | 15.02$ | 148$ | 4.4836 | +1.38$ |
+| TRX | SHORT 10x | 14.60$ | 146$ | 0.28579 | -0.03$ |
+| HYPE | LONG 10x | 21.81$ | 218$ | 70.297 | +0.44$ |
+| BTC | LONG 20x | 8.68$ | 173$ | 49494.1 | +0.72$ |
+| ZEC | LONG 10x | 8.01$ | 79$ | 809.22 | +0.43$ |
+| ETH | LONG 10x | 6.54$ | 64$ | 1563.6 | +0.42$ |
+| BNB | LONG 10x | 6.26$ | 60$ | 464.44 | +0.39$ |
+| NEAR | LONG 10x | 3.95$ | 38$ | 2.261 | +0.26$ |
+| ADA | LONG 10x | 2.59$ | 26$ | 0.1313 | +0.22$ |
+| XRP | LONG 10x | 2.90$ | 29$ | 0.8125 | +0.15$ |
+| SOL | LONG 10x | 4.39$ | 44$ | 61.62 | +0.04$ |
 
 ## Son kapananlar
 | Saat | Coin | Yön | Sebep | K/Z |
