@@ -1340,3 +1340,4 @@
 {"type": "close", "id": "STRK/USDT-20261225070531", "symbol": "STRK/USDT", "action": "SELL", "fill": 0.0646, "reason": "STOP", "pnl": -3.477, "ts": "2026-12-25T08:28:21.137385+00:00"}
 {"type": "open", "id": "STRK/USDT-20261225082825", "symbol": "STRK/USDT", "action": "SELL", "qty": 2138.1, "fill": 0.0645, "margin": 13.83, "lev": 10, "ts": "2026-12-25T08:28:31.465489+00:00"}
 {"type": "close", "id": "DOGE/USDT-20261225074600", "symbol": "DOGE/USDT", "action": "BUY", "fill": 0.05084, "reason": "HEDEF", "pnl": 0.2186, "ts": "2026-12-25T09:43:49.567016+00:00"}
+{"type": "close", "id": "ETH/USDT-20261225081028", "symbol": "ETH/USDT", "action": "BUY", "fill": 1594.24, "reason": "HEDEF", "pnl": 0.2847, "ts": "2026-12-25T09:54:10.915524+00:00"}
