@@ -1439,3 +1439,6 @@
 {"type": "open", "id": "LTC/USDT-20261225191309", "symbol": "LTC/USDT", "action": "SELL", "qty": 1.468, "fill": 41.89, "margin": 6.16, "lev": 10, "ts": "2026-12-25T19:13:24.718355+00:00"}
 {"type": "close", "id": "CATI/USDT-20261225185645", "symbol": "CATI/USDT", "action": "BUY", "fill": 0.06409, "reason": "HEDEF", "pnl": 4.1101, "ts": "2026-12-25T19:39:06.500551+00:00"}
 {"type": "open", "id": "ADA/USDT-20261225193909", "symbol": "ADA/USDT", "action": "SELL", "qty": 455.0, "fill": 0.1292, "margin": 5.89, "lev": 10, "ts": "2026-12-25T19:39:19.139500+00:00"}
+{"type": "close", "id": "DOGE/USDT-20261225154419", "symbol": "DOGE/USDT", "action": "BUY", "fill": 0.04999, "reason": "SÜRE DOLDU (4s)", "pnl": 0.0675, "ts": "2026-12-25T19:50:00.310624+00:00"}
+{"type": "close", "id": "SUI/USDT-20261225154419", "symbol": "SUI/USDT", "action": "BUY", "fill": 0.5819, "reason": "SÜRE DOLDU (4s)", "pnl": 0.027, "ts": "2026-12-25T19:50:02.385402+00:00"}
+{"type": "skip", "id": "SUI/USDT-20261225195124", "symbol": "SUI/USDT", "why": "işlem çok küçük (en az 5$ işlem büyüklüğü gerekiyor)", "ts": "2026-12-25T19:51:32.277485+00:00"}
