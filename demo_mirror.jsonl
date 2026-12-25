@@ -1419,3 +1419,5 @@
 {"type": "close", "id": "TRX/USDT-20261225154419", "symbol": "TRX/USDT", "action": "SELL", "fill": 0.2862, "reason": "STOP", "pnl": -0.0654, "ts": "2026-12-25T17:35:53.957724+00:00"}
 {"type": "close", "id": "CATI/USDT-20261225172625", "symbol": "CATI/USDT", "action": "BUY", "fill": 0.06126, "reason": "STOP", "pnl": -2.1553, "ts": "2026-12-25T17:43:05.038826+00:00"}
 {"type": "open", "id": "CATI/USDT-20261225174305", "symbol": "CATI/USDT", "action": "BUY", "qty": 2009.0, "fill": 0.0612585, "margin": 12.17, "lev": 10, "ts": "2026-12-25T17:43:09.226911+00:00"}
+{"type": "close", "id": "CATI/USDT-20261225174305", "symbol": "CATI/USDT", "action": "BUY", "fill": 0.05959, "reason": "STOP", "pnl": -3.4734, "ts": "2026-12-25T18:05:19.392523+00:00"}
+{"type": "open", "id": "CATI/USDT-20261225180519", "symbol": "CATI/USDT", "action": "BUY", "qty": 1609.0, "fill": 0.05986, "margin": 9.61, "lev": 10, "ts": "2026-12-25T18:05:23.932327+00:00"}
