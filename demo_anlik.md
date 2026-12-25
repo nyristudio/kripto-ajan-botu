@@ -1,10 +1,10 @@
-# Kripto demo hesabı — 25.12.2026 03:07
+# Kripto demo hesabı — 25.12.2026 03:09
 
-## 💰 200$ → -20.44$ (-220.44$, %-110.2)
+## 💰 200$ → -20.09$ (-220.09$, %-110.0)
 
-- **Bugün: +0.77$**
+- **Bugün: +1.13$**
 - Kapanan işlemler (603 adet; Binance'e göre 310 kârlı, 460 zararlı kapanış): **-220.62$** (komisyon dahil)
-- Açık pozisyonlar (12 adet, şu an kapatılsa): **+0.18$**
+- Açık pozisyonlar (12 adet, şu an kapatılsa): **+0.53$**
 - Kasa: -20.62$ · pozisyonlarda: 117.09$ · boş: 0.00$
 - Binance demo hesabındaki gerçek bakiye: 4,621.89 USDT · açık pozisyon 11
 
@@ -14,18 +14,18 @@ _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a gö
 ## Açık (demo hesapta)
 | Coin | Yön | Yatırılan | İşlem büyüklüğü | Giriş | K/Z |
 |---|---|---|---|---|---|
-| UNI | LONG 10x | 2.64$ | 25$ | 4.2313 | +0.17$ |
-| STRK | LONG 10x | 5.11$ | 51$ | 0.0644 | +1.11$ |
+| UNI | LONG 10x | 2.64$ | 25$ | 4.2313 | +0.24$ |
+| STRK | LONG 10x | 5.11$ | 51$ | 0.0644 | +0.92$ |
 | TRX | LONG 10x | 6.50$ | 65$ | 0.286 | -0.00$ |
-| SOL | SHORT 10x | 29.24$ | 291$ | 60.67 | -2.06$ |
-| HYPE | SHORT 10x | 30.04$ | 299$ | 70.129 | -0.73$ |
-| ETH | SHORT 10x | 4.79$ | 47$ | 1563.59 | +0.15$ |
-| NEAR | SHORT 10x | 4.79$ | 47$ | 2.252 | +0.23$ |
-| UNI | SHORT 10x | 4.79$ | 45$ | 4.468 | +0.17$ |
-| SUI | SHORT 10x | 4.79$ | 48$ | 0.5849 | +0.21$ |
-| ZEC | LONG 9x | 9.37$ | 84$ | 795.12 | +1.16$ |
-| XRP | LONG 10x | 9.37$ | 94$ | 0.8088 | +0.23$ |
-| ENA | SHORT 10x | 5.66$ | 56$ | 0.130249 | -0.28$ |
+| SOL | SHORT 10x | 29.24$ | 291$ | 60.67 | -1.96$ |
+| HYPE | SHORT 10x | 30.04$ | 299$ | 70.129 | -0.43$ |
+| ETH | SHORT 10x | 4.79$ | 47$ | 1563.59 | +0.17$ |
+| NEAR | SHORT 10x | 4.79$ | 47$ | 2.252 | +0.31$ |
+| UNI | SHORT 10x | 4.79$ | 45$ | 4.468 | +0.24$ |
+| SUI | SHORT 10x | 4.79$ | 48$ | 0.5849 | +0.30$ |
+| ZEC | LONG 9x | 9.37$ | 84$ | 795.12 | +1.06$ |
+| XRP | LONG 10x | 9.37$ | 94$ | 0.8088 | +0.17$ |
+| ENA | SHORT 10x | 5.66$ | 56$ | 0.130249 | -0.24$ |
 
 ## Son kapananlar
 | Saat | Coin | Yön | Sebep | K/Z |
