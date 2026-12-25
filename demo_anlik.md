@@ -1,10 +1,10 @@
-# Kripto demo hesabı — 25.12.2026 20:03
+# Kripto demo hesabı — 25.12.2026 20:06
 
-## 💰 200$ → -28.35$ (-228.35$, %-114.2)
+## 💰 200$ → -28.18$ (-228.18$, %-114.1)
 
-- **Bugün: -7.13$**
+- **Bugün: -6.97$**
 - Kapanan işlemler (678 adet; Binance'e göre 349 kârlı, 530 zararlı kapanış): **-237.66$** (komisyon dahil)
-- Açık pozisyonlar (17 adet, şu an kapatılsa): **+9.32$**
+- Açık pozisyonlar (17 adet, şu an kapatılsa): **+9.48$**
 - Kasa: -37.66$ · pozisyonlarda: 113.63$ · boş: 0.00$
 - Binance demo hesabındaki gerçek bakiye: 4,604.85 USDT · açık pozisyon 16
 
@@ -15,21 +15,21 @@ _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a gö
 | Coin | Yön | Yatırılan | İşlem büyüklüğü | Giriş | K/Z |
 |---|---|---|---|---|---|
 | UNI | LONG 10x | 2.64$ | 25$ | 4.2313 | +0.01$ |
-| STRK | SHORT 10x | 28.74$ | 287$ | 0.063 | +6.65$ |
+| STRK | SHORT 10x | 28.74$ | 287$ | 0.063 | +6.52$ |
 | HYPE | SHORT 10x | 9.75$ | 97$ | 69.4461 | +0.59$ |
-| WLD | SHORT 10x | 9.75$ | 97$ | 0.2595 | +1.51$ |
-| HOME | LONG 9x | 9.47$ | 85$ | 0.008909 | +0.41$ |
-| ETH | LONG 10x | 4.04$ | 39$ | 1576.4 | -0.01$ |
+| WLD | SHORT 10x | 9.75$ | 97$ | 0.2595 | +1.53$ |
+| HOME | LONG 9x | 9.47$ | 85$ | 0.008909 | +0.58$ |
+| ETH | LONG 10x | 4.04$ | 39$ | 1576.4 | -0.02$ |
 | ZEC | SHORT 10x | 0.69$ | 6$ | 799.59 | -0.03$ |
-| XRP | LONG 10x | 8.60$ | 86$ | 0.8149 | -0.28$ |
-| BNB | LONG 10x | 8.07$ | 79$ | 465.889 | +0.18$ |
-| ENA | SHORT 10x | 8.07$ | 81$ | 0.1284 | +0.32$ |
-| LTC | SHORT 10x | 9.41$ | 94$ | 42.11 | -0.10$ |
-| DOGE | LONG 10x | 2.32$ | 23$ | 0.0498 | +0.10$ |
-| SUI | LONG 10x | 2.32$ | 23$ | 0.5807 | +0.11$ |
+| XRP | LONG 10x | 8.60$ | 86$ | 0.8149 | -0.26$ |
+| BNB | LONG 10x | 8.07$ | 79$ | 465.889 | +0.20$ |
+| ENA | SHORT 10x | 8.07$ | 81$ | 0.1284 | +0.44$ |
+| LTC | SHORT 10x | 9.41$ | 94$ | 42.11 | -0.13$ |
+| DOGE | LONG 10x | 2.32$ | 23$ | 0.0498 | +0.09$ |
+| SUI | LONG 10x | 2.32$ | 23$ | 0.5807 | +0.10$ |
 | TRX | SHORT 10x | 2.32$ | 23$ | 0.28565 | -0.02$ |
 | SOL | SHORT 10x | 2.48$ | 24$ | 60.97 | -0.02$ |
-| NEAR | SHORT 10x | 2.48$ | 24$ | 2.216 | -0.10$ |
+| NEAR | SHORT 10x | 2.48$ | 24$ | 2.216 | -0.11$ |
 | UNI | SHORT 10x | 2.48$ | 22$ | 4.426 | +0.01$ |
 
 ## Son kapananlar
