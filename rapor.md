@@ -1,21 +1,21 @@
 # Sinyal Doğruluk Raporu
-Oluşturulma: 2026-12-25 15:28  |  Değerlendirme süresi: 4 saat
+Oluşturulma: 2026-12-25 15:55  |  Değerlendirme süresi: 4 saat
 Takip edilen coinler: BTC, ETH, SOL, ZEC, XRP, BNB, STRK, HYPE, DOGE, ENA, NEAR, PEPE, PUMP, ADA, UNI, LTC, SUI, WLD, LINK, TRX
-Toplam sinyal: 2039  |  Puanlanan: 2027  |  Bekleyen/açık: 12
+Toplam sinyal: 2043  |  Puanlanan: 2028  |  Bekleyen/açık: 15
 
-**Genel isabet: 836/2027 (%41)**
+**Genel isabet: 836/2028 (%41)**
 
 ## Sinyal türüne göre
 | Tür | Doğru | Yanlış | İsabet |
 |---|---|---|---|
-| BUY | 458 | 563 | %45 |
+| BUY | 458 | 564 | %45 |
 | SELL | 378 | 628 | %38 |
 
 ## Ekip filtresi işe yaradı mı?
 Trader'ın AL/SAT önerileri hangi aşamada kaldı ve sonradan doğru mu çıktı:
 | Aşama | Doğru | Yanlış | İsabet |
 |---|---|---|---|
-| ONAYLANDI | 438 | 629 | %41 |
+| ONAYLANDI | 438 | 630 | %41 |
 | risk reddetti | 204 | 245 | %45 |
 | kırmızı takım veto | 19 | 15 | %56 |
 | yönetici iptal | 175 | 302 | %37 |
@@ -42,7 +42,7 @@ Engellenen 960 sinyalin 562 tanesi gerçekten yanlış çıktı. Yani filtreler 
 | HOME/USDT | 33 | 66 | %33 |
 | HYPE/USDT | 29 | 66 | %31 |
 | INIT/USDT | 46 | 93 | %33 |
-| LINK/USDT | 7 | 4 | %64 |
+| LINK/USDT | 7 | 5 | %58 |
 | LISTA/USDT | 5 | 13 | %28 |
 | LTC/USDT | 16 | 35 | %31 |
 | MIRA/USDT | 1 | 5 | %17 |
@@ -64,12 +64,12 @@ Engellenen 960 sinyalin 562 tanesi gerçekten yanlış çıktı. Yani filtreler 
 Her sinyal, sanal 4600$ hesabın `size_pct` kadarı teminat olarak kullanılıp önerilen kaldıraçla açılmış gibi hesaplanır. Komisyon dahil, fonlama ücreti hariç. Fiyatlar spot piyasadan alınır.
 | Aşama | İşlem | Kârlı | Toplam K/Z ($) |
 |---|---|---|---|
-| ONAYLANDI | 1067 | 428 | -1925.52 |
+| ONAYLANDI | 1068 | 428 | -1929.27 |
 | risk reddetti | 449 | 198 | +7518.58 |
 | kırmızı takım veto | 34 | 18 | +139.73 |
 | yönetici iptal | 477 | 170 | -12414.90 |
 
-**Sadece onaylanan sinyaller uygulansaydı: 4600$ → 2674.48$ (-41.9%)**
+**Sadece onaylanan sinyaller uygulansaydı: 4600$ → 2670.73$ (-41.9%)**
 En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 10x → -319.43$
 
 ## Canlı işlem günlüğü (Binance'ten saatine bakarak kontrol et)
@@ -1140,11 +1140,11 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 25.12 10:51 | LINK/USDT | LONG (AL) | 10x | 7.959 | 7.9134 | 8.0502 | 25.12 13:30 | 8.0502 | HEDEF | +10.5% |
 | 25.12 11:10 | ETH/USDT | LONG (AL) | 10x | 1580.13 | 1569.58 | 1601.24 | 25.12 12:45 | 1601.24 | HEDEF | +12.4% |
 | 25.12 11:26 | TRX/USDT | SHORT (SAT) | 10x | 0.286 | 0.28645 | 0.2851 | 25.12 15:27 | 0.2861 | SÜRE DOLDU (4s) | -1.4% |
-| 25.12 11:28 | STRK/USDT | SHORT (SAT) | 10x | 0.06467 | 0.0659634 | 0.0620832 | açık | - | - | - |
+| 25.12 11:28 | STRK/USDT | SHORT (SAT) | 10x | 0.06467 | 0.0659634 | 0.0620832 | 25.12 15:29 | 0.06347 | SÜRE DOLDU (4s) | +17.6% |
 | 25.12 13:30 | XRP/USDT | LONG (AL) | 10x | 0.8279 | 0.82205 | 0.8396 | açık | - | - | - |
 | 25.12 13:30 | DOGE/USDT | LONG (AL) | 10x | 0.05116 | 0.05071 | 0.05206 | açık | - | - | - |
 | 25.12 13:30 | UNI/USDT | LONG (AL) | 10x | 4.572 | 4.5333 | 4.6494 | 25.12 14:14 | 4.5333 | STOP | -9.5% |
-| 25.12 13:30 | LINK/USDT | LONG (AL) | 10x | 8.05 | 7.99255 | 8.1649 | açık | - | - | - |
+| 25.12 13:30 | LINK/USDT | LONG (AL) | 10x | 8.05 | 7.99255 | 8.1649 | 25.12 15:49 | 7.99255 | STOP | -8.1% |
 | 25.12 13:50 | HYPE/USDT | SHORT (SAT) | 10x | 69.98 | 70.4471 | 69.0458 | açık | - | - | - |
 | 25.12 14:20 | BTC/USDT | LONG (AL) | 10x | 50317.6 | 49956.3 | 51040.2 | açık | - | - | - |
 | 25.12 14:58 | SOL/USDT | LONG (AL) | 10x | 62.39 | 61.9829 | 63.2042 | açık | - | - | - |
@@ -1154,6 +1154,8 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 25.12 14:58 | UNI/USDT | LONG (AL) | 10x | 4.548 | 4.5072 | 4.6296 | açık | - | - | - |
 | 25.12 14:58 | SUI/USDT | LONG (AL) | 10x | 0.5982 | 0.59355 | 0.6075 | açık | - | - | - |
 | 25.12 14:58 | WLD/USDT | LONG (AL) | 10x | 0.2637 | 0.2613 | 0.2685 | açık | - | - | - |
+| 25.12 15:36 | ETH/USDT | LONG (AL) | 10x | 1610.62 | 1599.01 | 1633.83 | açık | - | - | - |
+| 25.12 15:38 | ENA/USDT | SHORT (SAT) | 10x | 0.1328 | 0.134 | 0.1304 | açık | - | - | - |
 
 ## Tüm sinyaller
 | Zaman | Coin | Sinyal | Kaldıraç | Fiyat | Aşama | Sonuç | Süre sonu hareket |
@@ -3183,11 +3185,11 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 25.12 11:00 | BTC/USDT | BUY | 10x | 49824 | risk reddetti | DOĞRU | +0.96% |
 | 25.12 11:10 | ETH/USDT | BUY | 10x | 1580.13 | ONAYLANDI | DOĞRU | +1.34% |
 | 25.12 11:26 | TRX/USDT | SELL | 10x | 0.286 | ONAYLANDI | YANLIŞ | -0.04% |
-| 25.12 11:28 | STRK/USDT | SELL | 10x | 0.06467 | ONAYLANDI | DOĞRU | -1.67% |
+| 25.12 11:28 | STRK/USDT | SELL | 10x | 0.06467 | ONAYLANDI | DOĞRU | +1.86% |
 | 25.12 13:30 | XRP/USDT | BUY | 10x | 0.8279 | ONAYLANDI | AÇIK | - |
 | 25.12 13:30 | DOGE/USDT | BUY | 10x | 0.05116 | ONAYLANDI | AÇIK | - |
 | 25.12 13:30 | UNI/USDT | BUY | 10x | 4.572 | ONAYLANDI | YANLIŞ | -0.85% |
-| 25.12 13:30 | LINK/USDT | BUY | 10x | 8.05 | ONAYLANDI | AÇIK | - |
+| 25.12 13:30 | LINK/USDT | BUY | 10x | 8.05 | ONAYLANDI | YANLIŞ | -0.71% |
 | 25.12 13:50 | HYPE/USDT | SELL | 10x | 69.98 | ONAYLANDI | AÇIK | - |
 | 25.12 14:20 | BTC/USDT | BUY | 10x | 50317.6 | ONAYLANDI | AÇIK | - |
 | 25.12 14:58 | SOL/USDT | BUY | 10x | 62.39 | ONAYLANDI | AÇIK | - |
@@ -3197,5 +3199,9 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 25.12 14:58 | UNI/USDT | BUY | 10x | 4.548 | ONAYLANDI | AÇIK | - |
 | 25.12 14:58 | SUI/USDT | BUY | 10x | 0.5982 | ONAYLANDI | AÇIK | - |
 | 25.12 14:58 | WLD/USDT | BUY | 10x | 0.2637 | ONAYLANDI | AÇIK | - |
+| 25.12 15:36 | ETH/USDT | BUY | 10x | 1610.62 | ONAYLANDI | AÇIK | - |
+| 25.12 15:36 | NEAR/USDT | BUY | 10x | 2.285 | risk reddetti | BEKLİYOR | - |
+| 25.12 15:36 | LTC/USDT | BUY | 10x | 42.53 | risk reddetti | BEKLİYOR | - |
+| 25.12 15:38 | ENA/USDT | SELL | 10x | 0.1328 | ONAYLANDI | AÇIK | - |
 
 _Not: Bir günlük sonuç istatistiksel olarak çok küçük bir örnektir; şansla da yüksek/düşük çıkabilir._
