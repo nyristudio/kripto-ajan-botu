@@ -1363,3 +1363,4 @@
 {"type": "open", "id": "UNI/USDT-20261225115807", "symbol": "UNI/USDT", "action": "BUY", "qty": 12.0, "fill": 4.568, "margin": 5.78, "lev": 10, "ts": "2026-12-25T11:58:21.493372+00:00"}
 {"type": "open", "id": "SUI/USDT-20261225115807", "symbol": "SUI/USDT", "action": "BUY", "qty": 96.5, "fill": 0.5990877, "margin": 5.78, "lev": 10, "ts": "2026-12-25T11:58:22.487122+00:00"}
 {"type": "open", "id": "WLD/USDT-20261225115807", "symbol": "WLD/USDT", "action": "BUY", "qty": 219.0, "fill": 0.2646, "margin": 5.78, "lev": 10, "ts": "2026-12-25T11:58:23.483226+00:00"}
+{"type": "close", "id": "TRX/USDT-20261225082602", "symbol": "TRX/USDT", "action": "SELL", "fill": 0.28615, "reason": "SÜRE DOLDU (4s)", "pnl": -0.4294, "ts": "2026-12-25T12:27:23.238088+00:00"}
