@@ -1442,3 +1442,5 @@
 {"type": "close", "id": "DOGE/USDT-20261225154419", "symbol": "DOGE/USDT", "action": "BUY", "fill": 0.04999, "reason": "SÜRE DOLDU (4s)", "pnl": 0.0675, "ts": "2026-12-25T19:50:00.310624+00:00"}
 {"type": "close", "id": "SUI/USDT-20261225154419", "symbol": "SUI/USDT", "action": "BUY", "fill": 0.5819, "reason": "SÜRE DOLDU (4s)", "pnl": 0.027, "ts": "2026-12-25T19:50:02.385402+00:00"}
 {"type": "skip", "id": "SUI/USDT-20261225195124", "symbol": "SUI/USDT", "why": "işlem çok küçük (en az 5$ işlem büyüklüğü gerekiyor)", "ts": "2026-12-25T19:51:32.277485+00:00"}
+{"type": "close", "id": "LTC/USDT-20261225191309", "symbol": "LTC/USDT", "action": "SELL", "fill": 41.62, "reason": "HEDEF", "pnl": 0.3412, "ts": "2026-12-25T20:31:39.959907+00:00"}
+{"type": "open", "id": "DOGE/USDT-20261225203141", "symbol": "DOGE/USDT", "action": "SELL", "qty": 1324.0, "fill": 0.04971, "margin": 6.59, "lev": 10, "ts": "2026-12-25T20:31:49.734103+00:00"}
