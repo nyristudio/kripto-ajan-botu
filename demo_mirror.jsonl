@@ -1352,3 +1352,4 @@
 {"type": "close", "id": "LTC/USDT-20261225075147", "symbol": "LTC/USDT", "action": "BUY", "fill": 42.29, "reason": "STOP", "pnl": -0.3824, "ts": "2026-12-25T11:02:57.068136+00:00"}
 {"type": "close", "id": "UNI/USDT-20261225103049", "symbol": "UNI/USDT", "action": "BUY", "fill": 4.556, "reason": "STOP", "pnl": -0.4771, "ts": "2026-12-25T11:14:31.062986+00:00"}
 {"type": "open", "id": "BTC/USDT-20261225112055", "symbol": "BTC/USDT", "action": "BUY", "qty": 0.0027, "fill": 50268.0, "margin": 13.96, "lev": 10, "ts": "2026-12-25T11:21:05.672653+00:00"}
+{"type": "close", "id": "WLD/USDT-20261225073208", "symbol": "WLD/USDT", "action": "BUY", "fill": 0.2621284, "reason": "SÜRE DOLDU (4s)", "pnl": 0.2269, "ts": "2026-12-25T11:33:29.654835+00:00"}
