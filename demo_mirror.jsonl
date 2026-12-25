@@ -1428,3 +1428,12 @@
 {"type": "open", "id": "CATI/USDT-20261225185645", "symbol": "CATI/USDT", "action": "BUY", "qty": 3435.0, "fill": 0.06283, "margin": 23.97, "lev": 9, "ts": "2026-12-25T18:56:51.129327+00:00"}
 {"type": "close", "id": "ETH/USDT-20261225150047", "symbol": "ETH/USDT", "action": "BUY", "fill": 1575.52, "reason": "SÜRE DOLDU (4s)", "pnl": -0.0575, "ts": "2026-12-25T19:01:29.797287+00:00"}
 {"type": "close", "id": "ZEC/USDT-20261225150047", "symbol": "ZEC/USDT", "action": "SELL", "fill": 801.29, "reason": "SÜRE DOLDU (4s)", "pnl": -0.0194, "ts": "2026-12-25T19:01:31.574155+00:00"}
+{"type": "close", "id": "XRP/USDT-20261225150700", "symbol": "XRP/USDT", "action": "BUY", "fill": 0.8132, "reason": "SÜRE DOLDU (4s)", "pnl": -0.2576, "ts": "2026-12-25T19:12:59.468839+00:00"}
+{"type": "close", "id": "BNB/USDT-20261225150700", "symbol": "BNB/USDT", "action": "BUY", "fill": 465.28, "reason": "SÜRE DOLDU (4s)", "pnl": -0.1748, "ts": "2026-12-25T19:13:01.326908+00:00"}
+{"type": "close", "id": "ENA/USDT-20261225150700", "symbol": "ENA/USDT", "action": "SELL", "fill": 0.1281134, "reason": "SÜRE DOLDU (4s)", "pnl": 0.0993, "ts": "2026-12-25T19:13:03.187125+00:00"}
+{"type": "close", "id": "LTC/USDT-20261225150700", "symbol": "LTC/USDT", "action": "SELL", "fill": 42.02648, "reason": "SÜRE DOLDU (4s)", "pnl": 0.1019, "ts": "2026-12-25T19:13:04.996750+00:00"}
+{"type": "open", "id": "BTC/USDT-20261225191309", "symbol": "BTC/USDT", "action": "SELL", "qty": 0.0015, "fill": 49402.6, "margin": 7.46, "lev": 10, "ts": "2026-12-25T19:13:19.629514+00:00"}
+{"type": "open", "id": "ETH/USDT-20261225191309", "symbol": "ETH/USDT", "action": "SELL", "qty": 0.046, "fill": 1571.78, "margin": 7.36, "lev": 10, "ts": "2026-12-25T19:13:21.134763+00:00"}
+{"type": "open", "id": "BNB/USDT-20261225191309", "symbol": "BNB/USDT", "action": "SELL", "qty": 0.15, "fill": 465.28, "margin": 7.36, "lev": 10, "ts": "2026-12-25T19:13:22.332303+00:00"}
+{"type": "open", "id": "ENA/USDT-20261225191309", "symbol": "ENA/USDT", "action": "SELL", "qty": 576.0, "fill": 0.1275, "margin": 7.36, "lev": 10, "ts": "2026-12-25T19:13:23.535697+00:00"}
+{"type": "open", "id": "LTC/USDT-20261225191309", "symbol": "LTC/USDT", "action": "SELL", "qty": 1.468, "fill": 41.89, "margin": 6.16, "lev": 10, "ts": "2026-12-25T19:13:24.718355+00:00"}
