@@ -1,21 +1,21 @@
 # Sinyal Doğruluk Raporu
-Oluşturulma: 2026-12-25 05:58  |  Değerlendirme süresi: 4 saat
+Oluşturulma: 2026-12-25 06:07  |  Değerlendirme süresi: 4 saat
 Takip edilen coinler: BTC, ETH, SOL, ZEC, XRP, BNB, STRK, DOGE, ENA, NEAR, HYPE, PUMP, WLD, ADA, UNI, PEPE, SUI, TRX, LTC, ANTB
-Toplam sinyal: 1959  |  Puanlanan: 1941  |  Bekleyen/açık: 18
+Toplam sinyal: 1962  |  Puanlanan: 1942  |  Bekleyen/açık: 20
 
-**Genel isabet: 794/1941 (%41)**
+**Genel isabet: 794/1942 (%41)**
 
 ## Sinyal türüne göre
 | Tür | Doğru | Yanlış | İsabet |
 |---|---|---|---|
-| BUY | 421 | 529 | %44 |
+| BUY | 421 | 530 | %44 |
 | SELL | 373 | 618 | %38 |
 
 ## Ekip filtresi işe yaradı mı?
 Trader'ın AL/SAT önerileri hangi aşamada kaldı ve sonradan doğru mu çıktı:
 | Aşama | Doğru | Yanlış | İsabet |
 |---|---|---|---|
-| ONAYLANDI | 414 | 609 | %40 |
+| ONAYLANDI | 414 | 610 | %40 |
 | risk reddetti | 189 | 227 | %45 |
 | kırmızı takım veto | 19 | 15 | %56 |
 | yönetici iptal | 172 | 296 | %37 |
@@ -57,19 +57,19 @@ Engellenen 918 sinyalin 538 tanesi gerçekten yanlış çıktı. Yani filtreler 
 | TRX/USDT | 25 | 50 | %33 |
 | UNI/USDT | 37 | 48 | %44 |
 | WLD/USDT | 37 | 38 | %49 |
-| XRP/USDT | 46 | 44 | %51 |
+| XRP/USDT | 46 | 45 | %51 |
 | ZEC/USDT | 39 | 48 | %45 |
 
 ## Kaldıraçlı sanal sonuç (gerçek işlem yok)
 Her sinyal, sanal 4600$ hesabın `size_pct` kadarı teminat olarak kullanılıp önerilen kaldıraçla açılmış gibi hesaplanır. Komisyon dahil, fonlama ücreti hariç. Fiyatlar spot piyasadan alınır.
 | Aşama | İşlem | Kârlı | Toplam K/Z ($) |
 |---|---|---|---|
-| ONAYLANDI | 1023 | 404 | -1955.23 |
+| ONAYLANDI | 1024 | 404 | -1961.25 |
 | risk reddetti | 416 | 184 | +7108.26 |
 | kırmızı takım veto | 34 | 18 | +139.73 |
 | yönetici iptal | 468 | 167 | -12099.01 |
 
-**Sadece onaylanan sinyaller uygulansaydı: 4600$ → 2644.77$ (-42.5%)**
+**Sadece onaylanan sinyaller uygulansaydı: 4600$ → 2638.75$ (-42.6%)**
 En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 10x → -319.43$
 
 ## Canlı işlem günlüğü (Binance'ten saatine bakarak kontrol et)
@@ -1106,9 +1106,10 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 25.12 05:25 | HYPE/USDT | LONG (AL) | 10x | 70.3 | 69.8768 | 71.1463 | açık | - | - | - |
 | 25.12 05:44 | BTC/USDT | LONG (AL) | 20x | 49476 | 49198 | 50032.2 | açık | - | - | - |
 | 25.12 05:44 | ZEC/USDT | LONG (AL) | 10x | 809.4 | 796.939 | 834.321 | açık | - | - | - |
-| 25.12 05:44 | XRP/USDT | LONG (AL) | 10x | 0.8153 | 0.81035 | 0.8252 | açık | - | - | - |
+| 25.12 05:44 | XRP/USDT | LONG (AL) | 10x | 0.8153 | 0.81035 | 0.8252 | 25.12 06:00 | 0.81035 | STOP | -7.1% |
 | 25.12 05:48 | ETH/USDT | LONG (AL) | 10x | 1564.42 | 1556.51 | 1580.24 | açık | - | - | - |
 | 25.12 05:48 | BNB/USDT | LONG (AL) | 10x | 464.2 | 462.036 | 468.529 | açık | - | - | - |
+| 25.12 06:07 | ENA/USDT | LONG (AL) | 10x | 0.1315 | 0.1303 | 0.1339 | açık | - | - | - |
 
 ## Tüm sinyaller
 | Zaman | Coin | Sinyal | Kaldıraç | Fiyat | Aşama | Sonuç | Süre sonu hareket |
@@ -3066,11 +3067,14 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 25.12 05:32 | SUI/USDT | BUY | 10x | 0.585 | risk reddetti | BEKLİYOR | - |
 | 25.12 05:44 | BTC/USDT | BUY | 20x | 49476 | ONAYLANDI | AÇIK | - |
 | 25.12 05:44 | ZEC/USDT | BUY | 10x | 809.4 | ONAYLANDI | AÇIK | - |
-| 25.12 05:44 | XRP/USDT | BUY | 10x | 0.8153 | ONAYLANDI | AÇIK | - |
+| 25.12 05:44 | XRP/USDT | BUY | 10x | 0.8153 | ONAYLANDI | YANLIŞ | -0.61% |
 | 25.12 05:45 | ETH/USDT | BUY | 10x | 1567.7 | risk reddetti | BEKLİYOR | - |
 | 25.12 05:45 | BNB/USDT | BUY | 10x | 464.9 | risk reddetti | BEKLİYOR | - |
 | 25.12 05:48 | ETH/USDT | BUY | 10x | 1564.42 | ONAYLANDI | AÇIK | - |
 | 25.12 05:48 | BNB/USDT | BUY | 10x | 464.2 | ONAYLANDI | AÇIK | - |
 | 25.12 05:48 | ENA/USDT | BUY | 10x | 0.1314 | risk reddetti | BEKLİYOR | - |
+| 25.12 06:07 | DOGE/USDT | SELL | 10x | 0.04996 | yönetici iptal | BEKLİYOR | - |
+| 25.12 06:07 | ENA/USDT | BUY | 10x | 0.1315 | ONAYLANDI | AÇIK | - |
+| 25.12 06:07 | NEAR/USDT | BUY | 10x | 2.254 | risk reddetti | BEKLİYOR | - |
 
 _Not: Bir günlük sonuç istatistiksel olarak çok küçük bir örnektir; şansla da yüksek/düşük çıkabilir._
