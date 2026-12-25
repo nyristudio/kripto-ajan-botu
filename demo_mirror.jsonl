@@ -1252,3 +1252,6 @@
 {"type": "close", "id": "DOGE/USDT-20261224223058", "symbol": "DOGE/USDT", "action": "SELL", "fill": 0.04998, "reason": "HEDEF", "pnl": 0.3374, "ts": "2026-12-24T22:53:23.993145+00:00"}
 {"type": "open", "id": "ENA/USDT-20261224233009", "symbol": "ENA/USDT", "action": "SELL", "qty": 432.0, "fill": 0.1302493, "margin": 5.66, "lev": 10, "ts": "2026-12-24T23:30:17.975715+00:00"}
 {"type": "skip", "id": "ANTB/USDT-20261224233655", "symbol": "ANTB/USDT", "why": "Binance demo 400: {\"code\":-1121,\"msg\":\"Invalid symbol.\"}", "ts": "2026-12-24T23:37:02.224452+00:00"}
+{"type": "close", "id": "STRK/USDT-20261224202644", "symbol": "STRK/USDT", "action": "BUY", "fill": 0.0657, "reason": "SÜRE DOLDU (4s)", "pnl": 0.9785, "ts": "2026-12-25T00:29:27.628220+00:00"}
+{"type": "open", "id": "STRK/USDT-20261225002933", "symbol": "STRK/USDT", "action": "BUY", "qty": 463.2, "fill": 0.0658, "margin": 3.04, "lev": 10, "ts": "2026-12-25T00:29:42.508846+00:00"}
+{"type": "open", "id": "LTC/USDT-20261225002933", "symbol": "LTC/USDT", "action": "BUY", "qty": 0.715, "fill": 42.5, "margin": 3.04, "lev": 10, "ts": "2026-12-25T00:29:43.744675+00:00"}
