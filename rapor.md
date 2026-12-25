@@ -1,21 +1,21 @@
 # Sinyal Doğruluk Raporu
-Oluşturulma: 2026-12-25 19:52  |  Değerlendirme süresi: 4 saat
+Oluşturulma: 2026-12-25 20:18  |  Değerlendirme süresi: 4 saat
 Takip edilen coinler: BTC, ETH, SOL, ZEC, XRP, BNB, HYPE, STRK, DOGE, ENA, NEAR, PEPE, UNI, PUMP, ADA, SUI, LTC, HOME, TRX, WLD
-Toplam sinyal: 2069  |  Puanlanan: 2049  |  Bekleyen/açık: 20
+Toplam sinyal: 2070  |  Puanlanan: 2051  |  Bekleyen/açık: 19
 
-**Genel isabet: 839/2049 (%41)**
+**Genel isabet: 841/2051 (%41)**
 
 ## Sinyal türüne göre
 | Tür | Doğru | Yanlış | İsabet |
 |---|---|---|---|
 | BUY | 458 | 581 | %44 |
-| SELL | 381 | 629 | %38 |
+| SELL | 383 | 629 | %38 |
 
 ## Ekip filtresi işe yaradı mı?
 Trader'ın AL/SAT önerileri hangi aşamada kaldı ve sonradan doğru mu çıktı:
 | Aşama | Doğru | Yanlış | İsabet |
 |---|---|---|---|
-| ONAYLANDI | 441 | 646 | %41 |
+| ONAYLANDI | 443 | 646 | %41 |
 | risk reddetti | 204 | 247 | %45 |
 | kırmızı takım veto | 19 | 15 | %56 |
 | yönetici iptal | 175 | 302 | %37 |
@@ -51,12 +51,12 @@ Engellenen 962 sinyalin 564 tanesi gerçekten yanlış çıktı. Yani filtreler 
 | ONDO/USDT | 18 | 20 | %47 |
 | RESOLV/USDT | 5 | 8 | %38 |
 | SOL/USDT | 41 | 43 | %49 |
-| STRK/USDT | 41 | 64 | %39 |
+| STRK/USDT | 42 | 64 | %40 |
 | SUI/USDT | 37 | 45 | %45 |
 | TAO/USDT | 2 | 0 | %100 |
 | TRX/USDT | 25 | 55 | %31 |
 | UNI/USDT | 40 | 51 | %44 |
-| WLD/USDT | 41 | 41 | %50 |
+| WLD/USDT | 42 | 41 | %51 |
 | XRP/USDT | 47 | 47 | %50 |
 | ZEC/USDT | 41 | 51 | %45 |
 
@@ -64,12 +64,12 @@ Engellenen 962 sinyalin 564 tanesi gerçekten yanlış çıktı. Yani filtreler 
 Her sinyal, sanal 4600$ hesabın `size_pct` kadarı teminat olarak kullanılıp önerilen kaldıraçla açılmış gibi hesaplanır. Komisyon dahil, fonlama ücreti hariç. Fiyatlar spot piyasadan alınır.
 | Aşama | İşlem | Kârlı | Toplam K/Z ($) |
 |---|---|---|---|
-| ONAYLANDI | 1087 | 431 | -1955.64 |
+| ONAYLANDI | 1089 | 433 | -1755.47 |
 | risk reddetti | 451 | 198 | +7408.52 |
 | kırmızı takım veto | 34 | 18 | +139.73 |
 | yönetici iptal | 477 | 170 | -12414.90 |
 
-**Sadece onaylanan sinyaller uygulansaydı: 4600$ → 2644.36$ (-42.5%)**
+**Sadece onaylanan sinyaller uygulansaydı: 4600$ → 2844.53$ (-38.2%)**
 En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 10x → -319.43$
 
 ## Canlı işlem günlüğü (Binance'ten saatine bakarak kontrol et)
@@ -1157,11 +1157,11 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 25.12 15:36 | ETH/USDT | LONG (AL) | 10x | 1610.62 | 1599.01 | 1633.83 | 25.12 16:01 | 1599.01 | STOP | -8.2% |
 | 25.12 15:38 | ENA/USDT | SHORT (SAT) | 10x | 0.1328 | 0.134 | 0.1304 | 25.12 16:01 | 0.1304 | HEDEF | +17.1% |
 | 25.12 16:03 | ENA/USDT | SHORT (SAT) | 10x | 0.1311 | 0.13245 | 0.1284 | 25.12 18:05 | 0.1284 | HEDEF | +19.6% |
-| 25.12 16:14 | STRK/USDT | SHORT (SAT) | 10x | 0.06308 | 0.06413 | 0.06098 | açık | - | - | - |
+| 25.12 16:14 | STRK/USDT | SHORT (SAT) | 10x | 0.06308 | 0.06413 | 0.06098 | 25.12 20:15 | 0.06153 | SÜRE DOLDU (4s) | +23.6% |
 | 25.12 16:14 | HYPE/USDT | SHORT (SAT) | 10x | 69.14 | 69.6254 | 68.1692 | 25.12 17:12 | 69.6254 | STOP | -8.0% |
 | 25.12 16:14 | ADA/USDT | LONG (AL) | 10x | 0.1309 | 0.12985 | 0.133 | 25.12 18:00 | 0.12985 | STOP | -9.0% |
 | 25.12 17:19 | HYPE/USDT | SHORT (SAT) | 10x | 69.55 | 70.0256 | 68.5987 | açık | - | - | - |
-| 25.12 17:19 | WLD/USDT | SHORT (SAT) | 10x | 0.2598 | 0.2625 | 0.2544 | açık | - | - | - |
+| 25.12 17:19 | WLD/USDT | SHORT (SAT) | 10x | 0.2598 | 0.2625 | 0.2544 | 25.12 20:16 | 0.2544 | HEDEF | +19.8% |
 | 25.12 17:19 | HOME/USDT | LONG (AL) | 9x | 0.00889 | 0.0087122 | 0.0092456 | açık | - | - | - |
 | 25.12 18:00 | BTC/USDT | LONG (AL) | 10x | 49444 | 49101.2 | 50129.7 | açık | - | - | - |
 | 25.12 18:00 | ETH/USDT | LONG (AL) | 10x | 1575.11 | 1563.26 | 1598.81 | açık | - | - | - |
@@ -1179,6 +1179,7 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 25.12 19:31 | SOL/USDT | SHORT (SAT) | 10x | 60.97 | 61.4231 | 60.0637 | açık | - | - | - |
 | 25.12 19:31 | NEAR/USDT | SHORT (SAT) | 10x | 2.22 | 2.23785 | 2.1843 | açık | - | - | - |
 | 25.12 19:31 | UNI/USDT | SHORT (SAT) | 10x | 4.429 | 4.46515 | 4.3567 | açık | - | - | - |
+| 25.12 20:15 | STRK/USDT | SHORT (SAT) | 10x | 0.06154 | 0.06244 | 0.05974 | açık | - | - | - |
 
 ## Tüm sinyaller
 | Zaman | Coin | Sinyal | Kaldıraç | Fiyat | Aşama | Sonuç | Süre sonu hareket |
@@ -3227,13 +3228,13 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 25.12 15:36 | LTC/USDT | BUY | 10x | 42.53 | risk reddetti | YANLIŞ | -0.78% |
 | 25.12 15:38 | ENA/USDT | SELL | 10x | 0.1328 | ONAYLANDI | DOĞRU | +1.81% |
 | 25.12 16:03 | ENA/USDT | SELL | 10x | 0.1311 | ONAYLANDI | DOĞRU | +2.06% |
-| 25.12 16:14 | STRK/USDT | SELL | 10x | 0.06308 | ONAYLANDI | AÇIK | - |
+| 25.12 16:14 | STRK/USDT | SELL | 10x | 0.06308 | ONAYLANDI | DOĞRU | +2.46% |
 | 25.12 16:14 | HYPE/USDT | SELL | 10x | 69.14 | ONAYLANDI | YANLIŞ | -0.70% |
 | 25.12 16:14 | ADA/USDT | BUY | 10x | 0.1309 | ONAYLANDI | YANLIŞ | -0.80% |
 | 25.12 16:48 | WLD/USDT | SELL | 10x | 0.258 | risk reddetti | BEKLİYOR | - |
 | 25.12 17:11 | WLD/USDT | SELL | 10x | 0.2596 | risk reddetti | BEKLİYOR | - |
 | 25.12 17:19 | HYPE/USDT | SELL | 10x | 69.55 | ONAYLANDI | AÇIK | - |
-| 25.12 17:19 | WLD/USDT | SELL | 10x | 0.2598 | ONAYLANDI | AÇIK | - |
+| 25.12 17:19 | WLD/USDT | SELL | 10x | 0.2598 | ONAYLANDI | DOĞRU | +2.08% |
 | 25.12 17:19 | HOME/USDT | BUY | 9x | 0.00889 | ONAYLANDI | AÇIK | - |
 | 25.12 18:00 | BTC/USDT | BUY | 10x | 49444 | ONAYLANDI | AÇIK | - |
 | 25.12 18:00 | ETH/USDT | BUY | 10x | 1575.11 | ONAYLANDI | AÇIK | - |
@@ -3252,5 +3253,6 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 25.12 19:31 | SOL/USDT | SELL | 10x | 60.97 | ONAYLANDI | AÇIK | - |
 | 25.12 19:31 | NEAR/USDT | SELL | 10x | 2.22 | ONAYLANDI | AÇIK | - |
 | 25.12 19:31 | UNI/USDT | SELL | 10x | 4.429 | ONAYLANDI | AÇIK | - |
+| 25.12 20:15 | STRK/USDT | SELL | 10x | 0.06154 | ONAYLANDI | AÇIK | - |
 
 _Not: Bir günlük sonuç istatistiksel olarak çok küçük bir örnektir; şansla da yüksek/düşük çıkabilir._
