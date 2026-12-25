@@ -1,10 +1,10 @@
-# Kripto demo hesabı — 25.12.2026 15:38
+# Kripto demo hesabı — 25.12.2026 15:40
 
-## 💰 200$ → -32.13$ (-232.13$, %-116.1)
+## 💰 200$ → -32.33$ (-232.33$, %-116.2)
 
-- **Bugün: -10.92$**
+- **Bugün: -11.11$**
 - Kapanan işlemler (658 adet; Binance'e göre 345 kârlı, 506 zararlı kapanış): **-232.25$** (komisyon dahil)
-- Açık pozisyonlar (15 adet, şu an kapatılsa): **+0.12$**
+- Açık pozisyonlar (15 adet, şu an kapatılsa): **-0.07$**
 - Kasa: -32.25$ · pozisyonlarda: 119.17$ · boş: 0.00$
 - Binance demo hesabındaki gerçek bakiye: 4,610.26 USDT · açık pozisyon 14
 
@@ -14,19 +14,19 @@ _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a gö
 ## Açık (demo hesapta)
 | Coin | Yön | Yatırılan | İşlem büyüklüğü | Giriş | K/Z |
 |---|---|---|---|---|---|
-| UNI | LONG 10x | 2.64$ | 25$ | 4.2313 | -0.11$ |
-| XRP | LONG 10x | 8.93$ | 89$ | 0.8275 | +0.44$ |
-| DOGE | LONG 10x | 8.93$ | 89$ | 0.05115 | -0.08$ |
-| LINK | LONG 10x | 5.16$ | 52$ | 8.05325 | -0.21$ |
-| HYPE | SHORT 10x | 6.13$ | 61$ | 69.87 | +0.01$ |
-| BTC | LONG 10x | 13.96$ | 136$ | 50268 | +0.25$ |
-| SOL | LONG 10x | 5.78$ | 57$ | 62.35 | +0.00$ |
-| ZEC | LONG 10x | 5.78$ | 58$ | 821.88 | +0.11$ |
-| BNB | LONG 10x | 5.78$ | 57$ | 471.68 | +0.16$ |
+| UNI | LONG 10x | 2.64$ | 25$ | 4.2313 | -0.15$ |
+| XRP | LONG 10x | 8.93$ | 89$ | 0.8275 | +0.43$ |
+| DOGE | LONG 10x | 8.93$ | 89$ | 0.05115 | -0.06$ |
+| LINK | LONG 10x | 5.16$ | 52$ | 8.05325 | -0.23$ |
+| HYPE | SHORT 10x | 6.13$ | 61$ | 69.87 | -0.01$ |
+| BTC | LONG 10x | 13.96$ | 136$ | 50268 | +0.21$ |
+| SOL | LONG 10x | 5.78$ | 57$ | 62.35 | -0.01$ |
+| ZEC | LONG 10x | 5.78$ | 58$ | 821.88 | +0.09$ |
+| BNB | LONG 10x | 5.78$ | 57$ | 471.68 | +0.18$ |
 | ADA | LONG 10x | 6.20$ | 62$ | 0.1329 | +0.00$ |
-| UNI | LONG 10x | 5.78$ | 55$ | 4.568 | -0.11$ |
-| SUI | LONG 10x | 5.78$ | 58$ | 0.599088 | +0.08$ |
-| WLD | LONG 10x | 5.78$ | 58$ | 0.2646 | -0.31$ |
+| UNI | LONG 10x | 5.78$ | 55$ | 4.568 | -0.15$ |
+| SUI | LONG 10x | 5.78$ | 58$ | 0.599088 | +0.07$ |
+| WLD | LONG 10x | 5.78$ | 58$ | 0.2646 | -0.37$ |
 | ETH | LONG 10x | 3.71$ | 37$ | 1609.55 | -0.01$ |
 | ENA | SHORT 10x | 28.83$ | 288$ | 0.1327 | -0.22$ |
 
