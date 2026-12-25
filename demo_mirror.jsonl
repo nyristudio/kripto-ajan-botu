@@ -1267,3 +1267,6 @@
 {"type": "close", "id": "HYPE/USDT-20261224222422", "symbol": "HYPE/USDT", "action": "SELL", "fill": 70.297, "reason": "SÜRE DOLDU (4s)", "pnl": -1.0148, "ts": "2026-12-25T02:25:32.093269+00:00"}
 {"type": "open", "id": "ENA/USDT-20261225022538", "symbol": "ENA/USDT", "action": "BUY", "qty": 1039.0, "fill": 0.1327, "margin": 13.77, "lev": 10, "ts": "2026-12-25T02:25:45.567909+00:00"}
 {"type": "open", "id": "HYPE/USDT-20261225022538", "symbol": "HYPE/USDT", "action": "BUY", "qty": 3.1, "fill": 70.297, "margin": 21.81, "lev": 10, "ts": "2026-12-25T02:25:46.810137+00:00"}
+{"type": "close", "id": "ETH/USDT-20261224223058", "symbol": "ETH/USDT", "action": "SELL", "fill": 1569.07, "reason": "SÜRE DOLDU (4s)", "pnl": -0.2067, "ts": "2026-12-25T02:31:51.859031+00:00"}
+{"type": "close", "id": "NEAR/USDT-20261224223058", "symbol": "NEAR/USDT", "action": "SELL", "fill": 2.2628, "reason": "SÜRE DOLDU (4s)", "pnl": -0.2697, "ts": "2026-12-25T02:31:53.607848+00:00"}
+{"type": "close", "id": "SUI/USDT-20261224223058", "symbol": "SUI/USDT", "action": "SELL", "fill": 0.5857289, "reason": "SÜRE DOLDU (4s)", "pnl": -0.1109, "ts": "2026-12-25T02:31:55.376556+00:00"}
