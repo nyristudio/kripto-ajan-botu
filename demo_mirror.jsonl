@@ -1307,3 +1307,5 @@
 {"type": "open", "id": "ADA/USDT-20261225064542", "symbol": "ADA/USDT", "action": "BUY", "qty": 1302.0, "fill": 0.1321, "margin": 17.21, "lev": 10, "ts": "2026-12-25T06:45:49.270201+00:00"}
 {"type": "close", "id": "ETH/USDT-20261225024813", "symbol": "ETH/USDT", "action": "BUY", "fill": 1572.58, "reason": "SÜRE DOLDU (4s)", "pnl": 0.3103, "ts": "2026-12-25T06:49:19.869405+00:00"}
 {"type": "open", "id": "ZEC/USDT-20261225064923", "symbol": "ZEC/USDT", "action": "BUY", "qty": 0.083, "fill": 813.09, "margin": 6.76, "lev": 10, "ts": "2026-12-25T06:49:30.487961+00:00"}
+{"type": "open", "id": "STRK/USDT-20261225070531", "symbol": "STRK/USDT", "action": "SELL", "qty": 2750.8, "fill": 0.0634, "margin": 17.5, "lev": 10, "ts": "2026-12-25T07:05:39.310635+00:00"}
+{"type": "skip", "id": "ANTB/USDT-20261225070531", "symbol": "ANTB/USDT", "why": "Binance demo 400: {\"code\":-1121,\"msg\":\"Invalid symbol.\"}", "ts": "2026-12-25T07:05:39.679966+00:00"}
