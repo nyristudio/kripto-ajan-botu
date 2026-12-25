@@ -1,10 +1,10 @@
-# Kripto demo hesabı — 25.12.2026 19:38
+# Kripto demo hesabı — 25.12.2026 19:40
 
-## 💰 200$ → -28.58$ (-228.58$, %-114.3)
+## 💰 200$ → -28.19$ (-228.19$, %-114.1)
 
-- **Bugün: -7.37$**
+- **Bugün: -6.98$**
 - Kapanan işlemler (678 adet; Binance'e göre 349 kârlı, 530 zararlı kapanış): **-237.66$** (komisyon dahil)
-- Açık pozisyonlar (17 adet, şu an kapatılsa): **+9.08$**
+- Açık pozisyonlar (17 adet, şu an kapatılsa): **+9.47$**
 - Kasa: -37.66$ · pozisyonlarda: 113.63$ · boş: 0.00$
 - Binance demo hesabındaki gerçek bakiye: 4,604.85 USDT · açık pozisyon 16
 
@@ -16,19 +16,19 @@ _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a gö
 |---|---|---|---|---|---|
 | UNI | LONG 10x | 2.64$ | 25$ | 4.2313 | +0.02$ |
 | STRK | SHORT 10x | 28.74$ | 287$ | 0.063 | +5.92$ |
-| HYPE | SHORT 10x | 9.75$ | 97$ | 69.4461 | +0.62$ |
+| HYPE | SHORT 10x | 9.75$ | 97$ | 69.4461 | +0.61$ |
 | WLD | SHORT 10x | 9.75$ | 97$ | 0.2595 | +1.60$ |
-| HOME | LONG 9x | 9.47$ | 85$ | 0.008909 | +0.97$ |
+| HOME | LONG 9x | 9.47$ | 85$ | 0.008909 | +1.39$ |
 | ETH | LONG 10x | 4.04$ | 39$ | 1576.4 | -0.04$ |
-| ZEC | SHORT 10x | 0.69$ | 6$ | 799.59 | +0.03$ |
-| XRP | LONG 10x | 8.60$ | 86$ | 0.8149 | -0.42$ |
-| BNB | LONG 10x | 8.07$ | 79$ | 465.889 | +0.02$ |
-| ENA | SHORT 10x | 8.07$ | 81$ | 0.1284 | +0.19$ |
-| LTC | SHORT 10x | 9.41$ | 94$ | 42.11 | +0.02$ |
-| DOGE | LONG 10x | 2.32$ | 23$ | 0.0498 | +0.12$ |
+| ZEC | SHORT 10x | 0.69$ | 6$ | 799.59 | +0.02$ |
+| XRP | LONG 10x | 8.60$ | 86$ | 0.8149 | -0.45$ |
+| BNB | LONG 10x | 8.07$ | 79$ | 465.889 | +0.01$ |
+| ENA | SHORT 10x | 8.07$ | 81$ | 0.1284 | +0.24$ |
+| LTC | SHORT 10x | 9.41$ | 94$ | 42.11 | -0.00$ |
+| DOGE | LONG 10x | 2.32$ | 23$ | 0.0498 | +0.11$ |
 | SUI | LONG 10x | 2.32$ | 23$ | 0.5807 | +0.08$ |
 | TRX | SHORT 10x | 2.32$ | 23$ | 0.28565 | -0.02$ |
-| SOL | SHORT 10x | 2.48$ | 24$ | 60.97 | +0.00$ |
+| SOL | SHORT 10x | 2.48$ | 24$ | 60.97 | +0.02$ |
 | NEAR | SHORT 10x | 2.48$ | 24$ | 2.216 | -0.03$ |
 | UNI | SHORT 10x | 2.48$ | 22$ | 4.426 | +0.02$ |
 
