@@ -1,10 +1,10 @@
-# Kripto demo hesabı — 25.12.2026 22:21
+# Kripto demo hesabı — 25.12.2026 22:23
 
-## 💰 200$ → -30.84$ (-230.84$, %-115.4)
+## 💰 200$ → -32.52$ (-232.52$, %-116.3)
 
-- **Bugün: -9.63$**
+- **Bugün: -11.31$**
 - Kapanan işlemler (693 adet; Binance'e göre 359 kârlı, 543 zararlı kapanış): **-234.90$** (komisyon dahil)
-- Açık pozisyonlar (14 adet, şu an kapatılsa): **+4.06$**
+- Açık pozisyonlar (14 adet, şu an kapatılsa): **+2.38$**
 - Kasa: -34.90$ · pozisyonlarda: 117.04$ · boş: 0.00$
 - Binance demo hesabındaki gerçek bakiye: 4,607.61 USDT · açık pozisyon 13
 
@@ -14,19 +14,19 @@ _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a gö
 ## Açık (demo hesapta)
 | Coin | Yön | Yatırılan | İşlem büyüklüğü | Giriş | K/Z |
 |---|---|---|---|---|---|
-| UNI | LONG 10x | 2.64$ | 25$ | 4.2313 | +0.08$ |
-| DOGE | LONG 10x | 2.32$ | 23$ | 0.0498 | +0.03$ |
-| SUI | LONG 10x | 2.32$ | 23$ | 0.5807 | +0.04$ |
-| SOL | SHORT 10x | 2.48$ | 24$ | 60.97 | +0.02$ |
-| NEAR | SHORT 10x | 2.48$ | 24$ | 2.216 | -0.03$ |
-| UNI | SHORT 10x | 2.48$ | 22$ | 4.426 | +0.08$ |
-| STRK | SHORT 10x | 30.43$ | 304$ | 0.0614 | +4.06$ |
-| LINK | SHORT 10x | 12.22$ | 122$ | 7.813 | -0.27$ |
-| CATI | LONG 9x | 23.97$ | 216$ | 0.06283 | +0.27$ |
-| BTC | SHORT 10x | 7.46$ | 74$ | 49402.6 | +0.05$ |
-| ETH | SHORT 10x | 7.36$ | 72$ | 1571.78 | -0.07$ |
-| BNB | SHORT 10x | 7.36$ | 70$ | 465.28 | +0.01$ |
-| ENA | SHORT 10x | 7.36$ | 73$ | 0.1275 | -0.17$ |
+| UNI | LONG 10x | 2.64$ | 25$ | 4.2313 | +0.07$ |
+| DOGE | LONG 10x | 2.32$ | 23$ | 0.0498 | +0.04$ |
+| SUI | LONG 10x | 2.32$ | 23$ | 0.5807 | +0.05$ |
+| SOL | SHORT 10x | 2.48$ | 24$ | 60.97 | +0.01$ |
+| NEAR | SHORT 10x | 2.48$ | 24$ | 2.216 | -0.04$ |
+| UNI | SHORT 10x | 2.48$ | 22$ | 4.426 | +0.07$ |
+| STRK | SHORT 10x | 30.43$ | 304$ | 0.0614 | +2.10$ |
+| LINK | SHORT 10x | 12.22$ | 122$ | 7.813 | -0.31$ |
+| CATI | LONG 9x | 23.97$ | 216$ | 0.06283 | +0.71$ |
+| BTC | SHORT 10x | 7.46$ | 74$ | 49402.6 | +0.03$ |
+| ETH | SHORT 10x | 7.36$ | 72$ | 1571.78 | -0.11$ |
+| BNB | SHORT 10x | 7.36$ | 70$ | 465.28 | +0.00$ |
+| ENA | SHORT 10x | 7.36$ | 73$ | 0.1275 | -0.19$ |
 | LTC | SHORT 10x | 6.16$ | 61$ | 41.89 | +0.03$ |
 
 ## Son kapananlar
