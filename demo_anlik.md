@@ -1,10 +1,10 @@
-# Kripto demo hesabı — 25.12.2026 19:10
+# Kripto demo hesabı — 25.12.2026 19:13
 
-## 💰 200$ → -28.41$ (-228.41$, %-114.2)
+## 💰 200$ → -31.15$ (-231.15$, %-115.6)
 
-- **Bugün: -7.20$**
+- **Bugün: -9.94$**
 - Kapanan işlemler (678 adet; Binance'e göre 349 kârlı, 530 zararlı kapanış): **-237.63$** (komisyon dahil)
-- Açık pozisyonlar (14 adet, şu an kapatılsa): **+9.22$**
+- Açık pozisyonlar (14 adet, şu an kapatılsa): **+6.48$**
 - Kasa: -37.63$ · pozisyonlarda: 106.19$ · boş: 0.00$
 - Binance demo hesabındaki gerçek bakiye: 4,604.87 USDT · açık pozisyon 13
 
@@ -15,18 +15,18 @@ _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a gö
 | Coin | Yön | Yatırılan | İşlem büyüklüğü | Giriş | K/Z |
 |---|---|---|---|---|---|
 | UNI | LONG 10x | 2.64$ | 25$ | 4.2313 | +0.00$ |
-| STRK | SHORT 10x | 28.74$ | 287$ | 0.063 | +4.48$ |
-| HYPE | SHORT 10x | 9.75$ | 97$ | 69.4461 | +0.94$ |
-| WLD | SHORT 10x | 9.75$ | 97$ | 0.2595 | +1.43$ |
-| HOME | LONG 9x | 9.47$ | 85$ | 0.008909 | +2.01$ |
-| ETH | LONG 10x | 4.04$ | 39$ | 1576.4 | -0.12$ |
+| STRK | SHORT 10x | 28.74$ | 287$ | 0.063 | +1.88$ |
+| HYPE | SHORT 10x | 9.75$ | 97$ | 69.4461 | +0.82$ |
+| WLD | SHORT 10x | 9.75$ | 97$ | 0.2595 | +1.34$ |
+| HOME | LONG 9x | 9.47$ | 85$ | 0.008909 | +2.05$ |
+| ETH | LONG 10x | 4.04$ | 39$ | 1576.4 | -0.07$ |
 | ZEC | SHORT 10x | 0.69$ | 6$ | 799.59 | +0.05$ |
-| XRP | LONG 10x | 8.60$ | 86$ | 0.8149 | -0.63$ |
-| BNB | LONG 10x | 8.07$ | 79$ | 465.889 | -0.15$ |
-| ENA | SHORT 10x | 8.07$ | 81$ | 0.1284 | +0.50$ |
-| LTC | SHORT 10x | 9.41$ | 94$ | 42.11 | +0.62$ |
-| DOGE | LONG 10x | 2.32$ | 23$ | 0.0498 | +0.07$ |
-| SUI | LONG 10x | 2.32$ | 23$ | 0.5807 | +0.04$ |
+| XRP | LONG 10x | 8.60$ | 86$ | 0.8149 | -0.49$ |
+| BNB | LONG 10x | 8.07$ | 79$ | 465.889 | -0.07$ |
+| ENA | SHORT 10x | 8.07$ | 81$ | 0.1284 | +0.38$ |
+| LTC | SHORT 10x | 9.41$ | 94$ | 42.11 | +0.42$ |
+| DOGE | LONG 10x | 2.32$ | 23$ | 0.0498 | +0.12$ |
+| SUI | LONG 10x | 2.32$ | 23$ | 0.5807 | +0.07$ |
 | TRX | SHORT 10x | 2.32$ | 23$ | 0.28565 | -0.02$ |
 
 ## Son kapananlar
