@@ -1280,3 +1280,5 @@
 {"type": "open", "id": "BNB/USDT-20261225024813", "symbol": "BNB/USDT", "action": "BUY", "qty": 0.13, "fill": 464.44, "margin": 6.26, "lev": 10, "ts": "2026-12-25T02:48:24.664608+00:00"}
 {"type": "close", "id": "XRP/USDT-20261225024419", "symbol": "XRP/USDT", "action": "BUY", "fill": 0.8105, "reason": "STOP", "pnl": -0.2466, "ts": "2026-12-25T03:07:16.642938+00:00"}
 {"type": "open", "id": "ENA/USDT-20261225030717", "symbol": "ENA/USDT", "action": "BUY", "qty": 268.0, "fill": 0.1322, "margin": 3.52, "lev": 10, "ts": "2026-12-25T03:07:27.574205+00:00"}
+{"type": "close", "id": "ENA/USDT-20261225030717", "symbol": "ENA/USDT", "action": "BUY", "fill": 0.1337, "reason": "HEDEF", "pnl": 0.3664, "ts": "2026-12-25T03:53:28.634226+00:00"}
+{"type": "open", "id": "NEAR/USDT-20261225035328", "symbol": "NEAR/USDT", "action": "BUY", "qty": 17.0, "fill": 2.261, "margin": 3.95, "lev": 10, "ts": "2026-12-25T03:53:36.915672+00:00"}
