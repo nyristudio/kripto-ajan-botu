@@ -1426,3 +1426,5 @@
 {"type": "open", "id": "CATI/USDT-20261225184814", "symbol": "CATI/USDT", "action": "BUY", "qty": 2818.0, "fill": 0.0610194, "margin": 17.24, "lev": 10, "ts": "2026-12-25T18:48:21.120335+00:00"}
 {"type": "close", "id": "CATI/USDT-20261225184814", "symbol": "CATI/USDT", "action": "BUY", "fill": 0.06263, "reason": "HEDEF", "pnl": 4.3645, "ts": "2026-12-25T18:56:45.126700+00:00"}
 {"type": "open", "id": "CATI/USDT-20261225185645", "symbol": "CATI/USDT", "action": "BUY", "qty": 3435.0, "fill": 0.06283, "margin": 23.97, "lev": 9, "ts": "2026-12-25T18:56:51.129327+00:00"}
+{"type": "close", "id": "ETH/USDT-20261225150047", "symbol": "ETH/USDT", "action": "BUY", "fill": 1575.52, "reason": "SÜRE DOLDU (4s)", "pnl": -0.0575, "ts": "2026-12-25T19:01:29.797287+00:00"}
+{"type": "close", "id": "ZEC/USDT-20261225150047", "symbol": "ZEC/USDT", "action": "SELL", "fill": 801.29, "reason": "SÜRE DOLDU (4s)", "pnl": -0.0194, "ts": "2026-12-25T19:01:31.574155+00:00"}
