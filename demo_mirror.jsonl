@@ -1324,3 +1324,5 @@
 {"type": "skip", "id": "BTC/USDT-20261225074219", "symbol": "BTC/USDT", "why": "işlem çok küçük (en az 50$ işlem büyüklüğü gerekiyor)", "ts": "2026-12-25T07:42:25.983209+00:00"}
 {"type": "open", "id": "SUI/USDT-20261225074219", "symbol": "SUI/USDT", "action": "BUY", "qty": 50.8, "fill": 0.5877, "margin": 2.98, "lev": 10, "ts": "2026-12-25T07:42:27.417975+00:00"}
 {"type": "close", "id": "SOL/USDT-20261225052209", "symbol": "SOL/USDT", "action": "BUY", "fill": 61.31, "reason": "STOP", "pnl": -0.2594, "ts": "2026-12-25T07:43:32.253726+00:00"}
+{"type": "open", "id": "DOGE/USDT-20261225074600", "symbol": "DOGE/USDT", "action": "BUY", "qty": 409.0, "fill": 0.05026, "margin": 2.06, "lev": 10, "ts": "2026-12-25T07:46:07.974011+00:00"}
+{"type": "open", "id": "NEAR/USDT-20261225074600", "symbol": "NEAR/USDT", "action": "BUY", "qty": 9.0, "fill": 2.259, "margin": 2.06, "lev": 10, "ts": "2026-12-25T07:46:09.085944+00:00"}
