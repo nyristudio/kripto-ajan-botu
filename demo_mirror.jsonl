@@ -1615,3 +1615,5 @@
 {"type": "close", "id": "HYPE/USDT-20261226130052", "symbol": "HYPE/USDT", "action": "BUY", "fill": 69.552, "reason": "HEDEF", "pnl": 0.2457, "ts": "2026-12-26T13:45:52.509323+00:00"}
 {"type": "open", "id": "HYPE/USDT-20261226134553", "symbol": "HYPE/USDT", "action": "BUY", "qty": 1.99, "fill": 69.6149598, "margin": 13.87, "lev": 10, "ts": "2026-12-26T13:46:02.546398+00:00"}
 {"type": "open", "id": "UNI/USDT-20261226134553", "symbol": "UNI/USDT", "action": "BUY", "qty": 16.0, "fill": 4.4306, "margin": 7.41, "lev": 10, "ts": "2026-12-26T13:46:03.771356+00:00"}
+{"type": "close", "id": "SUI/USDT-20261226102806", "symbol": "SUI/USDT", "action": "SELL", "fill": 0.5724, "reason": "SÜRE DOLDU (4s)", "pnl": 0.011, "ts": "2026-12-26T14:29:46.005407+00:00"}
+{"type": "skip", "id": "BTC/USDT-20261226142949", "symbol": "BTC/USDT", "why": "işlem çok küçük (en az 50$ işlem büyüklüğü gerekiyor)", "ts": "2026-12-26T14:29:56.490403+00:00"}
