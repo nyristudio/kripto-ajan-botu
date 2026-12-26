@@ -1553,3 +1553,7 @@
 {"type": "open", "id": "ENA/USDT-20261226074045", "symbol": "ENA/USDT", "action": "SELL", "qty": 465.0, "fill": 0.1274, "margin": 5.94, "lev": 10, "ts": "2026-12-26T07:40:53.974830+00:00"}
 {"type": "open", "id": "SUI/USDT-20261226074045", "symbol": "SUI/USDT", "action": "SELL", "qty": 103.3, "fill": 0.5742, "margin": 5.94, "lev": 10, "ts": "2026-12-26T07:40:55.352265+00:00"}
 {"type": "skip", "id": "LTC/USDT-20261226074045", "symbol": "LTC/USDT", "why": "işlem çok küçük (en az 5$ işlem büyüklüğü gerekiyor)", "ts": "2026-12-26T07:40:55.530455+00:00"}
+{"type": "close", "id": "ZEC/USDT-20261226052357", "symbol": "ZEC/USDT", "action": "SELL", "fill": 802.0, "reason": "STOP", "pnl": -1.7382, "ts": "2026-12-26T07:52:13.254792+00:00"}
+{"type": "open", "id": "BNB/USDT-20261226075220", "symbol": "BNB/USDT", "action": "SELL", "qty": 0.16, "fill": 464.64, "margin": 7.57, "lev": 10, "ts": "2026-12-26T07:52:28.520251+00:00"}
+{"type": "open", "id": "CATI/USDT-20261226075220", "symbol": "CATI/USDT", "action": "SELL", "qty": 1452.0, "fill": 0.05212, "margin": 7.57, "lev": 10, "ts": "2026-12-26T07:52:29.739323+00:00"}
+{"type": "open", "id": "TAO/USDT-20261226075220", "symbol": "TAO/USDT", "action": "SELL", "qty": 0.144, "fill": 171.43, "margin": 2.48, "lev": 10, "ts": "2026-12-26T07:52:31.165208+00:00"}
