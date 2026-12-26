@@ -1686,3 +1686,4 @@
 {"type": "open", "id": "ME/USDT-20261226213432", "symbol": "ME/USDT", "action": "SELL", "qty": 2277.8, "fill": 0.0311, "margin": 7.18, "lev": 10, "ts": "2026-12-26T21:34:47.787119+00:00"}
 {"type": "close", "id": "NEAR/USDT-20261226212219", "symbol": "NEAR/USDT", "action": "BUY", "fill": 2.22, "reason": "STOP", "pnl": -1.1203, "ts": "2026-12-26T21:35:59.816292+00:00"}
 {"type": "open", "id": "NEAR/USDT-20261226213949", "symbol": "NEAR/USDT", "action": "BUY", "qty": 65.0, "fill": 2.23, "margin": 14.53, "lev": 10, "ts": "2026-12-26T21:39:56.083579+00:00"}
+{"type": "close", "id": "CATI/USDT-20261226194931", "symbol": "CATI/USDT", "action": "SELL", "fill": 0.0448, "reason": "HEDEF", "pnl": 3.3665, "ts": "2026-12-26T21:41:03.621371+00:00"}
