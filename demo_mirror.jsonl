@@ -1619,3 +1619,4 @@
 {"type": "skip", "id": "BTC/USDT-20261226142949", "symbol": "BTC/USDT", "why": "işlem çok küçük (en az 50$ işlem büyüklüğü gerekiyor)", "ts": "2026-12-26T14:29:56.490403+00:00"}
 {"type": "close", "id": "ZEC/USDT-20261226131049", "symbol": "ZEC/USDT", "action": "BUY", "fill": 808.18, "reason": "STOP", "pnl": -0.3188, "ts": "2026-12-26T14:32:16.270335+00:00"}
 {"type": "open", "id": "ZEC/USDT-20261226143217", "symbol": "ZEC/USDT", "action": "BUY", "qty": 0.059, "fill": 807.93, "margin": 4.82, "lev": 10, "ts": "2026-12-26T14:32:26.387236+00:00"}
+{"type": "close", "id": "ADA/USDT-20261226103253", "symbol": "ADA/USDT", "action": "SELL", "fill": 0.1269, "reason": "SÜRE DOLDU (4s)", "pnl": -1.1573, "ts": "2026-12-26T14:42:18.286583+00:00"}
