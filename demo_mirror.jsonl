@@ -1582,3 +1582,7 @@
 {"type": "close", "id": "UNI/USDT-20261226060625", "symbol": "UNI/USDT", "action": "SELL", "fill": 4.397, "reason": "SÜRE DOLDU (4s)", "pnl": -0.0299, "ts": "2026-12-26T10:07:54.683119+00:00"}
 {"type": "open", "id": "HYPE/USDT-20261226100800", "symbol": "HYPE/USDT", "action": "SELL", "qty": 1.12, "fill": 68.869, "margin": 7.76, "lev": 10, "ts": "2026-12-26T10:08:06.390844+00:00"}
 {"type": "skip", "id": "UNI/USDT-20261226100800", "symbol": "UNI/USDT", "why": "işlem çok küçük (en az 5$ işlem büyüklüğü gerekiyor)", "ts": "2026-12-26T10:08:06.524373+00:00"}
+{"type": "close", "id": "XRP/USDT-20261226061408", "symbol": "XRP/USDT", "action": "SELL", "fill": 0.8014, "reason": "SÜRE DOLDU (4s)", "pnl": 0.1186, "ts": "2026-12-26T10:19:17.460747+00:00"}
+{"type": "close", "id": "ADA/USDT-20261226061408", "symbol": "ADA/USDT", "action": "SELL", "fill": 0.1268, "reason": "SÜRE DOLDU (4s)", "pnl": 0.8654, "ts": "2026-12-26T10:19:18.942873+00:00"}
+{"type": "open", "id": "XRP/USDT-20261226101924", "symbol": "XRP/USDT", "action": "SELL", "qty": 153.7, "fill": 0.8013, "margin": 12.33, "lev": 10, "ts": "2026-12-26T10:19:30.398173+00:00"}
+{"type": "open", "id": "DOGE/USDT-20261226101924", "symbol": "DOGE/USDT", "action": "SELL", "qty": 1887.0, "fill": 0.0491, "margin": 9.27, "lev": 10, "ts": "2026-12-26T10:19:31.370738+00:00"}
