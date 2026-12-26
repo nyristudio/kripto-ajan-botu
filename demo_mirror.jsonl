@@ -1629,3 +1629,8 @@
 {"type": "skip", "id": "SOL/USDT-20261226162030", "symbol": "SOL/USDT", "why": "işlem çok küçük (en az 5$ işlem büyüklüğü gerekiyor)", "ts": "2026-12-26T16:20:35.844430+00:00"}
 {"type": "close", "id": "LTC/USDT-20261226123018", "symbol": "LTC/USDT", "action": "BUY", "fill": 41.91, "reason": "SÜRE DOLDU (4s)", "pnl": -0.3895, "ts": "2026-12-26T16:31:37.937212+00:00"}
 {"type": "open", "id": "ZEC/USDT-20261226163141", "symbol": "ZEC/USDT", "action": "BUY", "qty": 0.195, "fill": 803.53877, "margin": 15.74, "lev": 10, "ts": "2026-12-26T16:31:48.061173+00:00"}
+{"type": "close", "id": "ETH/USDT-20261226130052", "symbol": "ETH/USDT", "action": "BUY", "fill": 1577.5, "reason": "SÜRE DOLDU (4s)", "pnl": 0.1656, "ts": "2026-12-26T17:05:50.575866+00:00"}
+{"type": "close", "id": "TAO/USDT-20261226130052", "symbol": "TAO/USDT", "action": "BUY", "fill": 178.01, "reason": "SÜRE DOLDU (4s)", "pnl": 0.5442, "ts": "2026-12-26T17:05:52.003900+00:00"}
+{"type": "close", "id": "UNI/USDT-20261226134553", "symbol": "UNI/USDT", "action": "BUY", "fill": 4.451, "reason": "HEDEF", "pnl": 0.2631, "ts": "2026-12-26T17:05:53.905611+00:00"}
+{"type": "open", "id": "ETH/USDT-20261226170556", "symbol": "ETH/USDT", "action": "BUY", "qty": 0.13, "fill": 1577.66, "margin": 20.65, "lev": 10, "ts": "2026-12-26T17:06:05.116084+00:00"}
+{"type": "open", "id": "TAO/USDT-20261226170556", "symbol": "TAO/USDT", "action": "BUY", "qty": 0.163, "fill": 178.15, "margin": 2.92, "lev": 10, "ts": "2026-12-26T17:06:06.102855+00:00"}
