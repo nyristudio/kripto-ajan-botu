@@ -1699,3 +1699,4 @@
 {"type": "close", "id": "AT/USDT-20261226184239", "symbol": "AT/USDT", "action": "BUY", "fill": 0.0513, "reason": "SÜRE DOLDU (4s)", "pnl": -0.6668, "ts": "2026-12-26T22:43:34.846685+00:00"}
 {"type": "open", "id": "TAO/USDT-20261226224340", "symbol": "TAO/USDT", "action": "BUY", "qty": 0.071, "fill": 184.21, "margin": 1.33, "lev": 10, "ts": "2026-12-26T22:43:47.257035+00:00"}
 {"type": "open", "id": "AT/USDT-20261226224340", "symbol": "AT/USDT", "action": "BUY", "qty": 260.0, "fill": 0.0511, "margin": 1.33, "lev": 10, "ts": "2026-12-26T22:43:48.663025+00:00"}
+{"type": "close", "id": "MOVE/USDT-20261226194931", "symbol": "MOVE/USDT", "action": "SELL", "fill": 0.004736, "reason": "STOP", "pnl": -1.486, "ts": "2026-12-26T22:47:15.934868+00:00"}
