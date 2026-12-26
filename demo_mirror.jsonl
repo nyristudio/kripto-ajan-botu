@@ -1549,3 +1549,7 @@
 {"type": "skip", "id": "BTC/USDT-20261226072025", "symbol": "BTC/USDT", "why": "işlem çok küçük (en az 50$ işlem büyüklüğü gerekiyor)", "ts": "2026-12-26T07:20:34.082493+00:00"}
 {"type": "open", "id": "SOL/USDT-20261226072025", "symbol": "SOL/USDT", "action": "SELL", "qty": 0.54, "fill": 59.79, "margin": 3.28, "lev": 10, "ts": "2026-12-26T07:20:35.388701+00:00"}
 {"type": "open", "id": "AT/USDT-20261226072025", "symbol": "AT/USDT", "action": "SELL", "qty": 560.0, "fill": 0.0517, "margin": 3.25, "lev": 9, "ts": "2026-12-26T07:20:36.639897+00:00"}
+{"type": "close", "id": "HOME/USDT-20261226061408", "symbol": "HOME/USDT", "action": "SELL", "fill": 0.008547, "reason": "STOP", "pnl": -3.105, "ts": "2026-12-26T07:40:43.093949+00:00"}
+{"type": "open", "id": "ENA/USDT-20261226074045", "symbol": "ENA/USDT", "action": "SELL", "qty": 465.0, "fill": 0.1274, "margin": 5.94, "lev": 10, "ts": "2026-12-26T07:40:53.974830+00:00"}
+{"type": "open", "id": "SUI/USDT-20261226074045", "symbol": "SUI/USDT", "action": "SELL", "qty": 103.3, "fill": 0.5742, "margin": 5.94, "lev": 10, "ts": "2026-12-26T07:40:55.352265+00:00"}
+{"type": "skip", "id": "LTC/USDT-20261226074045", "symbol": "LTC/USDT", "why": "işlem çok küçük (en az 5$ işlem büyüklüğü gerekiyor)", "ts": "2026-12-26T07:40:55.530455+00:00"}
