@@ -1527,3 +1527,8 @@
 {"type": "open", "id": "CATI/USDT-20261226041443", "symbol": "CATI/USDT", "action": "SELL", "qty": 1202.0, "fill": 0.05566, "margin": 7.46, "lev": 9, "ts": "2026-12-26T04:14:56.275723+00:00"}
 {"type": "close", "id": "CATI/USDT-20261226041443", "symbol": "CATI/USDT", "action": "SELL", "fill": 0.05371, "reason": "HEDEF", "pnl": 2.2782, "ts": "2026-12-26T04:40:52.961790+00:00"}
 {"type": "open", "id": "CATI/USDT-20261226044052", "symbol": "CATI/USDT", "action": "SELL", "qty": 1554.0, "fill": 0.05357, "margin": 9.29, "lev": 9, "ts": "2026-12-26T04:41:10.321974+00:00"}
+{"type": "close", "id": "SUPER/USDT-20261226011914", "symbol": "SUPER/USDT", "action": "SELL", "fill": 0.0979, "reason": "SÜRE DOLDU (4s)", "pnl": 2.946, "ts": "2026-12-26T05:23:55.891220+00:00"}
+{"type": "open", "id": "ZEC/USDT-20261226052357", "symbol": "ZEC/USDT", "action": "SELL", "qty": 0.202, "fill": 794.11287, "margin": 16.05, "lev": 10, "ts": "2026-12-26T05:24:14.135436+00:00"}
+{"type": "open", "id": "BNB/USDT-20261226052357", "symbol": "BNB/USDT", "action": "SELL", "qty": 0.22, "fill": 462.04, "margin": 10.28, "lev": 10, "ts": "2026-12-26T05:24:15.632128+00:00"}
+{"type": "close", "id": "CATI/USDT-20261226044052", "symbol": "CATI/USDT", "action": "SELL", "fill": 0.05161, "reason": "HEDEF", "pnl": 2.9641, "ts": "2026-12-26T05:25:22.259193+00:00"}
+{"type": "open", "id": "CATI/USDT-20261226052523", "symbol": "CATI/USDT", "action": "SELL", "qty": 2019.0, "fill": 0.05165, "margin": 11.57, "lev": 9, "ts": "2026-12-26T05:25:37.149652+00:00"}
