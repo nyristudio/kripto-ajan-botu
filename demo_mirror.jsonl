@@ -1639,3 +1639,5 @@
 {"type": "close", "id": "ETH/USDT-20261226170556", "symbol": "ETH/USDT", "action": "BUY", "fill": 1583.86, "reason": "HEDEF", "pnl": 0.6211, "ts": "2026-12-26T18:12:10.030952+00:00"}
 {"type": "open", "id": "ETH/USDT-20261226181210", "symbol": "ETH/USDT", "action": "BUY", "qty": 0.136, "fill": 1585.52412, "margin": 21.58, "lev": 10, "ts": "2026-12-26T18:12:18.116412+00:00"}
 {"type": "skip", "id": "BTC/USDT-20261226183006", "symbol": "BTC/USDT", "why": "işlem çok küçük (en az 50$ işlem büyüklüğü gerekiyor)", "ts": "2026-12-26T18:30:12.546138+00:00"}
+{"type": "close", "id": "TAO/USDT-20261226170556", "symbol": "TAO/USDT", "action": "BUY", "fill": 181.19, "reason": "HEDEF", "pnl": 0.4662, "ts": "2026-12-26T18:42:38.691587+00:00"}
+{"type": "open", "id": "AT/USDT-20261226184239", "symbol": "AT/USDT", "action": "BUY", "qty": 634.0, "fill": 0.0523, "margin": 3.32, "lev": 10, "ts": "2026-12-26T18:42:47.593123+00:00"}
