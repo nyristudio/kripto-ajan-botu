@@ -1626,3 +1626,4 @@
 {"type": "open", "id": "BNB/USDT-20261226155122", "symbol": "BNB/USDT", "action": "BUY", "qty": 0.15, "fill": 466.75, "margin": 7.14, "lev": 10, "ts": "2026-12-26T15:51:32.241420+00:00"}
 {"type": "close", "id": "ZEC/USDT-20261226143217", "symbol": "ZEC/USDT", "action": "BUY", "fill": 801.85, "reason": "STOP", "pnl": -0.4015, "ts": "2026-12-26T16:14:30.340379+00:00"}
 {"type": "open", "id": "ENA/USDT-20261226161431", "symbol": "ENA/USDT", "action": "BUY", "qty": 352.0, "fill": 0.1289, "margin": 4.54, "lev": 10, "ts": "2026-12-26T16:14:38.406774+00:00"}
+{"type": "skip", "id": "SOL/USDT-20261226162030", "symbol": "SOL/USDT", "why": "işlem çok küçük (en az 5$ işlem büyüklüğü gerekiyor)", "ts": "2026-12-26T16:20:35.844430+00:00"}

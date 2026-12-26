@@ -1,10 +1,10 @@
-# Kripto demo hesabı — 26.12.2026 19:18
+# Kripto demo hesabı — 26.12.2026 19:20
 
-## 💰 200$ → -45.62$ (-245.62$, %-122.8)
+## 💰 200$ → -44.11$ (-244.11$, %-122.1)
 
-- **Bugün: -15.35$**
+- **Bugün: -13.85$**
 - Kapanan işlemler (786 adet; Binance'e göre 396 kârlı, 629 zararlı kapanış): **-245.55$** (komisyon dahil)
-- Açık pozisyonlar (9 adet, şu an kapatılsa): **-0.07$**
+- Açık pozisyonlar (9 adet, şu an kapatılsa): **+1.43$**
 - Kasa: -45.55$ · pozisyonlarda: 90.58$ · boş: 0.00$
 - Binance demo hesabındaki gerçek bakiye: 4,596.96 USDT · açık pozisyon 8
 
@@ -14,15 +14,15 @@ _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a gö
 ## Açık (demo hesapta)
 | Coin | Yön | Yatırılan | İşlem büyüklüğü | Giriş | K/Z |
 |---|---|---|---|---|---|
-| UNI | LONG 10x | 2.64$ | 25$ | 4.2313 | +0.24$ |
-| LTC | LONG 10x | 15.90$ | 159$ | 41.9751 | -0.60$ |
-| ETH | LONG 10x | 7.43$ | 74$ | 1572.56 | +0.11$ |
-| TAO | LONG 10x | 7.43$ | 74$ | 176.54 | +0.63$ |
-| HYPE | LONG 10x | 13.87$ | 139$ | 69.615 | +0.34$ |
-| UNI | LONG 10x | 7.41$ | 71$ | 4.4306 | +0.24$ |
-| XRP | LONG 10x | 24.22$ | 242$ | 0.8058 | -0.68$ |
-| BNB | LONG 10x | 7.14$ | 70$ | 466.75 | -0.08$ |
-| ENA | LONG 10x | 4.54$ | 45$ | 0.1289 | -0.03$ |
+| UNI | LONG 10x | 2.64$ | 25$ | 4.2313 | +0.47$ |
+| LTC | LONG 10x | 15.90$ | 159$ | 41.9751 | -0.48$ |
+| ETH | LONG 10x | 7.43$ | 74$ | 1572.56 | +0.24$ |
+| TAO | LONG 10x | 7.43$ | 74$ | 176.54 | +0.82$ |
+| HYPE | LONG 10x | 13.87$ | 139$ | 69.615 | +0.52$ |
+| UNI | LONG 10x | 7.41$ | 71$ | 4.4306 | +0.47$ |
+| XRP | LONG 10x | 24.22$ | 242$ | 0.8058 | -0.18$ |
+| BNB | LONG 10x | 7.14$ | 70$ | 466.75 | +0.03$ |
+| ENA | LONG 10x | 4.54$ | 45$ | 0.1289 | +0.01$ |
 
 ## Son kapananlar
 | Saat | Coin | Yön | Sebep | K/Z |
@@ -43,4 +43,4 @@ _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a gö
 | 26.12 13:58 | XRP | SHORT | STOP | -0.91$ |
 | 26.12 13:58 | BNB | SHORT | STOP | -0.36$ |
 
-Demo'da açılamayanlar (son 5): DOGE (işlem çok küçük (en az 5$ işlem büyüklüğü gerekiyor)); UNI (işlem çok küçük (en az 5$ işlem büyüklüğü gerekiyor)); BTC (işlem çok küçük (en az 50$ işlem büyüklüğü gerekiyor)); BTC (işlem çok küçük (en az 50$ işlem büyüklüğü gerekiyor)); SOL (işlem çok küçük (en az 5$ işlem büyüklüğü gerekiyor))
+Demo'da açılamayanlar (son 5): UNI (işlem çok küçük (en az 5$ işlem büyüklüğü gerekiyor)); BTC (işlem çok küçük (en az 50$ işlem büyüklüğü gerekiyor)); BTC (işlem çok küçük (en az 50$ işlem büyüklüğü gerekiyor)); SOL (işlem çok küçük (en az 5$ işlem büyüklüğü gerekiyor)); SOL (işlem çok küçük (en az 5$ işlem büyüklüğü gerekiyor))
