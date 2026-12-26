@@ -1,7 +1,7 @@
 # Sinyal Doğruluk Raporu
-Oluşturulma: 2026-12-26 05:27  |  Değerlendirme süresi: 4 saat
+Oluşturulma: 2026-12-26 05:58  |  Değerlendirme süresi: 4 saat
 Takip edilen coinler: BTC, ETH, SOL, ZEC, XRP, BNB, HYPE, DOGE, ENA, STRK, CATI, NEAR, PEPE, AT, UNI, ADA, HOME, SUI, LTC, SUPER
-Toplam sinyal: 2177  |  Puanlanan: 2130  |  Bekleyen/açık: 47
+Toplam sinyal: 2181  |  Puanlanan: 2130  |  Bekleyen/açık: 51
 
 **Genel isabet: 869/2130 (%41)**
 
@@ -1229,6 +1229,7 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 26.12 04:19 | SUPER/USDT | SHORT (SAT) | 10x | 0.0996 | 0.1014 | 0.096 | açık | - | - | - |
 | 26.12 04:45 | CATI/USDT | SHORT (SAT) | 9x | 0.05332 | 0.0543864 | 0.0511872 | 26.12 04:50 | 0.0543864 | STOP | -18.9% |
 | 26.12 05:13 | HOME/USDT | SHORT (SAT) | 10x | 0.00862 | 0.0087924 | 0.0082752 | açık | - | - | - |
+| 26.12 05:45 | CATI/USDT | SHORT (SAT) | 10x | 0.05591 | 0.0570282 | 0.0536736 | açık | - | - | - |
 
 ## Tüm sinyaller
 | Zaman | Coin | Sinyal | Kaldıraç | Fiyat | Aşama | Sonuç | Süre sonu hareket |
@@ -3410,5 +3411,9 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 26.12 05:27 | NEAR/USDT | BUY | 10x | 2.271 | yönetici iptal | BEKLİYOR | - |
 | 26.12 05:27 | UNI/USDT | BUY | 10x | 4.489 | yönetici iptal | BEKLİYOR | - |
 | 26.12 05:27 | ADA/USDT | BUY | 10x | 0.1307 | yönetici iptal | BEKLİYOR | - |
+| 26.12 05:39 | DOGE/USDT | BUY | 10x | 0.05021 | yönetici iptal | BEKLİYOR | - |
+| 26.12 05:45 | CATI/USDT | SELL | 10x | 0.05591 | ONAYLANDI | AÇIK | - |
+| 26.12 05:53 | HYPE/USDT | BUY | 10x | 69.28 | yönetici iptal | BEKLİYOR | - |
+| 26.12 05:53 | AT/USDT | BUY | 10x | 0.0558 | yönetici iptal | BEKLİYOR | - |
 
 _Not: Bir günlük sonuç istatistiksel olarak çok küçük bir örnektir; şansla da yüksek/düşük çıkabilir._
