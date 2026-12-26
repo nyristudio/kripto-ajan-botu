@@ -1537,3 +1537,6 @@
 {"type": "open", "id": "CATI/USDT-20261226053432", "symbol": "CATI/USDT", "action": "SELL", "qty": 1337.0, "fill": 0.05261, "margin": 7.81, "lev": 9, "ts": "2026-12-26T05:34:48.066056+00:00"}
 {"type": "close", "id": "CATI/USDT-20261226053432", "symbol": "CATI/USDT", "action": "SELL", "fill": 0.0536, "reason": "STOP", "pnl": -1.3946, "ts": "2026-12-26T05:35:57.420247+00:00"}
 {"type": "open", "id": "CATI/USDT-20261226053557", "symbol": "CATI/USDT", "action": "SELL", "qty": 1258.0, "fill": 0.05379, "margin": 6.77, "lev": 10, "ts": "2026-12-26T05:36:10.403465+00:00"}
+{"type": "close", "id": "CATI/USDT-20261226053557", "symbol": "CATI/USDT", "action": "SELL", "fill": 0.05184, "reason": "HEDEF", "pnl": 2.3867, "ts": "2026-12-26T06:06:25.269782+00:00"}
+{"type": "open", "id": "HYPE/USDT-20261226060625", "symbol": "HYPE/USDT", "action": "SELL", "qty": 1.05, "fill": 69.031, "margin": 7.31, "lev": 10, "ts": "2026-12-26T06:06:37.406191+00:00"}
+{"type": "open", "id": "UNI/USDT-20261226060625", "symbol": "UNI/USDT", "action": "SELL", "qty": 2.0, "fill": 4.386, "margin": 1.31, "lev": 10, "ts": "2026-12-26T06:06:38.678792+00:00"}
