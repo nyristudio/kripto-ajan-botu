@@ -1691,3 +1691,4 @@
 {"type": "close", "id": "STRK/USDT-20261226213432", "symbol": "STRK/USDT", "action": "SELL", "fill": 0.0606, "reason": "STOP", "pnl": -0.9097, "ts": "2026-12-26T22:05:43.904855+00:00"}
 {"type": "open", "id": "STRK/USDT-20261226220545", "symbol": "STRK/USDT", "action": "BUY", "qty": 2097.8, "fill": 0.0607, "margin": 12.74, "lev": 10, "ts": "2026-12-26T22:05:52.499121+00:00"}
 {"type": "open", "id": "ENA/USDT-20261226220545", "symbol": "ENA/USDT", "action": "BUY", "qty": 985.0, "fill": 0.1292, "margin": 12.74, "lev": 10, "ts": "2026-12-26T22:05:53.744511+00:00"}
+{"type": "close", "id": "TAO/USDT-20261226213432", "symbol": "TAO/USDT", "action": "BUY", "fill": 182.54, "reason": "STOP", "pnl": -1.2611, "ts": "2026-12-26T22:14:10.988965+00:00"}
