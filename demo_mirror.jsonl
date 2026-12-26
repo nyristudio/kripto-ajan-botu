@@ -1501,3 +1501,5 @@
 {"type": "open", "id": "SOL/USDT-20261226002201", "symbol": "SOL/USDT", "action": "SELL", "qty": 1.9, "fill": 61.2, "margin": 11.68, "lev": 10, "ts": "2026-12-26T00:22:12.099525+00:00"}
 {"type": "close", "id": "ETH/USDT-20261225221740", "symbol": "ETH/USDT", "action": "SELL", "fill": 1581.27, "reason": "HEDEF", "pnl": 0.9566, "ts": "2026-12-26T00:27:08.225878+00:00"}
 {"type": "open", "id": "BNB/USDT-20261226002709", "symbol": "BNB/USDT", "action": "SELL", "qty": 0.21, "fill": 466.21, "margin": 10.24, "lev": 10, "ts": "2026-12-26T00:27:20.428229+00:00"}
+{"type": "close", "id": "ENA/USDT-20261225231609", "symbol": "ENA/USDT", "action": "SELL", "fill": 0.1311, "reason": "STOP", "pnl": -0.8511, "ts": "2026-12-26T00:32:18.181719+00:00"}
+{"type": "open", "id": "CATI/USDT-20261226003219", "symbol": "CATI/USDT", "action": "SELL", "qty": 1230.0, "fill": 0.05281, "margin": 7.2, "lev": 9, "ts": "2026-12-26T00:32:29.605094+00:00"}
