@@ -1,10 +1,10 @@
-# Kripto demo hesabı — 26.12.2026 23:34
+# Kripto demo hesabı — 26.12.2026 23:37
 
-## 💰 200$ → -44.08$ (-244.08$, %-122.0)
+## 💰 200$ → -44.22$ (-244.22$, %-122.1)
 
-- **Bugün: -13.82$**
+- **Bugün: -13.96$**
 - Kapanan işlemler (802 adet; Binance'e göre 407 kârlı, 640 zararlı kapanış): **-244.12$** (komisyon dahil)
-- Açık pozisyonlar (13 adet, şu an kapatılsa): **+0.04$**
+- Açık pozisyonlar (13 adet, şu an kapatılsa): **-0.10$**
 - Kasa: -44.12$ · pozisyonlarda: 117.05$ · boş: 0.00$
 - Binance demo hesabındaki gerçek bakiye: 4,598.38 USDT · açık pozisyon 12
 
@@ -15,18 +15,18 @@ _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a gö
 | Coin | Yön | Yatırılan | İşlem büyüklüğü | Giriş | K/Z |
 |---|---|---|---|---|---|
 | UNI | LONG 10x | 2.64$ | 25$ | 4.2313 | +0.30$ |
-| AT | LONG 10x | 3.32$ | 33$ | 0.0523 | -0.30$ |
+| AT | LONG 10x | 3.32$ | 33$ | 0.0523 | -0.31$ |
 | BTC | LONG 10x | 9.42$ | 94$ | 49410.9 | +0.06$ |
-| ADA | SHORT 10x | 12.41$ | 124$ | 0.1272 | -0.46$ |
-| ETH | LONG 10x | 5.33$ | 52$ | 1579.06 | +0.01$ |
+| ADA | SHORT 10x | 12.41$ | 124$ | 0.1272 | -0.49$ |
+| ETH | LONG 10x | 5.33$ | 52$ | 1579.06 | +0.02$ |
 | UNI | LONG 10x | 5.33$ | 49$ | 4.485 | +0.30$ |
-| LTC | LONG 10x | 2.84$ | 28$ | 41.95 | +0.16$ |
-| DOGE | SHORT 10x | 10.00$ | 100$ | 0.04917 | -0.00$ |
-| CATI | SHORT 9x | 10.00$ | 90$ | 0.04659 | -0.54$ |
-| MOVE | SHORT 10x | 10.00$ | 98$ | 0.00467 | +0.61$ |
-| XRP | LONG 10x | 15.42$ | 154$ | 0.8077 | -0.05$ |
-| BNB | LONG 10x | 16.32$ | 159$ | 467.47 | -0.01$ |
-| SOL | LONG 10x | 14.02$ | 140$ | 60.18 | +0.26$ |
+| LTC | LONG 10x | 2.84$ | 28$ | 41.95 | +0.18$ |
+| DOGE | SHORT 10x | 10.00$ | 100$ | 0.04917 | -0.07$ |
+| CATI | SHORT 9x | 10.00$ | 90$ | 0.04659 | -0.33$ |
+| MOVE | SHORT 10x | 10.00$ | 98$ | 0.00467 | +0.40$ |
+| XRP | LONG 10x | 15.42$ | 154$ | 0.8077 | -0.15$ |
+| BNB | LONG 10x | 16.32$ | 159$ | 467.47 | +0.00$ |
+| SOL | LONG 10x | 14.02$ | 140$ | 60.18 | +0.28$ |
 
 ## Son kapananlar
 | Saat | Coin | Yön | Sebep | K/Z |
