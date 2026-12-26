@@ -1601,3 +1601,4 @@
 {"type": "open", "id": "AT/USDT-20261226105812", "symbol": "AT/USDT", "action": "SELL", "qty": 4921.0, "fill": 0.0508, "margin": 25.05, "lev": 10, "ts": "2026-12-26T10:58:21.609780+00:00"}
 {"type": "open", "id": "HOME/USDT-20261226105812", "symbol": "HOME/USDT", "action": "SELL", "qty": 15109.0, "fill": 0.008304, "margin": 12.6, "lev": 10, "ts": "2026-12-26T10:58:22.578088+00:00"}
 {"type": "open", "id": "BNB/USDT-20261226114554", "symbol": "BNB/USDT", "action": "BUY", "qty": 0.67, "fill": 465.73, "margin": 31.25, "lev": 10, "ts": "2026-12-26T11:46:02.431275+00:00"}
+{"type": "close", "id": "CATI/USDT-20261226081537", "symbol": "CATI/USDT", "action": "SELL", "fill": 0.05026, "reason": "SÜRE DOLDU (4s)", "pnl": 0.5156, "ts": "2026-12-26T12:16:13.941567+00:00"}
