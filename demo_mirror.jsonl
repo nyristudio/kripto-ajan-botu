@@ -1512,3 +1512,4 @@
 {"type": "close", "id": "UNI/USDT-20261225220600", "symbol": "UNI/USDT", "action": "SELL", "fill": 4.511, "reason": "STOP", "pnl": -0.6848, "ts": "2026-12-26T01:31:25.844553+00:00"}
 {"type": "close", "id": "CATI/USDT-20261226010156", "symbol": "CATI/USDT", "action": "SELL", "fill": 0.05438, "reason": "STOP", "pnl": -1.3005, "ts": "2026-12-26T01:39:16.068730+00:00"}
 {"type": "close", "id": "XRP/USDT-20261225213926", "symbol": "XRP/USDT", "action": "SELL", "fill": 0.8198, "reason": "SÜRE DOLDU (4s)", "pnl": -0.0788, "ts": "2026-12-26T01:40:32.168347+00:00"}
+{"type": "open", "id": "CATI/USDT-20261226014546", "symbol": "CATI/USDT", "action": "SELL", "qty": 3751.0, "fill": 0.05334, "margin": 22.23, "lev": 9, "ts": "2026-12-26T01:46:00.502172+00:00"}
