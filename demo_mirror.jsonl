@@ -1557,3 +1557,6 @@
 {"type": "open", "id": "BNB/USDT-20261226075220", "symbol": "BNB/USDT", "action": "SELL", "qty": 0.16, "fill": 464.64, "margin": 7.57, "lev": 10, "ts": "2026-12-26T07:52:28.520251+00:00"}
 {"type": "open", "id": "CATI/USDT-20261226075220", "symbol": "CATI/USDT", "action": "SELL", "qty": 1452.0, "fill": 0.05212, "margin": 7.57, "lev": 10, "ts": "2026-12-26T07:52:29.739323+00:00"}
 {"type": "open", "id": "TAO/USDT-20261226075220", "symbol": "TAO/USDT", "action": "SELL", "qty": 0.144, "fill": 171.43, "margin": 2.48, "lev": 10, "ts": "2026-12-26T07:52:31.165208+00:00"}
+{"type": "close", "id": "DOGE/USDT-20261226040023", "symbol": "DOGE/USDT", "action": "SELL", "fill": 0.04928, "reason": "SÜRE DOLDU (4s)", "pnl": -0.0208, "ts": "2026-12-26T08:06:37.939796+00:00"}
+{"type": "open", "id": "DOGE/USDT-20261226080644", "symbol": "DOGE/USDT", "action": "SELL", "qty": 2834.0, "fill": 0.04926, "margin": 13.97, "lev": 10, "ts": "2026-12-26T08:06:51.518789+00:00"}
+{"type": "open", "id": "LINK/USDT-20261226080644", "symbol": "LINK/USDT", "action": "SELL", "qty": 11.59, "fill": 7.8, "margin": 9.06, "lev": 10, "ts": "2026-12-26T08:06:52.662605+00:00"}
