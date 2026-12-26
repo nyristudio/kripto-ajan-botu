@@ -1,7 +1,7 @@
 # Sinyal Doğruluk Raporu
-Oluşturulma: 2026-12-26 19:48  |  Değerlendirme süresi: 4 saat
-Takip edilen coinler: BTC, ETH, SOL, ZEC, XRP, BNB, DOGE, NEAR, CATI, HYPE, STRK, AT, TAO, ENA, SUI, UNI, ADA, PEPE, LTC, TRX
-Toplam sinyal: 2348  |  Puanlanan: 2316  |  Bekleyen/açık: 32
+Oluşturulma: 2026-12-26 19:56  |  Değerlendirme süresi: 4 saat
+Takip edilen coinler: BTC, ETH, SOL, ZEC, XRP, BNB, DOGE, NEAR, CATI, HYPE, STRK, AT, TAO, SUI, ENA, UNI, ADA, PEPE, LTC, TRX
+Toplam sinyal: 2353  |  Puanlanan: 2316  |  Bekleyen/açık: 37
 
 **Genel isabet: 932/2316 (%40)**
 
@@ -3644,5 +3644,10 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 26.12 19:30 | ZEC/USDT | BUY | 10x | 803.6 | risk reddetti | BEKLİYOR | - |
 | 26.12 19:31 | ZEC/USDT | BUY | 10x | 803.7 | ONAYLANDI | AÇIK | - |
 | 26.12 19:34 | DOGE/USDT | SELL | 10x | 0.0493 | yönetici iptal | BEKLİYOR | - |
+| 26.12 19:56 | DOGE/USDT | SELL | 10x | 0.04927 | yönetici iptal | BEKLİYOR | - |
+| 26.12 19:56 | NEAR/USDT | SELL | 10x | 2.218 | yönetici iptal | BEKLİYOR | - |
+| 26.12 19:56 | CATI/USDT | SELL | 9x | 0.04754 | yönetici iptal | BEKLİYOR | - |
+| 26.12 19:56 | STRK/USDT | SELL | 10x | 0.05991 | yönetici iptal | BEKLİYOR | - |
+| 26.12 19:56 | SUI/USDT | SELL | 10x | 0.5678 | yönetici iptal | BEKLİYOR | - |
 
 _Not: Bir günlük sonuç istatistiksel olarak çok küçük bir örnektir; şansla da yüksek/düşük çıkabilir._
