@@ -1,24 +1,25 @@
-# Anlık durum — 26.12.2026 07:04
+# Anlık durum — 26.12.2026 07:16
 
-## 💰 4,600$ → 2,985.35$ (-1614.65$)
+## 💰 4,600$ → 2,939.02$ (-1660.98$)
 
-- **Bugün: -45.46$** (hedef en az +200-300$, günlük zarar sınırı −0$)
-- Kapanan işlemler (1151 adet): **-1777.29$**
-- Açık pozisyonlar (4 adet, şu an kapatılsa): **+162.64$**
-- Kasa: 2,822.71$ · pozisyonlarda teminat: 1,975.90$ · boş: 846.81$
+- **Bugün: -91.80$** (hedef en az +200-300$, günlük zarar sınırı −0$)
+- Kapanan işlemler (1152 adet): **-1819.52$**
+- Açık pozisyonlar (4 adet, şu an kapatılsa): **+158.54$**
+- Kasa: 2,780.48$ · pozisyonlarda teminat: 1,946.33$ · boş: 834.15$
 
 ## Açık pozisyonlar
 Yatırılan: kasadan ayrılan para. İşlem büyüklüğü: yatırılan × kaldıraç.
 | Coin | Yön | Yatırılan (teminat) | İşlem büyüklüğü | Giriş saati | Giriş | Şu an | Stop | İlk hedef | K/Z |
 |---|---|---|---|---|---|---|---|---|---|
-| SUPER | SHORT 10x | 561.92$ | 5,619$ | 04:19 | 0.0996 | 0.0984 | 0.1014 | 0.096 | +62.08$ |
-| HOME | SHORT 10x | 674.05$ | 6,740$ | 05:13 | 0.00862 | 0.00844 | 0.0087924 | 0.0082752 | +134.01$ |
-| DOGE | SHORT 10x | 538.83$ | 5,388$ | 07:00 | 0.04925 | 0.04923 | 0.04955 | 0.04865 | -3.20$ |
-| CATI | SHORT 10x | 201.10$ | 2,011$ | 07:01 | 0.05341 | 0.05416 | 0.0544782 | 0.0512736 | -30.25$ |
+| SUPER | SHORT 10x | 561.92$ | 5,619$ | 04:19 | 0.0996 | 0.0989 | 0.1014 | 0.096 | +33.87$ |
+| HOME | SHORT 10x | 674.05$ | 6,740$ | 05:13 | 0.00862 | 0.00848 | 0.0087924 | 0.0082752 | +102.73$ |
+| DOGE | SHORT 10x | 538.83$ | 5,388$ | 07:00 | 0.04925 | 0.04911 | 0.04955 | 0.04865 | +9.93$ |
+| CATI | SHORT 9x | 171.53$ | 1,544$ | 07:14 | 0.05583 | 0.05534 | 0.0569466 | 0.0535968 | +12.01$ |
 
 ## Son kapanan işlemler
 | Çıkış saati | Coin | Yön | Yatırılan (teminat) | İşlem büyüklüğü | Sebep | Çıkış fiyatı | K/Z |
 |---|---|---|---|---|---|---|---|
+| 26.12 07:08 | CATI | SHORT 10x | 201.10$ | 2,011$ | STOP | 0.0544782 | -42.23$ |
 | 26.12 07:01 | CATI | SHORT 10x | 157.97$ | 1,580$ | HEDEF | 0.0536736 | +61.61$ |
 | 26.12 06:54 | SOL | SHORT 10x | 268.71$ | 2,687$ | HEDEF | 60.3058 | +37.01$ |
 | 26.12 06:49 | LTC | SHORT 10x | 224.69$ | 2,247$ | HEDEF | 41.7721 | +27.89$ |
@@ -28,7 +29,6 @@ Yatırılan: kasadan ayrılan para. İşlem büyüklüğü: yatırılan × kald�
 | 26.12 04:40 | XRP | SHORT 10x | 201.54$ | 2,015$ | SÜRE DOLDU (4s) | 0.8197 | -0.79$ |
 | 26.12 04:38 | CATI | SHORT 10x | 143.65$ | 1,436$ | STOP | 0.0544068 | -30.17$ |
 | 26.12 04:21 | UNI | SHORT 10x | 197.07$ | 1,971$ | STOP | 4.50795 | -13.38$ |
-| 26.12 04:15 | STRK | SHORT 10x | 629.40$ | 6,294$ | STOP | 0.06377 | -96.39$ |
 
 Komitenin son tartışmaları: tartisma.md
 
