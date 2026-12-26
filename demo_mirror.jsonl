@@ -1663,3 +1663,4 @@
 {"type": "open", "id": "BNB/USDT-20261226195309", "symbol": "BNB/USDT", "action": "BUY", "qty": 0.34, "fill": 467.47, "margin": 16.32, "lev": 10, "ts": "2026-12-26T19:53:16.751453+00:00"}
 {"type": "close", "id": "HYPE/USDT-20261226173604", "symbol": "HYPE/USDT", "action": "BUY", "fill": 69.7526154, "reason": "STOP", "pnl": -1.1614, "ts": "2026-12-26T20:15:07.449941+00:00"}
 {"type": "open", "id": "SOL/USDT-20261226202713", "symbol": "SOL/USDT", "action": "BUY", "qty": 2.32, "fill": 60.18, "margin": 14.02, "lev": 10, "ts": "2026-12-26T20:27:20.490493+00:00"}
+{"type": "close", "id": "ZEC/USDT-20261226163141", "symbol": "ZEC/USDT", "action": "BUY", "fill": 807.21, "reason": "SÜRE DOLDU (4s)", "pnl": 0.5746, "ts": "2026-12-26T20:33:10.301175+00:00"}
