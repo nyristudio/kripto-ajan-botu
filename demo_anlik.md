@@ -1,10 +1,10 @@
-# Kripto demo hesabı — 26.12.2026 12:30
+# Kripto demo hesabı — 26.12.2026 12:33
 
-## 💰 200$ → -41.81$ (-241.81$, %-120.9)
+## 💰 200$ → -42.07$ (-242.07$, %-121.0)
 
-- **Bugün: -11.55$**
+- **Bugün: -11.80$**
 - Kapanan işlemler (759 adet; Binance'e göre 383 kârlı, 602 zararlı kapanış): **-242.73$** (komisyon dahil)
-- Açık pozisyonlar (14 adet, şu an kapatılsa): **+0.91$**
+- Açık pozisyonlar (14 adet, şu an kapatılsa): **+0.66$**
 - Kasa: -42.73$ · pozisyonlarda: 90.20$ · boş: 0.00$
 - Binance demo hesabındaki gerçek bakiye: 4,599.78 USDT · açık pozisyon 13
 
@@ -15,19 +15,19 @@ _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a gö
 | Coin | Yön | Yatırılan | İşlem büyüklüğü | Giriş | K/Z |
 |---|---|---|---|---|---|
 | UNI | LONG 10x | 2.64$ | 25$ | 4.2313 | -0.07$ |
-| HYPE | SHORT 10x | 7.31$ | 72$ | 69.031 | -0.24$ |
+| HYPE | SHORT 10x | 7.31$ | 72$ | 69.031 | -0.27$ |
 | UNI | SHORT 10x | 1.31$ | 9$ | 4.386 | -0.07$ |
-| XRP | SHORT 10x | 6.93$ | 69$ | 0.8035 | -0.14$ |
+| XRP | SHORT 10x | 6.93$ | 69$ | 0.8035 | -0.19$ |
 | ADA | SHORT 10x | 13.82$ | 138$ | 0.12772 | +0.56$ |
-| AT | SHORT 9x | 3.25$ | 29$ | 0.0517 | +0.54$ |
-| ENA | SHORT 10x | 5.94$ | 59$ | 0.1274 | -0.09$ |
-| BNB | SHORT 10x | 7.57$ | 74$ | 464.64 | +0.03$ |
-| DOGE | SHORT 10x | 13.97$ | 140$ | 0.04926 | -0.05$ |
-| LINK | SHORT 10x | 9.06$ | 90$ | 7.8 | -0.16$ |
-| CATI | SHORT 10x | 8.74$ | 87$ | 0.05061 | +0.80$ |
-| NEAR | SHORT 10x | 1.65$ | 16$ | 2.239 | -0.04$ |
-| STRK | SHORT 10x | 2.32$ | 23$ | 0.0612 | -0.14$ |
-| ZEC | SHORT 10x | 5.69$ | 56$ | 806.71 | -0.09$ |
+| AT | SHORT 9x | 3.25$ | 29$ | 0.0517 | +0.61$ |
+| ENA | SHORT 10x | 5.94$ | 59$ | 0.1274 | -0.14$ |
+| BNB | SHORT 10x | 7.57$ | 74$ | 464.64 | -0.03$ |
+| DOGE | SHORT 10x | 13.97$ | 140$ | 0.04926 | -0.11$ |
+| LINK | SHORT 10x | 9.06$ | 90$ | 7.8 | -0.22$ |
+| CATI | SHORT 10x | 8.74$ | 87$ | 0.05061 | +0.83$ |
+| NEAR | SHORT 10x | 1.65$ | 16$ | 2.239 | -0.05$ |
+| STRK | SHORT 10x | 2.32$ | 23$ | 0.0612 | -0.15$ |
+| ZEC | SHORT 10x | 5.69$ | 56$ | 806.71 | -0.11$ |
 
 ## Son kapananlar
 | Saat | Coin | Yön | Sebep | K/Z |
