@@ -1,26 +1,26 @@
 # Sinyal Doğruluk Raporu
-Oluşturulma: 2026-12-26 07:31  |  Değerlendirme süresi: 4 saat
-Takip edilen coinler: BTC, ETH, SOL, ZEC, XRP, BNB, HYPE, DOGE, STRK, ENA, CATI, NEAR, PEPE, AT, UNI, ADA, HOME, SUI, LTC, SUPER
-Toplam sinyal: 2198  |  Puanlanan: 2150  |  Bekleyen/açık: 48
+Oluşturulma: 2026-12-26 07:41  |  Değerlendirme süresi: 4 saat
+Takip edilen coinler: BTC, ETH, SOL, ZEC, XRP, BNB, HYPE, DOGE, STRK, CATI, ENA, NEAR, PEPE, AT, UNI, ADA, LTC, SUI, HOME, LINK
+Toplam sinyal: 2206  |  Puanlanan: 2152  |  Bekleyen/açık: 54
 
-**Genel isabet: 877/2150 (%41)**
+**Genel isabet: 878/2152 (%41)**
 
 ## Sinyal türüne göre
 | Tür | Doğru | Yanlış | İsabet |
 |---|---|---|---|
-| BUY | 470 | 594 | %44 |
-| SELL | 407 | 679 | %37 |
+| BUY | 470 | 595 | %44 |
+| SELL | 408 | 679 | %38 |
 
 ## Ekip filtresi işe yaradı mı?
 Trader'ın AL/SAT önerileri hangi aşamada kaldı ve sonradan doğru mu çıktı:
 | Aşama | Doğru | Yanlış | İsabet |
 |---|---|---|---|
-| ONAYLANDI | 467 | 685 | %41 |
+| ONAYLANDI | 468 | 685 | %41 |
 | risk reddetti | 213 | 262 | %45 |
 | kırmızı takım veto | 19 | 15 | %56 |
-| yönetici iptal | 178 | 311 | %36 |
+| yönetici iptal | 178 | 312 | %36 |
 
-Engellenen 998 sinyalin 588 tanesi gerçekten yanlış çıktı. Yani filtreler bu sinyallerin bu kadarında haklıydı.
+Engellenen 999 sinyalin 589 tanesi gerçekten yanlış çıktı. Yani filtreler bu sinyallerin bu kadarında haklıydı.
 
 ## Coin bazında
 | Coin | Doğru | Yanlış | İsabet |
@@ -32,7 +32,7 @@ Engellenen 998 sinyalin 588 tanesi gerçekten yanlış çıktı. Yani filtreler 
 | BMT/USDT | 1 | 4 | %20 |
 | BNB/USDT | 34 | 52 | %40 |
 | BTC/USDT | 47 | 54 | %47 |
-| CATI/USDT | 4 | 11 | %27 |
+| CATI/USDT | 5 | 11 | %31 |
 | DIA/USDT | 9 | 19 | %32 |
 | DODO/USDT | 0 | 1 | %0 |
 | DOGE/USDT | 46 | 61 | %43 |
@@ -60,18 +60,18 @@ Engellenen 998 sinyalin 588 tanesi gerçekten yanlış çıktı. Yani filtreler 
 | UNI/USDT | 41 | 55 | %43 |
 | WLD/USDT | 44 | 41 | %52 |
 | XRP/USDT | 49 | 50 | %49 |
-| ZEC/USDT | 42 | 54 | %44 |
+| ZEC/USDT | 42 | 55 | %43 |
 
 ## Kaldıraçlı sanal sonuç (gerçek işlem yok)
 Her sinyal, sanal 4600$ hesabın `size_pct` kadarı teminat olarak kullanılıp önerilen kaldıraçla açılmış gibi hesaplanır. Komisyon dahil, fonlama ücreti hariç. Fiyatlar spot piyasadan alınır.
 | Aşama | İşlem | Kârlı | Toplam K/Z ($) |
 |---|---|---|---|
-| ONAYLANDI | 1152 | 452 | -1819.30 |
+| ONAYLANDI | 1153 | 453 | -1759.09 |
 | risk reddetti | 475 | 207 | +7656.07 |
 | kırmızı takım veto | 34 | 18 | +139.73 |
-| yönetici iptal | 489 | 173 | -12357.51 |
+| yönetici iptal | 490 | 173 | -12476.70 |
 
-**Sadece onaylanan sinyaller uygulansaydı: 4600$ → 2780.70$ (-39.5%)**
+**Sadece onaylanan sinyaller uygulansaydı: 4600$ → 2840.91$ (-38.2%)**
 En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 10x → -319.43$
 
 ## Canlı işlem günlüğü (Binance'ten saatine bakarak kontrol et)
@@ -1232,7 +1232,8 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 26.12 05:45 | CATI/USDT | SHORT (SAT) | 10x | 0.05591 | 0.0570282 | 0.0536736 | 26.12 07:01 | 0.0536736 | HEDEF | +39.0% |
 | 26.12 07:00 | DOGE/USDT | SHORT (SAT) | 10x | 0.04925 | 0.04955 | 0.04865 | açık | - | - | - |
 | 26.12 07:01 | CATI/USDT | SHORT (SAT) | 10x | 0.05341 | 0.0544782 | 0.0512736 | 26.12 07:08 | 0.0544782 | STOP | -21.0% |
-| 26.12 07:14 | CATI/USDT | SHORT (SAT) | 9x | 0.05583 | 0.0569466 | 0.0535968 | açık | - | - | - |
+| 26.12 07:14 | CATI/USDT | SHORT (SAT) | 9x | 0.05583 | 0.0569466 | 0.0535968 | 26.12 07:38 | 0.0535968 | HEDEF | +35.1% |
+| 26.12 07:40 | CATI/USDT | SHORT (SAT) | 9x | 0.05378 | 0.0548556 | 0.0516288 | açık | - | - | - |
 
 ## Tüm sinyaller
 | Zaman | Coin | Sinyal | Kaldıraç | Fiyat | Aşama | Sonuç | Süre sonu hareket |
@@ -3380,8 +3381,8 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 26.12 03:22 | DOGE/USDT | SELL | 10x | 0.05008 | risk reddetti | DOĞRU | -1.98% |
 | 26.12 03:24 | BNB/USDT | SELL | 10x | 466.6 | risk reddetti | DOĞRU | -1.46% |
 | 26.12 03:27 | BNB/USDT | SELL | 10x | 465.9 | ONAYLANDI | YANLIŞ | -0.56% |
-| 26.12 03:31 | ETH/USDT | BUY | 10x | 1586.11 | yönetici iptal | YANLIŞ | -1.78% |
-| 26.12 03:32 | ZEC/USDT | BUY | 10x | 811.8 | yönetici iptal | BEKLİYOR | - |
+| 26.12 03:31 | ETH/USDT | BUY | 10x | 1586.11 | yönetici iptal | YANLIŞ | -1.85% |
+| 26.12 03:32 | ZEC/USDT | BUY | 10x | 811.8 | yönetici iptal | YANLIŞ | -2.12% |
 | 26.12 03:32 | CATI/USDT | SELL | 9x | 0.05263 | ONAYLANDI | YANLIŞ | -2.00% |
 | 26.12 03:52 | HOME/USDT | BUY | 10x | 0.00902 | yönetici iptal | BEKLİYOR | - |
 | 26.12 03:54 | BNB/USDT | BUY | 10x | 468.1 | yönetici iptal | BEKLİYOR | - |
@@ -3430,10 +3431,18 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 26.12 07:01 | ETH/USDT | BUY | 10x | 1557.5 | yönetici iptal | BEKLİYOR | - |
 | 26.12 07:01 | CATI/USDT | SELL | 10x | 0.05341 | ONAYLANDI | YANLIŞ | -2.00% |
 | 26.12 07:01 | SUI/USDT | BUY | 10x | 0.577 | yönetici iptal | BEKLİYOR | - |
-| 26.12 07:14 | CATI/USDT | SELL | 9x | 0.05583 | ONAYLANDI | AÇIK | - |
+| 26.12 07:14 | CATI/USDT | SELL | 9x | 0.05583 | ONAYLANDI | DOĞRU | +4.00% |
 | 26.12 07:16 | HYPE/USDT | BUY | 10x | 68.71 | yönetici iptal | BEKLİYOR | - |
 | 26.12 07:16 | UNI/USDT | BUY | 10x | 4.38 | yönetici iptal | BEKLİYOR | - |
 | 26.12 07:16 | ADA/USDT | BUY | 10x | 0.1271 | yönetici iptal | BEKLİYOR | - |
 | 26.12 07:26 | ZEC/USDT | BUY | 10x | 790.7 | yönetici iptal | BEKLİYOR | - |
+| 26.12 07:40 | BTC/USDT | BUY | 10x | 48933.7 | yönetici iptal | BEKLİYOR | - |
+| 26.12 07:40 | ETH/USDT | SELL | 10x | 1557.21 | risk reddetti | BEKLİYOR | - |
+| 26.12 07:40 | HYPE/USDT | BUY | 10x | 68.67 | yönetici iptal | BEKLİYOR | - |
+| 26.12 07:40 | CATI/USDT | SELL | 9x | 0.05378 | ONAYLANDI | AÇIK | - |
+| 26.12 07:40 | ENA/USDT | BUY | 10x | 0.1272 | yönetici iptal | BEKLİYOR | - |
+| 26.12 07:40 | AT/USDT | BUY | 10x | 0.0533 | yönetici iptal | BEKLİYOR | - |
+| 26.12 07:40 | UNI/USDT | BUY | 10x | 4.368 | yönetici iptal | BEKLİYOR | - |
+| 26.12 07:40 | LTC/USDT | BUY | 10x | 41.62 | yönetici iptal | BEKLİYOR | - |
 
 _Not: Bir günlük sonuç istatistiksel olarak çok küçük bir örnektir; şansla da yüksek/düşük çıkabilir._

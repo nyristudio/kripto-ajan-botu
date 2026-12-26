@@ -1,12 +1,12 @@
-# Kripto demo hesabı — 26.12.2026 07:30
+# Kripto demo hesabı — 26.12.2026 07:41
 
-## 💰 200$ → -40.07$ (-240.07$, %-120.0)
+## 💰 200$ → -39.49$ (-239.49$, %-119.7)
 
-- **Bugün: -9.80$**
-- Kapanan işlemler (741 adet; Binance'e göre 373 kârlı, 590 zararlı kapanış): **-246.28$** (komisyon dahil)
-- Açık pozisyonlar (5 adet, şu an kapatılsa): **+6.21$**
-- Kasa: -46.28$ · pozisyonlarda: 87.27$ · boş: 0.00$
-- Binance demo hesabındaki gerçek bakiye: 4,596.23 USDT · açık pozisyon 4
+- **Bugün: -9.22$**
+- Kapanan işlemler (742 adet; Binance'e göre 377 kârlı, 590 zararlı kapanış): **-244.01$** (komisyon dahil)
+- Açık pozisyonlar (5 adet, şu an kapatılsa): **+4.52$**
+- Kasa: -44.01$ · pozisyonlarda: 89.10$ · boş: 0.00$
+- Binance demo hesabındaki gerçek bakiye: 4,598.50 USDT · açık pozisyon 4
 
 _Rakamlar Binance demo hesabının kendi kayıtlarından (gerçekleşen kâr/zarar, komisyon, fonlama) alınır._
 _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a göre küçültülür (×0.0435). İşlemler Binance demo hesabında gerçek emirle açılıp kapanır._
@@ -15,14 +15,15 @@ _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a gö
 | Coin | Yön | Yatırılan | İşlem büyüklüğü | Giriş | K/Z |
 |---|---|---|---|---|---|
 | UNI | LONG 10x | 2.64$ | 25$ | 4.2313 | +0.00$ |
-| SUPER | SHORT 10x | 24.43$ | 243$ | 0.0992 | +0.74$ |
-| HOME | SHORT 10x | 29.31$ | 293$ | 0.008621 | +3.89$ |
-| DOGE | SHORT 10x | 23.43$ | 235$ | 0.04932 | +1.13$ |
-| CATI | SHORT 9x | 7.46$ | 67$ | 0.05566 | +0.44$ |
+| SUPER | SHORT 10x | 24.43$ | 243$ | 0.0992 | +1.49$ |
+| HOME | SHORT 10x | 29.31$ | 293$ | 0.008621 | +2.26$ |
+| DOGE | SHORT 10x | 23.43$ | 235$ | 0.04932 | +1.09$ |
+| CATI | SHORT 9x | 9.29$ | 83$ | 0.05357 | -0.33$ |
 
 ## Son kapananlar
 | Saat | Coin | Yön | Sebep | K/Z |
 |---|---|---|---|---|
+| 26.12 07:40 | CATI | SHORT | HEDEF | +2.28$ |
 | 26.12 07:14 | CATI | SHORT | STOP | -3.41$ |
 | 26.12 07:01 | CATI | SHORT | HEDEF | +2.98$ |
 | 26.12 06:55 | SOL | SHORT | HEDEF | +1.57$ |
@@ -37,6 +38,5 @@ _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a gö
 | 26.12 04:01 | CATI | SHORT | STOP | -1.11$ |
 | 26.12 03:54 | BNB | SHORT | STOP | -0.56$ |
 | 26.12 03:32 | ENA | SHORT | STOP | -0.85$ |
-| 26.12 03:27 | ETH | SHORT | HEDEF | +0.96$ |
 
 Demo'da açılamayanlar (son 5): ANTB (Binance demo 400: {"code":-1121,"msg":"Invalid symbol."}); ANTB (Binance demo 400: {"code":-1121,"msg":"Invalid symbol."}); BTC (işlem çok küçük (en az 50$ işlem büyüklüğü gerekiyor)); BTC (işlem çok küçük (en az 50$ işlem büyüklüğü gerekiyor)); SUI (işlem çok küçük (en az 5$ işlem büyüklüğü gerekiyor))
