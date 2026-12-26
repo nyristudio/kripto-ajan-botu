@@ -1621,3 +1621,6 @@
 {"type": "open", "id": "ZEC/USDT-20261226143217", "symbol": "ZEC/USDT", "action": "BUY", "qty": 0.059, "fill": 807.93, "margin": 4.82, "lev": 10, "ts": "2026-12-26T14:32:26.387236+00:00"}
 {"type": "close", "id": "ADA/USDT-20261226103253", "symbol": "ADA/USDT", "action": "SELL", "fill": 0.1269, "reason": "SÜRE DOLDU (4s)", "pnl": -1.1573, "ts": "2026-12-26T14:42:18.286583+00:00"}
 {"type": "skip", "id": "SOL/USDT-20261226145409", "symbol": "SOL/USDT", "why": "işlem çok küçük (en az 5$ işlem büyüklüğü gerekiyor)", "ts": "2026-12-26T14:54:19.116476+00:00"}
+{"type": "close", "id": "BNB/USDT-20261226114554", "symbol": "BNB/USDT", "action": "BUY", "fill": 466.73, "reason": "SÜRE DOLDU (4s)", "pnl": 0.3889, "ts": "2026-12-26T15:51:19.006576+00:00"}
+{"type": "open", "id": "XRP/USDT-20261226155122", "symbol": "XRP/USDT", "action": "BUY", "qty": 300.5, "fill": 0.8058, "margin": 24.22, "lev": 10, "ts": "2026-12-26T15:51:31.250451+00:00"}
+{"type": "open", "id": "BNB/USDT-20261226155122", "symbol": "BNB/USDT", "action": "BUY", "qty": 0.15, "fill": 466.75, "margin": 7.14, "lev": 10, "ts": "2026-12-26T15:51:32.241420+00:00"}
