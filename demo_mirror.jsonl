@@ -1519,3 +1519,4 @@
 {"type": "open", "id": "HOME/USDT-20261226021348", "symbol": "HOME/USDT", "action": "SELL", "qty": 33998.0, "fill": 0.008621, "margin": 29.31, "lev": 10, "ts": "2026-12-26T02:14:04.158208+00:00"}
 {"type": "open", "id": "CATI/USDT-20261226024505", "symbol": "CATI/USDT", "action": "SELL", "qty": 1228.0, "fill": 0.05592, "margin": 6.87, "lev": 10, "ts": "2026-12-26T02:45:16.155056+00:00"}
 {"type": "close", "id": "LTC/USDT-20261226005415", "symbol": "LTC/USDT", "action": "SELL", "fill": 41.93, "reason": "HEDEF", "pnl": 0.4663, "ts": "2026-12-26T03:50:13.416601+00:00"}
+{"type": "close", "id": "SOL/USDT-20261226002201", "symbol": "SOL/USDT", "action": "SELL", "fill": 60.32, "reason": "HEDEF", "pnl": 1.568, "ts": "2026-12-26T03:55:15.667364+00:00"}
