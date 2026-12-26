@@ -1694,3 +1694,5 @@
 {"type": "close", "id": "TAO/USDT-20261226213432", "symbol": "TAO/USDT", "action": "BUY", "fill": 182.54, "reason": "STOP", "pnl": -1.2611, "ts": "2026-12-26T22:14:10.988965+00:00"}
 {"type": "close", "id": "BTC/USDT-20261226212219", "symbol": "BTC/USDT", "action": "BUY", "fill": 49112.2, "reason": "STOP", "pnl": -0.6432, "ts": "2026-12-26T22:30:15.337960+00:00"}
 {"type": "open", "id": "BTC/USDT-20261226223019", "symbol": "BTC/USDT", "action": "BUY", "qty": 0.0072, "fill": 49120.219444, "margin": 17.74, "lev": 20, "ts": "2026-12-26T22:30:28.179619+00:00"}
+{"type": "close", "id": "ENA/USDT-20261226220545", "symbol": "ENA/USDT", "action": "BUY", "fill": 0.1286, "reason": "STOP", "pnl": -0.718, "ts": "2026-12-26T22:41:05.446207+00:00"}
+{"type": "open", "id": "ENA/USDT-20261226224221", "symbol": "ENA/USDT", "action": "BUY", "qty": 908.0, "fill": 0.1288, "margin": 11.72, "lev": 10, "ts": "2026-12-26T22:42:28.347122+00:00"}
