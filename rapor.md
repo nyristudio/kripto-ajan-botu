@@ -1,7 +1,7 @@
 # Sinyal Doğruluk Raporu
-Oluşturulma: 2026-12-27 15:03  |  Değerlendirme süresi: 4 saat
-Takip edilen coinler: BTC, ETH, SOL, ZEC, XRP, TAO, BNB, STRK, UNI, NEAR, DOGE, ENA, ID, SAHARA, SUI, BIGTIME, LTC, HYPE, PEPE, DYM
-Toplam sinyal: 2534  |  Puanlanan: 2518  |  Bekleyen/açık: 16
+Oluşturulma: 2026-12-27 15:15  |  Değerlendirme süresi: 4 saat
+Takip edilen coinler: BTC, ETH, SOL, ZEC, XRP, TAO, BNB, STRK, UNI, NEAR, DOGE, ENA, BIGTIME, SAHARA, SUI, LTC, HYPE, DYM, PEPE, PNUT
+Toplam sinyal: 2536  |  Puanlanan: 2518  |  Bekleyen/açık: 18
 
 **Genel isabet: 1009/2518 (%40)**
 
@@ -3964,5 +3964,7 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 27.12 14:55 | ZEC/USDT | BUY | 10x | 810.6 | risk reddetti | BEKLİYOR | - |
 | 27.12 14:56 | SAHARA/USDT | BUY | 10x | 0.00475 | ONAYLANDI | YANLIŞ | -2.00% |
 | 27.12 15:01 | XRP/USDT | BUY | 10x | 0.8086 | ONAYLANDI | AÇIK | - |
+| 27.12 15:15 | NEAR/USDT | BUY | 10x | 2.236 | risk reddetti | BEKLİYOR | - |
+| 27.12 15:15 | SAHARA/USDT | BUY | 9x | 0.00468 | risk reddetti | BEKLİYOR | - |
 
 _Not: Bir günlük sonuç istatistiksel olarak çok küçük bir örnektir; şansla da yüksek/düşük çıkabilir._
