@@ -1,12 +1,12 @@
-# Kripto demo hesabı — 27.12.2026 17:47
+# Kripto demo hesabı — 27.12.2026 17:50
 
-## 💰 200$ → -64.55$ (-264.55$, %-132.3)
+## 💰 200$ → -65.94$ (-265.94$, %-133.0)
 
-- **Bugün: -20.65$**
-- Kapanan işlemler (924 adet; Binance'e göre 459 kârlı, 747 zararlı kapanış): **-266.17$** (komisyon dahil)
-- Açık pozisyonlar (8 adet, şu an kapatılsa): **+1.61$**
-- Kasa: -66.17$ · pozisyonlarda: 71.29$ · boş: 0.00$
-- Binance demo hesabındaki gerçek bakiye: 4,576.34 USDT · açık pozisyon 7
+- **Bugün: -22.04$**
+- Kapanan işlemler (924 adet; Binance'e göre 459 kârlı, 747 zararlı kapanış): **-266.20$** (komisyon dahil)
+- Açık pozisyonlar (9 adet, şu an kapatılsa): **+0.27$**
+- Kasa: -66.20$ · pozisyonlarda: 80.99$ · boş: 0.00$
+- Binance demo hesabındaki gerçek bakiye: 4,576.31 USDT · açık pozisyon 8
 
 _Rakamlar Binance demo hesabının kendi kayıtlarından (gerçekleşen kâr/zarar, komisyon, fonlama) alınır._
 _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a göre küçültülür (×0.0435). İşlemler Binance demo hesabında gerçek emirle açılıp kapanır._
@@ -14,14 +14,15 @@ _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a gö
 ## Açık (demo hesapta)
 | Coin | Yön | Yatırılan | İşlem büyüklüğü | Giriş | K/Z |
 |---|---|---|---|---|---|
-| UNI | LONG 10x | 2.64$ | 25$ | 4.2313 | +0.50$ |
-| TAO | LONG 10x | 14.76$ | 147$ | 185.91 | -0.82$ |
-| STRK | LONG 9x | 12.68$ | 114$ | 0.0611 | +0.84$ |
-| UNI | LONG 10x | 3.60$ | 32$ | 4.547 | +0.50$ |
-| LTC | LONG 10x | 14.76$ | 147$ | 42.58 | +0.62$ |
-| BTC | LONG 20x | 6.55$ | 129$ | 49807.6 | +0.27$ |
-| ETH | LONG 10x | 8.43$ | 83$ | 1596.11 | +0.04$ |
-| SOL | LONG 10x | 7.87$ | 79$ | 60.47 | +0.18$ |
+| UNI | LONG 10x | 2.64$ | 25$ | 4.2313 | +0.44$ |
+| TAO | LONG 10x | 14.76$ | 147$ | 185.91 | -0.93$ |
+| STRK | LONG 9x | 12.68$ | 114$ | 0.0611 | -0.15$ |
+| UNI | LONG 10x | 3.60$ | 32$ | 4.547 | +0.44$ |
+| LTC | LONG 10x | 14.76$ | 147$ | 42.58 | +0.40$ |
+| BTC | LONG 20x | 6.55$ | 129$ | 49807.6 | +0.31$ |
+| ETH | LONG 10x | 8.43$ | 83$ | 1596.11 | +0.06$ |
+| SOL | LONG 10x | 7.87$ | 79$ | 60.47 | +0.14$ |
+| BNB | LONG 10x | 9.70$ | 94$ | 470.49 | -0.01$ |
 
 ## Son kapananlar
 | Saat | Coin | Yön | Sebep | K/Z |
