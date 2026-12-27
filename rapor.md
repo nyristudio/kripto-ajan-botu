@@ -1,7 +1,7 @@
 # Sinyal Doğruluk Raporu
-Oluşturulma: 2026-12-27 20:47  |  Değerlendirme süresi: 4 saat
-Takip edilen coinler: BTC, ETH, SOL, ZEC, XRP, TAO, BNB, STRK, NEAR, UNI, DOGE, ENA, SAHARA, BIGTIME, LTC, PEPE, HYPE, ADA, DYM, TRX
-Toplam sinyal: 2610  |  Puanlanan: 2563  |  Bekleyen/açık: 45
+Oluşturulma: 2026-12-27 20:58  |  Değerlendirme süresi: 4 saat
+Takip edilen coinler: BTC, ETH, SOL, ZEC, XRP, BNB, TAO, STRK, NEAR, UNI, ENA, DOGE, SAHARA, BIGTIME, LTC, PUMP, PEPE, HYPE, ADA, TRX
+Toplam sinyal: 2614  |  Puanlanan: 2563  |  Bekleyen/açık: 49
 
 **Genel isabet: 1024/2563 (%40)**
 
@@ -4013,8 +4013,8 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 27.12 16:42 | DYM/USDT | BUY | 10x | 0.00932 | ONAYLANDI | YANLIŞ | -2.00% |
 | 27.12 16:44 | ZEC/USDT | SELL | 10x | 798.9 | yönetici iptal | YANLIŞ | +1.88% |
 | 27.12 16:44 | XRP/USDT | BUY | 10x | 0.7986 | risk reddetti | DOĞRU | +0.41% |
-| 27.12 16:46 | ETH/USDT | BUY | 10x | 1578.01 | risk reddetti | DOĞRU | +1.49% |
-| 27.12 16:46 | DOGE/USDT | BUY | 10x | 0.04822 | risk reddetti | DOĞRU | +1.31% |
+| 27.12 16:46 | ETH/USDT | BUY | 10x | 1578.01 | risk reddetti | DOĞRU | +2.02% |
+| 27.12 16:46 | DOGE/USDT | BUY | 10x | 0.04822 | risk reddetti | DOĞRU | +1.74% |
 | 27.12 17:08 | DOGE/USDT | SELL | 10x | 0.04845 | yönetici iptal | BEKLİYOR | - |
 | 27.12 17:12 | BTC/USDT | BUY | 20x | 49832.5 | ONAYLANDI | AÇIK | - |
 | 27.12 17:12 | SOL/USDT | BUY | 10x | 60.46 | risk reddetti | BEKLİYOR | - |
@@ -4062,5 +4062,9 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 27.12 20:40 | SAHARA/USDT | BUY | 9x | 0.00449 | ONAYLANDI | AÇIK | - |
 | 27.12 20:45 | ZEC/USDT | BUY | 10x | 813.8 | risk reddetti | BEKLİYOR | - |
 | 27.12 20:45 | LTC/USDT | BUY | 10x | 42.51 | risk reddetti | BEKLİYOR | - |
+| 27.12 20:58 | ZEC/USDT | BUY | 10x | 822.9 | risk reddetti | BEKLİYOR | - |
+| 27.12 20:58 | UNI/USDT | SELL | 10x | 4.599 | yönetici iptal | BEKLİYOR | - |
+| 27.12 20:58 | PUMP/USDT | SELL | 9x | 0.00345 | yönetici iptal | BEKLİYOR | - |
+| 27.12 20:58 | TRX/USDT | BUY | 10x | 0.2867 | risk reddetti | BEKLİYOR | - |
 
 _Not: Bir günlük sonuç istatistiksel olarak çok küçük bir örnektir; şansla da yüksek/düşük çıkabilir._
