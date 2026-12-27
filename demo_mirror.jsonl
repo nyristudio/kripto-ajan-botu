@@ -1830,3 +1830,4 @@
 {"type": "close", "id": "SAHARA/USDT-20261227084747", "symbol": "SAHARA/USDT", "action": "BUY", "fill": 0.00447, "reason": "HEDEF", "pnl": 0.78, "ts": "2026-12-27T09:01:21.464246+00:00"}
 {"type": "open", "id": "SAHARA/USDT-20261227090237", "symbol": "SAHARA/USDT", "action": "BUY", "qty": 10477.0, "fill": 0.00443, "margin": 5.36, "lev": 9, "ts": "2026-12-27T09:02:44.696906+00:00"}
 {"type": "open", "id": "AT/USDT-20261227090237", "symbol": "AT/USDT", "action": "BUY", "qty": 989.0, "fill": 0.054, "margin": 5.36, "lev": 10, "ts": "2026-12-27T09:02:45.873588+00:00"}
+{"type": "open", "id": "ID/USDT-20261227090619", "symbol": "ID/USDT", "action": "BUY", "qty": 267.0, "fill": 0.02072, "margin": 0.66, "lev": 9, "ts": "2026-12-27T09:06:26.908574+00:00"}
