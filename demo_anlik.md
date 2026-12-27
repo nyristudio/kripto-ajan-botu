@@ -1,10 +1,10 @@
-# Kripto demo hesabı — 27.12.2026 14:33
+# Kripto demo hesabı — 27.12.2026 14:35
 
-## 💰 200$ → -60.08$ (-260.08$, %-130.0)
+## 💰 200$ → -61.08$ (-261.08$, %-130.5)
 
-- **Bugün: -16.19$**
+- **Bugün: -17.18$**
 - Kapanan işlemler (899 adet; Binance'e göre 451 kârlı, 729 zararlı kapanış): **-261.88$** (komisyon dahil)
-- Açık pozisyonlar (14 adet, şu an kapatılsa): **+1.80$**
+- Açık pozisyonlar (14 adet, şu an kapatılsa): **+0.80$**
 - Kasa: -61.88$ · pozisyonlarda: 115.30$ · boş: 0.00$
 - Binance demo hesabındaki gerçek bakiye: 4,580.63 USDT · açık pozisyon 13
 
@@ -14,19 +14,19 @@ _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a gö
 ## Açık (demo hesapta)
 | Coin | Yön | Yatırılan | İşlem büyüklüğü | Giriş | K/Z |
 |---|---|---|---|---|---|
-| UNI | LONG 10x | 2.64$ | 25$ | 4.2313 | -0.57$ |
-| ETH | LONG 10x | 11.38$ | 113$ | 1588.59 | +0.20$ |
-| XRP | LONG 10x | 0.62$ | 6$ | 0.8064 | -0.01$ |
-| HYPE | SHORT 10x | 31.27$ | 312$ | 69.09 | -0.23$ |
-| SUI | LONG 10x | 4.23$ | 42$ | 0.5777 | -0.18$ |
-| ID | LONG 10x | 13.22$ | 128$ | 0.02049 | +1.94$ |
-| BTC | LONG 10x | 6.59$ | 65$ | 49621.6 | +0.19$ |
-| UNI | LONG 10x | 6.59$ | 66$ | 4.6865 | -0.57$ |
-| TRX | LONG 10x | 6.59$ | 66$ | 0.28724 | +0.05$ |
-| SAHARA | LONG 9x | 3.76$ | 33$ | 0.00447 | +0.45$ |
-| DOGE | LONG 10x | 17.75$ | 177$ | 0.04881 | -0.44$ |
-| TAO | LONG 10x | 6.68$ | 67$ | 184.86 | +0.19$ |
-| ENA | LONG 10x | 2.87$ | 29$ | 0.1297 | +0.13$ |
+| UNI | LONG 10x | 2.64$ | 25$ | 4.2313 | -0.63$ |
+| ETH | LONG 10x | 11.38$ | 113$ | 1588.59 | +0.08$ |
+| XRP | LONG 10x | 0.62$ | 6$ | 0.8064 | -0.02$ |
+| HYPE | SHORT 10x | 31.27$ | 312$ | 69.09 | +0.31$ |
+| SUI | LONG 10x | 4.23$ | 42$ | 0.5777 | -0.26$ |
+| ID | LONG 10x | 13.22$ | 128$ | 0.02049 | +1.25$ |
+| BTC | LONG 10x | 6.59$ | 65$ | 49621.6 | +0.13$ |
+| UNI | LONG 10x | 6.59$ | 66$ | 4.6865 | -0.63$ |
+| TRX | LONG 10x | 6.59$ | 66$ | 0.28724 | +0.04$ |
+| SAHARA | LONG 9x | 3.76$ | 33$ | 0.00447 | +0.48$ |
+| DOGE | LONG 10x | 17.75$ | 177$ | 0.04881 | -0.69$ |
+| TAO | LONG 10x | 6.68$ | 67$ | 184.86 | +0.01$ |
+| ENA | LONG 10x | 2.87$ | 29$ | 0.1297 | +0.04$ |
 | BIGTIME | LONG 10x | 1.11$ | 11$ | 0.00547 | +0.06$ |
 
 ## Son kapananlar
