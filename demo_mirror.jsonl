@@ -1805,3 +1805,4 @@
 {"type": "open", "id": "ETH/USDT-20261227073922", "symbol": "ETH/USDT", "action": "BUY", "qty": 0.071, "fill": 1588.59, "margin": 11.38, "lev": 10, "ts": "2026-12-27T07:39:34.964654+00:00"}
 {"type": "open", "id": "SUI/USDT-20261227073922", "symbol": "SUI/USDT", "action": "SELL", "qty": 224.1, "fill": 0.573913, "margin": 12.87, "lev": 10, "ts": "2026-12-27T07:39:36.339191+00:00"}
 {"type": "open", "id": "BIGTIME/USDT-20261227073922", "symbol": "BIGTIME/USDT", "action": "BUY", "qty": 24171.0, "fill": 0.00537, "margin": 13.25, "lev": 10, "ts": "2026-12-27T07:39:37.709126+00:00"}
+{"type": "close", "id": "SAHARA/USDT-20261227072304", "symbol": "SAHARA/USDT", "action": "BUY", "fill": 0.00422, "reason": "STOP", "pnl": -0.1147, "ts": "2026-12-27T07:50:37.843461+00:00"}
