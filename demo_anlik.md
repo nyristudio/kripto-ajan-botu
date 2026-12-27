@@ -1,12 +1,12 @@
-# Kripto demo hesabı — 27.12.2026 11:32
+# Kripto demo hesabı — 27.12.2026 11:35
 
-## 💰 200$ → -53.27$ (-253.27$, %-126.6)
+## 💰 200$ → -54.26$ (-254.26$, %-127.1)
 
-- **Bugün: -9.38$**
-- Kapanan işlemler (881 adet; Binance'e göre 447 kârlı, 709 zararlı kapanış): **-253.50$** (komisyon dahil)
-- Açık pozisyonlar (10 adet, şu an kapatılsa): **+0.22$**
-- Kasa: -53.50$ · pozisyonlarda: 88.43$ · boş: 0.00$
-- Binance demo hesabındaki gerçek bakiye: 4,589.01 USDT · açık pozisyon 9
+- **Bugün: -10.37$**
+- Kapanan işlemler (881 adet; Binance'e göre 447 kârlı, 709 zararlı kapanış): **-253.66$** (komisyon dahil)
+- Açık pozisyonlar (11 adet, şu an kapatılsa): **-0.61$**
+- Kasa: -53.66$ · pozisyonlarda: 119.70$ · boş: 0.00$
+- Binance demo hesabındaki gerçek bakiye: 4,588.85 USDT · açık pozisyon 10
 
 _Rakamlar Binance demo hesabının kendi kayıtlarından (gerçekleşen kâr/zarar, komisyon, fonlama) alınır._
 _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a göre küçültülür (×0.0435). İşlemler Binance demo hesabında gerçek emirle açılıp kapanır._
@@ -15,15 +15,16 @@ _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a gö
 | Coin | Yön | Yatırılan | İşlem büyüklüğü | Giriş | K/Z |
 |---|---|---|---|---|---|
 | UNI | LONG 10x | 2.64$ | 25$ | 4.2313 | +0.00$ |
-| ZEC | LONG 10x | 19.08$ | 190$ | 810.45 | +0.67$ |
-| BNB | LONG 10x | 16.39$ | 160$ | 470.916 | +0.03$ |
-| STRK | LONG 9x | 1.13$ | 10$ | 0.0643 | -0.01$ |
-| ETH | LONG 10x | 11.38$ | 113$ | 1588.59 | +0.58$ |
-| XRP | LONG 10x | 0.62$ | 6$ | 0.8064 | +0.01$ |
-| TAO | SHORT 10x | 9.23$ | 92$ | 183.539 | -0.56$ |
-| DOGE | SHORT 10x | 9.23$ | 92$ | 0.04897 | -0.08$ |
-| SAHARA | LONG 9x | 9.50$ | 82$ | 0.00442 | +0.23$ |
-| LTC | SHORT 10x | 9.23$ | 92$ | 41.8523 | -0.65$ |
+| ZEC | LONG 10x | 19.08$ | 190$ | 810.45 | +0.46$ |
+| BNB | LONG 10x | 16.39$ | 160$ | 470.916 | -0.12$ |
+| STRK | LONG 9x | 1.13$ | 10$ | 0.0643 | -0.05$ |
+| ETH | LONG 10x | 11.38$ | 113$ | 1588.59 | +0.43$ |
+| XRP | LONG 10x | 0.62$ | 6$ | 0.8064 | +0.00$ |
+| TAO | SHORT 10x | 9.23$ | 92$ | 183.539 | -0.52$ |
+| DOGE | SHORT 10x | 9.23$ | 92$ | 0.04897 | +0.07$ |
+| SAHARA | LONG 9x | 9.50$ | 82$ | 0.00442 | -0.19$ |
+| LTC | SHORT 10x | 9.23$ | 92$ | 41.8523 | -0.56$ |
+| HYPE | SHORT 10x | 31.27$ | 312$ | 69.09 | -0.14$ |
 
 ## Son kapananlar
 | Saat | Coin | Yön | Sebep | K/Z |

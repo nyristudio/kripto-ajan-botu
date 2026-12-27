@@ -1823,3 +1823,4 @@
 {"type": "open", "id": "LTC/USDT-20261227082600", "symbol": "LTC/USDT", "action": "SELL", "qty": 2.191, "fill": 41.85233, "margin": 9.23, "lev": 10, "ts": "2026-12-27T08:26:12.382469+00:00"}
 {"type": "close", "id": "HYPE/USDT-20261227042751", "symbol": "HYPE/USDT", "action": "SELL", "fill": 69.293, "reason": "SÜRE DOLDU (4s)", "pnl": -0.3938, "ts": "2026-12-27T08:28:29.115114+00:00"}
 {"type": "close", "id": "SUI/USDT-20261227073922", "symbol": "SUI/USDT", "action": "SELL", "fill": 0.5755, "reason": "STOP", "pnl": -0.4715, "ts": "2026-12-27T08:28:32.987845+00:00"}
+{"type": "open", "id": "HYPE/USDT-20261227083450", "symbol": "HYPE/USDT", "action": "SELL", "qty": 4.51, "fill": 69.09, "margin": 31.27, "lev": 10, "ts": "2026-12-27T08:34:56.976850+00:00"}
