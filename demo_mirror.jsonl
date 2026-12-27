@@ -1935,3 +1935,5 @@
 {"type": "open", "id": "ZEC/USDT-20261227185211", "symbol": "ZEC/USDT", "action": "BUY", "qty": 0.119, "fill": 827.26, "margin": 9.85, "lev": 10, "ts": "2026-12-27T18:52:21.169085+00:00"}
 {"type": "close", "id": "ZEC/USDT-20261227185211", "symbol": "ZEC/USDT", "action": "BUY", "fill": 821.02, "reason": "STOP", "pnl": -0.8309, "ts": "2026-12-27T20:16:55.955244+00:00"}
 {"type": "open", "id": "HOME/USDT-20261227201655", "symbol": "HOME/USDT", "action": "BUY", "qty": 9878.0, "fill": 0.00914, "margin": 9.02, "lev": 10, "ts": "2026-12-27T20:17:08.892413+00:00"}
+{"type": "close", "id": "TAO/USDT-20261227162612", "symbol": "TAO/USDT", "action": "BUY", "fill": 186.26, "reason": "SÜRE DOLDU (4s)", "pnl": -0.1583, "ts": "2026-12-27T20:30:43.332950+00:00"}
+{"type": "open", "id": "BNB/USDT-20261227203046", "symbol": "BNB/USDT", "action": "BUY", "qty": 0.07, "fill": 471.95, "margin": 3.74, "lev": 10, "ts": "2026-12-27T20:30:58.652379+00:00"}
