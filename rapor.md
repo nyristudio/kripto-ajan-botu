@@ -1,7 +1,7 @@
 # Sinyal Doğruluk Raporu
-Oluşturulma: 2026-12-27 08:50  |  Değerlendirme süresi: 4 saat
+Oluşturulma: 2026-12-27 09:17  |  Değerlendirme süresi: 4 saat
 Takip edilen coinler: BTC, ETH, SOL, ZEC, XRP, TAO, BNB, NEAR, STRK, DOGE, SUI, UNI, ENA, ID, SAHARA, HYPE, BIGTIME, LTC, ORCA, PEPE
-Toplam sinyal: 2471  |  Puanlanan: 2437  |  Bekleyen/açık: 34
+Toplam sinyal: 2473  |  Puanlanan: 2437  |  Bekleyen/açık: 36
 
 **Genel isabet: 974/2437 (%40)**
 
@@ -3851,5 +3851,7 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 27.12 08:36 | BIGTIME/USDT | BUY | 10x | 0.00583 | ONAYLANDI | YANLIŞ | -2.00% |
 | 27.12 08:45 | SOL/USDT | SELL | 10x | 60 | risk reddetti | BEKLİYOR | - |
 | 27.12 08:45 | UNI/USDT | BUY | 10x | 4.53 | yönetici iptal | BEKLİYOR | - |
+| 27.12 09:03 | ZEC/USDT | BUY | 10x | 807.8 | yönetici iptal | BEKLİYOR | - |
+| 27.12 09:13 | ID/USDT | BUY | 9x | 0.0214 | yönetici iptal | BEKLİYOR | - |
 
 _Not: Bir günlük sonuç istatistiksel olarak çok küçük bir örnektir; şansla da yüksek/düşük çıkabilir._
