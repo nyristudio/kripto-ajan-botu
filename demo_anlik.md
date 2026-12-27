@@ -1,10 +1,10 @@
-# Kripto demo hesabı — 27.12.2026 13:48
+# Kripto demo hesabı — 27.12.2026 13:50
 
-## 💰 200$ → -60.28$ (-260.28$, %-130.1)
+## 💰 200$ → -60.38$ (-260.38$, %-130.2)
 
-- **Bugün: -16.38$**
+- **Bugün: -16.48$**
 - Kapanan işlemler (896 adet; Binance'e göre 451 kârlı, 727 zararlı kapanış): **-260.48$** (komisyon dahil)
-- Açık pozisyonlar (14 adet, şu an kapatılsa): **+0.21$**
+- Açık pozisyonlar (14 adet, şu an kapatılsa): **+0.10$**
 - Kasa: -60.48$ · pozisyonlarda: 120.66$ · boş: 0.00$
 - Binance demo hesabındaki gerçek bakiye: 4,582.03 USDT · açık pozisyon 13
 
@@ -15,19 +15,19 @@ _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a gö
 | Coin | Yön | Yatırılan | İşlem büyüklüğü | Giriş | K/Z |
 |---|---|---|---|---|---|
 | UNI | LONG 10x | 2.64$ | 25$ | 4.2313 | -0.50$ |
-| STRK | LONG 9x | 1.13$ | 10$ | 0.0643 | -0.14$ |
-| ETH | LONG 10x | 11.38$ | 113$ | 1588.59 | +0.16$ |
+| STRK | LONG 9x | 1.13$ | 10$ | 0.0643 | -0.15$ |
+| ETH | LONG 10x | 11.38$ | 113$ | 1588.59 | +0.23$ |
 | XRP | LONG 10x | 0.62$ | 6$ | 0.8064 | -0.01$ |
-| TAO | SHORT 10x | 9.23$ | 92$ | 183.539 | -0.87$ |
-| HYPE | SHORT 10x | 31.27$ | 312$ | 69.09 | +0.11$ |
-| SUI | LONG 10x | 4.23$ | 42$ | 0.5777 | -0.15$ |
-| ID | LONG 10x | 13.22$ | 128$ | 0.02049 | +1.75$ |
-| BTC | LONG 10x | 6.59$ | 65$ | 49621.6 | +0.11$ |
+| TAO | SHORT 10x | 9.23$ | 92$ | 183.539 | -0.78$ |
+| HYPE | SHORT 10x | 31.27$ | 312$ | 69.09 | +0.00$ |
+| SUI | LONG 10x | 4.23$ | 42$ | 0.5777 | -0.16$ |
+| ID | LONG 10x | 13.22$ | 128$ | 0.02049 | +1.73$ |
+| BTC | LONG 10x | 6.59$ | 65$ | 49621.6 | +0.13$ |
 | UNI | LONG 10x | 6.59$ | 66$ | 4.6865 | -0.50$ |
-| ENA | LONG 10x | 5.66$ | 57$ | 0.1308 | +0.22$ |
-| TRX | LONG 10x | 6.59$ | 66$ | 0.28724 | +0.03$ |
-| SAHARA | LONG 9x | 3.76$ | 33$ | 0.00447 | -0.10$ |
-| DOGE | LONG 10x | 17.75$ | 177$ | 0.04881 | -0.40$ |
+| ENA | LONG 10x | 5.66$ | 57$ | 0.1308 | +0.09$ |
+| TRX | LONG 10x | 6.59$ | 66$ | 0.28724 | +0.02$ |
+| SAHARA | LONG 9x | 3.76$ | 33$ | 0.00447 | -0.12$ |
+| DOGE | LONG 10x | 17.75$ | 177$ | 0.04881 | -0.38$ |
 
 ## Son kapananlar
 | Saat | Coin | Yön | Sebep | K/Z |
