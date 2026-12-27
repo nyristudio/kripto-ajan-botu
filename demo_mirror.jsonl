@@ -1777,3 +1777,7 @@
 {"type": "open", "id": "HYPE/USDT-20261227042751", "symbol": "HYPE/USDT", "action": "SELL", "qty": 3.85, "fill": 69.26, "margin": 26.69, "lev": 10, "ts": "2026-12-27T04:27:58.269616+00:00"}
 {"type": "close", "id": "SUI/USDT-20261227004456", "symbol": "SUI/USDT", "action": "SELL", "fill": 0.5654, "reason": "SÜRE DOLDU (4s)", "pnl": 0.2066, "ts": "2026-12-27T04:53:31.246087+00:00"}
 {"type": "open", "id": "XRP/USDT-20261227045334", "symbol": "XRP/USDT", "action": "SELL", "qty": 136.8, "fill": 0.8017, "margin": 10.97, "lev": 10, "ts": "2026-12-27T04:53:41.440805+00:00"}
+{"type": "close", "id": "ORCA/USDT-20261227012851", "symbol": "ORCA/USDT", "action": "SELL", "fill": 1.026, "reason": "SÜRE DOLDU (4s)", "pnl": 1.3041, "ts": "2026-12-27T05:32:51.669031+00:00"}
+{"type": "close", "id": "STRK/USDT-20261227023946", "symbol": "STRK/USDT", "action": "BUY", "fill": 0.0628, "reason": "HEDEF", "pnl": 2.2655, "ts": "2026-12-27T05:32:53.969509+00:00"}
+{"type": "open", "id": "TAO/USDT-20261227053257", "symbol": "TAO/USDT", "action": "SELL", "qty": 0.442, "fill": 180.72, "margin": 8.01, "lev": 10, "ts": "2026-12-27T05:33:10.091129+00:00"}
+{"type": "open", "id": "ORCA/USDT-20261227053257", "symbol": "ORCA/USDT", "action": "SELL", "qty": 68.9, "fill": 1.025, "margin": 7.09, "lev": 10, "ts": "2026-12-27T05:33:11.165931+00:00"}
