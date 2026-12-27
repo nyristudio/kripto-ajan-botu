@@ -1912,3 +1912,5 @@
 {"type": "open", "id": "BNB/USDT-20261227145000", "symbol": "BNB/USDT", "action": "BUY", "qty": 0.2, "fill": 470.49, "margin": 9.7, "lev": 10, "ts": "2026-12-27T14:50:09.325825+00:00"}
 {"type": "close", "id": "TAO/USDT-20261227133808", "symbol": "TAO/USDT", "action": "BUY", "fill": 184.18, "reason": "STOP", "pnl": -1.5186, "ts": "2026-12-27T15:52:55.262124+00:00"}
 {"type": "open", "id": "HYPE/USDT-20261227155259", "symbol": "HYPE/USDT", "action": "BUY", "qty": 1.94, "fill": 69.551134, "margin": 13.51, "lev": 10, "ts": "2026-12-27T15:53:10.353998+00:00"}
+{"type": "close", "id": "UNI/USDT-20261227133808", "symbol": "UNI/USDT", "action": "BUY", "fill": 4.641, "reason": "HEDEF", "pnl": 0.6291, "ts": "2026-12-27T16:04:26.641397+00:00"}
+{"type": "open", "id": "UNI/USDT-20261227160429", "symbol": "UNI/USDT", "action": "BUY", "qty": 8.0, "fill": 4.646, "margin": 4.16, "lev": 10, "ts": "2026-12-27T16:04:40.157366+00:00"}
