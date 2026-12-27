@@ -1810,3 +1810,6 @@
 {"type": "close", "id": "SAHARA/USDT-20261227075310", "symbol": "SAHARA/USDT", "action": "BUY", "fill": 0.00427, "reason": "HEDEF", "pnl": 0.0531, "ts": "2026-12-27T08:00:16.852673+00:00"}
 {"type": "open", "id": "XRP/USDT-20261227080016", "symbol": "XRP/USDT", "action": "BUY", "qty": 7.6, "fill": 0.8064, "margin": 0.62, "lev": 10, "ts": "2026-12-27T08:00:25.914623+00:00"}
 {"type": "open", "id": "SAHARA/USDT-20261227080016", "symbol": "SAHARA/USDT", "action": "BUY", "qty": 1397.0, "fill": 0.00427, "margin": 0.62, "lev": 10, "ts": "2026-12-27T08:00:27.324582+00:00"}
+{"type": "close", "id": "SAHARA/USDT-20261227080016", "symbol": "SAHARA/USDT", "action": "BUY", "fill": 0.00431, "reason": "HEDEF", "pnl": 0.0499, "ts": "2026-12-27T08:02:47.135593+00:00"}
+{"type": "skip", "id": "SOL/USDT-20261227080247", "symbol": "SOL/USDT", "why": "işlem çok küçük (en az 5$ işlem büyüklüğü gerekiyor)", "ts": "2026-12-27T08:02:54.177764+00:00"}
+{"type": "skip", "id": "SAHARA/USDT-20261227080247", "symbol": "SAHARA/USDT", "why": "işlem çok küçük (en az 5$ işlem büyüklüğü gerekiyor)", "ts": "2026-12-27T08:02:54.403657+00:00"}
