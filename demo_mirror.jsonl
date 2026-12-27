@@ -1766,3 +1766,9 @@
 {"type": "close", "id": "BNB/USDT-20261227022023", "symbol": "BNB/USDT", "action": "SELL", "fill": 467.25, "reason": "STOP", "pnl": -0.3248, "ts": "2026-12-27T03:34:08.457255+00:00"}
 {"type": "close", "id": "SOL/USDT-20261227023946", "symbol": "SOL/USDT", "action": "SELL", "fill": 59.82, "reason": "STOP", "pnl": -0.3882, "ts": "2026-12-27T03:49:56.992034+00:00"}
 {"type": "close", "id": "ZEC/USDT-20261227012851", "symbol": "ZEC/USDT", "action": "SELL", "fill": 805.92, "reason": "STOP", "pnl": -0.9331, "ts": "2026-12-27T03:58:49.686862+00:00"}
+{"type": "close", "id": "ETH/USDT-20261227021904", "symbol": "ETH/USDT", "action": "SELL", "fill": 1580.41, "reason": "STOP", "pnl": -0.3244, "ts": "2026-12-27T04:13:50.819220+00:00"}
+{"type": "close", "id": "TAO/USDT-20261227024510", "symbol": "TAO/USDT", "action": "BUY", "fill": 180.34, "reason": "STOP", "pnl": -0.5311, "ts": "2026-12-27T04:13:53.380388+00:00"}
+{"type": "close", "id": "ID/USDT-20261227031744", "symbol": "ID/USDT", "action": "BUY", "fill": 0.02036, "reason": "STOP", "pnl": -1.9398, "ts": "2026-12-27T04:13:54.777353+00:00"}
+{"type": "close", "id": "HYPE/USDT-20261227032133", "symbol": "HYPE/USDT", "action": "SELL", "fill": 69.475, "reason": "STOP", "pnl": -0.1095, "ts": "2026-12-27T04:13:56.557807+00:00"}
+{"type": "close", "id": "ADA/USDT-20261227032133", "symbol": "ADA/USDT", "action": "SELL", "fill": 0.1266, "reason": "STOP", "pnl": -0.1448, "ts": "2026-12-27T04:13:57.961694+00:00"}
+{"type": "close", "id": "XRP/USDT-20261227032259", "symbol": "XRP/USDT", "action": "SELL", "fill": 0.8054, "reason": "STOP", "pnl": -0.2418, "ts": "2026-12-27T04:13:59.392047+00:00"}
