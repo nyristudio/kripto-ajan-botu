@@ -1916,3 +1916,7 @@
 {"type": "open", "id": "UNI/USDT-20261227160429", "symbol": "UNI/USDT", "action": "BUY", "qty": 8.0, "fill": 4.646, "margin": 4.16, "lev": 10, "ts": "2026-12-27T16:04:40.157366+00:00"}
 {"type": "close", "id": "UNI/USDT-20261227160429", "symbol": "UNI/USDT", "action": "BUY", "fill": 4.596, "reason": "STOP", "pnl": -0.4333, "ts": "2026-12-27T16:26:11.982244+00:00"}
 {"type": "open", "id": "TAO/USDT-20261227162612", "symbol": "TAO/USDT", "action": "BUY", "qty": 0.203, "fill": 186.85345, "margin": 3.81, "lev": 10, "ts": "2026-12-27T16:26:23.518780+00:00"}
+{"type": "close", "id": "STRK/USDT-20261227133808", "symbol": "STRK/USDT", "action": "BUY", "fill": 0.0611, "reason": "SÜRE DOLDU (4s)", "pnl": -0.1141, "ts": "2026-12-27T17:39:58.473755+00:00"}
+{"type": "close", "id": "LTC/USDT-20261227133808", "symbol": "LTC/USDT", "action": "BUY", "fill": 42.46, "reason": "SÜRE DOLDU (4s)", "pnl": -0.5479, "ts": "2026-12-27T17:40:00.392133+00:00"}
+{"type": "open", "id": "ENA/USDT-20261227174004", "symbol": "ENA/USDT", "action": "BUY", "qty": 1277.0, "fill": 0.1319, "margin": 16.77, "lev": 10, "ts": "2026-12-27T17:40:15.639397+00:00"}
+{"type": "open", "id": "SAHARA/USDT-20261227174004", "symbol": "SAHARA/USDT", "action": "BUY", "qty": 20587.0, "fill": 0.00441, "margin": 10.27, "lev": 9, "ts": "2026-12-27T17:40:16.943672+00:00"}
