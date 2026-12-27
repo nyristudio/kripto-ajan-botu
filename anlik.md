@@ -1,24 +1,24 @@
-# Anlık durum — 28.12.2026 00:05
+# Anlık durum — 28.12.2026 00:08
 
-## 💰 4,600$ → 2,343.80$ (-2256.20$)
+## 💰 4,600$ → 2,339.46$ (-2260.54$)
 
-- **Bugün: -114.44$** (hedef en az +200-300$, günlük zarar sınırı −0$)
-- Kapanan işlemler (1371 adet): **-2141.76$**
-- Açık pozisyonlar (4 adet, şu an kapatılsa): **-114.44$**
-- Kasa: 2,458.24$ · pozisyonlarda teminat: 1,668.95$ · boş: 789.29$
+- **Bugün: -118.79$** (hedef en az +200-300$, günlük zarar sınırı −0$)
+- Kapanan işlemler (1372 adet): **-2171.23$**
+- Açık pozisyonlar (3 adet, şu an kapatılsa): **-89.31$**
+- Kasa: 2,428.77$ · pozisyonlarda teminat: 1,404.88$ · boş: 1,023.89$
 
 ## Açık pozisyonlar
 Yatırılan: kasadan ayrılan para. İşlem büyüklüğü: yatırılan × kaldıraç.
 | Coin | Yön | Yatırılan (teminat) | İşlem büyüklüğü | Giriş saati | Giriş | Şu an | Stop | İlk hedef | K/Z |
 |---|---|---|---|---|---|---|---|---|---|
-| NEAR | LONG 10x | 264.07$ | 2,641$ | 23:42 | 2.229 | 2.208 | 2.20635 | 2.2743 | -27.52$ |
 | PUMP | LONG 10x | 633.04$ | 6,330$ | 23:43 | 0.003414 | 0.003389 | 0.00334572 | 0.00355056 | -52.69$ |
-| HOME | LONG 9x | 157.28$ | 1,416$ | 23:43 | 0.00936 | 0.00923 | 0.0091728 | 0.0097344 | -21.08$ |
-| HYPE | LONG 10x | 614.56$ | 6,146$ | 00:01 | 70.07 | 69.99 | 69.5739 | 71.0621 | -13.16$ |
+| HOME | LONG 9x | 157.28$ | 1,416$ | 23:43 | 0.00936 | 0.00922 | 0.0091728 | 0.0097344 | -22.59$ |
+| HYPE | LONG 10x | 614.56$ | 6,146$ | 00:01 | 70.07 | 69.98 | 69.5739 | 71.0621 | -14.04$ |
 
 ## Son kapanan işlemler
 | Çıkış saati | Coin | Yön | Yatırılan (teminat) | İşlem büyüklüğü | Sebep | Çıkış fiyatı | K/Z |
 |---|---|---|---|---|---|---|---|
+| 28.12 00:05 | NEAR | LONG 10x | 264.07$ | 2,641$ | STOP | 2.20635 | -29.47$ |
 | 27.12 23:49 | HYPE | LONG 10x | 332.31$ | 3,323$ | STOP | 69.8043 | -21.58$ |
 | 27.12 23:45 | ENA | LONG 10x | 385.82$ | 3,858$ | STOP | 0.12965 | -52.34$ |
 | 27.12 23:43 | BTC | LONG 20x | 368.57$ | 7,371$ | STOP | 49993.3 | -38.90$ |
@@ -28,7 +28,6 @@ Yatırılan: kasadan ayrılan para. İşlem büyüklüğü: yatırılan × kald�
 | 27.12 23:41 | HOME | LONG 10x | 207.44$ | 2,074$ | HEDEF | 0.0094952 | +80.90$ |
 | 27.12 23:27 | TAO | LONG 10x | 87.52$ | 875$ | SÜRE DOLDU (4s) | 186.3 | -2.28$ |
 | 27.12 23:15 | ZEC | LONG 10x | 226.62$ | 2,266$ | STOP | 818.618 | -27.40$ |
-| 27.12 21:51 | BNB | LONG 10x | 223.20$ | 2,232$ | SÜRE DOLDU (4s) | 471.8 | +4.89$ |
 
 Komitenin son tartışmaları: tartisma.md
 
