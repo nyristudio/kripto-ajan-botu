@@ -1,7 +1,7 @@
 # Sinyal Doğruluk Raporu
-Oluşturulma: 2026-12-27 08:11  |  Değerlendirme süresi: 4 saat
-Takip edilen coinler: BTC, ETH, SOL, ZEC, XRP, TAO, BNB, NEAR, DOGE, STRK, SUI, UNI, ENA, ID, SAHARA, HYPE, LTC, ORCA, PEPE, ADA
-Toplam sinyal: 2457  |  Puanlanan: 2434  |  Bekleyen/açık: 23
+Oluşturulma: 2026-12-27 08:20  |  Değerlendirme süresi: 4 saat
+Takip edilen coinler: BTC, ETH, SOL, ZEC, XRP, TAO, BNB, NEAR, STRK, DOGE, SUI, UNI, ENA, ID, SAHARA, HYPE, BIGTIME, LTC, ORCA, PEPE
+Toplam sinyal: 2460  |  Puanlanan: 2434  |  Bekleyen/açık: 26
 
 **Genel isabet: 972/2434 (%40)**
 
@@ -3833,5 +3833,8 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 27.12 07:39 | TAO/USDT | SELL | 10x | 181 | risk reddetti | BEKLİYOR | - |
 | 27.12 07:53 | XRP/USDT | SELL | 10x | 0.802 | ONAYLANDI | AÇIK | - |
 | 27.12 08:10 | UNI/USDT | BUY | 10x | 4.504 | yönetici iptal | BEKLİYOR | - |
+| 27.12 08:19 | TAO/USDT | SELL | 10x | 180.2 | risk reddetti | BEKLİYOR | - |
+| 27.12 08:19 | BNB/USDT | BUY | 10x | 467.6 | yönetici iptal | BEKLİYOR | - |
+| 27.12 08:19 | BIGTIME/USDT | BUY | 9x | 0.00576 | yönetici iptal | BEKLİYOR | - |
 
 _Not: Bir günlük sonuç istatistiksel olarak çok küçük bir örnektir; şansla da yüksek/düşük çıkabilir._
