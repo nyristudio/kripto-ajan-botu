@@ -1751,3 +1751,7 @@
 {"type": "close", "id": "TAO/USDT-20261226224340", "symbol": "TAO/USDT", "action": "BUY", "fill": 182.36, "reason": "SÜRE DOLDU (4s)", "pnl": -0.1444, "ts": "2026-12-27T02:44:59.161034+00:00"}
 {"type": "close", "id": "AT/USDT-20261226224340", "symbol": "AT/USDT", "action": "BUY", "fill": 0.0505, "reason": "SÜRE DOLDU (4s)", "pnl": -0.1692, "ts": "2026-12-27T02:45:00.920373+00:00"}
 {"type": "open", "id": "TAO/USDT-20261227024510", "symbol": "TAO/USDT", "action": "BUY", "qty": 0.223, "fill": 182.54, "margin": 4.08, "lev": 10, "ts": "2026-12-27T02:45:16.200343+00:00"}
+{"type": "close", "id": "HYPE/USDT-20261227023946", "symbol": "HYPE/USDT", "action": "SELL", "fill": 69.33, "reason": "STOP", "pnl": -0.5161, "ts": "2026-12-27T03:17:40.801851+00:00"}
+{"type": "close", "id": "ID/USDT-20261227023946", "symbol": "ID/USDT", "action": "BUY", "fill": 0.02088, "reason": "STOP", "pnl": -1.0404, "ts": "2026-12-27T03:17:42.650958+00:00"}
+{"type": "open", "id": "ID/USDT-20261227031744", "symbol": "ID/USDT", "action": "BUY", "qty": 3536.0, "fill": 0.02089, "margin": 7.46, "lev": 10, "ts": "2026-12-27T03:17:52.347465+00:00"}
+{"type": "open", "id": "SAHARA/USDT-20261227031744", "symbol": "SAHARA/USDT", "action": "BUY", "qty": 16769.0, "fill": 0.00438, "margin": 7.46, "lev": 10, "ts": "2026-12-27T03:17:53.594213+00:00"}
