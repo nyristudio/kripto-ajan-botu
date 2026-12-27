@@ -1875,3 +1875,7 @@
 {"type": "close", "id": "XRP/USDT-20261227080016", "symbol": "XRP/USDT", "action": "BUY", "fill": 0.8084, "reason": "SÜRE DOLDU (4s)", "pnl": 0.0097, "ts": "2026-12-27T12:01:45.087843+00:00"}
 {"type": "close", "id": "BIGTIME/USDT-20261227113038", "symbol": "BIGTIME/USDT", "action": "BUY", "fill": 0.00541, "reason": "STOP", "pnl": -0.129, "ts": "2026-12-27T12:01:51.551594+00:00"}
 {"type": "open", "id": "XRP/USDT-20261227120153", "symbol": "XRP/USDT", "action": "BUY", "qty": 68.8, "fill": 0.8086, "margin": 5.57, "lev": 10, "ts": "2026-12-27T12:02:01.782736+00:00"}
+{"type": "close", "id": "BTC/USDT-20261227115521", "symbol": "BTC/USDT", "action": "BUY", "fill": 49815.2, "reason": "STOP", "pnl": -0.4258, "ts": "2026-12-27T12:27:41.296304+00:00"}
+{"type": "close", "id": "SOL/USDT-20261227115521", "symbol": "SOL/USDT", "action": "BUY", "fill": 60.57, "reason": "STOP", "pnl": -0.0596, "ts": "2026-12-27T12:27:43.187410+00:00"}
+{"type": "close", "id": "XRP/USDT-20261227120153", "symbol": "XRP/USDT", "action": "BUY", "fill": 0.8045, "reason": "STOP", "pnl": -0.332, "ts": "2026-12-27T12:27:44.954541+00:00"}
+{"type": "open", "id": "ZEC/USDT-20261227122744", "symbol": "ZEC/USDT", "action": "BUY", "qty": 0.154, "fill": 806.79455, "margin": 12.36, "lev": 10, "ts": "2026-12-27T12:27:55.875116+00:00"}
