@@ -1781,3 +1781,4 @@
 {"type": "close", "id": "STRK/USDT-20261227023946", "symbol": "STRK/USDT", "action": "BUY", "fill": 0.0628, "reason": "HEDEF", "pnl": 2.2655, "ts": "2026-12-27T05:32:53.969509+00:00"}
 {"type": "open", "id": "TAO/USDT-20261227053257", "symbol": "TAO/USDT", "action": "SELL", "qty": 0.442, "fill": 180.72, "margin": 8.01, "lev": 10, "ts": "2026-12-27T05:33:10.091129+00:00"}
 {"type": "open", "id": "ORCA/USDT-20261227053257", "symbol": "ORCA/USDT", "action": "SELL", "qty": 68.9, "fill": 1.025, "margin": 7.09, "lev": 10, "ts": "2026-12-27T05:33:11.165931+00:00"}
+{"type": "open", "id": "BIGTIME/USDT-20261227053652", "symbol": "BIGTIME/USDT", "action": "BUY", "qty": 38050.0, "fill": 0.00555, "margin": 22.18, "lev": 10, "ts": "2026-12-27T05:37:02.265850+00:00"}
