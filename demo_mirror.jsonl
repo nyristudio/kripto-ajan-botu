@@ -1882,3 +1882,4 @@
 {"type": "close", "id": "BNB/USDT-20261227115009", "symbol": "BNB/USDT", "action": "BUY", "fill": 469.2, "reason": "STOP", "pnl": -0.1474, "ts": "2026-12-27T12:33:00.125010+00:00"}
 {"type": "open", "id": "SAHARA/USDT-20261227123416", "symbol": "SAHARA/USDT", "action": "BUY", "qty": 7935.0, "fill": 0.00446, "margin": 3.66, "lev": 10, "ts": "2026-12-27T12:34:26.324715+00:00"}
 {"type": "close", "id": "HYPE/USDT-20261227083450", "symbol": "HYPE/USDT", "action": "SELL", "fill": 68.977, "reason": "SÜRE DOLDU (4s)", "pnl": 0.1983, "ts": "2026-12-27T12:35:32.486591+00:00"}
+{"type": "skip", "id": "BTC/USDT-20261227123812", "symbol": "BTC/USDT", "why": "işlem çok küçük (en az 50$ işlem büyüklüğü gerekiyor)", "ts": "2026-12-27T12:38:20.554972+00:00"}

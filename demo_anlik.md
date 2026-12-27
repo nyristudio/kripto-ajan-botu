@@ -1,10 +1,10 @@
-# Kripto demo hesabı — 27.12.2026 15:37
+# Kripto demo hesabı — 27.12.2026 15:39
 
-## 💰 200$ → -61.60$ (-261.60$, %-130.8)
+## 💰 200$ → -62.06$ (-262.06$, %-131.0)
 
-- **Bugün: -17.70$**
+- **Bugün: -18.16$**
 - Kapanan işlemler (910 adet; Binance'e göre 456 kârlı, 736 zararlı kapanış): **-261.28$** (komisyon dahil)
-- Açık pozisyonlar (11 adet, şu an kapatılsa): **-0.32$**
+- Açık pozisyonlar (11 adet, şu an kapatılsa): **-0.78$**
 - Kasa: -61.28$ · pozisyonlarda: 84.14$ · boş: 0.00$
 - Binance demo hesabındaki gerçek bakiye: 4,581.23 USDT · açık pozisyon 10
 
@@ -14,17 +14,17 @@ _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a gö
 ## Açık (demo hesapta)
 | Coin | Yön | Yatırılan | İşlem büyüklüğü | Giriş | K/Z |
 |---|---|---|---|---|---|
-| UNI | LONG 10x | 2.64$ | 25$ | 4.2313 | +0.14$ |
-| SUI | LONG 10x | 4.23$ | 42$ | 0.5777 | -0.23$ |
-| ID | LONG 10x | 13.22$ | 128$ | 0.02049 | -0.38$ |
-| UNI | LONG 10x | 6.59$ | 66$ | 4.6865 | +0.14$ |
+| UNI | LONG 10x | 2.64$ | 25$ | 4.2313 | +0.11$ |
+| SUI | LONG 10x | 4.23$ | 42$ | 0.5777 | -0.24$ |
+| ID | LONG 10x | 13.22$ | 128$ | 0.02049 | -0.44$ |
+| UNI | LONG 10x | 6.59$ | 66$ | 4.6865 | +0.11$ |
 | TRX | LONG 10x | 6.59$ | 66$ | 0.28724 | +0.10$ |
-| DOGE | LONG 10x | 17.75$ | 177$ | 0.04881 | +0.07$ |
-| TAO | LONG 10x | 6.68$ | 67$ | 184.86 | +0.58$ |
-| ENA | LONG 10x | 2.87$ | 29$ | 0.1297 | +0.04$ |
+| DOGE | LONG 10x | 17.75$ | 177$ | 0.04881 | +0.00$ |
+| TAO | LONG 10x | 6.68$ | 67$ | 184.86 | +0.48$ |
+| ENA | LONG 10x | 2.87$ | 29$ | 0.1297 | +0.02$ |
 | ETH | LONG 10x | 7.55$ | 75$ | 1594.76 | -0.12$ |
 | ZEC | LONG 10x | 12.36$ | 124$ | 806.795 | -0.61$ |
-| SAHARA | LONG 10x | 3.66$ | 35$ | 0.00446 | +0.08$ |
+| SAHARA | LONG 10x | 3.66$ | 35$ | 0.00446 | -0.08$ |
 
 ## Son kapananlar
 | Saat | Coin | Yön | Sebep | K/Z |
@@ -45,4 +45,4 @@ _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a gö
 | 27.12 14:18 | TAO | SHORT | STOP | -0.80$ |
 | 27.12 13:39 | ZEC | LONG | STOP | -1.22$ |
 
-Demo'da açılamayanlar (son 5): BTC (işlem çok küçük (en az 50$ işlem büyüklüğü gerekiyor)); SOL (işlem çok küçük (en az 5$ işlem büyüklüğü gerekiyor)); SAHARA (işlem çok küçük (en az 5$ işlem büyüklüğü gerekiyor)); SAHARA (işlem çok küçük (en az 5$ işlem büyüklüğü gerekiyor)); ID (işlem çok küçük (en az 5$ işlem büyüklüğü gerekiyor))
+Demo'da açılamayanlar (son 5): SOL (işlem çok küçük (en az 5$ işlem büyüklüğü gerekiyor)); SAHARA (işlem çok küçük (en az 5$ işlem büyüklüğü gerekiyor)); SAHARA (işlem çok küçük (en az 5$ işlem büyüklüğü gerekiyor)); ID (işlem çok küçük (en az 5$ işlem büyüklüğü gerekiyor)); BTC (işlem çok küçük (en az 50$ işlem büyüklüğü gerekiyor))
