@@ -1,12 +1,12 @@
-# Kripto demo hesabı — 28.12.2026 02:25
+# Kripto demo hesabı — 28.12.2026 02:27
 
-## 💰 200$ → -79.40$ (-279.40$, %-139.7)
+## 💰 200$ → -79.47$ (-279.47$, %-139.7)
 
-- **Bugün: -10.88$**
-- Kapanan işlemler (951 adet; Binance'e göre 467 kârlı, 772 zararlı kapanış): **-278.27$** (komisyon dahil)
-- Açık pozisyonlar (4 adet, şu an kapatılsa): **-1.13$**
-- Kasa: -78.27$ · pozisyonlarda: 44.19$ · boş: 0.00$
-- Binance demo hesabındaki gerçek bakiye: 4,564.23 USDT · açık pozisyon 3
+- **Bugün: -10.94$**
+- Kapanan işlemler (952 adet; Binance'e göre 467 kârlı, 773 zararlı kapanış): **-281.70$** (komisyon dahil)
+- Açık pozisyonlar (5 adet, şu an kapatılsa): **+2.24$**
+- Kasa: -81.70$ · pozisyonlarda: 66.22$ · boş: 0.00$
+- Binance demo hesabındaki gerçek bakiye: 4,560.81 USDT · açık pozisyon 4
 
 _Rakamlar Binance demo hesabının kendi kayıtlarından (gerçekleşen kâr/zarar, komisyon, fonlama) alınır._
 _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a göre küçültülür (×0.0435). İşlemler Binance demo hesabında gerçek emirle açılıp kapanır._
@@ -16,12 +16,14 @@ _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a gö
 |---|---|---|---|---|---|
 | UNI | LONG 10x | 2.64$ | 25$ | 4.2313 | +0.00$ |
 | HOME | LONG 10x | 0.94$ | 9$ | 0.009226 | -0.11$ |
-| ZEC | LONG 10x | 17.73$ | 178$ | 804.22 | -0.98$ |
 | SOL | LONG 10x | 22.88$ | 228$ | 59.55 | -0.04$ |
+| ZEC | LONG 10x | 22.71$ | 226$ | 791.197 | +1.60$ |
+| NEAR | LONG 10x | 17.05$ | 169$ | 2.173 | +0.78$ |
 
 ## Son kapananlar
 | Saat | Coin | Yön | Sebep | K/Z |
 |---|---|---|---|---|
+| 28.12 02:26 | ZEC | LONG | STOP | -3.36$ |
 | 28.12 02:16 | SOL | LONG | STOP | -1.18$ |
 | 28.12 02:16 | ETH | LONG | STOP | -0.89$ |
 | 28.12 01:36 | ENA | LONG | STOP | -1.61$ |
@@ -36,6 +38,5 @@ _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a gö
 | 27.12 23:43 | BTC | LONG | STOP | -0.62$ |
 | 27.12 23:42 | HOME | LONG | HEDEF | +3.48$ |
 | 27.12 23:30 | TAO | LONG | SÜRE DOLDU (4s) | -0.16$ |
-| 27.12 23:16 | ZEC | LONG | STOP | -0.83$ |
 
 Demo'da açılamayanlar (son 5): ID (işlem çok küçük (en az 5$ işlem büyüklüğü gerekiyor)); BTC (işlem çok küçük (en az 50$ işlem büyüklüğü gerekiyor)); DYM (Binance demo 400: {"code":-4005,"msg":"Quantity greater than max quantity."}); PUMP (bu coin demo vadelide yok); BNB (işlem çok küçük (en az 5$ işlem büyüklüğü gerekiyor))
