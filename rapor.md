@@ -1,7 +1,7 @@
 # Sinyal Doğruluk Raporu
-Oluşturulma: 2026-12-27 21:55  |  Değerlendirme süresi: 4 saat
-Takip edilen coinler: BTC, ETH, SOL, ZEC, XRP, BNB, TAO, STRK, NEAR, UNI, ENA, DOGE, SAHARA, BIGTIME, LTC, PUMP, PEPE, HYPE, ADA, TRX
-Toplam sinyal: 2628  |  Puanlanan: 2580  |  Bekleyen/açık: 46
+Oluşturulma: 2026-12-27 22:06  |  Değerlendirme süresi: 4 saat
+Takip edilen coinler: BTC, ETH, SOL, ZEC, XRP, BNB, TAO, NEAR, STRK, UNI, ENA, DOGE, PUMP, SAHARA, LTC, BIGTIME, HYPE, PEPE, ADA, HOME
+Toplam sinyal: 2633  |  Puanlanan: 2580  |  Bekleyen/açık: 51
 
 **Genel isabet: 1033/2580 (%40)**
 
@@ -4086,5 +4086,10 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 27.12 21:47 | SAHARA/USDT | SELL | 9x | 0.00446 | yönetici iptal | BEKLİYOR | - |
 | 27.12 21:52 | ZEC/USDT | BUY | 10x | 827.8 | ONAYLANDI | AÇIK | - |
 | 27.12 21:52 | BNB/USDT | BUY | 10x | 472.2 | risk reddetti | BEKLİYOR | - |
+| 27.12 22:05 | BNB/USDT | BUY | 10x | 471.7 | risk reddetti | BEKLİYOR | - |
+| 27.12 22:05 | PUMP/USDT | BUY | 9x | 0.003445 | risk reddetti | BEKLİYOR | - |
+| 27.12 22:05 | SAHARA/USDT | SELL | 10x | 0.00445 | yönetici iptal | BEKLİYOR | - |
+| 27.12 22:05 | LTC/USDT | BUY | 10x | 42.68 | risk reddetti | BEKLİYOR | - |
+| 27.12 22:05 | HOME/USDT | BUY | 9x | 0.00924 | risk reddetti | BEKLİYOR | - |
 
 _Not: Bir günlük sonuç istatistiksel olarak çok küçük bir örnektir; şansla da yüksek/düşük çıkabilir._
