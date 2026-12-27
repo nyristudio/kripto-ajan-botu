@@ -1,14 +1,14 @@
 # Sinyal Doğruluk Raporu
-Oluşturulma: 2026-12-27 19:49  |  Değerlendirme süresi: 4 saat
+Oluşturulma: 2026-12-27 20:20  |  Değerlendirme süresi: 4 saat
 Takip edilen coinler: BTC, ETH, SOL, ZEC, XRP, TAO, BNB, STRK, NEAR, UNI, DOGE, ENA, SAHARA, BIGTIME, LTC, PEPE, HYPE, ADA, DYM, TRX
-Toplam sinyal: 2602  |  Puanlanan: 2551  |  Bekleyen/açık: 50
+Toplam sinyal: 2605  |  Puanlanan: 2553  |  Bekleyen/açık: 51
 
-**Genel isabet: 1017/2551 (%40)**
+**Genel isabet: 1018/2553 (%40)**
 
 ## Sinyal türüne göre
 | Tür | Doğru | Yanlış | İsabet |
 |---|---|---|---|
-| BUY | 549 | 728 | %43 |
+| BUY | 550 | 729 | %43 |
 | SELL | 468 | 806 | %37 |
 
 ## Ekip filtresi işe yaradı mı?
@@ -16,11 +16,11 @@ Trader'ın AL/SAT önerileri hangi aşamada kaldı ve sonradan doğru mu çıkt�
 | Aşama | Doğru | Yanlış | İsabet |
 |---|---|---|---|
 | ONAYLANDI | 544 | 809 | %40 |
-| risk reddetti | 241 | 321 | %43 |
+| risk reddetti | 242 | 322 | %43 |
 | kırmızı takım veto | 19 | 16 | %54 |
 | yönetici iptal | 213 | 388 | %35 |
 
-Engellenen 1198 sinyalin 725 tanesi gerçekten yanlış çıktı. Yani filtreler bu sinyallerin bu kadarında haklıydı.
+Engellenen 1200 sinyalin 726 tanesi gerçekten yanlış çıktı. Yani filtreler bu sinyallerin bu kadarında haklıydı.
 
 ## Coin bazında
 | Coin | Doğru | Yanlış | İsabet |
@@ -37,7 +37,7 @@ Engellenen 1198 sinyalin 725 tanesi gerçekten yanlış çıktı. Yani filtreler
 | DIA/USDT | 9 | 19 | %32 |
 | DODO/USDT | 0 | 1 | %0 |
 | DOGE/USDT | 50 | 75 | %40 |
-| DYM/USDT | 0 | 1 | %0 |
+| DYM/USDT | 1 | 1 | %50 |
 | EDEN/USDT | 15 | 20 | %43 |
 | ENA/USDT | 49 | 89 | %36 |
 | ETH/USDT | 64 | 70 | %48 |
@@ -49,7 +49,7 @@ Engellenen 1198 sinyalin 725 tanesi gerçekten yanlış çıktı. Yani filtreler
 | INIT/USDT | 46 | 93 | %33 |
 | LINK/USDT | 9 | 8 | %53 |
 | LISTA/USDT | 5 | 13 | %28 |
-| LTC/USDT | 26 | 50 | %34 |
+| LTC/USDT | 26 | 51 | %34 |
 | ME/USDT | 1 | 1 | %50 |
 | MIRA/USDT | 1 | 5 | %17 |
 | MMT/USDT | 26 | 39 | %40 |
@@ -75,7 +75,7 @@ Her sinyal, sanal 4600$ hesabın `size_pct` kadarı teminat olarak kullanılıp 
 | Aşama | İşlem | Kârlı | Toplam K/Z ($) |
 |---|---|---|---|
 | ONAYLANDI | 1353 | 525 | -2059.46 |
-| risk reddetti | 562 | 234 | +5284.64 |
+| risk reddetti | 564 | 235 | +5464.44 |
 | kırmızı takım veto | 35 | 18 | +86.48 |
 | yönetici iptal | 601 | 207 | -16549.61 |
 
@@ -3994,9 +3994,9 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 27.12 15:38 | BTC/USDT | BUY | 20x | 49823.7 | ONAYLANDI | YANLIŞ | -0.49% |
 | 27.12 15:38 | SOL/USDT | BUY | 10x | 60.42 | risk reddetti | YANLIŞ | +0.36% |
 | 27.12 15:45 | BIGTIME/USDT | SELL | 9x | 0.00538 | yönetici iptal | DOĞRU | -8.18% |
-| 27.12 15:58 | LTC/USDT | BUY | 10x | 42.77 | risk reddetti | BEKLİYOR | - |
+| 27.12 15:58 | LTC/USDT | BUY | 10x | 42.77 | risk reddetti | YANLIŞ | -0.61% |
 | 27.12 16:03 | SOL/USDT | BUY | 10x | 60.51 | ONAYLANDI | YANLIŞ | -0.45% |
-| 27.12 16:07 | DYM/USDT | BUY | 10x | 0.00961 | risk reddetti | BEKLİYOR | - |
+| 27.12 16:07 | DYM/USDT | BUY | 10x | 0.00961 | risk reddetti | DOĞRU | -8.64% |
 | 27.12 16:24 | NEAR/USDT | SELL | 10x | 2.227 | yönetici iptal | BEKLİYOR | - |
 | 27.12 16:24 | LTC/USDT | BUY | 10x | 42.82 | ONAYLANDI | YANLIŞ | -0.51% |
 | 27.12 16:24 | PNUT/USDT | SELL | 10x | 0.0082 | yönetici iptal | BEKLİYOR | - |
@@ -4052,5 +4052,8 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 27.12 19:49 | SAHARA/USDT | BUY | 10x | 0.00447 | risk reddetti | BEKLİYOR | - |
 | 27.12 19:49 | ADA/USDT | SELL | 10x | 0.1257 | yönetici iptal | BEKLİYOR | - |
 | 27.12 19:49 | DYM/USDT | BUY | 9x | 0.00889 | risk reddetti | BEKLİYOR | - |
+| 27.12 20:01 | BIGTIME/USDT | SELL | 10x | 0.00494 | yönetici iptal | BEKLİYOR | - |
+| 27.12 20:10 | TRX/USDT | BUY | 10x | 0.2868 | risk reddetti | BEKLİYOR | - |
+| 27.12 20:15 | UNI/USDT | SELL | 10x | 4.58 | yönetici iptal | BEKLİYOR | - |
 
 _Not: Bir günlük sonuç istatistiksel olarak çok küçük bir örnektir; şansla da yüksek/düşük çıkabilir._
