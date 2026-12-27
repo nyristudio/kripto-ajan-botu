@@ -1814,3 +1814,5 @@
 {"type": "skip", "id": "SOL/USDT-20261227080247", "symbol": "SOL/USDT", "why": "işlem çok küçük (en az 5$ işlem büyüklüğü gerekiyor)", "ts": "2026-12-27T08:02:54.177764+00:00"}
 {"type": "skip", "id": "SAHARA/USDT-20261227080247", "symbol": "SAHARA/USDT", "why": "işlem çok küçük (en az 5$ işlem büyüklüğü gerekiyor)", "ts": "2026-12-27T08:02:54.403657+00:00"}
 {"type": "skip", "id": "SAHARA/USDT-20261227080621", "symbol": "SAHARA/USDT", "why": "işlem çok küçük (en az 5$ işlem büyüklüğü gerekiyor)", "ts": "2026-12-27T08:06:27.929635+00:00"}
+{"type": "skip", "id": "ID/USDT-20261227082055", "symbol": "ID/USDT", "why": "işlem çok küçük (en az 5$ işlem büyüklüğü gerekiyor)", "ts": "2026-12-27T08:21:03.821972+00:00"}
+{"type": "close", "id": "BIGTIME/USDT-20261227073922", "symbol": "BIGTIME/USDT", "action": "BUY", "fill": 0.00547, "reason": "HEDEF", "pnl": 2.2861, "ts": "2026-12-27T08:22:11.971080+00:00"}
