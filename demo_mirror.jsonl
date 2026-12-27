@@ -1904,3 +1904,5 @@
 {"type": "skip", "id": "DYM/USDT-20261227134220", "symbol": "DYM/USDT", "why": "Binance demo 400: {\"code\":-4005,\"msg\":\"Quantity greater than max quantity.\"}", "ts": "2026-12-27T13:42:33.024533+00:00"}
 {"type": "close", "id": "TRX/USDT-20261227100933", "symbol": "TRX/USDT", "action": "BUY", "fill": 0.28711, "reason": "SÜRE DOLDU (4s)", "pnl": -0.09, "ts": "2026-12-27T14:10:44.402885+00:00"}
 {"type": "open", "id": "BTC/USDT-20261227141206", "symbol": "BTC/USDT", "action": "BUY", "qty": 0.0026, "fill": 49807.6, "margin": 6.55, "lev": 20, "ts": "2026-12-27T14:12:18.264751+00:00"}
+{"type": "close", "id": "SAHARA/USDT-20261227133808", "symbol": "SAHARA/USDT", "action": "BUY", "fill": 0.00483, "reason": "HEDEF", "pnl": 5.0816, "ts": "2026-12-27T14:18:34.709985+00:00"}
+{"type": "open", "id": "SAHARA/USDT-20261227141836", "symbol": "SAHARA/USDT", "action": "BUY", "qty": 33485.0, "fill": 0.00485, "margin": 18.79, "lev": 9, "ts": "2026-12-27T14:18:48.843603+00:00"}
