@@ -1,10 +1,10 @@
-# Kripto demo hesabı — 27.12.2026 16:04
+# Kripto demo hesabı — 27.12.2026 16:07
 
-## 💰 200$ → -60.23$ (-260.23$, %-130.1)
+## 💰 200$ → -60.02$ (-260.02$, %-130.0)
 
-- **Bugün: -16.33$**
+- **Bugün: -16.12$**
 - Kapanan işlemler (911 adet; Binance'e göre 457 kârlı, 736 zararlı kapanış): **-259.57$** (komisyon dahil)
-- Açık pozisyonlar (11 adet, şu an kapatılsa): **-0.66$**
+- Açık pozisyonlar (11 adet, şu an kapatılsa): **-0.45$**
 - Kasa: -59.57$ · pozisyonlarda: 85.14$ · boş: 0.00$
 - Binance demo hesabındaki gerçek bakiye: 4,582.94 USDT · açık pozisyon 10
 
@@ -14,17 +14,17 @@ _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a gö
 ## Açık (demo hesapta)
 | Coin | Yön | Yatırılan | İşlem büyüklüğü | Giriş | K/Z |
 |---|---|---|---|---|---|
-| UNI | LONG 10x | 2.64$ | 25$ | 4.2313 | -0.43$ |
-| SUI | LONG 10x | 4.23$ | 42$ | 0.5777 | -0.09$ |
-| ID | LONG 10x | 13.22$ | 128$ | 0.02049 | -0.63$ |
-| UNI | LONG 10x | 6.59$ | 66$ | 4.6865 | -0.43$ |
+| UNI | LONG 10x | 2.64$ | 25$ | 4.2313 | -0.40$ |
+| SUI | LONG 10x | 4.23$ | 42$ | 0.5777 | -0.07$ |
+| ID | LONG 10x | 13.22$ | 128$ | 0.02049 | -0.81$ |
+| UNI | LONG 10x | 6.59$ | 66$ | 4.6865 | -0.40$ |
 | TRX | LONG 10x | 6.59$ | 66$ | 0.28724 | +0.09$ |
-| DOGE | LONG 10x | 17.75$ | 177$ | 0.04881 | -0.24$ |
-| TAO | LONG 10x | 6.68$ | 67$ | 184.86 | +0.81$ |
-| ENA | LONG 10x | 2.87$ | 29$ | 0.1297 | +0.09$ |
-| ETH | LONG 10x | 7.55$ | 75$ | 1594.76 | -0.11$ |
-| ZEC | LONG 10x | 12.36$ | 124$ | 806.795 | -0.15$ |
-| SOL | LONG 10x | 4.66$ | 46$ | 60.58 | -0.01$ |
+| DOGE | LONG 10x | 17.75$ | 177$ | 0.04881 | -0.14$ |
+| TAO | LONG 10x | 6.68$ | 67$ | 184.86 | +0.89$ |
+| ENA | LONG 10x | 2.87$ | 29$ | 0.1297 | +0.13$ |
+| ETH | LONG 10x | 7.55$ | 75$ | 1594.76 | -0.05$ |
+| ZEC | LONG 10x | 12.36$ | 124$ | 806.795 | -0.09$ |
+| SOL | LONG 10x | 4.66$ | 46$ | 60.58 | +0.00$ |
 
 ## Son kapananlar
 | Saat | Coin | Yön | Sebep | K/Z |
