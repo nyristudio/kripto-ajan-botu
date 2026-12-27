@@ -1800,3 +1800,8 @@
 {"type": "close", "id": "ENA/USDT-20261227032133", "symbol": "ENA/USDT", "action": "SELL", "fill": 0.128, "reason": "SÜRE DOLDU (4s)", "pnl": -0.0224, "ts": "2026-12-27T07:23:01.627966+00:00"}
 {"type": "open", "id": "STRK/USDT-20261227072304", "symbol": "STRK/USDT", "action": "BUY", "qty": 157.4, "fill": 0.0643, "margin": 1.13, "lev": 9, "ts": "2026-12-27T07:23:16.156057+00:00"}
 {"type": "open", "id": "SAHARA/USDT-20261227072304", "symbol": "SAHARA/USDT", "action": "BUY", "qty": 2593.0, "fill": 0.00426, "margin": 1.13, "lev": 10, "ts": "2026-12-27T07:23:17.359453+00:00"}
+{"type": "close", "id": "ETH/USDT-20261227071226", "symbol": "ETH/USDT", "action": "BUY", "fill": 1584.92275, "reason": "HEDEF", "pnl": -0.4419, "ts": "2026-12-27T07:39:17.746352+00:00"}
+{"type": "close", "id": "SUI/USDT-20261227071226", "symbol": "SUI/USDT", "action": "SELL", "fill": 0.5742971, "reason": "STOP", "pnl": -1.8147, "ts": "2026-12-27T07:39:20.598466+00:00"}
+{"type": "open", "id": "ETH/USDT-20261227073922", "symbol": "ETH/USDT", "action": "BUY", "qty": 0.071, "fill": 1588.59, "margin": 11.38, "lev": 10, "ts": "2026-12-27T07:39:34.964654+00:00"}
+{"type": "open", "id": "SUI/USDT-20261227073922", "symbol": "SUI/USDT", "action": "SELL", "qty": 224.1, "fill": 0.573913, "margin": 12.87, "lev": 10, "ts": "2026-12-27T07:39:36.339191+00:00"}
+{"type": "open", "id": "BIGTIME/USDT-20261227073922", "symbol": "BIGTIME/USDT", "action": "BUY", "qty": 24171.0, "fill": 0.00537, "margin": 13.25, "lev": 10, "ts": "2026-12-27T07:39:37.709126+00:00"}
