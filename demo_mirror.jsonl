@@ -1922,3 +1922,6 @@
 {"type": "open", "id": "SAHARA/USDT-20261227174004", "symbol": "SAHARA/USDT", "action": "BUY", "qty": 20587.0, "fill": 0.00441, "margin": 10.27, "lev": 9, "ts": "2026-12-27T17:40:16.943672+00:00"}
 {"type": "close", "id": "HYPE/USDT-20261227155259", "symbol": "HYPE/USDT", "action": "BUY", "fill": 70.176, "reason": "HEDEF", "pnl": 1.0767, "ts": "2026-12-27T18:09:29.618434+00:00"}
 {"type": "open", "id": "HYPE/USDT-20261227180930", "symbol": "HYPE/USDT", "action": "BUY", "qty": 2.05, "fill": 70.3459122, "margin": 14.45, "lev": 10, "ts": "2026-12-27T18:09:39.578963+00:00"}
+{"type": "close", "id": "SAHARA/USDT-20261227174004", "symbol": "SAHARA/USDT", "action": "BUY", "fill": 0.00436, "reason": "STOP", "pnl": -1.1196, "ts": "2026-12-27T18:11:59.961832+00:00"}
+{"type": "close", "id": "BTC/USDT-20261227141206", "symbol": "BTC/USDT", "action": "BUY", "fill": 50133.6, "reason": "SÜRE DOLDU (4s)", "pnl": 0.7307, "ts": "2026-12-27T18:13:10.882553+00:00"}
+{"type": "open", "id": "BTC/USDT-20261227181313", "symbol": "BTC/USDT", "action": "BUY", "qty": 0.0063, "fill": 50145.4, "margin": 16.02, "lev": 20, "ts": "2026-12-27T18:13:22.720990+00:00"}
