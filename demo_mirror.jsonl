@@ -1723,3 +1723,4 @@
 {"type": "open", "id": "UNI/USDT-20261227004456", "symbol": "UNI/USDT", "action": "BUY", "qty": 25.0, "fill": 4.51, "margin": 11.39, "lev": 10, "ts": "2026-12-27T00:45:06.788365+00:00"}
 {"type": "open", "id": "SUI/USDT-20261227004456", "symbol": "SUI/USDT", "action": "SELL", "qty": 189.5, "fill": 0.567, "margin": 10.76, "lev": 10, "ts": "2026-12-27T00:45:08.017898+00:00"}
 {"type": "open", "id": "MOVE/USDT-20261227004456", "symbol": "MOVE/USDT", "action": "SELL", "qty": 21995.0, "fill": 0.00437, "margin": 10.76, "lev": 9, "ts": "2026-12-27T00:45:09.135448+00:00"}
+{"type": "close", "id": "UNI/USDT-20261227004456", "symbol": "UNI/USDT", "action": "BUY", "fill": 4.473, "reason": "STOP", "pnl": -1.0261, "ts": "2026-12-27T01:06:12.363173+00:00"}
