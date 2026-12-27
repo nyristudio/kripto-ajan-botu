@@ -1,12 +1,12 @@
-# Kripto demo hesabı — 27.12.2026 18:59
+# Kripto demo hesabı — 27.12.2026 19:02
 
-## 💰 200$ → -66.42$ (-266.42$, %-133.2)
+## 💰 200$ → -66.22$ (-266.22$, %-133.1)
 
-- **Bugün: -22.52$**
-- Kapanan işlemler (925 adet; Binance'e göre 459 kârlı, 748 zararlı kapanış): **-267.72$** (komisyon dahil)
-- Açık pozisyonlar (9 adet, şu an kapatılsa): **+1.29$**
-- Kasa: -67.72$ · pozisyonlarda: 79.74$ · boş: 0.00$
-- Binance demo hesabındaki gerçek bakiye: 4,574.79 USDT · açık pozisyon 8
+- **Bugün: -22.32$**
+- Kapanan işlemler (925 adet; Binance'e göre 459 kârlı, 748 zararlı kapanış): **-267.77$** (komisyon dahil)
+- Açık pozisyonlar (9 adet, şu an kapatılsa): **+1.55$**
+- Kasa: -67.77$ · pozisyonlarda: 79.74$ · boş: 0.00$
+- Binance demo hesabındaki gerçek bakiye: 4,574.71 USDT · açık pozisyon 8
 
 _Rakamlar Binance demo hesabının kendi kayıtlarından (gerçekleşen kâr/zarar, komisyon, fonlama) alınır._
 _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a göre küçültülür (×0.0435). İşlemler Binance demo hesabında gerçek emirle açılıp kapanır._
@@ -14,15 +14,15 @@ _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a gö
 ## Açık (demo hesapta)
 | Coin | Yön | Yatırılan | İşlem büyüklüğü | Giriş | K/Z |
 |---|---|---|---|---|---|
-| UNI | LONG 10x | 2.64$ | 25$ | 4.2313 | +0.68$ |
+| UNI | LONG 10x | 2.64$ | 25$ | 4.2313 | +0.66$ |
 | STRK | LONG 9x | 12.68$ | 114$ | 0.0611 | -0.56$ |
-| UNI | LONG 10x | 3.60$ | 32$ | 4.547 | +0.68$ |
-| LTC | LONG 10x | 14.76$ | 147$ | 42.58 | +0.48$ |
-| BTC | LONG 20x | 6.55$ | 129$ | 49807.6 | +0.26$ |
-| ETH | LONG 10x | 8.43$ | 83$ | 1596.11 | +0.10$ |
-| SOL | LONG 10x | 7.87$ | 79$ | 60.47 | +0.32$ |
-| BNB | LONG 10x | 9.70$ | 94$ | 470.49 | -0.08$ |
-| HYPE | LONG 10x | 13.51$ | 135$ | 69.5511 | +0.09$ |
+| UNI | LONG 10x | 3.60$ | 32$ | 4.547 | +0.66$ |
+| LTC | LONG 10x | 14.76$ | 147$ | 42.58 | +0.50$ |
+| BTC | LONG 20x | 6.55$ | 129$ | 49807.6 | +0.35$ |
+| ETH | LONG 10x | 8.43$ | 83$ | 1596.11 | +0.18$ |
+| SOL | LONG 10x | 7.87$ | 79$ | 60.47 | +0.34$ |
+| BNB | LONG 10x | 9.70$ | 94$ | 470.49 | -0.06$ |
+| HYPE | LONG 10x | 13.51$ | 135$ | 69.5511 | +0.14$ |
 
 ## Son kapananlar
 | Saat | Coin | Yön | Sebep | K/Z |
