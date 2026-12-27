@@ -1853,3 +1853,5 @@
 {"type": "open", "id": "TRX/USDT-20261227100933", "symbol": "TRX/USDT", "action": "BUY", "qty": 229.0, "fill": 0.28724, "margin": 6.59, "lev": 10, "ts": "2026-12-27T10:09:45.061738+00:00"}
 {"type": "close", "id": "SAHARA/USDT-20261227095714", "symbol": "SAHARA/USDT", "action": "BUY", "fill": 0.00451, "reason": "HEDEF", "pnl": 1.0147, "ts": "2026-12-27T10:16:57.150399+00:00"}
 {"type": "open", "id": "SAHARA/USDT-20261227101659", "symbol": "SAHARA/USDT", "action": "BUY", "qty": 8914.0, "fill": 0.00453, "margin": 4.64, "lev": 9, "ts": "2026-12-27T10:17:05.404399+00:00"}
+{"type": "close", "id": "SAHARA/USDT-20261227101659", "symbol": "SAHARA/USDT", "action": "BUY", "fill": 0.00446, "reason": "STOP", "pnl": -0.664, "ts": "2026-12-27T10:20:40.392568+00:00"}
+{"type": "open", "id": "SAHARA/USDT-20261227102040", "symbol": "SAHARA/USDT", "action": "BUY", "qty": 7355.0, "fill": 0.00447, "margin": 3.76, "lev": 9, "ts": "2026-12-27T10:20:46.519264+00:00"}
