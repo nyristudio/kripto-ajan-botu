@@ -1879,3 +1879,5 @@
 {"type": "close", "id": "SOL/USDT-20261227115521", "symbol": "SOL/USDT", "action": "BUY", "fill": 60.57, "reason": "STOP", "pnl": -0.0596, "ts": "2026-12-27T12:27:43.187410+00:00"}
 {"type": "close", "id": "XRP/USDT-20261227120153", "symbol": "XRP/USDT", "action": "BUY", "fill": 0.8045, "reason": "STOP", "pnl": -0.332, "ts": "2026-12-27T12:27:44.954541+00:00"}
 {"type": "open", "id": "ZEC/USDT-20261227122744", "symbol": "ZEC/USDT", "action": "BUY", "qty": 0.154, "fill": 806.79455, "margin": 12.36, "lev": 10, "ts": "2026-12-27T12:27:55.875116+00:00"}
+{"type": "close", "id": "BNB/USDT-20261227115009", "symbol": "BNB/USDT", "action": "BUY", "fill": 469.2, "reason": "STOP", "pnl": -0.1474, "ts": "2026-12-27T12:33:00.125010+00:00"}
+{"type": "open", "id": "SAHARA/USDT-20261227123416", "symbol": "SAHARA/USDT", "action": "BUY", "qty": 7935.0, "fill": 0.00446, "margin": 3.66, "lev": 10, "ts": "2026-12-27T12:34:26.324715+00:00"}
