@@ -1,7 +1,7 @@
 # Sinyal Doğruluk Raporu
-Oluşturulma: 2026-12-27 04:42  |  Değerlendirme süresi: 4 saat
-Takip edilen coinler: BTC, ETH, SOL, ZEC, XRP, BNB, TAO, NEAR, DOGE, STRK, UNI, SUI, ENA, HYPE, MOVE, ORCA, ADA, AT, ME, LTC
-Toplam sinyal: 2421  |  Puanlanan: 2403  |  Bekleyen/açık: 18
+Oluşturulma: 2026-12-27 04:56  |  Değerlendirme süresi: 4 saat
+Takip edilen coinler: BTC, ETH, SOL, ZEC, XRP, BNB, TAO, NEAR, DOGE, UNI, SUI, STRK, ENA, HYPE, ID, ADA, MOVE, LTC, ORCA, ME
+Toplam sinyal: 2422  |  Puanlanan: 2403  |  Bekleyen/açık: 19
 
 **Genel isabet: 964/2403 (%40)**
 
@@ -1347,6 +1347,7 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 27.12 03:44 | MOVE/USDT | SHORT (SAT) | 9x | 0.004401 | 0.00448902 | 0.00422496 | açık | - | - | - |
 | 27.12 04:28 | ZEC/USDT | SHORT (SAT) | 10x | 801.8 | 807.564 | 790.271 | açık | - | - | - |
 | 27.12 04:28 | ORCA/USDT | SHORT (SAT) | 10x | 1.041 | 1.05645 | 1.0101 | açık | - | - | - |
+| 27.12 04:55 | NEAR/USDT | LONG (AL) | 10x | 2.243 | 2.22815 | 2.2727 | açık | - | - | - |
 
 ## Tüm sinyaller
 | Zaman | Coin | Sinyal | Kaldıraç | Fiyat | Aşama | Sonuç | Süre sonu hareket |
@@ -3772,5 +3773,6 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 27.12 03:44 | MOVE/USDT | SELL | 9x | 0.004401 | ONAYLANDI | AÇIK | - |
 | 27.12 04:28 | ZEC/USDT | SELL | 10x | 801.8 | ONAYLANDI | AÇIK | - |
 | 27.12 04:28 | ORCA/USDT | SELL | 10x | 1.041 | ONAYLANDI | AÇIK | - |
+| 27.12 04:55 | NEAR/USDT | BUY | 10x | 2.243 | ONAYLANDI | AÇIK | - |
 
 _Not: Bir günlük sonuç istatistiksel olarak çok küçük bir örnektir; şansla da yüksek/düşük çıkabilir._
