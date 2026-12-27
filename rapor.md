@@ -1,7 +1,7 @@
 # Sinyal Doğruluk Raporu
-Oluşturulma: 2026-12-27 18:31  |  Değerlendirme süresi: 4 saat
-Takip edilen coinler: BTC, ETH, SOL, ZEC, XRP, TAO, BNB, STRK, UNI, NEAR, DOGE, ENA, SAHARA, BIGTIME, LTC, DYM, PEPE, HYPE, SUI, TRX
-Toplam sinyal: 2581  |  Puanlanan: 2541  |  Bekleyen/açık: 40
+Oluşturulma: 2026-12-27 18:40  |  Değerlendirme süresi: 4 saat
+Takip edilen coinler: BTC, ETH, SOL, ZEC, XRP, TAO, BNB, STRK, NEAR, UNI, DOGE, ENA, SAHARA, BIGTIME, LTC, PEPE, DYM, HYPE, TRX, SUI
+Toplam sinyal: 2585  |  Puanlanan: 2541  |  Bekleyen/açık: 44
 
 **Genel isabet: 1014/2541 (%40)**
 
@@ -4028,5 +4028,9 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 27.12 18:14 | HYPE/USDT | BUY | 10x | 69.52 | risk reddetti | BEKLİYOR | - |
 | 27.12 18:16 | XRP/USDT | SELL | 10x | 0.803 | yönetici iptal | BEKLİYOR | - |
 | 27.12 18:29 | XRP/USDT | BUY | 10x | 0.8053 | risk reddetti | BEKLİYOR | - |
+| 27.12 18:40 | XRP/USDT | SELL | 10x | 0.8039 | yönetici iptal | BEKLİYOR | - |
+| 27.12 18:40 | NEAR/USDT | SELL | 10x | 2.196 | yönetici iptal | BEKLİYOR | - |
+| 27.12 18:40 | DOGE/USDT | SELL | 10x | 0.0486 | yönetici iptal | BEKLİYOR | - |
+| 27.12 18:40 | HYPE/USDT | BUY | 10x | 69.67 | risk reddetti | BEKLİYOR | - |
 
 _Not: Bir günlük sonuç istatistiksel olarak çok küçük bir örnektir; şansla da yüksek/düşük çıkabilir._
