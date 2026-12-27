@@ -1762,3 +1762,4 @@
 {"type": "close", "id": "XRP/USDT-20261227024118", "symbol": "XRP/USDT", "action": "SELL", "fill": 0.8012, "reason": "STOP", "pnl": -0.3802, "ts": "2026-12-27T03:22:55.735345+00:00"}
 {"type": "open", "id": "XRP/USDT-20261227032259", "symbol": "XRP/USDT", "action": "SELL", "qty": 47.2, "fill": 0.801, "margin": 3.78, "lev": 10, "ts": "2026-12-27T03:23:03.734072+00:00"}
 {"type": "open", "id": "DOGE/USDT-20261227032259", "symbol": "DOGE/USDT", "action": "SELL", "qty": 738.0, "fill": 0.04845, "margin": 3.58, "lev": 10, "ts": "2026-12-27T03:23:04.912942+00:00"}
+{"type": "close", "id": "SAHARA/USDT-20261227031744", "symbol": "SAHARA/USDT", "action": "BUY", "fill": 0.00434, "reason": "STOP", "pnl": -0.7439, "ts": "2026-12-27T03:30:24.800655+00:00"}
