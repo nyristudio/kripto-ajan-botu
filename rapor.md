@@ -1,26 +1,26 @@
 # Sinyal Doğruluk Raporu
-Oluşturulma: 2026-12-28 00:58  |  Değerlendirme süresi: 4 saat
+Oluşturulma: 2026-12-28 01:24  |  Değerlendirme süresi: 4 saat
 Takip edilen coinler: BTC, ETH, SOL, ZEC, XRP, BNB, NEAR, STRK, ENA, TAO, UNI, DOGE, PUMP, HOME, SAHARA, HYPE, BIGTIME, LTC, PEPE, ADA
-Toplam sinyal: 2672  |  Puanlanan: 2618  |  Bekleyen/açık: 52
+Toplam sinyal: 2674  |  Puanlanan: 2626  |  Bekleyen/açık: 46
 
-**Genel isabet: 1041/2618 (%40)**
+**Genel isabet: 1044/2626 (%40)**
 
 ## Sinyal türüne göre
 | Tür | Doğru | Yanlış | İsabet |
 |---|---|---|---|
-| BUY | 572 | 754 | %43 |
-| SELL | 469 | 823 | %36 |
+| BUY | 572 | 758 | %43 |
+| SELL | 472 | 824 | %36 |
 
 ## Ekip filtresi işe yaradı mı?
 Trader'ın AL/SAT önerileri hangi aşamada kaldı ve sonradan doğru mu çıktı:
 | Aşama | Doğru | Yanlış | İsabet |
 |---|---|---|---|
 | ONAYLANDI | 551 | 822 | %40 |
-| risk reddetti | 257 | 334 | %43 |
+| risk reddetti | 257 | 338 | %43 |
 | kırmızı takım veto | 19 | 16 | %54 |
-| yönetici iptal | 214 | 405 | %35 |
+| yönetici iptal | 217 | 406 | %35 |
 
-Engellenen 1245 sinyalin 755 tanesi gerçekten yanlış çıktı. Yani filtreler bu sinyallerin bu kadarında haklıydı.
+Engellenen 1253 sinyalin 760 tanesi gerçekten yanlış çıktı. Yani filtreler bu sinyallerin bu kadarında haklıydı.
 
 ## Coin bazında
 | Coin | Doğru | Yanlış | İsabet |
@@ -36,7 +36,7 @@ Engellenen 1245 sinyalin 755 tanesi gerçekten yanlış çıktı. Yani filtreler
 | CATI/USDT | 12 | 16 | %43 |
 | DIA/USDT | 9 | 19 | %32 |
 | DODO/USDT | 0 | 1 | %0 |
-| DOGE/USDT | 51 | 79 | %39 |
+| DOGE/USDT | 52 | 79 | %40 |
 | DYM/USDT | 1 | 5 | %17 |
 | EDEN/USDT | 15 | 20 | %43 |
 | ENA/USDT | 51 | 92 | %36 |
@@ -49,7 +49,7 @@ Engellenen 1245 sinyalin 755 tanesi gerçekten yanlış çıktı. Yani filtreler
 | INIT/USDT | 46 | 93 | %33 |
 | LINK/USDT | 9 | 8 | %53 |
 | LISTA/USDT | 5 | 13 | %28 |
-| LTC/USDT | 26 | 53 | %33 |
+| LTC/USDT | 26 | 54 | %32 |
 | ME/USDT | 1 | 1 | %50 |
 | MIRA/USDT | 1 | 5 | %17 |
 | MMT/USDT | 26 | 39 | %40 |
@@ -57,27 +57,28 @@ Engellenen 1245 sinyalin 755 tanesi gerçekten yanlış çıktı. Yani filtreler
 | NEAR/USDT | 44 | 74 | %37 |
 | ONDO/USDT | 18 | 20 | %47 |
 | ORCA/USDT | 1 | 3 | %25 |
+| PUMP/USDT | 1 | 0 | %100 |
 | RESOLV/USDT | 5 | 8 | %38 |
 | SAHARA/USDT | 11 | 14 | %44 |
-| SOL/USDT | 50 | 60 | %45 |
+| SOL/USDT | 50 | 61 | %45 |
 | STRK/USDT | 48 | 81 | %37 |
 | SUI/USDT | 46 | 66 | %41 |
 | SUPER/USDT | 1 | 0 | %100 |
 | TAO/USDT | 8 | 13 | %38 |
-| TRX/USDT | 26 | 62 | %30 |
-| UNI/USDT | 52 | 69 | %43 |
+| TRX/USDT | 27 | 63 | %30 |
+| UNI/USDT | 52 | 70 | %43 |
 | WLD/USDT | 44 | 41 | %52 |
 | XRP/USDT | 58 | 61 | %49 |
-| ZEC/USDT | 49 | 70 | %41 |
+| ZEC/USDT | 49 | 71 | %41 |
 
 ## Kaldıraçlı sanal sonuç (gerçek işlem yok)
 Her sinyal, sanal 4600$ hesabın `size_pct` kadarı teminat olarak kullanılıp önerilen kaldıraçla açılmış gibi hesaplanır. Komisyon dahil, fonlama ücreti hariç. Fiyatlar spot piyasadan alınır.
 | Aşama | İşlem | Kârlı | Toplam K/Z ($) |
 |---|---|---|---|
 | ONAYLANDI | 1373 | 531 | -2200.82 |
-| risk reddetti | 591 | 249 | +5272.07 |
+| risk reddetti | 595 | 249 | +5073.09 |
 | kırmızı takım veto | 35 | 18 | +86.48 |
-| yönetici iptal | 619 | 208 | -18892.61 |
+| yönetici iptal | 623 | 210 | -18586.48 |
 
 **Sadece onaylanan sinyaller uygulansaydı: 4600$ → 2399.18$ (-47.8%)**
 En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 10x → -319.43$
@@ -4077,17 +4078,17 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 27.12 20:40 | SAHARA/USDT | BUY | 9x | 0.00449 | ONAYLANDI | YANLIŞ | -2.00% |
 | 27.12 20:45 | ZEC/USDT | BUY | 10x | 813.8 | risk reddetti | DOĞRU | -1.33% |
 | 27.12 20:45 | LTC/USDT | BUY | 10x | 42.51 | risk reddetti | YANLIŞ | -0.99% |
-| 27.12 20:58 | ZEC/USDT | BUY | 10x | 822.9 | risk reddetti | BEKLİYOR | - |
-| 27.12 20:58 | UNI/USDT | SELL | 10x | 4.599 | yönetici iptal | BEKLİYOR | - |
-| 27.12 20:58 | PUMP/USDT | SELL | 9x | 0.00345 | yönetici iptal | BEKLİYOR | - |
-| 27.12 20:58 | TRX/USDT | BUY | 10x | 0.2867 | risk reddetti | BEKLİYOR | - |
+| 27.12 20:58 | ZEC/USDT | BUY | 10x | 822.9 | risk reddetti | YANLIŞ | -2.42% |
+| 27.12 20:58 | UNI/USDT | SELL | 10x | 4.599 | yönetici iptal | YANLIŞ | -0.61% |
+| 27.12 20:58 | PUMP/USDT | SELL | 9x | 0.00345 | yönetici iptal | DOĞRU | -2.35% |
+| 27.12 20:58 | TRX/USDT | BUY | 10x | 0.2867 | risk reddetti | YANLIŞ | -0.03% |
 | 27.12 21:09 | HYPE/USDT | BUY | 10x | 70.19 | ONAYLANDI | YANLIŞ | -0.55% |
-| 27.12 21:12 | TRX/USDT | SELL | 10x | 0.2868 | yönetici iptal | BEKLİYOR | - |
+| 27.12 21:12 | TRX/USDT | SELL | 10x | 0.2868 | yönetici iptal | DOĞRU | -0.07% |
 | 27.12 21:13 | BTC/USDT | BUY | 20x | 50208 | ONAYLANDI | YANLIŞ | -0.43% |
-| 27.12 21:14 | LTC/USDT | BUY | 10x | 42.69 | risk reddetti | BEKLİYOR | - |
+| 27.12 21:14 | LTC/USDT | BUY | 10x | 42.69 | risk reddetti | YANLIŞ | -1.10% |
 | 27.12 21:16 | ZEC/USDT | BUY | 10x | 828.2 | ONAYLANDI | YANLIŞ | -0.95% |
-| 27.12 21:18 | DOGE/USDT | SELL | 10x | 0.04922 | yönetici iptal | BEKLİYOR | - |
-| 27.12 21:24 | SOL/USDT | BUY | 10x | 61.13 | risk reddetti | BEKLİYOR | - |
+| 27.12 21:18 | DOGE/USDT | SELL | 10x | 0.04922 | yönetici iptal | DOĞRU | -1.71% |
+| 27.12 21:24 | SOL/USDT | BUY | 10x | 61.13 | risk reddetti | YANLIŞ | -1.47% |
 | 27.12 21:39 | ETH/USDT | BUY | 10x | 1606.09 | ONAYLANDI | YANLIŞ | -0.49% |
 | 27.12 21:39 | BIGTIME/USDT | SELL | 10x | 0.00499 | yönetici iptal | BEKLİYOR | - |
 | 27.12 21:41 | STRK/USDT | SELL | 10x | 0.06129 | yönetici iptal | BEKLİYOR | - |
@@ -4139,5 +4140,7 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 28.12 00:45 | TAO/USDT | BUY | 10x | 183.4 | risk reddetti | BEKLİYOR | - |
 | 28.12 00:45 | DOGE/USDT | BUY | 10x | 0.04838 | risk reddetti | BEKLİYOR | - |
 | 28.12 00:50 | ADA/USDT | SELL | 10x | 0.1252 | yönetici iptal | BEKLİYOR | - |
+| 28.12 01:13 | BIGTIME/USDT | SELL | 9x | 0.00508 | yönetici iptal | BEKLİYOR | - |
+| 28.12 01:15 | TAO/USDT | SELL | 10x | 183.9 | yönetici iptal | BEKLİYOR | - |
 
 _Not: Bir günlük sonuç istatistiksel olarak çok küçük bir örnektir; şansla da yüksek/düşük çıkabilir._
