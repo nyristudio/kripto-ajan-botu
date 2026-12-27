@@ -1772,3 +1772,4 @@
 {"type": "close", "id": "HYPE/USDT-20261227032133", "symbol": "HYPE/USDT", "action": "SELL", "fill": 69.475, "reason": "STOP", "pnl": -0.1095, "ts": "2026-12-27T04:13:56.557807+00:00"}
 {"type": "close", "id": "ADA/USDT-20261227032133", "symbol": "ADA/USDT", "action": "SELL", "fill": 0.1266, "reason": "STOP", "pnl": -0.1448, "ts": "2026-12-27T04:13:57.961694+00:00"}
 {"type": "close", "id": "XRP/USDT-20261227032259", "symbol": "XRP/USDT", "action": "SELL", "fill": 0.8054, "reason": "STOP", "pnl": -0.2418, "ts": "2026-12-27T04:13:59.392047+00:00"}
+{"type": "close", "id": "ME/USDT-20261227001838", "symbol": "ME/USDT", "action": "SELL", "fill": 0.0302, "reason": "SÜRE DOLDU (4s)", "pnl": 0.7829, "ts": "2026-12-27T04:23:00.568206+00:00"}
