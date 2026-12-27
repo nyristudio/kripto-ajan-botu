@@ -1797,3 +1797,6 @@
 {"type": "open", "id": "BNB/USDT-20261227071226", "symbol": "BNB/USDT", "action": "BUY", "qty": 0.34, "fill": 470.91588, "margin": 16.39, "lev": 10, "ts": "2026-12-27T07:12:43.635938+00:00"}
 {"type": "open", "id": "SUI/USDT-20261227071226", "symbol": "SUI/USDT", "action": "SELL", "qty": 323.4, "fill": 0.5692, "margin": 18.55, "lev": 10, "ts": "2026-12-27T07:12:44.867549+00:00"}
 {"type": "open", "id": "UNI/USDT-20261227071226", "symbol": "UNI/USDT", "action": "BUY", "qty": 35.0, "fill": 4.586, "margin": 16.39, "lev": 10, "ts": "2026-12-27T07:12:46.059737+00:00"}
+{"type": "close", "id": "ENA/USDT-20261227032133", "symbol": "ENA/USDT", "action": "SELL", "fill": 0.128, "reason": "SÜRE DOLDU (4s)", "pnl": -0.0224, "ts": "2026-12-27T07:23:01.627966+00:00"}
+{"type": "open", "id": "STRK/USDT-20261227072304", "symbol": "STRK/USDT", "action": "BUY", "qty": 157.4, "fill": 0.0643, "margin": 1.13, "lev": 9, "ts": "2026-12-27T07:23:16.156057+00:00"}
+{"type": "open", "id": "SAHARA/USDT-20261227072304", "symbol": "SAHARA/USDT", "action": "BUY", "qty": 2593.0, "fill": 0.00426, "margin": 1.13, "lev": 10, "ts": "2026-12-27T07:23:17.359453+00:00"}
