@@ -1821,3 +1821,5 @@
 {"type": "open", "id": "DOGE/USDT-20261227082600", "symbol": "DOGE/USDT", "action": "SELL", "qty": 1884.0, "fill": 0.04897, "margin": 9.23, "lev": 10, "ts": "2026-12-27T08:26:09.621711+00:00"}
 {"type": "open", "id": "SAHARA/USDT-20261227082600", "symbol": "SAHARA/USDT", "action": "BUY", "qty": 18630.0, "fill": 0.00442, "margin": 9.5, "lev": 9, "ts": "2026-12-27T08:26:11.080580+00:00"}
 {"type": "open", "id": "LTC/USDT-20261227082600", "symbol": "LTC/USDT", "action": "SELL", "qty": 2.191, "fill": 41.85233, "margin": 9.23, "lev": 10, "ts": "2026-12-27T08:26:12.382469+00:00"}
+{"type": "close", "id": "HYPE/USDT-20261227042751", "symbol": "HYPE/USDT", "action": "SELL", "fill": 69.293, "reason": "SÜRE DOLDU (4s)", "pnl": -0.3938, "ts": "2026-12-27T08:28:29.115114+00:00"}
+{"type": "close", "id": "SUI/USDT-20261227073922", "symbol": "SUI/USDT", "action": "SELL", "fill": 0.5755, "reason": "STOP", "pnl": -0.4715, "ts": "2026-12-27T08:28:32.987845+00:00"}
