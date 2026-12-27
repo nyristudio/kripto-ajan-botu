@@ -1748,3 +1748,6 @@
 {"type": "open", "id": "LTC/USDT-20261227023946", "symbol": "LTC/USDT", "action": "BUY", "qty": 1.936, "fill": 41.75, "margin": 8.09, "lev": 10, "ts": "2026-12-27T02:40:01.975885+00:00"}
 {"type": "close", "id": "XRP/USDT-20261226233804", "symbol": "XRP/USDT", "action": "SELL", "fill": 0.7976, "reason": "HEDEF", "pnl": 0.4906, "ts": "2026-12-27T02:41:11.471807+00:00"}
 {"type": "open", "id": "XRP/USDT-20261227024118", "symbol": "XRP/USDT", "action": "SELL", "qty": 97.0, "fill": 0.798, "margin": 7.75, "lev": 10, "ts": "2026-12-27T02:41:24.398022+00:00"}
+{"type": "close", "id": "TAO/USDT-20261226224340", "symbol": "TAO/USDT", "action": "BUY", "fill": 182.36, "reason": "SÜRE DOLDU (4s)", "pnl": -0.1444, "ts": "2026-12-27T02:44:59.161034+00:00"}
+{"type": "close", "id": "AT/USDT-20261226224340", "symbol": "AT/USDT", "action": "BUY", "fill": 0.0505, "reason": "SÜRE DOLDU (4s)", "pnl": -0.1692, "ts": "2026-12-27T02:45:00.920373+00:00"}
+{"type": "open", "id": "TAO/USDT-20261227024510", "symbol": "TAO/USDT", "action": "BUY", "qty": 0.223, "fill": 182.54, "margin": 4.08, "lev": 10, "ts": "2026-12-27T02:45:16.200343+00:00"}
