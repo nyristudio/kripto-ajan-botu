@@ -1,10 +1,10 @@
-# Kripto demo hesabı — 27.12.2026 16:54
+# Kripto demo hesabı — 27.12.2026 17:09
 
-## 💰 200$ → -66.31$ (-266.31$, %-133.2)
+## 💰 200$ → -65.43$ (-265.43$, %-132.7)
 
-- **Bugün: -22.41$**
+- **Bugün: -21.53$**
 - Kapanan işlemler (921 adet; Binance'e göre 458 kârlı, 745 zararlı kapanış): **-268.97$** (komisyon dahil)
-- Açık pozisyonlar (7 adet, şu an kapatılsa): **+2.67$**
+- Açık pozisyonlar (7 adet, şu an kapatılsa): **+3.55$**
 - Kasa: -68.97$ · pozisyonlarda: 69.79$ · boş: 0.00$
 - Binance demo hesabındaki gerçek bakiye: 4,573.53 USDT · açık pozisyon 6
 
@@ -14,13 +14,13 @@ _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a gö
 ## Açık (demo hesapta)
 | Coin | Yön | Yatırılan | İşlem büyüklüğü | Giriş | K/Z |
 |---|---|---|---|---|---|
-| UNI | LONG 10x | 2.64$ | 25$ | 4.2313 | +0.17$ |
-| TRX | LONG 10x | 6.59$ | 66$ | 0.28724 | +0.04$ |
-| TAO | LONG 10x | 14.76$ | 147$ | 185.91 | +0.97$ |
-| STRK | LONG 9x | 12.68$ | 114$ | 0.0611 | +0.22$ |
-| UNI | LONG 10x | 3.60$ | 32$ | 4.547 | +0.17$ |
-| SAHARA | LONG 10x | 14.76$ | 143$ | 0.00466 | +1.14$ |
-| LTC | LONG 10x | 14.76$ | 147$ | 42.58 | +0.14$ |
+| UNI | LONG 10x | 2.64$ | 25$ | 4.2313 | +0.36$ |
+| TRX | LONG 10x | 6.59$ | 66$ | 0.28724 | -0.03$ |
+| TAO | LONG 10x | 14.76$ | 147$ | 185.91 | +1.00$ |
+| STRK | LONG 9x | 12.68$ | 114$ | 0.0611 | +0.19$ |
+| UNI | LONG 10x | 3.60$ | 32$ | 4.547 | +0.36$ |
+| SAHARA | LONG 10x | 14.76$ | 143$ | 0.00466 | +1.58$ |
+| LTC | LONG 10x | 14.76$ | 147$ | 42.58 | +0.45$ |
 
 ## Son kapananlar
 | Saat | Coin | Yön | Sebep | K/Z |
