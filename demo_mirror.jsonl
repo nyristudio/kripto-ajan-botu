@@ -1816,3 +1816,8 @@
 {"type": "skip", "id": "SAHARA/USDT-20261227080621", "symbol": "SAHARA/USDT", "why": "işlem çok küçük (en az 5$ işlem büyüklüğü gerekiyor)", "ts": "2026-12-27T08:06:27.929635+00:00"}
 {"type": "skip", "id": "ID/USDT-20261227082055", "symbol": "ID/USDT", "why": "işlem çok küçük (en az 5$ işlem büyüklüğü gerekiyor)", "ts": "2026-12-27T08:21:03.821972+00:00"}
 {"type": "close", "id": "BIGTIME/USDT-20261227073922", "symbol": "BIGTIME/USDT", "action": "BUY", "fill": 0.00547, "reason": "HEDEF", "pnl": 2.2861, "ts": "2026-12-27T08:22:11.971080+00:00"}
+{"type": "close", "id": "UNI/USDT-20261227071226", "symbol": "UNI/USDT", "action": "BUY", "fill": 4.638, "reason": "HEDEF", "pnl": 1.6748, "ts": "2026-12-27T08:25:57.197865+00:00"}
+{"type": "open", "id": "TAO/USDT-20261227082600", "symbol": "TAO/USDT", "action": "SELL", "qty": 0.501, "fill": 183.53892, "margin": 9.23, "lev": 10, "ts": "2026-12-27T08:26:08.306654+00:00"}
+{"type": "open", "id": "DOGE/USDT-20261227082600", "symbol": "DOGE/USDT", "action": "SELL", "qty": 1884.0, "fill": 0.04897, "margin": 9.23, "lev": 10, "ts": "2026-12-27T08:26:09.621711+00:00"}
+{"type": "open", "id": "SAHARA/USDT-20261227082600", "symbol": "SAHARA/USDT", "action": "BUY", "qty": 18630.0, "fill": 0.00442, "margin": 9.5, "lev": 9, "ts": "2026-12-27T08:26:11.080580+00:00"}
+{"type": "open", "id": "LTC/USDT-20261227082600", "symbol": "LTC/USDT", "action": "SELL", "qty": 2.191, "fill": 41.85233, "margin": 9.23, "lev": 10, "ts": "2026-12-27T08:26:12.382469+00:00"}
