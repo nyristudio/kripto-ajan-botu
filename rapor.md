@@ -1,7 +1,7 @@
 # Sinyal Doğruluk Raporu
-Oluşturulma: 2026-12-27 02:38  |  Değerlendirme süresi: 4 saat
+Oluşturulma: 2026-12-27 03:08  |  Değerlendirme süresi: 4 saat
 Takip edilen coinler: BTC, ETH, SOL, ZEC, XRP, BNB, TAO, NEAR, DOGE, STRK, SUI, UNI, HYPE, ENA, ADA, AT, MOVE, ME, ORCA, LTC
-Toplam sinyal: 2410  |  Puanlanan: 2392  |  Bekleyen/açık: 18
+Toplam sinyal: 2412  |  Puanlanan: 2392  |  Bekleyen/açık: 20
 
 **Genel isabet: 959/2392 (%40)**
 
@@ -3752,5 +3752,7 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 27.12 02:38 | XRP/USDT | SELL | 10x | 0.8047 | ONAYLANDI | AÇIK | - |
 | 27.12 02:38 | UNI/USDT | BUY | 10x | 4.559 | ONAYLANDI | AÇIK | - |
 | 27.12 02:38 | LTC/USDT | BUY | 10x | 42.15 | ONAYLANDI | AÇIK | - |
+| 27.12 02:48 | ENA/USDT | BUY | 10x | 0.1298 | risk reddetti | BEKLİYOR | - |
+| 27.12 02:55 | ORCA/USDT | BUY | 10x | 1.071 | risk reddetti | BEKLİYOR | - |
 
 _Not: Bir günlük sonuç istatistiksel olarak çok küçük bir örnektir; şansla da yüksek/düşük çıkabilir._
