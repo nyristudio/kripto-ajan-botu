@@ -1728,3 +1728,4 @@
 {"type": "open", "id": "ZEC/USDT-20261227012851", "symbol": "ZEC/USDT", "action": "SELL", "qty": 0.154, "fill": 800.58383, "margin": 12.38, "lev": 10, "ts": "2026-12-27T01:28:59.108208+00:00"}
 {"type": "open", "id": "ORCA/USDT-20261227012851", "symbol": "ORCA/USDT", "action": "SELL", "qty": 118.9, "fill": 1.038, "margin": 12.38, "lev": 10, "ts": "2026-12-27T01:29:00.355743+00:00"}
 {"type": "close", "id": "HYPE/USDT-20261226213432", "symbol": "HYPE/USDT", "action": "BUY", "fill": 69.1714639, "reason": "SÜRE DOLDU (4s)", "pnl": -0.3299, "ts": "2026-12-27T01:35:03.117792+00:00"}
+{"type": "close", "id": "NEAR/USDT-20261226213949", "symbol": "NEAR/USDT", "action": "BUY", "fill": 2.238, "reason": "SÜRE DOLDU (4s)", "pnl": 0.3893, "ts": "2026-12-27T01:40:12.904643+00:00"}
