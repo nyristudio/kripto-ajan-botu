@@ -1946,3 +1946,5 @@
 {"type": "skip", "id": "PUMP/USDT-20261227204341", "symbol": "PUMP/USDT", "why": "bu coin demo vadelide yok", "ts": "2026-12-27T20:43:54.457537+00:00"}
 {"type": "open", "id": "HOME/USDT-20261227204341", "symbol": "HOME/USDT", "action": "BUY", "qty": 6575.0, "fill": 0.009379, "margin": 6.84, "lev": 9, "ts": "2026-12-27T20:43:55.578196+00:00"}
 {"type": "close", "id": "ENA/USDT-20261227174004", "symbol": "ENA/USDT", "action": "BUY", "fill": 0.1295, "reason": "STOP", "pnl": -3.2317, "ts": "2026-12-27T20:46:19.291753+00:00"}
+{"type": "close", "id": "HYPE/USDT-20261227180930", "symbol": "HYPE/USDT", "action": "BUY", "fill": 69.9057902, "reason": "STOP", "pnl": -1.046, "ts": "2026-12-27T21:01:28.761511+00:00"}
+{"type": "open", "id": "HYPE/USDT-20261227210130", "symbol": "HYPE/USDT", "action": "BUY", "qty": 3.81, "fill": 70.053, "margin": 26.72, "lev": 10, "ts": "2026-12-27T21:01:44.092420+00:00"}
