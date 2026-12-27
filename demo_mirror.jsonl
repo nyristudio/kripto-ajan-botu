@@ -1836,3 +1836,5 @@
 {"type": "close", "id": "ID/USDT-20261227090619", "symbol": "ID/USDT", "action": "BUY", "fill": 0.021, "reason": "HEDEF", "pnl": 0.0698, "ts": "2026-12-27T09:08:58.219474+00:00"}
 {"type": "open", "id": "ID/USDT-20261227091014", "symbol": "ID/USDT", "action": "BUY", "qty": 360.0, "fill": 0.02102, "margin": 0.89, "lev": 9, "ts": "2026-12-27T09:10:20.439811+00:00"}
 {"type": "close", "id": "LTC/USDT-20261227082600", "symbol": "LTC/USDT", "action": "SELL", "fill": 42.22, "reason": "STOP", "pnl": -0.8884, "ts": "2026-12-27T09:16:16.159319+00:00"}
+{"type": "close", "id": "ID/USDT-20261227091014", "symbol": "ID/USDT", "action": "BUY", "fill": 0.02076, "reason": "STOP", "pnl": -0.1004, "ts": "2026-12-27T09:17:35.389883+00:00"}
+{"type": "open", "id": "ID/USDT-20261227091735", "symbol": "ID/USDT", "action": "BUY", "qty": 4396.0, "fill": 0.02077, "margin": 9.45, "lev": 10, "ts": "2026-12-27T09:17:42.191446+00:00"}
