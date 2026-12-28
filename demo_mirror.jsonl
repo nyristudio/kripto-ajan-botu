@@ -2172,3 +2172,10 @@
 {"type": "open", "id": "TAO/USDT-20261228194649", "symbol": "TAO/USDT", "action": "SELL", "qty": 0.097, "fill": 173.48, "margin": 1.7, "lev": 10, "ts": "2026-12-28T19:46:56.432779+00:00"}
 {"type": "close", "id": "ADA/USDT-20261228154650", "symbol": "ADA/USDT", "action": "SELL", "fill": 0.1222, "reason": "SÜRE DOLDU (4s)", "pnl": 0.1675, "ts": "2026-12-28T19:48:03.210586+00:00"}
 {"type": "open", "id": "ADA/USDT-20261228194808", "symbol": "ADA/USDT", "action": "SELL", "qty": 904.0, "fill": 0.1221, "margin": 11.07, "lev": 10, "ts": "2026-12-28T19:48:13.823035+00:00"}
+{"type": "close", "id": "XRP/USDT-20261228161626", "symbol": "XRP/USDT", "action": "SELL", "fill": 0.76438, "reason": "STOP", "pnl": -0.472, "ts": "2026-12-28T20:03:08.363303+00:00"}
+{"type": "close", "id": "DOGE/USDT-20261228194649", "symbol": "DOGE/USDT", "action": "SELL", "fill": 0.04708, "reason": "STOP", "pnl": -0.062, "ts": "2026-12-28T20:03:14.390449+00:00"}
+{"type": "close", "id": "TAO/USDT-20261228194649", "symbol": "TAO/USDT", "action": "SELL", "fill": 174.82, "reason": "STOP", "pnl": -0.1469, "ts": "2026-12-28T20:03:16.047368+00:00"}
+{"type": "close", "id": "ADA/USDT-20261228194808", "symbol": "ADA/USDT", "action": "SELL", "fill": 0.1226, "reason": "STOP", "pnl": -0.5515, "ts": "2026-12-28T20:03:17.597823+00:00"}
+{"type": "skip", "id": "BTC/USDT-20261228200317", "symbol": "BTC/USDT", "why": "işlem çok küçük (en az 50$ işlem büyüklüğü gerekiyor)", "ts": "2026-12-28T20:03:23.386676+00:00"}
+{"type": "open", "id": "DOGE/USDT-20261228200317", "symbol": "DOGE/USDT", "action": "SELL", "qty": 805.0, "fill": 0.04707, "margin": 3.79, "lev": 10, "ts": "2026-12-28T20:03:24.798334+00:00"}
+{"type": "open", "id": "TAO/USDT-20261228200317", "symbol": "TAO/USDT", "action": "SELL", "qty": 0.216, "fill": 174.68, "margin": 3.79, "lev": 10, "ts": "2026-12-28T20:03:25.854006+00:00"}
