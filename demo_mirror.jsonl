@@ -1985,3 +1985,8 @@
 {"type": "open", "id": "HOME/USDT-20261228031553", "symbol": "HOME/USDT", "action": "BUY", "qty": 3893.0, "fill": 0.009391, "margin": 3.64, "lev": 10, "ts": "2026-12-28T03:16:08.176511+00:00"}
 {"type": "open", "id": "SAHARA/USDT-20261228031553", "symbol": "SAHARA/USDT", "action": "SELL", "qty": 7139.0, "fill": 0.00433, "margin": 3.54, "lev": 9, "ts": "2026-12-28T03:16:09.143402+00:00"}
 {"type": "open", "id": "SUI/USDT-20261228031553", "symbol": "SUI/USDT", "action": "SELL", "qty": 63.2, "fill": 0.5588, "margin": 3.54, "lev": 10, "ts": "2026-12-28T03:16:10.132422+00:00"}
+{"type": "close", "id": "ZEC/USDT-20261227232633", "symbol": "ZEC/USDT", "action": "BUY", "fill": 791.69, "reason": "SÜRE DOLDU (4s)", "pnl": -0.0626, "ts": "2026-12-28T03:27:22.620146+00:00"}
+{"type": "close", "id": "NEAR/USDT-20261227232633", "symbol": "NEAR/USDT", "action": "BUY", "fill": 2.173, "reason": "SÜRE DOLDU (4s)", "pnl": -0.1525, "ts": "2026-12-28T03:27:24.013734+00:00"}
+{"type": "open", "id": "ZEC/USDT-20261228032729", "symbol": "ZEC/USDT", "action": "SELL", "qty": 0.1, "fill": 791.6, "margin": 7.96, "lev": 10, "ts": "2026-12-28T03:27:34.721037+00:00"}
+{"type": "open", "id": "XRP/USDT-20261228032729", "symbol": "XRP/USDT", "action": "SELL", "qty": 101.9, "fill": 0.7807, "margin": 7.96, "lev": 10, "ts": "2026-12-28T03:27:35.883250+00:00"}
+{"type": "open", "id": "BNB/USDT-20261228032729", "symbol": "BNB/USDT", "action": "SELL", "qty": 0.03, "fill": 461.13, "margin": 1.4, "lev": 10, "ts": "2026-12-28T03:27:36.865303+00:00"}
