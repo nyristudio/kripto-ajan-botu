@@ -2236,3 +2236,13 @@
 {"type": "open", "id": "XRP/USDT-20261228230027", "symbol": "XRP/USDT", "action": "BUY", "qty": 79.7, "fill": 0.7686, "margin": 6.13, "lev": 10, "ts": "2026-12-28T23:00:37.527889+00:00"}
 {"type": "close", "id": "HOME/USDT-20261228223344", "symbol": "HOME/USDT", "action": "BUY", "fill": 0.014524, "reason": "STOP", "pnl": 0.3766, "ts": "2026-12-28T23:15:19.942094+00:00"}
 {"type": "open", "id": "HOME/USDT-20261228231521", "symbol": "HOME/USDT", "action": "BUY", "qty": 3402.0, "fill": 0.014533, "margin": 4.94, "lev": 10, "ts": "2026-12-28T23:15:28.963675+00:00"}
+{"type": "close", "id": "DOGE/USDT-20261228200317", "symbol": "DOGE/USDT", "action": "SELL", "fill": 0.04758, "reason": "STOP", "pnl": -0.4448, "ts": "2026-12-28T23:30:57.246673+00:00"}
+{"type": "close", "id": "ETH/USDT-20261228220333", "symbol": "ETH/USDT", "action": "BUY", "fill": 1565.52, "reason": "HEDEF", "pnl": 0.2448, "ts": "2026-12-28T23:31:01.397093+00:00"}
+{"type": "close", "id": "SOL/USDT-20261228220333", "symbol": "SOL/USDT", "action": "BUY", "fill": 59.73, "reason": "HEDEF", "pnl": 0.3312, "ts": "2026-12-28T23:31:03.119263+00:00"}
+{"type": "close", "id": "UNI/USDT-20261228223728", "symbol": "UNI/USDT", "action": "BUY", "fill": 4.517, "reason": "HEDEF", "pnl": 2.1824, "ts": "2026-12-28T23:31:06.127590+00:00"}
+{"type": "close", "id": "BTC/USDT-20261228230027", "symbol": "BTC/USDT", "action": "BUY", "fill": 48825.5, "reason": "HEDEF", "pnl": 0.2367, "ts": "2026-12-28T23:31:07.846542+00:00"}
+{"type": "open", "id": "BTC/USDT-20261228233109", "symbol": "BTC/USDT", "action": "BUY", "qty": 0.0036, "fill": 48872.275, "margin": 8.93, "lev": 20, "ts": "2026-12-28T23:31:19.875224+00:00"}
+{"type": "open", "id": "ETH/USDT-20261228233109", "symbol": "ETH/USDT", "action": "BUY", "qty": 0.046, "fill": 1566.53, "margin": 7.4, "lev": 10, "ts": "2026-12-28T23:31:21.179447+00:00"}
+{"type": "open", "id": "SOL/USDT-20261228233109", "symbol": "SOL/USDT", "action": "BUY", "qty": 1.44, "fill": 59.86, "margin": 8.7, "lev": 10, "ts": "2026-12-28T23:31:22.464148+00:00"}
+{"type": "open", "id": "BNB/USDT-20261228233109", "symbol": "BNB/USDT", "action": "BUY", "qty": 0.18, "fill": 463.34, "margin": 8.7, "lev": 10, "ts": "2026-12-28T23:31:23.668688+00:00"}
+{"type": "open", "id": "UNI/USDT-20261228233109", "symbol": "UNI/USDT", "action": "BUY", "qty": 19.0, "fill": 4.538, "margin": 8.7, "lev": 10, "ts": "2026-12-28T23:31:24.809508+00:00"}
