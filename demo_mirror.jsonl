@@ -2004,3 +2004,4 @@
 {"type": "open", "id": "LTC/USDT-20261228042238", "symbol": "LTC/USDT", "action": "SELL", "qty": 0.795, "fill": 41.39, "margin": 3.3, "lev": 10, "ts": "2026-12-28T04:22:48.185188+00:00"}
 {"type": "close", "id": "ADA/USDT-20261228042238", "symbol": "ADA/USDT", "action": "SELL", "fill": 0.1233, "reason": "STOP", "pnl": -0.6558, "ts": "2026-12-28T05:04:45.608426+00:00"}
 {"type": "open", "id": "ADA/USDT-20261228050446", "symbol": "ADA/USDT", "action": "SELL", "qty": 613.0, "fill": 0.1232, "margin": 7.57, "lev": 10, "ts": "2026-12-28T05:04:51.728692+00:00"}
+{"type": "close", "id": "LTC/USDT-20261228042238", "symbol": "LTC/USDT", "action": "SELL", "fill": 41.62, "reason": "STOP", "pnl": -0.2125, "ts": "2026-12-28T05:08:26.079143+00:00"}
