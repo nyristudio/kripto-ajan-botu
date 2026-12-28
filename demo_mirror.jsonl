@@ -2020,3 +2020,4 @@
 {"type": "close", "id": "ZEC/USDT-20261228032729", "symbol": "ZEC/USDT", "action": "SELL", "fill": 777.667, "reason": "HEDEF", "pnl": 1.3226, "ts": "2026-12-28T06:53:18.812295+00:00"}
 {"type": "close", "id": "LTC/USDT-20261228051812", "symbol": "LTC/USDT", "action": "SELL", "fill": 41.19, "reason": "HEDEF", "pnl": 0.0342, "ts": "2026-12-28T06:53:22.039930+00:00"}
 {"type": "open", "id": "UNI/USDT-20261228065322", "symbol": "UNI/USDT", "action": "SELL", "qty": 31.0, "fill": 4.447, "margin": 13.99, "lev": 10, "ts": "2026-12-28T06:53:29.719671+00:00"}
+{"type": "open", "id": "HOME/USDT-20261228070039", "symbol": "HOME/USDT", "action": "BUY", "qty": 22017.0, "fill": 0.009569, "margin": 21.29, "lev": 10, "ts": "2026-12-28T07:00:45.713558+00:00"}
