@@ -2139,3 +2139,4 @@
 {"type": "open", "id": "STRK/USDT-20261228161626", "symbol": "STRK/USDT", "action": "SELL", "qty": 1090.9, "fill": 0.0551, "margin": 6.01, "lev": 10, "ts": "2026-12-28T16:16:33.662915+00:00"}
 {"type": "close", "id": "SOL/USDT-20261228153648", "symbol": "SOL/USDT", "action": "BUY", "fill": 58.79, "reason": "STOP", "pnl": -0.3189, "ts": "2026-12-28T16:20:07.576111+00:00"}
 {"type": "open", "id": "ETH/USDT-20261228162012", "symbol": "ETH/USDT", "action": "SELL", "qty": 0.023, "fill": 1536.22, "margin": 3.6, "lev": 10, "ts": "2026-12-28T16:20:18.406340+00:00"}
+{"type": "close", "id": "LTC/USDT-20261228150531", "symbol": "LTC/USDT", "action": "SELL", "fill": 39.6, "reason": "HEDEF", "pnl": 0.2006, "ts": "2026-12-28T16:27:30.117301+00:00"}
