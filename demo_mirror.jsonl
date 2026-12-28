@@ -1974,3 +1974,4 @@
 {"type": "close", "id": "SAHARA/USDT-20261228001416", "symbol": "SAHARA/USDT", "action": "SELL", "fill": 0.0043286, "reason": "STOP", "pnl": -0.9303, "ts": "2026-12-28T00:27:58.207219+00:00"}
 {"type": "close", "id": "UNI/USDT-20261228001416", "symbol": "UNI/USDT", "action": "SELL", "fill": 4.582, "reason": "STOP", "pnl": -0.4728, "ts": "2026-12-28T01:06:44.407940+00:00"}
 {"type": "close", "id": "DOGE/USDT-20261228001416", "symbol": "DOGE/USDT", "action": "SELL", "fill": 0.04838, "reason": "STOP", "pnl": -0.3827, "ts": "2026-12-28T01:06:46.248242+00:00"}
+{"type": "close", "id": "HOME/USDT-20261227212728", "symbol": "HOME/USDT", "action": "BUY", "fill": 0.0093552, "reason": "SÜRE DOLDU (4s)", "pnl": 0.1227, "ts": "2026-12-28T01:36:38.134160+00:00"}
