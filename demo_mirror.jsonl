@@ -2035,3 +2035,4 @@
 {"type": "open", "id": "STRK/USDT-20261228072326", "symbol": "STRK/USDT", "action": "SELL", "qty": 1906.7, "fill": 0.0566, "margin": 10.82, "lev": 10, "ts": "2026-12-28T07:23:36.868418+00:00"}
 {"type": "open", "id": "ADA/USDT-20261228072326", "symbol": "ADA/USDT", "action": "SELL", "qty": 409.0, "fill": 0.1217, "margin": 5.02, "lev": 10, "ts": "2026-12-28T07:23:38.020223+00:00"}
 {"type": "close", "id": "HOME/USDT-20261228070039", "symbol": "HOME/USDT", "action": "BUY", "fill": 0.00949, "reason": "STOP", "pnl": -1.9492, "ts": "2026-12-28T07:25:56.064984+00:00"}
+{"type": "open", "id": "SAHARA/USDT-20261228073048", "symbol": "SAHARA/USDT", "action": "BUY", "qty": 46361.0, "fill": 0.00459, "margin": 21.47, "lev": 10, "ts": "2026-12-28T07:30:57.213826+00:00"}
