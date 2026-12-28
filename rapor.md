@@ -1,26 +1,26 @@
 # Sinyal Doğruluk Raporu
-Oluşturulma: 2026-12-28 08:31  |  Değerlendirme süresi: 4 saat
+Oluşturulma: 2026-12-28 09:01  |  Değerlendirme süresi: 4 saat
 Takip edilen coinler: BTC, ETH, SOL, ZEC, XRP, BNB, NEAR, STRK, ENA, DOGE, UNI, PUMP, TAO, HYPE, HOME, ADA, LTC, SAHARA, SUI, PEPE
-Toplam sinyal: 2738  |  Puanlanan: 2713  |  Bekleyen/açık: 23
+Toplam sinyal: 2740  |  Puanlanan: 2715  |  Bekleyen/açık: 23
 
-**Genel isabet: 1086/2713 (%40)**
+**Genel isabet: 1086/2715 (%40)**
 
 ## Sinyal türüne göre
 | Tür | Doğru | Yanlış | İsabet |
 |---|---|---|---|
-| BUY | 576 | 788 | %42 |
+| BUY | 576 | 790 | %42 |
 | SELL | 510 | 839 | %38 |
 
 ## Ekip filtresi işe yaradı mı?
 Trader'ın AL/SAT önerileri hangi aşamada kaldı ve sonradan doğru mu çıktı:
 | Aşama | Doğru | Yanlış | İsabet |
 |---|---|---|---|
-| ONAYLANDI | 559 | 839 | %40 |
-| risk reddetti | 257 | 359 | %42 |
+| ONAYLANDI | 559 | 840 | %40 |
+| risk reddetti | 257 | 360 | %42 |
 | kırmızı takım veto | 19 | 16 | %54 |
 | yönetici iptal | 251 | 413 | %38 |
 
-Engellenen 1315 sinyalin 788 tanesi gerçekten yanlış çıktı. Yani filtreler bu sinyallerin bu kadarında haklıydı.
+Engellenen 1316 sinyalin 789 tanesi gerçekten yanlış çıktı. Yani filtreler bu sinyallerin bu kadarında haklıydı.
 
 ## Coin bazında
 | Coin | Doğru | Yanlış | İsabet |
@@ -43,7 +43,7 @@ Engellenen 1315 sinyalin 788 tanesi gerçekten yanlış çıktı. Yani filtreler
 | ETH/USDT | 68 | 72 | %49 |
 | FET/USDT | 12 | 9 | %57 |
 | FRAX/USDT | 4 | 7 | %36 |
-| HOME/USDT | 42 | 78 | %35 |
+| HOME/USDT | 42 | 80 | %34 |
 | HYPE/USDT | 40 | 90 | %31 |
 | ID/USDT | 4 | 6 | %40 |
 | INIT/USDT | 46 | 93 | %33 |
@@ -75,12 +75,12 @@ Engellenen 1315 sinyalin 788 tanesi gerçekten yanlış çıktı. Yani filtreler
 Her sinyal, sanal 4600$ hesabın `size_pct` kadarı teminat olarak kullanılıp önerilen kaldıraçla açılmış gibi hesaplanır. Komisyon dahil, fonlama ücreti hariç. Fiyatlar spot piyasadan alınır.
 | Aşama | İşlem | Kârlı | Toplam K/Z ($) |
 |---|---|---|---|
-| ONAYLANDI | 1398 | 539 | -2658.40 |
-| risk reddetti | 616 | 249 | +3049.37 |
+| ONAYLANDI | 1399 | 539 | -2750.13 |
+| risk reddetti | 617 | 249 | +2798.23 |
 | kırmızı takım veto | 35 | 18 | +86.48 |
 | yönetici iptal | 664 | 244 | -11629.18 |
 
-**Sadece onaylanan sinyaller uygulansaydı: 4600$ → 1941.60$ (-57.8%)**
+**Sadece onaylanan sinyaller uygulansaydı: 4600$ → 1849.87$ (-59.8%)**
 En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 10x → -319.43$
 
 ## Canlı işlem günlüğü (Binance'ten saatine bakarak kontrol et)
@@ -1498,7 +1498,7 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 28.12 08:04 | ADA/USDT | SHORT (SAT) | 10x | 0.1234 | 0.12415 | 0.1219 | açık | - | - | - |
 | 28.12 08:14 | SAHARA/USDT | SHORT (SAT) | 10x | 0.00445 | 0.004539 | 0.004272 | 28.12 08:18 | 0.004539 | STOP | -21.0% |
 | 28.12 08:18 | LTC/USDT | SHORT (SAT) | 10x | 41.64 | 41.8671 | 41.1858 | açık | - | - | - |
-| 28.12 08:31 | HOME/USDT | LONG (AL) | 9x | 0.00953 | 0.0093394 | 0.0099112 | açık | - | - | - |
+| 28.12 08:31 | HOME/USDT | LONG (AL) | 9x | 0.00953 | 0.0093394 | 0.0099112 | 28.12 08:58 | 0.0093394 | STOP | -18.9% |
 
 ## Tüm sinyaller
 | Zaman | Coin | Sinyal | Kaldıraç | Fiyat | Aşama | Sonuç | Süre sonu hareket |
@@ -4211,7 +4211,7 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 28.12 03:14 | LTC/USDT | SELL | 10x | 41.77 | ONAYLANDI | DOĞRU | +0.31% |
 | 28.12 03:14 | SAHARA/USDT | SELL | 9x | 0.00433 | ONAYLANDI | YANLIŞ | -2.00% |
 | 28.12 03:14 | ADA/USDT | SELL | 10x | 0.1236 | ONAYLANDI | DOĞRU | +0.24% |
-| 28.12 04:36 | HOME/USDT | BUY | 10x | 0.00937 | risk reddetti | BEKLİYOR | - |
+| 28.12 04:36 | HOME/USDT | BUY | 10x | 0.00937 | risk reddetti | YANLIŞ | +1.17% |
 | 28.12 05:19 | HOME/USDT | BUY | 10x | 0.00944 | risk reddetti | BEKLİYOR | - |
 | 28.12 06:15 | SOL/USDT | SELL | 10x | 59.15 | ONAYLANDI | AÇIK | - |
 | 28.12 06:15 | STRK/USDT | SELL | 10x | 0.05764 | ONAYLANDI | AÇIK | - |
@@ -4240,6 +4240,8 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 28.12 08:15 | LTC/USDT | SELL | 10x | 41.69 | risk reddetti | BEKLİYOR | - |
 | 28.12 08:18 | LTC/USDT | SELL | 10x | 41.64 | ONAYLANDI | AÇIK | - |
 | 28.12 08:19 | ETH/USDT | SELL | 10x | 1556.28 | risk reddetti | BEKLİYOR | - |
-| 28.12 08:31 | HOME/USDT | BUY | 9x | 0.00953 | ONAYLANDI | AÇIK | - |
+| 28.12 08:31 | HOME/USDT | BUY | 9x | 0.00953 | ONAYLANDI | YANLIŞ | -2.00% |
+| 28.12 08:59 | BTC/USDT | SELL | 10x | 48380.4 | risk reddetti | BEKLİYOR | - |
+| 28.12 08:59 | ETH/USDT | SELL | 10x | 1556.27 | risk reddetti | BEKLİYOR | - |
 
 _Not: Bir günlük sonuç istatistiksel olarak çok küçük bir örnektir; şansla da yüksek/düşük çıkabilir._
