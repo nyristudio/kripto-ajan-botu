@@ -2016,3 +2016,7 @@
 {"type": "close", "id": "HYPE/USDT-20261228031553", "symbol": "HYPE/USDT", "action": "SELL", "fill": 68.3062941, "reason": "HEDEF", "pnl": 0.3489, "ts": "2026-12-28T06:42:45.968077+00:00"}
 {"type": "close", "id": "UNI/USDT-20261228042238", "symbol": "UNI/USDT", "action": "SELL", "fill": 4.437, "reason": "HEDEF", "pnl": 1.3934, "ts": "2026-12-28T06:42:50.372001+00:00"}
 {"type": "open", "id": "ETH/USDT-20261228064251", "symbol": "ETH/USDT", "action": "SELL", "qty": 0.082, "fill": 1551.55, "margin": 12.78, "lev": 10, "ts": "2026-12-28T06:42:58.402755+00:00"}
+{"type": "close", "id": "SUI/USDT-20261228031553", "symbol": "SUI/USDT", "action": "SELL", "fill": 0.554, "reason": "HEDEF", "pnl": 0.2717, "ts": "2026-12-28T06:53:17.262347+00:00"}
+{"type": "close", "id": "ZEC/USDT-20261228032729", "symbol": "ZEC/USDT", "action": "SELL", "fill": 777.667, "reason": "HEDEF", "pnl": 1.3226, "ts": "2026-12-28T06:53:18.812295+00:00"}
+{"type": "close", "id": "LTC/USDT-20261228051812", "symbol": "LTC/USDT", "action": "SELL", "fill": 41.19, "reason": "HEDEF", "pnl": 0.0342, "ts": "2026-12-28T06:53:22.039930+00:00"}
+{"type": "open", "id": "UNI/USDT-20261228065322", "symbol": "UNI/USDT", "action": "SELL", "qty": 31.0, "fill": 4.447, "margin": 13.99, "lev": 10, "ts": "2026-12-28T06:53:29.719671+00:00"}
