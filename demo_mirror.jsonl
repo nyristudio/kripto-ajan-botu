@@ -2034,3 +2034,4 @@
 {"type": "close", "id": "STRK/USDT-20261228031553", "symbol": "STRK/USDT", "action": "SELL", "fill": 0.0567, "reason": "SÜRE DOLDU (4s)", "pnl": 0.4559, "ts": "2026-12-28T07:23:24.740769+00:00"}
 {"type": "open", "id": "STRK/USDT-20261228072326", "symbol": "STRK/USDT", "action": "SELL", "qty": 1906.7, "fill": 0.0566, "margin": 10.82, "lev": 10, "ts": "2026-12-28T07:23:36.868418+00:00"}
 {"type": "open", "id": "ADA/USDT-20261228072326", "symbol": "ADA/USDT", "action": "SELL", "qty": 409.0, "fill": 0.1217, "margin": 5.02, "lev": 10, "ts": "2026-12-28T07:23:38.020223+00:00"}
+{"type": "close", "id": "HOME/USDT-20261228070039", "symbol": "HOME/USDT", "action": "BUY", "fill": 0.00949, "reason": "STOP", "pnl": -1.9492, "ts": "2026-12-28T07:25:56.064984+00:00"}

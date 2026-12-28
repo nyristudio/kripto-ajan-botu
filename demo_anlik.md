@@ -1,12 +1,12 @@
-# Kripto demo hesabı — 28.12.2026 10:24
+# Kripto demo hesabı — 28.12.2026 10:27
 
-## 💰 200$ → -82.17$ (-282.17$, %-141.1)
+## 💰 200$ → -82.01$ (-282.01$, %-141.0)
 
-- **Bugün: -13.65$**
-- Kapanan işlemler (985 adet; Binance'e göre 492 kârlı, 786 zararlı kapanış): **-283.71$** (komisyon dahil)
-- Açık pozisyonlar (7 adet, şu an kapatılsa): **+1.54$**
-- Kasa: -83.71$ · pozisyonlarda: 87.16$ · boş: 0.00$
-- Binance demo hesabındaki gerçek bakiye: 4,559.13 USDT · açık pozisyon 6
+- **Bugün: -13.49$**
+- Kapanan işlemler (986 adet; Binance'e göre 492 kârlı, 787 zararlı kapanış): **-285.55$** (komisyon dahil)
+- Açık pozisyonlar (6 adet, şu an kapatılsa): **+3.54$**
+- Kasa: -85.55$ · pozisyonlarda: 65.87$ · boş: 0.00$
+- Binance demo hesabındaki gerçek bakiye: 4,557.29 USDT · açık pozisyon 5
 
 _Rakamlar Binance demo hesabının kendi kayıtlarından (gerçekleşen kâr/zarar, komisyon, fonlama) alınır._
 _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a göre küçültülür (×0.0435). İşlemler Binance demo hesabında gerçek emirle açılıp kapanır._
@@ -16,15 +16,15 @@ _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a gö
 |---|---|---|---|---|---|
 | UNI | LONG 10x | 2.64$ | 25$ | 4.2313 | +2.11$ |
 | UNI | SHORT 10x | 13.99$ | 138$ | 4.447 | +2.11$ |
-| HOME | LONG 10x | 21.29$ | 211$ | 0.009569 | -1.43$ |
 | BTC | SHORT 10x | 12.70$ | 125$ | 48226.2 | +0.78$ |
-| DOGE | SHORT 10x | 20.70$ | 207$ | 0.04716 | +0.48$ |
+| DOGE | SHORT 10x | 20.70$ | 207$ | 0.04716 | +0.97$ |
 | STRK | SHORT 10x | 10.82$ | 108$ | 0.0566 | -0.19$ |
-| ADA | SHORT 10x | 5.02$ | 50$ | 0.1217 | -0.20$ |
+| ADA | SHORT 10x | 5.02$ | 50$ | 0.1217 | -0.12$ |
 
 ## Son kapananlar
 | Saat | Coin | Yön | Sebep | K/Z |
 |---|---|---|---|---|
+| 28.12 10:25 | HOME | LONG | STOP | -1.95$ |
 | 28.12 10:23 | STRK | SHORT | SÜRE DOLDU (4s) | +0.46$ |
 | 28.12 10:12 | ADA | SHORT | HEDEF | +0.55$ |
 | 28.12 10:12 | SOL | SHORT | HEDEF | +0.35$ |
@@ -39,6 +39,5 @@ _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a gö
 | 28.12 09:53 | SUI | SHORT | HEDEF | +0.27$ |
 | 28.12 09:42 | UNI | SHORT | HEDEF | +1.39$ |
 | 28.12 09:42 | HYPE | SHORT | HEDEF | +0.35$ |
-| 28.12 09:16 | NEAR | SHORT | HEDEF | +0.78$ |
 
 Demo'da açılamayanlar (son 5): DYM (Binance demo 400: {"code":-4005,"msg":"Quantity greater than max quantity."}); PUMP (bu coin demo vadelide yok); BNB (işlem çok küçük (en az 5$ işlem büyüklüğü gerekiyor)); BTC (işlem çok küçük (en az 50$ işlem büyüklüğü gerekiyor)); BTC (işlem çok küçük (en az 50$ işlem büyüklüğü gerekiyor))
