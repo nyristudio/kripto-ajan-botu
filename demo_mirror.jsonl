@@ -1990,3 +1990,5 @@
 {"type": "open", "id": "ZEC/USDT-20261228032729", "symbol": "ZEC/USDT", "action": "SELL", "qty": 0.1, "fill": 791.6, "margin": 7.96, "lev": 10, "ts": "2026-12-28T03:27:34.721037+00:00"}
 {"type": "open", "id": "XRP/USDT-20261228032729", "symbol": "XRP/USDT", "action": "SELL", "qty": 101.9, "fill": 0.7807, "margin": 7.96, "lev": 10, "ts": "2026-12-28T03:27:35.883250+00:00"}
 {"type": "open", "id": "BNB/USDT-20261228032729", "symbol": "BNB/USDT", "action": "SELL", "qty": 0.03, "fill": 461.13, "margin": 1.4, "lev": 10, "ts": "2026-12-28T03:27:36.865303+00:00"}
+{"type": "close", "id": "SAHARA/USDT-20261228031553", "symbol": "SAHARA/USDT", "action": "SELL", "fill": 0.00441, "reason": "STOP", "pnl": -0.6023, "ts": "2026-12-28T03:33:29.162368+00:00"}
+{"type": "open", "id": "NEAR/USDT-20261228033330", "symbol": "NEAR/USDT", "action": "SELL", "qty": 14.0, "fill": 2.176, "margin": 3.07, "lev": 10, "ts": "2026-12-28T03:33:34.256986+00:00"}
