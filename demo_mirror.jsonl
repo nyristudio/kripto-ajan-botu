@@ -1992,3 +1992,6 @@
 {"type": "open", "id": "BNB/USDT-20261228032729", "symbol": "BNB/USDT", "action": "SELL", "qty": 0.03, "fill": 461.13, "margin": 1.4, "lev": 10, "ts": "2026-12-28T03:27:36.865303+00:00"}
 {"type": "close", "id": "SAHARA/USDT-20261228031553", "symbol": "SAHARA/USDT", "action": "SELL", "fill": 0.00441, "reason": "STOP", "pnl": -0.6023, "ts": "2026-12-28T03:33:29.162368+00:00"}
 {"type": "open", "id": "NEAR/USDT-20261228033330", "symbol": "NEAR/USDT", "action": "SELL", "qty": 14.0, "fill": 2.176, "margin": 3.07, "lev": 10, "ts": "2026-12-28T03:33:34.256986+00:00"}
+{"type": "close", "id": "HOME/USDT-20261228031553", "symbol": "HOME/USDT", "action": "BUY", "fill": 0.009483, "reason": "HEDEF", "pnl": 0.3214, "ts": "2026-12-28T03:56:32.089750+00:00"}
+{"type": "open", "id": "DOGE/USDT-20261228035634", "symbol": "DOGE/USDT", "action": "SELL", "qty": 208.0, "fill": 0.04773, "margin": 0.99, "lev": 10, "ts": "2026-12-28T03:56:37.631275+00:00"}
+{"type": "open", "id": "HOME/USDT-20261228035634", "symbol": "HOME/USDT", "action": "BUY", "qty": 14601.0, "fill": 0.0094942, "margin": 13.87, "lev": 10, "ts": "2026-12-28T03:56:38.593189+00:00"}
