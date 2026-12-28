@@ -1,26 +1,27 @@
-# Anlık durum — 28.12.2026 16:23
+# Anlık durum — 28.12.2026 16:26
 
-## 💰 4,600$ → 2,121.21$ (-2478.79$)
+## 💰 4,600$ → 2,131.12$ (-2468.88$)
 
-- **Bugün: -337.04$** (hedef en az +200-300$, günlük zarar sınırı −0$)
-- Kapanan işlemler (1447 adet): **-2493.48$**
-- Açık pozisyonlar (6 adet, şu an kapatılsa): **+14.68$**
-- Kasa: 2,106.52$ · pozisyonlarda teminat: 1,474.57$ · boş: 631.95$
+- **Bugün: -327.13$** (hedef en az +200-300$, günlük zarar sınırı −0$)
+- Kapanan işlemler (1448 adet): **-2492.22$**
+- Açık pozisyonlar (6 adet, şu an kapatılsa): **+23.34$**
+- Kasa: 2,107.78$ · pozisyonlarda teminat: 1,475.44$ · boş: 632.34$
 
 ## Açık pozisyonlar
 Yatırılan: kasadan ayrılan para. İşlem büyüklüğü: yatırılan × kaldıraç.
 | Coin | Yön | Yatırılan (teminat) | İşlem büyüklüğü | Giriş saati | Giriş | Şu an | Stop | İlk hedef | K/Z |
 |---|---|---|---|---|---|---|---|---|---|
-| TAO | SHORT 10x | 113.14$ | 1,131$ | 13:25 | 176.2 | 176.8 | 178.246 | 172.107 | -4.98$ |
-| ADA | SHORT 10x | 454.85$ | 4,548$ | 14:45 | 0.1236 | 0.1233 | 0.12435 | 0.1221 | +6.49$ |
-| STRK | SHORT 10x | 128.61$ | 1,286$ | 15:15 | 0.05533 | 0.05537 | 0.05608 | 0.05383 | -2.22$ |
-| LTC | SHORT 10x | 225.24$ | 2,252$ | 15:30 | 40.27 | 40.22 | 40.585 | 39.64 | +0.54$ |
-| TRX | SHORT 10x | 57.74$ | 577$ | 15:43 | 0.2839 | 0.2838 | 0.28435 | 0.283 | -0.37$ |
+| TAO | SHORT 10x | 113.14$ | 1,131$ | 13:25 | 176.2 | 176.7 | 178.246 | 172.107 | -4.34$ |
+| ADA | SHORT 10x | 454.85$ | 4,548$ | 14:45 | 0.1236 | 0.1232 | 0.12435 | 0.1221 | +10.17$ |
+| STRK | SHORT 10x | 128.61$ | 1,286$ | 15:15 | 0.05533 | 0.05517 | 0.05608 | 0.05383 | +2.43$ |
+| LTC | SHORT 10x | 225.24$ | 2,252$ | 15:30 | 40.27 | 40.23 | 40.585 | 39.64 | -0.02$ |
 | ENA | SHORT 10x | 494.99$ | 4,950$ | 16:22 | 0.1227 | 0.1222 | 0.12375 | 0.1206 | +15.22$ |
+| XRP | SHORT 10x | 58.61$ | 586$ | 16:24 | 0.7674 | 0.7668 | 0.7716 | 0.759 | -0.13$ |
 
 ## Son kapanan işlemler
 | Çıkış saati | Coin | Yön | Yatırılan (teminat) | İşlem büyüklüğü | Sebep | Çıkış fiyatı | K/Z |
 |---|---|---|---|---|---|---|---|
+| 28.12 16:23 | TRX | SHORT 10x | 57.74$ | 577$ | HEDEF | 0.283 | +1.25$ |
 | 28.12 16:21 | BTC | SHORT 10x | 150.29$ | 1,503$ | STOP | 48464.7 | -9.87$ |
 | 28.12 16:21 | ETH | SHORT 10x | 145.00$ | 1,450$ | STOP | 1540.47 | -7.42$ |
 | 28.12 16:21 | XRP | SHORT 10x | 32.26$ | 323$ | STOP | 0.7692 | -1.97$ |
@@ -30,7 +31,6 @@ Yatırılan: kasadan ayrılan para. İşlem büyüklüğü: yatırılan × kald�
 | 28.12 15:57 | HOME | LONG 9x | 568.71$ | 5,118$ | STOP | 0.0114464 | -107.49$ |
 | 28.12 15:47 | ETH | SHORT 10x | 29.93$ | 299$ | SÜRE DOLDU (4s) | 1533.75 | +0.51$ |
 | 28.12 15:47 | SOL | SHORT 10x | 29.93$ | 299$ | SÜRE DOLDU (4s) | 58.75 | -0.40$ |
-| 28.12 15:47 | ZEC | SHORT 10x | 29.93$ | 299$ | SÜRE DOLDU (4s) | 781.8 | -1.22$ |
 
 Komitenin son tartışmaları: tartisma.md
 
