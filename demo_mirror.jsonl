@@ -1996,3 +1996,9 @@
 {"type": "open", "id": "DOGE/USDT-20261228035634", "symbol": "DOGE/USDT", "action": "SELL", "qty": 208.0, "fill": 0.04773, "margin": 0.99, "lev": 10, "ts": "2026-12-28T03:56:37.631275+00:00"}
 {"type": "open", "id": "HOME/USDT-20261228035634", "symbol": "HOME/USDT", "action": "BUY", "qty": 14601.0, "fill": 0.0094942, "margin": 13.87, "lev": 10, "ts": "2026-12-28T03:56:38.593189+00:00"}
 {"type": "close", "id": "UNI/USDT-20261228031553", "symbol": "UNI/USDT", "action": "SELL", "fill": 4.537, "reason": "STOP", "pnl": -0.2945, "ts": "2026-12-28T04:10:48.742375+00:00"}
+{"type": "close", "id": "ETH/USDT-20261228001416", "symbol": "ETH/USDT", "action": "SELL", "fill": 1552.51, "reason": "SÜRE DOLDU (4s)", "pnl": 0.4696, "ts": "2026-12-28T04:22:29.205865+00:00"}
+{"type": "close", "id": "LTC/USDT-20261228001416", "symbol": "LTC/USDT", "action": "SELL", "fill": 41.43, "reason": "SÜRE DOLDU (4s)", "pnl": 0.1923, "ts": "2026-12-28T04:22:31.032037+00:00"}
+{"type": "close", "id": "ADA/USDT-20261228001416", "symbol": "ADA/USDT", "action": "SELL", "fill": 0.1225, "reason": "SÜRE DOLDU (4s)", "pnl": 0.2206, "ts": "2026-12-28T04:22:32.776195+00:00"}
+{"type": "open", "id": "UNI/USDT-20261228042238", "symbol": "UNI/USDT", "action": "SELL", "qty": 17.0, "fill": 4.523, "margin": 7.96, "lev": 10, "ts": "2026-12-28T04:22:45.960119+00:00"}
+{"type": "open", "id": "ADA/USDT-20261228042238", "symbol": "ADA/USDT", "action": "SELL", "qty": 649.0, "fill": 0.1224, "margin": 7.96, "lev": 10, "ts": "2026-12-28T04:22:47.054832+00:00"}
+{"type": "open", "id": "LTC/USDT-20261228042238", "symbol": "LTC/USDT", "action": "SELL", "qty": 0.795, "fill": 41.39, "margin": 3.3, "lev": 10, "ts": "2026-12-28T04:22:48.185188+00:00"}
