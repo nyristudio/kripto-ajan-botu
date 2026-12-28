@@ -1,4 +1,4 @@
-# Kripto demo hesabı — 28.12.2026 10:27
+# Kripto demo hesabı — 28.12.2026 10:29
 
 ## 💰 200$ → -82.01$ (-282.01$, %-141.0)
 
@@ -17,9 +17,9 @@ _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a gö
 | UNI | LONG 10x | 2.64$ | 25$ | 4.2313 | +2.11$ |
 | UNI | SHORT 10x | 13.99$ | 138$ | 4.447 | +2.11$ |
 | BTC | SHORT 10x | 12.70$ | 125$ | 48226.2 | +0.78$ |
-| DOGE | SHORT 10x | 20.70$ | 207$ | 0.04716 | +0.97$ |
+| DOGE | SHORT 10x | 20.70$ | 207$ | 0.04716 | +1.00$ |
 | STRK | SHORT 10x | 10.82$ | 108$ | 0.0566 | -0.19$ |
-| ADA | SHORT 10x | 5.02$ | 50$ | 0.1217 | -0.12$ |
+| ADA | SHORT 10x | 5.02$ | 50$ | 0.1217 | -0.16$ |
 
 ## Son kapananlar
 | Saat | Coin | Yön | Sebep | K/Z |
