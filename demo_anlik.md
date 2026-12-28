@@ -1,10 +1,10 @@
-# Kripto demo hesabı — 28.12.2026 18:21
+# Kripto demo hesabı — 28.12.2026 18:24
 
-## 💰 200$ → -71.99$ (-271.99$, %-136.0)
+## 💰 200$ → -71.97$ (-271.97$, %-136.0)
 
-- **Bugün: -3.47$**
+- **Bugün: -3.45$**
 - Kapanan işlemler (1023 adet; Binance'e göre 510 kârlı, 818 zararlı kapanış): **-272.99$** (komisyon dahil)
-- Açık pozisyonlar (13 adet, şu an kapatılsa): **+1.00$**
+- Açık pozisyonlar (13 adet, şu an kapatılsa): **+1.02$**
 - Kasa: -72.99$ · pozisyonlarda: 86.69$ · boş: 0.00$
 - Binance demo hesabındaki gerçek bakiye: 4,569.85 USDT · açık pozisyon 12
 
@@ -15,18 +15,18 @@ _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a gö
 | Coin | Yön | Yatırılan | İşlem büyüklüğü | Giriş | K/Z |
 |---|---|---|---|---|---|
 | UNI | LONG 10x | 2.64$ | 25$ | 4.2313 | +0.00$ |
-| ADA | SHORT 10x | 19.78$ | 197$ | 0.1232 | +0.76$ |
-| STRK | SHORT 10x | 5.59$ | 56$ | 0.0553 | -0.32$ |
-| ENA | SHORT 10x | 21.52$ | 215$ | 0.1224 | +0.88$ |
-| XRP | SHORT 10x | 2.55$ | 25$ | 0.7663 | +0.12$ |
+| ADA | SHORT 10x | 19.78$ | 197$ | 0.1232 | +0.87$ |
+| STRK | SHORT 10x | 5.59$ | 56$ | 0.0553 | -0.40$ |
+| ENA | SHORT 10x | 21.52$ | 215$ | 0.1224 | +0.72$ |
+| XRP | SHORT 10x | 2.55$ | 25$ | 0.7663 | +0.15$ |
 | BTC | LONG 10x | 7.33$ | 73$ | 48417.4 | +0.20$ |
-| ETH | SHORT 10x | 7.44$ | 74$ | 1537.12 | -0.22$ |
+| ETH | SHORT 10x | 7.44$ | 74$ | 1537.12 | -0.21$ |
 | LTC | SHORT 10x | 1.14$ | 11$ | 40.35 | +0.01$ |
-| TAO | SHORT 10x | 1.14$ | 11$ | 175.83 | -0.03$ |
-| SUI | SHORT 10x | 1.14$ | 11$ | 0.5481 | -0.01$ |
-| HYPE | LONG 10x | 8.84$ | 88$ | 68.839 | -0.32$ |
-| TRX | SHORT 10x | 5.17$ | 52$ | 0.283 | -0.01$ |
-| DOGE | SHORT 10x | 2.41$ | 24$ | 0.04706 | -0.04$ |
+| TAO | SHORT 10x | 1.14$ | 11$ | 175.83 | -0.01$ |
+| SUI | SHORT 10x | 1.14$ | 11$ | 0.5481 | +0.00$ |
+| HYPE | LONG 10x | 8.84$ | 88$ | 68.839 | -0.31$ |
+| TRX | SHORT 10x | 5.17$ | 52$ | 0.283 | +0.00$ |
+| DOGE | SHORT 10x | 2.41$ | 24$ | 0.04706 | +0.01$ |
 
 ## Son kapananlar
 | Saat | Coin | Yön | Sebep | K/Z |
