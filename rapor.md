@@ -1,7 +1,7 @@
 # Sinyal Doğruluk Raporu
-Oluşturulma: 2026-12-28 08:20  |  Değerlendirme süresi: 4 saat
+Oluşturulma: 2026-12-28 08:31  |  Değerlendirme süresi: 4 saat
 Takip edilen coinler: BTC, ETH, SOL, ZEC, XRP, BNB, NEAR, STRK, ENA, DOGE, UNI, PUMP, TAO, HYPE, HOME, ADA, LTC, SAHARA, SUI, PEPE
-Toplam sinyal: 2737  |  Puanlanan: 2713  |  Bekleyen/açık: 22
+Toplam sinyal: 2738  |  Puanlanan: 2713  |  Bekleyen/açık: 23
 
 **Genel isabet: 1086/2713 (%40)**
 
@@ -1498,6 +1498,7 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 28.12 08:04 | ADA/USDT | SHORT (SAT) | 10x | 0.1234 | 0.12415 | 0.1219 | açık | - | - | - |
 | 28.12 08:14 | SAHARA/USDT | SHORT (SAT) | 10x | 0.00445 | 0.004539 | 0.004272 | 28.12 08:18 | 0.004539 | STOP | -21.0% |
 | 28.12 08:18 | LTC/USDT | SHORT (SAT) | 10x | 41.64 | 41.8671 | 41.1858 | açık | - | - | - |
+| 28.12 08:31 | HOME/USDT | LONG (AL) | 9x | 0.00953 | 0.0093394 | 0.0099112 | açık | - | - | - |
 
 ## Tüm sinyaller
 | Zaman | Coin | Sinyal | Kaldıraç | Fiyat | Aşama | Sonuç | Süre sonu hareket |
@@ -4239,5 +4240,6 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 28.12 08:15 | LTC/USDT | SELL | 10x | 41.69 | risk reddetti | BEKLİYOR | - |
 | 28.12 08:18 | LTC/USDT | SELL | 10x | 41.64 | ONAYLANDI | AÇIK | - |
 | 28.12 08:19 | ETH/USDT | SELL | 10x | 1556.28 | risk reddetti | BEKLİYOR | - |
+| 28.12 08:31 | HOME/USDT | BUY | 9x | 0.00953 | ONAYLANDI | AÇIK | - |
 
 _Not: Bir günlük sonuç istatistiksel olarak çok küçük bir örnektir; şansla da yüksek/düşük çıkabilir._

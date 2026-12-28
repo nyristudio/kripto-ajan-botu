@@ -2009,3 +2009,4 @@
 {"type": "open", "id": "SAHARA/USDT-20261228051433", "symbol": "SAHARA/USDT", "action": "SELL", "qty": 2467.0, "fill": 0.00437, "margin": 1.1, "lev": 10, "ts": "2026-12-28T05:14:38.483870+00:00"}
 {"type": "close", "id": "SAHARA/USDT-20261228051433", "symbol": "SAHARA/USDT", "action": "SELL", "fill": 0.00442, "reason": "STOP", "pnl": -0.1342, "ts": "2026-12-28T05:18:12.830658+00:00"}
 {"type": "open", "id": "LTC/USDT-20261228051812", "symbol": "LTC/USDT", "action": "SELL", "qty": 0.224, "fill": 41.38, "margin": 0.94, "lev": 10, "ts": "2026-12-28T05:18:17.879525+00:00"}
+{"type": "open", "id": "HOME/USDT-20261228053114", "symbol": "HOME/USDT", "action": "BUY", "qty": 19929.0, "fill": 0.009533, "margin": 21.1, "lev": 9, "ts": "2026-12-28T05:31:21.897492+00:00"}
