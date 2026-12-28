@@ -2195,3 +2195,5 @@
 {"type": "open", "id": "ZEC/USDT-20261228203115", "symbol": "ZEC/USDT", "action": "BUY", "qty": 0.045, "fill": 810.36, "margin": 3.65, "lev": 10, "ts": "2026-12-28T20:31:21.882405+00:00"}
 {"type": "close", "id": "LTC/USDT-20261228163126", "symbol": "LTC/USDT", "action": "SELL", "fill": 39.5, "reason": "SÜRE DOLDU (4s)", "pnl": -0.0107, "ts": "2026-12-28T20:42:15.661290+00:00"}
 {"type": "open", "id": "LTC/USDT-20261228204220", "symbol": "LTC/USDT", "action": "SELL", "qty": 5.243, "fill": 39.43, "margin": 20.7, "lev": 10, "ts": "2026-12-28T20:42:28.499697+00:00"}
+{"type": "close", "id": "BNB/USDT-20261228200437", "symbol": "BNB/USDT", "action": "BUY", "fill": 458.99, "reason": "STOP", "pnl": -0.2683, "ts": "2026-12-28T20:53:00.253937+00:00"}
+{"type": "open", "id": "BANK/USDT-20261228205301", "symbol": "BANK/USDT", "action": "BUY", "qty": 3000.0, "fill": 0.01934, "margin": 5.91, "lev": 10, "ts": "2026-12-28T20:53:07.765619+00:00"}
