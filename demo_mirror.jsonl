@@ -2013,3 +2013,6 @@
 {"type": "close", "id": "HOME/USDT-20261228053114", "symbol": "HOME/USDT", "action": "BUY", "fill": 0.009382, "reason": "STOP", "pnl": -3.1978, "ts": "2026-12-28T05:59:14.964840+00:00"}
 {"type": "close", "id": "NEAR/USDT-20261228033330", "symbol": "NEAR/USDT", "action": "SELL", "fill": 2.118, "reason": "HEDEF", "pnl": 0.7849, "ts": "2026-12-28T06:16:55.497110+00:00"}
 {"type": "skip", "id": "BTC/USDT-20261228061658", "symbol": "BTC/USDT", "why": "işlem çok küçük (en az 50$ işlem büyüklüğü gerekiyor)", "ts": "2026-12-28T06:17:04.514277+00:00"}
+{"type": "close", "id": "HYPE/USDT-20261228031553", "symbol": "HYPE/USDT", "action": "SELL", "fill": 68.3062941, "reason": "HEDEF", "pnl": 0.3489, "ts": "2026-12-28T06:42:45.968077+00:00"}
+{"type": "close", "id": "UNI/USDT-20261228042238", "symbol": "UNI/USDT", "action": "SELL", "fill": 4.437, "reason": "HEDEF", "pnl": 1.3934, "ts": "2026-12-28T06:42:50.372001+00:00"}
+{"type": "open", "id": "ETH/USDT-20261228064251", "symbol": "ETH/USDT", "action": "SELL", "qty": 0.082, "fill": 1551.55, "margin": 12.78, "lev": 10, "ts": "2026-12-28T06:42:58.402755+00:00"}
