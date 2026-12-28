@@ -1,10 +1,10 @@
-# Kripto demo hesabı — 28.12.2026 22:13
+# Kripto demo hesabı — 28.12.2026 22:16
 
-## 💰 200$ → -71.45$ (-271.45$, %-135.7)
+## 💰 200$ → -71.01$ (-271.01$, %-135.5)
 
-- **Bugün: -2.93$**
+- **Bugün: -2.49$**
 - Kapanan işlemler (1043 adet; Binance'e göre 518 kârlı, 834 zararlı kapanış): **-272.32$** (komisyon dahil)
-- Açık pozisyonlar (16 adet, şu an kapatılsa): **+0.87$**
+- Açık pozisyonlar (16 adet, şu an kapatılsa): **+1.31$**
 - Kasa: -72.32$ · pozisyonlarda: 101.03$ · boş: 0.00$
 - Binance demo hesabındaki gerçek bakiye: 4,570.52 USDT · açık pozisyon 15
 
@@ -14,22 +14,22 @@ _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a gö
 ## Açık (demo hesapta)
 | Coin | Yön | Yatırılan | İşlem büyüklüğü | Giriş | K/Z |
 |---|---|---|---|---|---|
-| UNI | LONG 10x | 2.64$ | 25$ | 4.2313 | +0.47$ |
-| ZEC | LONG 10x | 3.92$ | 39$ | 794.113 | -0.07$ |
-| BNB | LONG 10x | 3.92$ | 37$ | 459.19 | -0.07$ |
-| UNI | SHORT 10x | 3.46$ | 32$ | 4.505 | +0.47$ |
-| DOGE | SHORT 10x | 1.59$ | 16$ | 0.04707 | +0.02$ |
-| TAO | SHORT 10x | 1.59$ | 16$ | 176.08 | +0.24$ |
-| ADA | SHORT 10x | 10.82$ | 108$ | 0.1225 | +0.30$ |
-| XRP | SHORT 10x | 6.01$ | 60$ | 0.7591 | -0.17$ |
+| UNI | LONG 10x | 2.64$ | 25$ | 4.2313 | +0.45$ |
+| ZEC | LONG 10x | 3.92$ | 39$ | 794.113 | -0.02$ |
+| BNB | LONG 10x | 3.92$ | 37$ | 459.19 | -0.08$ |
+| UNI | SHORT 10x | 3.46$ | 32$ | 4.505 | +0.45$ |
+| DOGE | SHORT 10x | 1.59$ | 16$ | 0.04707 | +0.01$ |
+| TAO | SHORT 10x | 1.59$ | 16$ | 176.08 | +0.21$ |
+| ADA | SHORT 10x | 10.82$ | 108$ | 0.1225 | +0.27$ |
+| XRP | SHORT 10x | 6.01$ | 60$ | 0.7591 | -0.18$ |
 | STRK | SHORT 10x | 6.01$ | 60$ | 0.0551 | +1.42$ |
-| LTC | SHORT 10x | 1.30$ | 13$ | 39.5029 | +0.09$ |
-| ETH | LONG 10x | 16.98$ | 169$ | 1547.22 | -0.72$ |
-| SOL | LONG 10x | 16.98$ | 169$ | 59.17 | -0.45$ |
-| HYPE | LONG 10x | 12.45$ | 124$ | 68.077 | +0.05$ |
-| NEAR | LONG 10x | 5.45$ | 53$ | 2.131 | -0.01$ |
-| SUI | SHORT 10x | 4.37$ | 44$ | 0.5458 | -0.03$ |
-| HOME | LONG 9x | 3.54$ | 32$ | 0.013676 | -0.20$ |
+| LTC | SHORT 10x | 1.30$ | 13$ | 39.5029 | +0.08$ |
+| ETH | LONG 10x | 16.98$ | 169$ | 1547.22 | -0.58$ |
+| SOL | LONG 10x | 16.98$ | 169$ | 59.17 | -0.36$ |
+| HYPE | LONG 10x | 12.45$ | 124$ | 68.077 | +0.18$ |
+| NEAR | LONG 10x | 5.45$ | 53$ | 2.131 | +0.00$ |
+| SUI | SHORT 10x | 4.37$ | 44$ | 0.5458 | +0.01$ |
+| HOME | LONG 9x | 3.54$ | 32$ | 0.013676 | -0.11$ |
 
 ## Son kapananlar
 | Saat | Coin | Yön | Sebep | K/Z |
