@@ -1,7 +1,7 @@
 # Sinyal Doğruluk Raporu
-Oluşturulma: 2026-12-28 10:50  |  Değerlendirme süresi: 4 saat
+Oluşturulma: 2026-12-28 11:21  |  Değerlendirme süresi: 4 saat
 Takip edilen coinler: BTC, ETH, SOL, ZEC, XRP, NEAR, BNB, ENA, PUMP, DOGE, UNI, HYPE, STRK, TAO, HOME, ADA, LTC, SUI, PEPE, TRX
-Toplam sinyal: 2755  |  Puanlanan: 2736  |  Bekleyen/açık: 17
+Toplam sinyal: 2760  |  Puanlanan: 2736  |  Bekleyen/açık: 22
 
 **Genel isabet: 1104/2736 (%40)**
 
@@ -4267,5 +4267,10 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 28.12 10:30 | BNB/USDT | SELL | 10x | 454.3 | risk reddetti | BEKLİYOR | - |
 | 28.12 10:30 | SAHARA/USDT | BUY | 10x | 0.00463 | ONAYLANDI | AÇIK | - |
 | 28.12 10:33 | TAO/USDT | SELL | 10x | 176.4 | risk reddetti | BEKLİYOR | - |
+| 28.12 11:05 | SOL/USDT | SELL | 10x | 58.47 | risk reddetti | BEKLİYOR | - |
+| 28.12 11:05 | NEAR/USDT | SELL | 10x | 2.089 | risk reddetti | BEKLİYOR | - |
+| 28.12 11:05 | TAO/USDT | SELL | 10x | 176 | risk reddetti | BEKLİYOR | - |
+| 28.12 11:09 | ZEC/USDT | SELL | 10x | 776.3 | risk reddetti | BEKLİYOR | - |
+| 28.12 11:21 | BNB/USDT | SELL | 10x | 454 | risk reddetti | BEKLİYOR | - |
 
 _Not: Bir günlük sonuç istatistiksel olarak çok küçük bir örnektir; şansla da yüksek/düşük çıkabilir._
