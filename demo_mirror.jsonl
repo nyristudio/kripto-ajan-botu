@@ -2205,3 +2205,5 @@
 {"type": "open", "id": "BANK/USDT-20261228210509", "symbol": "BANK/USDT", "action": "BUY", "qty": 1502.0, "fill": 0.02017, "margin": 3.02, "lev": 10, "ts": "2026-12-28T21:05:14.875153+00:00"}
 {"type": "close", "id": "BANK/USDT-20261228210509", "symbol": "BANK/USDT", "action": "BUY", "fill": 0.01975, "reason": "STOP", "pnl": -0.6608, "ts": "2026-12-28T21:06:23.958431+00:00"}
 {"type": "open", "id": "BANK/USDT-20261228210623", "symbol": "BANK/USDT", "action": "BUY", "qty": 1170.0, "fill": 0.01977, "margin": 2.58, "lev": 9, "ts": "2026-12-28T21:06:29.384958+00:00"}
+{"type": "close", "id": "NEAR/USDT-20261228184630", "symbol": "NEAR/USDT", "action": "BUY", "fill": 2.17, "reason": "HEDEF", "pnl": 0.9267, "ts": "2026-12-28T21:23:56.717485+00:00"}
+{"type": "close", "id": "XRP/USDT-20261228200437", "symbol": "XRP/USDT", "action": "SELL", "fill": 0.7678, "reason": "STOP", "pnl": -0.2484, "ts": "2026-12-28T21:23:59.254320+00:00"}
