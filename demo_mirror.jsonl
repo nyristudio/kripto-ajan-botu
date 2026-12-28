@@ -2088,3 +2088,4 @@
 {"type": "close", "id": "ENA/USDT-20261228084616", "symbol": "ENA/USDT", "action": "SELL", "fill": 0.1223, "reason": "SÜRE DOLDU (4s)", "pnl": -0.1307, "ts": "2026-12-28T12:47:29.439552+00:00"}
 {"type": "open", "id": "ETH/USDT-20261228124734", "symbol": "ETH/USDT", "action": "SELL", "qty": 0.041, "fill": 1534.02, "margin": 6.3, "lev": 10, "ts": "2026-12-28T12:47:42.342172+00:00"}
 {"type": "open", "id": "XRP/USDT-20261228124734", "symbol": "XRP/USDT", "action": "SELL", "qty": 18.3, "fill": 0.7648, "margin": 1.4, "lev": 10, "ts": "2026-12-28T12:47:43.747401+00:00"}
+{"type": "close", "id": "HOME/USDT-20261228124452", "symbol": "HOME/USDT", "action": "BUY", "fill": 0.011581, "reason": "STOP", "pnl": -3.9567, "ts": "2026-12-28T12:57:42.421965+00:00"}
