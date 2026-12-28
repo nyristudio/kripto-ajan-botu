@@ -1,7 +1,7 @@
 # Sinyal Doğruluk Raporu
-Oluşturulma: 2026-12-28 21:10  |  Değerlendirme süresi: 4 saat
-Takip edilen coinler: BTC, ETH, SOL, ZEC, XRP, HOME, BNB, NEAR, PUMP, ENA, DOGE, HYPE, UNI, LTC, STRK, TRX, SUI, ADA, PEPE, TAO
-Toplam sinyal: 2859  |  Puanlanan: 2839  |  Bekleyen/açık: 18
+Oluşturulma: 2026-12-28 21:24  |  Değerlendirme süresi: 4 saat
+Takip edilen coinler: BTC, ETH, SOL, ZEC, XRP, HOME, BNB, NEAR, ENA, DOGE, PUMP, HYPE, LTC, STRK, UNI, TRX, SUI, PEPE, ADA, TAO
+Toplam sinyal: 2860  |  Puanlanan: 2839  |  Bekleyen/açık: 19
 
 **Genel isabet: 1149/2839 (%40)**
 
@@ -1568,6 +1568,7 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 28.12 19:31 | LTC/USDT | SHORT (SAT) | 10x | 39.67 | 40.0665 | 38.8771 | açık | - | - | - |
 | 28.12 20:27 | ETH/USDT | LONG (AL) | 10x | 1547.96 | 1537.61 | 1568.66 | açık | - | - | - |
 | 28.12 20:27 | SOL/USDT | LONG (AL) | 10x | 59.24 | 58.8179 | 60.0842 | açık | - | - | - |
+| 28.12 21:23 | HOME/USDT | LONG (AL) | 9x | 0.01307 | 0.0128086 | 0.0135928 | açık | - | - | - |
 
 ## Tüm sinyaller
 | Zaman | Coin | Sinyal | Kaldıraç | Fiyat | Aşama | Sonuç | Süre sonu hareket |
@@ -4431,5 +4432,6 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 28.12 19:31 | LTC/USDT | SELL | 10x | 39.67 | ONAYLANDI | AÇIK | - |
 | 28.12 20:27 | ETH/USDT | BUY | 10x | 1547.96 | ONAYLANDI | AÇIK | - |
 | 28.12 20:27 | SOL/USDT | BUY | 10x | 59.24 | ONAYLANDI | AÇIK | - |
+| 28.12 21:23 | HOME/USDT | BUY | 9x | 0.01307 | ONAYLANDI | AÇIK | - |
 
 _Not: Bir günlük sonuç istatistiksel olarak çok küçük bir örnektir; şansla da yüksek/düşük çıkabilir._
