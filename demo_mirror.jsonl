@@ -2106,3 +2106,4 @@
 {"type": "open", "id": "BTC/USDT-20261228142704", "symbol": "BTC/USDT", "action": "BUY", "qty": 0.0015, "fill": 48417.4, "margin": 7.33, "lev": 10, "ts": "2026-12-28T14:27:18.603220+00:00"}
 {"type": "open", "id": "ETH/USDT-20261228142704", "symbol": "ETH/USDT", "action": "SELL", "qty": 0.048, "fill": 1537.12, "margin": 7.44, "lev": 10, "ts": "2026-12-28T14:27:19.788717+00:00"}
 {"type": "open", "id": "DOGE/USDT-20261228142704", "symbol": "DOGE/USDT", "action": "SELL", "qty": 784.0, "fill": 0.04694, "margin": 3.68, "lev": 10, "ts": "2026-12-28T14:27:20.965001+00:00"}
+{"type": "open", "id": "HOME/USDT-20261228143620", "symbol": "HOME/USDT", "action": "BUY", "qty": 15754.0, "fill": 0.011946, "margin": 18.62, "lev": 10, "ts": "2026-12-28T14:36:32.526025+00:00"}
