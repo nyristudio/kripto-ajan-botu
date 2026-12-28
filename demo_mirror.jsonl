@@ -1972,3 +1972,5 @@
 {"type": "open", "id": "SAHARA/USDT-20261228001416", "symbol": "SAHARA/USDT", "action": "SELL", "qty": 8243.0, "fill": 0.00422, "margin": 3.97, "lev": 9, "ts": "2026-12-28T00:14:35.638354+00:00"}
 {"type": "open", "id": "ADA/USDT-20261228001416", "symbol": "ADA/USDT", "action": "SELL", "qty": 320.0, "fill": 0.1233, "margin": 3.97, "lev": 10, "ts": "2026-12-28T00:14:36.744288+00:00"}
 {"type": "close", "id": "SAHARA/USDT-20261228001416", "symbol": "SAHARA/USDT", "action": "SELL", "fill": 0.0043286, "reason": "STOP", "pnl": -0.9303, "ts": "2026-12-28T00:27:58.207219+00:00"}
+{"type": "close", "id": "UNI/USDT-20261228001416", "symbol": "UNI/USDT", "action": "SELL", "fill": 4.582, "reason": "STOP", "pnl": -0.4728, "ts": "2026-12-28T01:06:44.407940+00:00"}
+{"type": "close", "id": "DOGE/USDT-20261228001416", "symbol": "DOGE/USDT", "action": "SELL", "fill": 0.04838, "reason": "STOP", "pnl": -0.3827, "ts": "2026-12-28T01:06:46.248242+00:00"}
