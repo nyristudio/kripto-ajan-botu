@@ -1,10 +1,10 @@
-# Kripto demo hesabı — 28.12.2026 09:23
+# Kripto demo hesabı — 28.12.2026 09:26
 
-## 💰 200$ → -88.04$ (-288.04$, %-144.0)
+## 💰 200$ → -88.11$ (-288.11$, %-144.1)
 
-- **Bugün: -19.52$**
+- **Bugün: -19.59$**
 - Kapanan işlemler (971 adet; Binance'e göre 475 kârlı, 786 zararlı kapanış): **-291.05$** (komisyon dahil)
-- Açık pozisyonlar (14 adet, şu an kapatılsa): **+3.01$**
+- Açık pozisyonlar (14 adet, şu an kapatılsa): **+2.94$**
 - Kasa: -91.05$ · pozisyonlarda: 58.66$ · boş: 0.00$
 - Binance demo hesabındaki gerçek bakiye: 4,551.46 USDT · açık pozisyon 13
 
@@ -14,20 +14,20 @@ _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a gö
 ## Açık (demo hesapta)
 | Coin | Yön | Yatırılan | İşlem büyüklüğü | Giriş | K/Z |
 |---|---|---|---|---|---|
-| UNI | LONG 10x | 2.64$ | 25$ | 4.2313 | +1.10$ |
+| UNI | LONG 10x | 2.64$ | 25$ | 4.2313 | +1.06$ |
 | SOL | SHORT 10x | 3.54$ | 35$ | 59.11 | -0.01$ |
-| STRK | SHORT 10x | 3.54$ | 35$ | 0.0575 | +0.31$ |
+| STRK | SHORT 10x | 3.54$ | 35$ | 0.0575 | +0.37$ |
 | ENA | SHORT 10x | 3.54$ | 35$ | 0.123445 | +0.24$ |
-| TAO | SHORT 10x | 3.54$ | 35$ | 179.501 | +0.23$ |
-| HYPE | SHORT 10x | 3.54$ | 35$ | 69.059 | +0.39$ |
+| TAO | SHORT 10x | 3.54$ | 35$ | 179.501 | +0.14$ |
+| HYPE | SHORT 10x | 3.54$ | 35$ | 69.059 | +0.38$ |
 | SUI | SHORT 10x | 3.54$ | 35$ | 0.5588 | +0.12$ |
-| ZEC | SHORT 10x | 7.96$ | 79$ | 791.6 | +0.81$ |
-| XRP | SHORT 10x | 7.96$ | 80$ | 0.7807 | +0.08$ |
+| ZEC | SHORT 10x | 7.96$ | 79$ | 791.6 | +0.82$ |
+| XRP | SHORT 10x | 7.96$ | 80$ | 0.7807 | +0.05$ |
 | BNB | SHORT 10x | 1.40$ | 14$ | 461.13 | +0.05$ |
 | DOGE | SHORT 10x | 0.99$ | 10$ | 0.04773 | -0.00$ |
-| UNI | SHORT 10x | 7.96$ | 77$ | 4.523 | +1.10$ |
-| ADA | SHORT 10x | 7.57$ | 76$ | 0.1232 | -0.31$ |
-| LTC | SHORT 10x | 0.94$ | 9$ | 41.38 | -0.00$ |
+| UNI | SHORT 10x | 7.96$ | 77$ | 4.523 | +1.06$ |
+| ADA | SHORT 10x | 7.57$ | 76$ | 0.1232 | -0.28$ |
+| LTC | SHORT 10x | 0.94$ | 9$ | 41.38 | +0.00$ |
 
 ## Son kapananlar
 | Saat | Coin | Yön | Sebep | K/Z |
