@@ -1,12 +1,12 @@
-# Kripto demo hesabı — 28.12.2026 18:49
+# Kripto demo hesabı — 28.12.2026 19:02
 
-## 💰 200$ → -74.10$ (-274.10$, %-137.0)
+## 💰 200$ → -72.75$ (-272.75$, %-136.4)
 
-- **Bugün: -5.58$**
-- Kapanan işlemler (1028 adet; Binance'e göre 510 kârlı, 827 zararlı kapanış): **-274.68$** (komisyon dahil)
-- Açık pozisyonlar (18 adet, şu an kapatılsa): **+0.58$**
-- Kasa: -74.68$ · pozisyonlarda: 99.58$ · boş: 0.00$
-- Binance demo hesabındaki gerçek bakiye: 4,568.16 USDT · açık pozisyon 17
+- **Bugün: -4.23$**
+- Kapanan işlemler (1029 adet; Binance'e göre 510 kârlı, 828 zararlı kapanış): **-275.25$** (komisyon dahil)
+- Açık pozisyonlar (17 adet, şu an kapatılsa): **+2.50$**
+- Kasa: -75.25$ · pozisyonlarda: 95.66$ · boş: 0.00$
+- Binance demo hesabındaki gerçek bakiye: 4,567.59 USDT · açık pozisyon 16
 
 _Rakamlar Binance demo hesabının kendi kayıtlarından (gerçekleşen kâr/zarar, komisyon, fonlama) alınır._
 _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a göre küçültülür (×0.0435). İşlemler Binance demo hesabında gerçek emirle açılıp kapanır._
@@ -14,28 +14,28 @@ _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a gö
 ## Açık (demo hesapta)
 | Coin | Yön | Yatırılan | İşlem büyüklüğü | Giriş | K/Z |
 |---|---|---|---|---|---|
-| UNI | LONG 10x | 2.64$ | 25$ | 4.2313 | +0.22$ |
-| STRK | SHORT 10x | 5.59$ | 56$ | 0.0553 | +0.14$ |
-| ENA | SHORT 10x | 21.52$ | 215$ | 0.1224 | +1.05$ |
-| XRP | SHORT 10x | 2.55$ | 25$ | 0.7663 | +0.15$ |
-| BTC | LONG 10x | 7.33$ | 73$ | 48417.4 | +0.30$ |
+| UNI | LONG 10x | 2.64$ | 25$ | 4.2313 | +0.23$ |
+| STRK | SHORT 10x | 5.59$ | 56$ | 0.0553 | +0.26$ |
+| ENA | SHORT 10x | 21.52$ | 215$ | 0.1224 | +0.92$ |
+| XRP | SHORT 10x | 2.55$ | 25$ | 0.7663 | +0.24$ |
+| BTC | LONG 10x | 7.33$ | 73$ | 48417.4 | +0.18$ |
 | LTC | SHORT 10x | 1.14$ | 11$ | 40.35 | +0.06$ |
-| SUI | SHORT 10x | 1.14$ | 11$ | 0.5481 | +0.04$ |
-| HYPE | LONG 10x | 8.84$ | 88$ | 68.839 | -0.20$ |
-| TRX | SHORT 10x | 5.17$ | 52$ | 0.283 | -0.02$ |
-| SOL | LONG 10x | 3.92$ | 39$ | 59.22 | -0.18$ |
-| ZEC | LONG 10x | 3.92$ | 39$ | 794.113 | -0.33$ |
-| NEAR | LONG 10x | 3.92$ | 39$ | 2.154 | -0.38$ |
-| BNB | LONG 10x | 3.92$ | 37$ | 459.19 | -0.10$ |
-| UNI | SHORT 10x | 3.46$ | 32$ | 4.505 | +0.22$ |
+| SUI | SHORT 10x | 1.14$ | 11$ | 0.5481 | +0.07$ |
+| HYPE | LONG 10x | 8.84$ | 88$ | 68.839 | -0.31$ |
+| TRX | SHORT 10x | 5.17$ | 52$ | 0.283 | +0.01$ |
+| SOL | LONG 10x | 3.92$ | 39$ | 59.22 | -0.27$ |
+| ZEC | LONG 10x | 3.92$ | 39$ | 794.113 | -0.29$ |
+| BNB | LONG 10x | 3.92$ | 37$ | 459.19 | -0.12$ |
+| UNI | SHORT 10x | 3.46$ | 32$ | 4.505 | +0.23$ |
 | DOGE | SHORT 10x | 1.59$ | 16$ | 0.04707 | +0.02$ |
-| TAO | SHORT 10x | 1.59$ | 16$ | 176.08 | -0.03$ |
-| HOME | LONG 10x | 10.52$ | 105$ | 0.012434 | -0.30$ |
-| ADA | SHORT 10x | 10.82$ | 108$ | 0.1225 | +0.15$ |
+| TAO | SHORT 10x | 1.59$ | 16$ | 176.08 | +0.01$ |
+| HOME | LONG 10x | 10.52$ | 105$ | 0.012434 | +0.96$ |
+| ADA | SHORT 10x | 10.82$ | 108$ | 0.1225 | +0.53$ |
 
 ## Son kapananlar
 | Saat | Coin | Yön | Sebep | K/Z |
 |---|---|---|---|---|
+| 28.12 19:02 | NEAR | LONG | STOP | -0.57$ |
 | 28.12 18:46 | ADA | SHORT | SÜRE DOLDU (4s) | -0.34$ |
 | 28.12 18:45 | HOME | LONG | STOP | -0.53$ |
 | 28.12 18:36 | DOGE | SHORT | STOP | -0.12$ |
@@ -50,6 +50,5 @@ _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a gö
 | 28.12 16:24 | TRX | SHORT | HEDEF | -0.04$ |
 | 28.12 16:22 | SUI | SHORT | STOP | -0.39$ |
 | 28.12 16:22 | XRP | SHORT | STOP | -0.07$ |
-| 28.12 16:22 | ETH | SHORT | STOP | -0.27$ |
 
 Demo'da açılamayanlar (son 5): PUMP (bu coin demo vadelide yok); BNB (işlem çok küçük (en az 5$ işlem büyüklüğü gerekiyor)); BTC (işlem çok küçük (en az 50$ işlem büyüklüğü gerekiyor)); BTC (işlem çok küçük (en az 50$ işlem büyüklüğü gerekiyor)); ETH (işlem çok küçük (en az 20$ işlem büyüklüğü gerekiyor))
