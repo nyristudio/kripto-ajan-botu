@@ -1,7 +1,7 @@
 # Sinyal Doğruluk Raporu
-Oluşturulma: 2026-12-28 16:28  |  Değerlendirme süresi: 4 saat
-Takip edilen coinler: BTC, ETH, SOL, ZEC, XRP, NEAR, BNB, HOME, PUMP, ENA, DOGE, HYPE, UNI, STRK, TAO, ADA, LTC, PEPE, SUI, TRX
-Toplam sinyal: 2820  |  Puanlanan: 2798  |  Bekleyen/açık: 20
+Oluşturulma: 2026-12-28 16:40  |  Değerlendirme süresi: 4 saat
+Takip edilen coinler: BTC, ETH, SOL, ZEC, XRP, NEAR, BNB, HOME, PUMP, ENA, DOGE, HYPE, UNI, STRK, TAO, LTC, TRX, ADA, SUI, PEPE
+Toplam sinyal: 2828  |  Puanlanan: 2798  |  Bekleyen/açık: 28
 
 **Genel isabet: 1131/2798 (%40)**
 
@@ -1540,6 +1540,7 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 28.12 16:15 | SUI/USDT | SHORT (SAT) | 10x | 0.5475 | 0.55065 | 0.5412 | 28.12 16:21 | 0.55065 | STOP | -6.8% |
 | 28.12 16:22 | ENA/USDT | SHORT (SAT) | 10x | 0.1227 | 0.12375 | 0.1206 | açık | - | - | - |
 | 28.12 16:24 | XRP/USDT | SHORT (SAT) | 10x | 0.7674 | 0.7716 | 0.759 | açık | - | - | - |
+| 28.12 16:40 | HOME/USDT | LONG (AL) | 9x | 0.01197 | 0.0117306 | 0.0124488 | açık | - | - | - |
 
 ## Tüm sinyaller
 | Zaman | Coin | Sinyal | Kaldıraç | Fiyat | Aşama | Sonuç | Süre sonu hareket |
@@ -4364,5 +4365,13 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 28.12 16:22 | ENA/USDT | SELL | 10x | 0.1227 | ONAYLANDI | AÇIK | - |
 | 28.12 16:23 | XRP/USDT | SELL | 10x | 0.7671 | risk reddetti | BEKLİYOR | - |
 | 28.12 16:24 | XRP/USDT | SELL | 10x | 0.7674 | ONAYLANDI | AÇIK | - |
+| 28.12 16:40 | BTC/USDT | SELL | 10x | 48852 | risk reddetti | BEKLİYOR | - |
+| 28.12 16:40 | ZEC/USDT | SELL | 10x | 792.4 | risk reddetti | BEKLİYOR | - |
+| 28.12 16:40 | NEAR/USDT | SELL | 10x | 2.139 | risk reddetti | BEKLİYOR | - |
+| 28.12 16:40 | BNB/USDT | SELL | 10x | 459.3 | risk reddetti | BEKLİYOR | - |
+| 28.12 16:40 | HOME/USDT | BUY | 9x | 0.01197 | ONAYLANDI | AÇIK | - |
+| 28.12 16:40 | HYPE/USDT | SELL | 10x | 69.01 | risk reddetti | BEKLİYOR | - |
+| 28.12 16:40 | UNI/USDT | SELL | 10x | 4.489 | risk reddetti | BEKLİYOR | - |
+| 28.12 16:40 | TRX/USDT | SELL | 10x | 0.284 | risk reddetti | BEKLİYOR | - |
 
 _Not: Bir günlük sonuç istatistiksel olarak çok küçük bir örnektir; şansla da yüksek/düşük çıkabilir._
