@@ -2162,3 +2162,11 @@
 {"type": "open", "id": "HOME/USDT-20261228191341", "symbol": "HOME/USDT", "action": "BUY", "qty": 2345.0, "fill": 0.013676, "margin": 3.54, "lev": 9, "ts": "2026-12-28T19:13:46.908842+00:00"}
 {"type": "close", "id": "HOME/USDT-20261228191341", "symbol": "HOME/USDT", "action": "BUY", "fill": 0.014142, "reason": "HEDEF", "pnl": 1.0602, "ts": "2026-12-28T19:34:54.295337+00:00"}
 {"type": "open", "id": "HOME/USDT-20261228193454", "symbol": "HOME/USDT", "action": "BUY", "qty": 3043.0, "fill": 0.014165, "margin": 4.78, "lev": 9, "ts": "2026-12-28T19:34:59.835582+00:00"}
+{"type": "close", "id": "ZEC/USDT-20261228153648", "symbol": "ZEC/USDT", "action": "BUY", "fill": 791.47, "reason": "SÜRE DOLDU (4s)", "pnl": -0.1645, "ts": "2026-12-28T19:45:24.024372+00:00"}
+{"type": "close", "id": "BNB/USDT-20261228153648", "symbol": "BNB/USDT", "action": "BUY", "fill": 458.98, "reason": "SÜRE DOLDU (4s)", "pnl": -0.0499, "ts": "2026-12-28T19:45:25.588284+00:00"}
+{"type": "close", "id": "UNI/USDT-20261228153648", "symbol": "UNI/USDT", "action": "SELL", "fill": 4.45, "reason": "SÜRE DOLDU (4s)", "pnl": 0.3568, "ts": "2026-12-28T19:45:27.050421+00:00"}
+{"type": "open", "id": "ZEC/USDT-20261228194532", "symbol": "ZEC/USDT", "action": "BUY", "qty": 0.147, "fill": 792.75, "margin": 11.71, "lev": 10, "ts": "2026-12-28T19:45:38.399903+00:00"}
+{"type": "close", "id": "DOGE/USDT-20261228154531", "symbol": "DOGE/USDT", "action": "SELL", "fill": 0.04696, "reason": "SÜRE DOLDU (4s)", "pnl": 0.0228, "ts": "2026-12-28T19:46:42.792493+00:00"}
+{"type": "close", "id": "TAO/USDT-20261228154531", "symbol": "TAO/USDT", "action": "SELL", "fill": 173.53, "reason": "SÜRE DOLDU (4s)", "pnl": 0.2138, "ts": "2026-12-28T19:46:44.521145+00:00"}
+{"type": "open", "id": "DOGE/USDT-20261228194649", "symbol": "DOGE/USDT", "action": "SELL", "qty": 360.0, "fill": 0.04695, "margin": 1.7, "lev": 10, "ts": "2026-12-28T19:46:55.389314+00:00"}
+{"type": "open", "id": "TAO/USDT-20261228194649", "symbol": "TAO/USDT", "action": "SELL", "qty": 0.097, "fill": 173.48, "margin": 1.7, "lev": 10, "ts": "2026-12-28T19:46:56.432779+00:00"}
