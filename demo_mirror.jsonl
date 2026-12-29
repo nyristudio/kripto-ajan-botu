@@ -2387,3 +2387,6 @@
 {"type": "skip", "id": "ANTB/USDT-20261229104505", "symbol": "ANTB/USDT", "why": "Binance demo 400: {\"code\":-1121,\"msg\":\"Invalid symbol.\"}", "ts": "2026-12-29T10:45:10.760217+00:00"}
 {"type": "close", "id": "BTC/USDT-20261229081432", "symbol": "BTC/USDT", "action": "BUY", "fill": 48358.3, "reason": "STOP", "pnl": -0.9919, "ts": "2026-12-29T10:46:19.756614+00:00"}
 {"type": "close", "id": "BANK/USDT-20261229104349", "symbol": "BANK/USDT", "action": "BUY", "fill": 0.02096, "reason": "STOP", "pnl": -1.8211, "ts": "2026-12-29T10:50:04.653193+00:00"}
+{"type": "open", "id": "SUI/USDT-20261229105118", "symbol": "SUI/USDT", "action": "BUY", "qty": 274.7, "fill": 0.5526, "margin": 15.18, "lev": 10, "ts": "2026-12-29T10:51:25.840685+00:00"}
+{"type": "close", "id": "ETH/USDT-20261229081432", "symbol": "ETH/USDT", "action": "BUY", "fill": 1547.91, "reason": "STOP", "pnl": -0.9157, "ts": "2026-12-29T10:52:31.236060+00:00"}
+{"type": "open", "id": "BANK/USDT-20261229105232", "symbol": "BANK/USDT", "action": "BUY", "qty": 4008.0, "fill": 0.02087, "margin": 8.34, "lev": 10, "ts": "2026-12-29T10:52:40.500351+00:00"}
