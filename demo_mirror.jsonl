@@ -2328,3 +2328,12 @@
 {"type": "open", "id": "UNI/USDT-20261229070510", "symbol": "UNI/USDT", "action": "BUY", "qty": 15.0, "fill": 4.685, "margin": 7.16, "lev": 10, "ts": "2026-12-29T07:05:25.763832+00:00"}
 {"type": "open", "id": "DOGE/USDT-20261229070510", "symbol": "DOGE/USDT", "action": "BUY", "qty": 1510.0, "fill": 0.04742, "margin": 7.16, "lev": 10, "ts": "2026-12-29T07:05:26.886366+00:00"}
 {"type": "skip", "id": "ANTB/USDT-20261229070510", "symbol": "ANTB/USDT", "why": "Binance demo 400: {\"code\":-1121,\"msg\":\"Invalid symbol.\"}", "ts": "2026-12-29T07:05:27.027388+00:00"}
+{"type": "close", "id": "BNB/USDT-20261229050501", "symbol": "BNB/USDT", "action": "BUY", "fill": 462.39286, "reason": "STOP", "pnl": -0.2549, "ts": "2026-12-29T07:33:06.113397+00:00"}
+{"type": "close", "id": "ETH/USDT-20261229070510", "symbol": "ETH/USDT", "action": "BUY", "fill": 1566.10213, "reason": "STOP", "pnl": -0.5611, "ts": "2026-12-29T07:33:08.512987+00:00"}
+{"type": "close", "id": "XRP/USDT-20261229070510", "symbol": "XRP/USDT", "action": "BUY", "fill": 0.7632, "reason": "STOP", "pnl": -0.2981, "ts": "2026-12-29T07:33:10.039903+00:00"}
+{"type": "close", "id": "ENA/USDT-20261229070510", "symbol": "ENA/USDT", "action": "BUY", "fill": 0.122, "reason": "STOP", "pnl": -0.7091, "ts": "2026-12-29T07:33:11.610683+00:00"}
+{"type": "open", "id": "BTC/USDT-20261229073312", "symbol": "BTC/USDT", "action": "BUY", "qty": 0.0031, "fill": 48868.9, "margin": 7.66, "lev": 20, "ts": "2026-12-29T07:33:21.908302+00:00"}
+{"type": "open", "id": "ETH/USDT-20261229073312", "symbol": "ETH/USDT", "action": "BUY", "qty": 0.091, "fill": 1567.11, "margin": 7.19, "lev": 20, "ts": "2026-12-29T07:33:23.003674+00:00"}
+{"type": "open", "id": "XRP/USDT-20261229073312", "symbol": "XRP/USDT", "action": "BUY", "qty": 90.3, "fill": 0.7636, "margin": 6.91, "lev": 10, "ts": "2026-12-29T07:33:24.181108+00:00"}
+{"type": "open", "id": "BNB/USDT-20261229073312", "symbol": "BNB/USDT", "action": "BUY", "qty": 0.14, "fill": 462.58, "margin": 6.91, "lev": 10, "ts": "2026-12-29T07:33:25.270262+00:00"}
+{"type": "open", "id": "ENA/USDT-20261229073312", "symbol": "ENA/USDT", "action": "BUY", "qty": 207.0, "fill": 0.1222, "margin": 2.54, "lev": 10, "ts": "2026-12-29T07:33:26.351114+00:00"}
