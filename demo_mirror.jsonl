@@ -2520,3 +2520,4 @@
 {"type": "open", "id": "ENA/USDT-20261229223552", "symbol": "ENA/USDT", "action": "SELL", "qty": 650.0, "fill": 0.1172, "margin": 7.62, "lev": 10, "ts": "2026-12-29T22:36:01.706704+00:00"}
 {"type": "open", "id": "BANK/USDT-20261229223552", "symbol": "BANK/USDT", "action": "SELL", "qty": 4042.0, "fill": 0.01938, "margin": 7.84, "lev": 10, "ts": "2026-12-29T22:36:02.890853+00:00"}
 {"type": "close", "id": "BANANA/USDT-20261229223208", "symbol": "BANANA/USDT", "action": "BUY", "fill": 3.579, "reason": "STOP", "pnl": -0.8324, "ts": "2026-12-29T22:41:40.376977+00:00"}
+{"type": "close", "id": "HOME/USDT-20261229221854", "symbol": "HOME/USDT", "action": "BUY", "fill": 0.014532, "reason": "STOP", "pnl": -1.9269, "ts": "2026-12-29T22:44:09.500467+00:00"}
