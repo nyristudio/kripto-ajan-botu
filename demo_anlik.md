@@ -1,10 +1,10 @@
-# Kripto demo hesabı — 29.12.2026 18:45
+# Kripto demo hesabı — 29.12.2026 18:46
 
-## 💰 200$ → -97.47$ (-297.47$, %-148.7)
+## 💰 200$ → -97.15$ (-297.15$, %-148.6)
 
-- **Bugün: -26.46$**
+- **Bugün: -26.13$**
 - Kapanan işlemler (1183 adet; Binance'e göre 574 kârlı, 944 zararlı kapanış): **-297.06$** (komisyon dahil)
-- Açık pozisyonlar (5 adet, şu an kapatılsa): **-0.41$**
+- Açık pozisyonlar (5 adet, şu an kapatılsa): **-0.09$**
 - Kasa: -97.06$ · pozisyonlarda: 56.42$ · boş: 0.00$
 - Binance demo hesabındaki gerçek bakiye: 4,545.79 USDT · açık pozisyon 4
 
@@ -15,10 +15,10 @@ _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a gö
 | Coin | Yön | Yatırılan | İşlem büyüklüğü | Giriş | K/Z |
 |---|---|---|---|---|---|
 | UNI | LONG 10x | 2.64$ | 25$ | 4.2313 | +0.00$ |
-| TRX | LONG 20x | 16.65$ | 333$ | 0.28692 | -0.53$ |
-| LTC | LONG 20x | 18.89$ | 377$ | 39.96 | -1.15$ |
-| ZEC | LONG 10x | 9.04$ | 90$ | 835.51 | +0.48$ |
-| HOME | LONG 10x | 9.20$ | 92$ | 0.014727 | +0.79$ |
+| TRX | LONG 20x | 16.65$ | 333$ | 0.28692 | -0.66$ |
+| LTC | LONG 20x | 18.89$ | 377$ | 39.96 | -1.32$ |
+| ZEC | LONG 10x | 9.04$ | 90$ | 835.51 | +0.37$ |
+| HOME | LONG 10x | 9.20$ | 92$ | 0.014727 | +1.53$ |
 
 ## Son kapananlar
 | Saat | Coin | Yön | Sebep | K/Z |
@@ -39,4 +39,4 @@ _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a gö
 | 29.12 15:28 | TRX | LONG | STOP | -0.20$ |
 | 29.12 15:26 | BANK | LONG | STOP | -5.34$ |
 
-Demo'da açılamayanlar (son 5): ANTB (Binance demo 400: {"code":-1121,"msg":"Invalid symbol."}); SUI (işlem çok küçük (en az 5$ işlem büyüklüğü gerekiyor)); BNB (işlem çok küçük (en az 5$ işlem büyüklüğü gerekiyor)); ANTB (Binance demo 400: {"code":-1121,"msg":"Invalid symbol."}); STRK (işlem çok küçük (en az 5$ işlem büyüklüğü gerekiyor))
+Demo'da açılamayanlar (son 5): SUI (işlem çok küçük (en az 5$ işlem büyüklüğü gerekiyor)); BNB (işlem çok küçük (en az 5$ işlem büyüklüğü gerekiyor)); ANTB (Binance demo 400: {"code":-1121,"msg":"Invalid symbol."}); STRK (işlem çok küçük (en az 5$ işlem büyüklüğü gerekiyor)); STRK (işlem çok küçük (en az 5$ işlem büyüklüğü gerekiyor))

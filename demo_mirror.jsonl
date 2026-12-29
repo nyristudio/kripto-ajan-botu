@@ -2441,3 +2441,4 @@
 {"type": "open", "id": "ZEC/USDT-20261229153307", "symbol": "ZEC/USDT", "action": "BUY", "qty": 0.108, "fill": 835.51, "margin": 9.04, "lev": 10, "ts": "2026-12-29T15:33:22.699462+00:00"}
 {"type": "close", "id": "HOME/USDT-20261229142440", "symbol": "HOME/USDT", "action": "BUY", "fill": 0.014617, "reason": "HEDEF", "pnl": 2.7169, "ts": "2026-12-29T15:42:22.016588+00:00"}
 {"type": "open", "id": "HOME/USDT-20261229154224", "symbol": "HOME/USDT", "action": "BUY", "qty": 6254.0, "fill": 0.014727, "margin": 9.2, "lev": 10, "ts": "2026-12-29T15:42:38.196079+00:00"}
+{"type": "skip", "id": "STRK/USDT-20261229154625", "symbol": "STRK/USDT", "why": "işlem çok küçük (en az 5$ işlem büyüklüğü gerekiyor)", "ts": "2026-12-29T15:46:39.535178+00:00"}
