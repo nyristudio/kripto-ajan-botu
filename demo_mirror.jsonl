@@ -2277,3 +2277,5 @@
 {"type": "close", "id": "XRP/USDT-20261228230027", "symbol": "XRP/USDT", "action": "BUY", "fill": 0.7665, "reason": "SÜRE DOLDU (4s)", "pnl": -0.2224, "ts": "2026-12-29T03:01:22.050024+00:00"}
 {"type": "open", "id": "HOME/USDT-20261229030126", "symbol": "HOME/USDT", "action": "BUY", "qty": 3317.0, "fill": 0.013548, "margin": 4.93, "lev": 9, "ts": "2026-12-29T03:01:35.128424+00:00"}
 {"type": "open", "id": "UNI/USDT-20261229030126", "symbol": "UNI/USDT", "action": "BUY", "qty": 2.0, "fill": 4.689, "margin": 1.21, "lev": 10, "ts": "2026-12-29T03:01:36.255385+00:00"}
+{"type": "close", "id": "NEAR/USDT-20261229002413", "symbol": "NEAR/USDT", "action": "BUY", "fill": 2.235, "reason": "HEDEF", "pnl": 0.6972, "ts": "2026-12-29T03:28:07.050998+00:00"}
+{"type": "open", "id": "XRP/USDT-20261229032811", "symbol": "XRP/USDT", "action": "BUY", "qty": 57.7, "fill": 0.77, "margin": 4.45, "lev": 10, "ts": "2026-12-29T03:28:19.403423+00:00"}
