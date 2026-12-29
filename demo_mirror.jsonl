@@ -2411,3 +2411,6 @@
 {"type": "close", "id": "SOL/USDT-20261229080036", "symbol": "SOL/USDT", "action": "BUY", "fill": 59.48, "reason": "SÜRE DOLDU (4s)", "pnl": -0.2926, "ts": "2026-12-29T12:01:28.350912+00:00"}
 {"type": "close", "id": "BANK/USDT-20261229114113", "symbol": "BANK/USDT", "action": "BUY", "fill": 0.01905, "reason": "STOP", "pnl": -0.5754, "ts": "2026-12-29T12:01:32.392608+00:00"}
 {"type": "open", "id": "BANK/USDT-20261229120132", "symbol": "BANK/USDT", "action": "BUY", "qty": 7343.0, "fill": 0.0189889, "margin": 13.95, "lev": 10, "ts": "2026-12-29T12:01:45.255815+00:00"}
+{"type": "close", "id": "BANK/USDT-20261229120132", "symbol": "BANK/USDT", "action": "BUY", "fill": 0.01828, "reason": "STOP", "pnl": -5.3423, "ts": "2026-12-29T12:26:59.561938+00:00"}
+{"type": "open", "id": "BANK/USDT-20261229122659", "symbol": "BANK/USDT", "action": "BUY", "qty": 5853.0, "fill": 0.01829, "margin": 11.9, "lev": 9, "ts": "2026-12-29T12:27:12.833050+00:00"}
+{"type": "close", "id": "TRX/USDT-20261229115615", "symbol": "TRX/USDT", "action": "BUY", "fill": 0.28631, "reason": "STOP", "pnl": -0.1973, "ts": "2026-12-29T12:28:19.529172+00:00"}
