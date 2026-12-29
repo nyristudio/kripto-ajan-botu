@@ -2521,3 +2521,11 @@
 {"type": "open", "id": "BANK/USDT-20261229223552", "symbol": "BANK/USDT", "action": "SELL", "qty": 4042.0, "fill": 0.01938, "margin": 7.84, "lev": 10, "ts": "2026-12-29T22:36:02.890853+00:00"}
 {"type": "close", "id": "BANANA/USDT-20261229223208", "symbol": "BANANA/USDT", "action": "BUY", "fill": 3.579, "reason": "STOP", "pnl": -0.8324, "ts": "2026-12-29T22:41:40.376977+00:00"}
 {"type": "close", "id": "HOME/USDT-20261229221854", "symbol": "HOME/USDT", "action": "BUY", "fill": 0.014532, "reason": "STOP", "pnl": -1.9269, "ts": "2026-12-29T22:44:09.500467+00:00"}
+{"type": "close", "id": "ZEC/USDT-20261229190007", "symbol": "ZEC/USDT", "action": "BUY", "fill": 868.48, "reason": "SÜRE DOLDU (4s)", "pnl": 2.6418, "ts": "2026-12-29T23:02:11.315012+00:00"}
+{"type": "open", "id": "BTC/USDT-20261229230213", "symbol": "BTC/USDT", "action": "SELL", "qty": 0.0013, "fill": 48146.3, "margin": 6.32, "lev": 10, "ts": "2026-12-29T23:02:24.113522+00:00"}
+{"type": "open", "id": "ETH/USDT-20261229230213", "symbol": "ETH/USDT", "action": "SELL", "qty": 0.023, "fill": 1539.62, "margin": 3.62, "lev": 10, "ts": "2026-12-29T23:02:25.212640+00:00"}
+{"type": "open", "id": "SOL/USDT-20261229230213", "symbol": "SOL/USDT", "action": "SELL", "qty": 1.09, "fill": 59.302936, "margin": 6.5, "lev": 10, "ts": "2026-12-29T23:02:26.305720+00:00"}
+{"type": "open", "id": "DOGE/USDT-20261229230213", "symbol": "DOGE/USDT", "action": "SELL", "qty": 1383.0, "fill": 0.0463, "margin": 6.41, "lev": 10, "ts": "2026-12-29T23:02:27.416289+00:00"}
+{"type": "open", "id": "WLD/USDT-20261229230213", "symbol": "WLD/USDT", "action": "SELL", "qty": 266.0, "fill": 0.2390902, "margin": 6.41, "lev": 10, "ts": "2026-12-29T23:02:28.455243+00:00"}
+{"type": "close", "id": "BANK/USDT-20261229223552", "symbol": "BANK/USDT", "action": "SELL", "fill": 0.01884, "reason": "HEDEF", "pnl": 2.1054, "ts": "2026-12-29T23:03:36.090842+00:00"}
+{"type": "open", "id": "BANK/USDT-20261229230338", "symbol": "BANK/USDT", "action": "SELL", "qty": 5282.0, "fill": 0.01886, "margin": 9.98, "lev": 10, "ts": "2026-12-29T23:03:45.658212+00:00"}
