@@ -2309,3 +2309,5 @@
 {"type": "open", "id": "FRAX/USDT-20261229050501", "symbol": "FRAX/USDT", "action": "SELL", "qty": 215.0, "fill": 0.4302, "margin": 9.26, "lev": 10, "ts": "2026-12-29T05:05:20.586559+00:00"}
 {"type": "close", "id": "FRAX/USDT-20261229050501", "symbol": "FRAX/USDT", "action": "SELL", "fill": 0.4105, "reason": "HEDEF", "pnl": 4.1451, "ts": "2026-12-29T05:21:48.618159+00:00"}
 {"type": "open", "id": "SOL/USDT-20261229052148", "symbol": "SOL/USDT", "action": "BUY", "qty": 0.83, "fill": 60.23, "margin": 2.53, "lev": 20, "ts": "2026-12-29T05:21:55.670054+00:00"}
+{"type": "close", "id": "ENA/USDT-20261229013438", "symbol": "ENA/USDT", "action": "BUY", "fill": 0.1245, "reason": "SÜRE DOLDU (4s)", "pnl": -0.5411, "ts": "2026-12-29T05:35:44.406041+00:00"}
+{"type": "open", "id": "ADA/USDT-20261229053551", "symbol": "ADA/USDT", "action": "BUY", "qty": 583.0, "fill": 0.1251, "margin": 7.29, "lev": 10, "ts": "2026-12-29T05:35:59.075366+00:00"}
