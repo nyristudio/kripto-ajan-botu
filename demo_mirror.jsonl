@@ -2479,3 +2479,12 @@
 {"type": "open", "id": "FRAX/USDT-20261229193121", "symbol": "FRAX/USDT", "action": "BUY", "qty": 56.0, "fill": 0.3062, "margin": 1.97, "lev": 9, "ts": "2026-12-29T19:31:30.433549+00:00"}
 {"type": "close", "id": "FRAX/USDT-20261229193121", "symbol": "FRAX/USDT", "action": "BUY", "fill": 0.304, "reason": "STOP", "pnl": -0.1403, "ts": "2026-12-29T20:11:17.561467+00:00"}
 {"type": "open", "id": "FRAX/USDT-20261229201117", "symbol": "FRAX/USDT", "action": "BUY", "qty": 49.0, "fill": 0.3052, "margin": 1.71, "lev": 9, "ts": "2026-12-29T20:11:27.677850+00:00"}
+{"type": "close", "id": "NEAR/USDT-20261229162927", "symbol": "NEAR/USDT", "action": "BUY", "fill": 2.242, "reason": "SÜRE DOLDU (4s)", "pnl": -1.2264, "ts": "2026-12-29T20:38:43.267592+00:00"}
+{"type": "skip", "id": "BTC/USDT-20261229203844", "symbol": "BTC/USDT", "why": "işlem çok küçük (en az 50$ işlem büyüklüğü gerekiyor)", "ts": "2026-12-29T20:38:53.606570+00:00"}
+{"type": "open", "id": "ETH/USDT-20261229203844", "symbol": "ETH/USDT", "action": "SELL", "qty": 0.026, "fill": 1534.36, "margin": 4.1, "lev": 10, "ts": "2026-12-29T20:38:54.571051+00:00"}
+{"type": "open", "id": "SOL/USDT-20261229203844", "symbol": "SOL/USDT", "action": "SELL", "qty": 0.66, "fill": 58.91, "margin": 3.92, "lev": 10, "ts": "2026-12-29T20:38:55.729821+00:00"}
+{"type": "open", "id": "BNB/USDT-20261229203844", "symbol": "BNB/USDT", "action": "SELL", "qty": 0.08, "fill": 457.605, "margin": 4.04, "lev": 10, "ts": "2026-12-29T20:38:56.721600+00:00"}
+{"type": "open", "id": "BANK/USDT-20261229203844", "symbol": "BANK/USDT", "action": "SELL", "qty": 1888.0, "fill": 0.01925, "margin": 3.63, "lev": 10, "ts": "2026-12-29T20:38:57.702066+00:00"}
+{"type": "open", "id": "SUI/USDT-20261229203844", "symbol": "SUI/USDT", "action": "SELL", "qty": 74.2, "fill": 0.5441, "margin": 4.04, "lev": 10, "ts": "2026-12-29T20:38:58.669165+00:00"}
+{"type": "open", "id": "LTC/USDT-20261229203844", "symbol": "LTC/USDT", "action": "SELL", "qty": 1.022, "fill": 39.49, "margin": 4.04, "lev": 10, "ts": "2026-12-29T20:38:59.629255+00:00"}
+{"type": "open", "id": "ADA/USDT-20261229203844", "symbol": "ADA/USDT", "action": "SELL", "qty": 330.0, "fill": 0.1215, "margin": 4.04, "lev": 10, "ts": "2026-12-29T20:39:00.592011+00:00"}
