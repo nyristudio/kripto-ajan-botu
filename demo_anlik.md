@@ -1,10 +1,10 @@
-# Kripto demo hesabı — 30.12.2026 00:35
+# Kripto demo hesabı — 30.12.2026 00:36
 
-## 💰 200$ → -103.46$ (-303.46$, %-151.7)
+## 💰 200$ → -103.43$ (-303.43$, %-151.7)
 
-- **Bugün: +5.87$**
+- **Bugün: +5.90$**
 - Kapanan işlemler (1206 adet; Binance'e göre 579 kârlı, 967 zararlı kapanış): **-303.41$** (komisyon dahil)
-- Açık pozisyonlar (16 adet, şu an kapatılsa): **-0.05$**
+- Açık pozisyonlar (16 adet, şu an kapatılsa): **-0.02$**
 - Kasa: -103.41$ · pozisyonlarda: 73.42$ · boş: 0.00$
 - Binance demo hesabındaki gerçek bakiye: 4,539.43 USDT · açık pozisyon 15
 
@@ -14,21 +14,21 @@ _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a gö
 ## Açık (demo hesapta)
 | Coin | Yön | Yatırılan | İşlem büyüklüğü | Giriş | K/Z |
 |---|---|---|---|---|---|
-| UNI | LONG 10x | 2.64$ | 25$ | 4.2313 | -0.06$ |
-| ZEC | LONG 9x | 18.89$ | 170$ | 854.43 | +0.84$ |
+| UNI | LONG 10x | 2.64$ | 25$ | 4.2313 | -0.16$ |
+| ZEC | LONG 9x | 18.89$ | 170$ | 854.43 | +1.15$ |
 | TRX | LONG 10x | 1.67$ | 17$ | 0.2868 | -0.02$ |
-| ETH | SHORT 10x | 4.10$ | 40$ | 1534.36 | -0.03$ |
-| SOL | SHORT 10x | 3.92$ | 39$ | 58.91 | -0.05$ |
-| BNB | SHORT 10x | 4.04$ | 37$ | 457.605 | +0.02$ |
-| SUI | SHORT 10x | 4.04$ | 40$ | 0.5441 | -0.07$ |
-| LTC | SHORT 10x | 4.04$ | 40$ | 39.49 | -0.13$ |
-| ADA | SHORT 10x | 4.04$ | 40$ | 0.1215 | -0.30$ |
-| HOME | LONG 9x | 4.27$ | 38$ | 0.015293 | +0.15$ |
-| HYPE | SHORT 10x | 4.15$ | 41$ | 64.4647 | +0.11$ |
-| NEAR | LONG 10x | 4.27$ | 41$ | 2.27 | -0.40$ |
-| STRK | LONG 9x | 3.67$ | 33$ | 0.0585 | -0.14$ |
-| UNI | SHORT 10x | 4.15$ | 41$ | 4.506 | -0.06$ |
-| WLD | SHORT 10x | 4.15$ | 41$ | 0.2368 | +0.03$ |
+| ETH | SHORT 10x | 4.10$ | 40$ | 1534.36 | -0.05$ |
+| SOL | SHORT 10x | 3.92$ | 39$ | 58.91 | -0.08$ |
+| BNB | SHORT 10x | 4.04$ | 37$ | 457.605 | -0.02$ |
+| SUI | SHORT 10x | 4.04$ | 40$ | 0.5441 | -0.13$ |
+| LTC | SHORT 10x | 4.04$ | 40$ | 39.49 | -0.16$ |
+| ADA | SHORT 10x | 4.04$ | 40$ | 0.1215 | -0.34$ |
+| HOME | LONG 9x | 4.27$ | 38$ | 0.015293 | +0.11$ |
+| HYPE | SHORT 10x | 4.15$ | 41$ | 64.4647 | +0.09$ |
+| NEAR | LONG 10x | 4.27$ | 41$ | 2.27 | -0.29$ |
+| STRK | LONG 9x | 3.67$ | 33$ | 0.0585 | -0.10$ |
+| UNI | SHORT 10x | 4.15$ | 41$ | 4.506 | -0.16$ |
+| WLD | SHORT 10x | 4.15$ | 41$ | 0.2368 | -0.04$ |
 | BANK | SHORT 10x | 1.38$ | 14$ | 0.0195309 | +0.02$ |
 
 ## Son kapananlar
