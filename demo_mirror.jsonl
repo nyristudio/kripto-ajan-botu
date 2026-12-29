@@ -2377,3 +2377,4 @@
 {"type": "skip", "id": "BNB/USDT-20261229081432", "symbol": "BNB/USDT", "why": "işlem çok küçük (en az 5$ işlem büyüklüğü gerekiyor)", "ts": "2026-12-29T08:14:45.166743+00:00"}
 {"type": "open", "id": "BANK/USDT-20261229081432", "symbol": "BANK/USDT", "action": "BUY", "qty": 3403.0, "fill": 0.02327, "margin": 8.81, "lev": 9, "ts": "2026-12-29T08:14:46.532001+00:00"}
 {"type": "close", "id": "BANK/USDT-20261229081432", "symbol": "BANK/USDT", "action": "BUY", "fill": 0.02216, "reason": "STOP", "pnl": -3.8546, "ts": "2026-12-29T08:28:00.892343+00:00"}
+{"type": "open", "id": "LTC/USDT-20261229083303", "symbol": "LTC/USDT", "action": "BUY", "qty": 1.923, "fill": 39.72, "margin": 7.65, "lev": 10, "ts": "2026-12-29T08:33:10.413691+00:00"}
