@@ -2261,3 +2261,6 @@
 {"type": "close", "id": "HOME/USDT-20261228234613", "symbol": "HOME/USDT", "action": "BUY", "fill": 0.013914, "reason": "STOP", "pnl": -2.2876, "ts": "2026-12-29T00:31:43.343921+00:00"}
 {"type": "open", "id": "ENA/USDT-20261229003144", "symbol": "ENA/USDT", "action": "BUY", "qty": 515.0, "fill": 0.1235, "margin": 6.37, "lev": 10, "ts": "2026-12-29T00:31:52.831038+00:00"}
 {"type": "skip", "id": "PUMP/USDT-20261229003144", "symbol": "PUMP/USDT", "why": "bu coin demo vadelide yok", "ts": "2026-12-29T00:31:52.987432+00:00"}
+{"type": "close", "id": "BNB/USDT-20261228233109", "symbol": "BNB/USDT", "action": "BUY", "fill": 461.64111, "reason": "STOP", "pnl": -0.3807, "ts": "2026-12-29T00:57:28.788247+00:00"}
+{"type": "open", "id": "BNB/USDT-20261229005731", "symbol": "BNB/USDT", "action": "BUY", "qty": 0.16, "fill": 461.69, "margin": 7.44, "lev": 10, "ts": "2026-12-29T00:57:38.407415+00:00"}
+{"type": "open", "id": "DOGE/USDT-20261229005731", "symbol": "DOGE/USDT", "action": "BUY", "qty": 196.0, "fill": 0.04724, "margin": 0.93, "lev": 10, "ts": "2026-12-29T00:57:39.503718+00:00"}
