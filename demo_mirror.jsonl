@@ -2529,3 +2529,4 @@
 {"type": "open", "id": "WLD/USDT-20261229230213", "symbol": "WLD/USDT", "action": "SELL", "qty": 266.0, "fill": 0.2390902, "margin": 6.41, "lev": 10, "ts": "2026-12-29T23:02:28.455243+00:00"}
 {"type": "close", "id": "BANK/USDT-20261229223552", "symbol": "BANK/USDT", "action": "SELL", "fill": 0.01884, "reason": "HEDEF", "pnl": 2.1054, "ts": "2026-12-29T23:03:36.090842+00:00"}
 {"type": "open", "id": "BANK/USDT-20261229230338", "symbol": "BANK/USDT", "action": "SELL", "qty": 5282.0, "fill": 0.01886, "margin": 9.98, "lev": 10, "ts": "2026-12-29T23:03:45.658212+00:00"}
+{"type": "open", "id": "ZEC/USDT-20261229232815", "symbol": "ZEC/USDT", "action": "BUY", "qty": 0.04, "fill": 863.07, "margin": 3.53, "lev": 10, "ts": "2026-12-29T23:28:25.760075+00:00"}
