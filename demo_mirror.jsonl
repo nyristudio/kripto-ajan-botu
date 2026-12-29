@@ -2362,3 +2362,8 @@
 {"type": "open", "id": "STRK/USDT-20261229075800", "symbol": "STRK/USDT", "action": "BUY", "qty": 918.7, "fill": 0.0545, "margin": 5.0, "lev": 10, "ts": "2026-12-29T07:58:11.196094+00:00"}
 {"type": "close", "id": "BANK/USDT-20261229075303", "symbol": "BANK/USDT", "action": "BUY", "fill": 0.02457, "reason": "STOP", "pnl": -0.4792, "ts": "2026-12-29T08:00:34.310693+00:00"}
 {"type": "open", "id": "SOL/USDT-20261229080036", "symbol": "SOL/USDT", "action": "BUY", "qty": 0.51, "fill": 60.0, "margin": 1.52, "lev": 20, "ts": "2026-12-29T08:00:42.294023+00:00"}
+{"type": "close", "id": "XRP/USDT-20261229074753", "symbol": "XRP/USDT", "action": "BUY", "fill": 0.7591, "reason": "STOP", "pnl": -0.3577, "ts": "2026-12-29T08:01:49.809413+00:00"}
+{"type": "close", "id": "DOGE/USDT-20261229074753", "symbol": "DOGE/USDT", "action": "BUY", "fill": 0.04684, "reason": "STOP", "pnl": -0.477, "ts": "2026-12-29T08:01:52.297628+00:00"}
+{"type": "open", "id": "DOGE/USDT-20261229080154", "symbol": "DOGE/USDT", "action": "BUY", "qty": 1270.0, "fill": 0.04683, "margin": 5.95, "lev": 10, "ts": "2026-12-29T08:02:01.287561+00:00"}
+{"type": "open", "id": "BANK/USDT-20261229080154", "symbol": "BANK/USDT", "action": "BUY", "qty": 2488.0, "fill": 0.02402, "margin": 5.95, "lev": 10, "ts": "2026-12-29T08:02:02.372872+00:00"}
+{"type": "skip", "id": "SUI/USDT-20261229080154", "symbol": "SUI/USDT", "why": "işlem çok küçük (en az 5$ işlem büyüklüğü gerekiyor)", "ts": "2026-12-29T08:02:02.531368+00:00"}
