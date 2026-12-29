@@ -1,21 +1,21 @@
 # Sinyal Doğruluk Raporu
-Oluşturulma: 2026-12-29 12:24  |  Değerlendirme süresi: 4 saat
+Oluşturulma: 2026-12-29 12:54  |  Değerlendirme süresi: 4 saat
 Takip edilen coinler: BTC, ETH, ZEC, SOL, HOME, XRP, BNB, NEAR, ENA, BANK, UNI, PUMP, DOGE, FRAX, TRX, HYPE, STRK, LTC, SUI, ANTB
-Toplam sinyal: 3046  |  Puanlanan: 3012  |  Bekleyen/açık: 32
+Toplam sinyal: 3048  |  Puanlanan: 3013  |  Bekleyen/açık: 33
 
-**Genel isabet: 1216/3012 (%40)**
+**Genel isabet: 1216/3013 (%40)**
 
 ## Sinyal türüne göre
 | Tür | Doğru | Yanlış | İsabet |
 |---|---|---|---|
-| BUY | 639 | 889 | %42 |
+| BUY | 639 | 890 | %42 |
 | SELL | 577 | 907 | %39 |
 
 ## Ekip filtresi işe yaradı mı?
 Trader'ın AL/SAT önerileri hangi aşamada kaldı ve sonradan doğru mu çıktı:
 | Aşama | Doğru | Yanlış | İsabet |
 |---|---|---|---|
-| ONAYLANDI | 638 | 951 | %40 |
+| ONAYLANDI | 638 | 952 | %40 |
 | risk reddetti | 304 | 413 | %42 |
 | kırmızı takım veto | 19 | 16 | %54 |
 | yönetici iptal | 255 | 416 | %38 |
@@ -55,7 +55,7 @@ Engellenen 1423 sinyalin 845 tanesi gerçekten yanlış çıktı. Yani filtreler
 | MIRA/USDT | 1 | 5 | %17 |
 | MMT/USDT | 26 | 39 | %40 |
 | MOVE/USDT | 1 | 2 | %33 |
-| NEAR/USDT | 52 | 85 | %38 |
+| NEAR/USDT | 52 | 86 | %38 |
 | ONDO/USDT | 18 | 20 | %47 |
 | ORCA/USDT | 1 | 3 | %25 |
 | PUMP/USDT | 3 | 5 | %38 |
@@ -76,12 +76,12 @@ Engellenen 1423 sinyalin 845 tanesi gerçekten yanlış çıktı. Yani filtreler
 Her sinyal, sanal 4600$ hesabın `size_pct` kadarı teminat olarak kullanılıp önerilen kaldıraçla açılmış gibi hesaplanır. Komisyon dahil, fonlama ücreti hariç. Fiyatlar spot piyasadan alınır.
 | Aşama | İşlem | Kârlı | Toplam K/Z ($) |
 |---|---|---|---|
-| ONAYLANDI | 1589 | 616 | -2693.09 |
+| ONAYLANDI | 1590 | 616 | -2699.49 |
 | risk reddetti | 717 | 291 | +3778.68 |
 | kırmızı takım veto | 35 | 18 | +86.48 |
 | yönetici iptal | 671 | 248 | -10530.87 |
 
-**Sadece onaylanan sinyaller uygulansaydı: 4600$ → 1906.91$ (-58.5%)**
+**Sadece onaylanan sinyaller uygulansaydı: 4600$ → 1900.51$ (-58.7%)**
 En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 10x → -319.43$
 
 ## Canlı işlem günlüğü (Binance'ten saatine bakarak kontrol et)
@@ -1687,7 +1687,8 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 29.12 11:14 | BNB/USDT | LONG (AL) | 10x | 461.6 | 459.746 | 465.307 | açık | - | - | - |
 | 29.12 11:14 | BANK/USDT | LONG (AL) | 9x | 0.0233 | 0.022834 | 0.024232 | 29.12 11:15 | 0.022834 | STOP | -18.9% |
 | 29.12 11:33 | LTC/USDT | LONG (AL) | 10x | 39.76 | 39.521 | 40.2379 | açık | - | - | - |
-| 29.12 11:45 | NEAR/USDT | LONG (AL) | 10x | 2.245 | 2.2225 | 2.29 | açık | - | - | - |
+| 29.12 11:45 | NEAR/USDT | LONG (AL) | 10x | 2.245 | 2.2225 | 2.29 | 29.12 12:40 | 2.2225 | STOP | -11.0% |
+| 29.12 12:41 | TRX/USDT | LONG (AL) | 20x | 0.2866 | 0.286 | 0.2878 | açık | - | - | - |
 
 ## Tüm sinyaller
 | Zaman | Coin | Sinyal | Kaldıraç | Fiyat | Aşama | Sonuç | Süre sonu hareket |
@@ -4730,7 +4731,7 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 29.12 11:39 | NEAR/USDT | BUY | 10x | 2.238 | risk reddetti | BEKLİYOR | - |
 | 29.12 11:45 | HOME/USDT | SELL | 9x | 0.01282 | yönetici iptal | BEKLİYOR | - |
 | 29.12 11:45 | XRP/USDT | SELL | 10x | 0.7643 | yönetici iptal | BEKLİYOR | - |
-| 29.12 11:45 | NEAR/USDT | BUY | 10x | 2.245 | ONAYLANDI | AÇIK | - |
+| 29.12 11:45 | NEAR/USDT | BUY | 10x | 2.245 | ONAYLANDI | YANLIŞ | -1.00% |
 | 29.12 12:00 | TRX/USDT | BUY | 10x | 0.2863 | risk reddetti | BEKLİYOR | - |
 | 29.12 12:00 | HYPE/USDT | SELL | 10x | 68.26 | yönetici iptal | BEKLİYOR | - |
 | 29.12 12:24 | HOME/USDT | SELL | 9x | 0.01324 | yönetici iptal | BEKLİYOR | - |
@@ -4738,5 +4739,7 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 29.12 12:24 | FRAX/USDT | SELL | 9x | 0.2894 | yönetici iptal | BEKLİYOR | - |
 | 29.12 12:24 | TRX/USDT | BUY | 20x | 0.2866 | risk reddetti | BEKLİYOR | - |
 | 29.12 12:24 | HYPE/USDT | SELL | 10x | 68.28 | yönetici iptal | BEKLİYOR | - |
+| 29.12 12:41 | TRX/USDT | BUY | 20x | 0.2866 | ONAYLANDI | AÇIK | - |
+| 29.12 12:52 | NEAR/USDT | BUY | 20x | 2.233 | risk reddetti | BEKLİYOR | - |
 
 _Not: Bir günlük sonuç istatistiksel olarak çok küçük bir örnektir; şansla da yüksek/düşük çıkabilir._
