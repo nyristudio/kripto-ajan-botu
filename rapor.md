@@ -1,7 +1,7 @@
 # Sinyal Doğruluk Raporu
-Oluşturulma: 2026-12-29 21:37  |  Değerlendirme süresi: 4 saat
-Takip edilen coinler: BTC, ETH, ZEC, SOL, HOME, XRP, NEAR, BNB, STRK, PUMP, BANK, DOGE, UNI, HYPE, ENA, FRAX, TRX, SUI, LTC, ADA
-Toplam sinyal: 3189  |  Puanlanan: 3139  |  Bekleyen/açık: 48
+Oluşturulma: 2026-12-29 21:48  |  Değerlendirme süresi: 4 saat
+Takip edilen coinler: BTC, ETH, ZEC, SOL, XRP, HOME, HYPE, NEAR, BNB, STRK, PUMP, UNI, DOGE, ENA, BANK, TRX, SUI, FRAX, LTC, ADA
+Toplam sinyal: 3198  |  Puanlanan: 3139  |  Bekleyen/açık: 57
 
 **Genel isabet: 1249/3139 (%40)**
 
@@ -1731,6 +1731,7 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 29.12 20:51 | HOME/USDT | LONG (AL) | 10x | 0.01481 | 0.0145138 | 0.0154024 | 29.12 21:07 | 0.0145138 | STOP | -21.0% |
 | 29.12 20:51 | STRK/USDT | LONG (AL) | 10x | 0.06061 | 0.0593978 | 0.0630344 | açık | - | - | - |
 | 29.12 21:07 | HOME/USDT | LONG (AL) | 9x | 0.01457 | 0.0142786 | 0.0151528 | 29.12 21:30 | 0.0142786 | STOP | -18.9% |
+| 29.12 21:48 | FRAX/USDT | LONG (AL) | 10x | 0.3158 | 0.309484 | 0.328432 | açık | - | - | - |
 
 ## Tüm sinyaller
 | Zaman | Coin | Sinyal | Kaldıraç | Fiyat | Aşama | Sonuç | Süre sonu hareket |
@@ -4924,5 +4925,14 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 29.12 20:55 | SOL/USDT | SELL | 10x | 59.2 | yönetici iptal | BEKLİYOR | - |
 | 29.12 20:57 | SUI/USDT | SELL | 10x | 0.5515 | yönetici iptal | BEKLİYOR | - |
 | 29.12 21:07 | HOME/USDT | BUY | 9x | 0.01457 | ONAYLANDI | YANLIŞ | -2.00% |
+| 29.12 21:48 | BTC/USDT | SELL | 10x | 47847.5 | yönetici iptal | BEKLİYOR | - |
+| 29.12 21:48 | SOL/USDT | SELL | 10x | 58.98 | yönetici iptal | BEKLİYOR | - |
+| 29.12 21:48 | XRP/USDT | SELL | 10x | 0.7452 | yönetici iptal | BEKLİYOR | - |
+| 29.12 21:48 | BNB/USDT | SELL | 10x | 456.4 | yönetici iptal | BEKLİYOR | - |
+| 29.12 21:48 | DOGE/USDT | SELL | 10x | 0.04594 | yönetici iptal | BEKLİYOR | - |
+| 29.12 21:48 | BANK/USDT | SELL | 10x | 0.0201 | yönetici iptal | BEKLİYOR | - |
+| 29.12 21:48 | SUI/USDT | SELL | 10x | 0.5458 | yönetici iptal | BEKLİYOR | - |
+| 29.12 21:48 | FRAX/USDT | BUY | 10x | 0.3158 | ONAYLANDI | AÇIK | - |
+| 29.12 21:48 | ADA/USDT | SELL | 10x | 0.1218 | yönetici iptal | BEKLİYOR | - |
 
 _Not: Bir günlük sonuç istatistiksel olarak çok küçük bir örnektir; şansla da yüksek/düşük çıkabilir._
