@@ -1,21 +1,21 @@
 # Sinyal Doğruluk Raporu
-Oluşturulma: 2026-12-29 22:57  |  Değerlendirme süresi: 4 saat
+Oluşturulma: 2026-12-29 23:27  |  Değerlendirme süresi: 4 saat
 Takip edilen coinler: BTC, ETH, ZEC, SOL, XRP, HOME, HYPE, NEAR, BNB, STRK, PUMP, UNI, DOGE, ENA, BANK, TRX, SUI, FRAX, LTC, ADA
-Toplam sinyal: 3215  |  Puanlanan: 3156  |  Bekleyen/açık: 57
+Toplam sinyal: 3218  |  Puanlanan: 3157  |  Bekleyen/açık: 59
 
-**Genel isabet: 1260/3156 (%40)**
+**Genel isabet: 1260/3157 (%40)**
 
 ## Sinyal türüne göre
 | Tür | Doğru | Yanlış | İsabet |
 |---|---|---|---|
-| BUY | 659 | 943 | %41 |
+| BUY | 659 | 944 | %41 |
 | SELL | 601 | 953 | %39 |
 
 ## Ekip filtresi işe yaradı mı?
 Trader'ın AL/SAT önerileri hangi aşamada kaldı ve sonradan doğru mu çıktı:
 | Aşama | Doğru | Yanlış | İsabet |
 |---|---|---|---|
-| ONAYLANDI | 655 | 989 | %40 |
+| ONAYLANDI | 655 | 990 | %40 |
 | risk reddetti | 307 | 429 | %42 |
 | kırmızı takım veto | 22 | 27 | %45 |
 | yönetici iptal | 276 | 451 | %38 |
@@ -43,7 +43,7 @@ Engellenen 1512 sinyalin 907 tanesi gerçekten yanlış çıktı. Yani filtreler
 | ENA/USDT | 59 | 100 | %37 |
 | ETH/USDT | 77 | 88 | %47 |
 | FET/USDT | 12 | 9 | %57 |
-| FRAX/USDT | 7 | 12 | %37 |
+| FRAX/USDT | 7 | 13 | %35 |
 | HOME/USDT | 63 | 112 | %36 |
 | HYPE/USDT | 47 | 100 | %32 |
 | ID/USDT | 4 | 6 | %40 |
@@ -76,12 +76,12 @@ Engellenen 1512 sinyalin 907 tanesi gerçekten yanlış çıktı. Yani filtreler
 Her sinyal, sanal 4600$ hesabın `size_pct` kadarı teminat olarak kullanılıp önerilen kaldıraçla açılmış gibi hesaplanır. Komisyon dahil, fonlama ücreti hariç. Fiyatlar spot piyasadan alınır.
 | Aşama | İşlem | Kârlı | Toplam K/Z ($) |
 |---|---|---|---|
-| ONAYLANDI | 1644 | 632 | -2963.92 |
+| ONAYLANDI | 1645 | 632 | -2972.47 |
 | risk reddetti | 736 | 294 | +2578.52 |
 | kırmızı takım veto | 49 | 21 | -274.70 |
 | yönetici iptal | 727 | 269 | -11653.96 |
 
-**Sadece onaylanan sinyaller uygulansaydı: 4600$ → 1636.08$ (-64.4%)**
+**Sadece onaylanan sinyaller uygulansaydı: 4600$ → 1627.53$ (-64.6%)**
 En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 10x → -319.43$
 
 ## Canlı işlem günlüğü (Binance'ten saatine bakarak kontrol et)
@@ -1735,7 +1735,8 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 29.12 22:00 | ZEC/USDT | LONG (AL) | 9x | 853.6 | 836.528 | 887.744 | açık | - | - | - |
 | 29.12 22:00 | TRX/USDT | LONG (AL) | 10x | 0.2868 | 0.28635 | 0.2877 | açık | - | - | - |
 | 29.12 22:15 | HOME/USDT | LONG (AL) | 10x | 0.01462 | 0.0143276 | 0.0152048 | açık | - | - | - |
-| 29.12 22:31 | FRAX/USDT | LONG (AL) | 9x | 0.314 | 0.30772 | 0.32656 | açık | - | - | - |
+| 29.12 22:31 | FRAX/USDT | LONG (AL) | 9x | 0.314 | 0.30772 | 0.32656 | 29.12 23:10 | 0.30772 | STOP | -18.9% |
+| 29.12 23:11 | FRAX/USDT | LONG (AL) | 9x | 0.3112 | 0.304976 | 0.323648 | açık | - | - | - |
 
 ## Tüm sinyaller
 | Zaman | Coin | Sinyal | Kaldıraç | Fiyat | Aşama | Sonuç | Süre sonu hareket |
@@ -4946,7 +4947,7 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 29.12 22:03 | HOME/USDT | BUY | 10x | 0.01458 | risk reddetti | BEKLİYOR | - |
 | 29.12 22:15 | HOME/USDT | BUY | 10x | 0.01462 | ONAYLANDI | AÇIK | - |
 | 29.12 22:15 | FRAX/USDT | BUY | 10x | 0.3076 | risk reddetti | BEKLİYOR | - |
-| 29.12 22:31 | FRAX/USDT | BUY | 9x | 0.314 | ONAYLANDI | AÇIK | - |
+| 29.12 22:31 | FRAX/USDT | BUY | 9x | 0.314 | ONAYLANDI | YANLIŞ | -2.00% |
 | 29.12 22:56 | BTC/USDT | SELL | 10x | 47835.4 | yönetici iptal | BEKLİYOR | - |
 | 29.12 22:56 | ETH/USDT | SELL | 10x | 1531.76 | yönetici iptal | BEKLİYOR | - |
 | 29.12 22:56 | SOL/USDT | SELL | 10x | 59 | yönetici iptal | BEKLİYOR | - |
@@ -4955,5 +4956,8 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 29.12 22:56 | DOGE/USDT | SELL | 10x | 0.04594 | yönetici iptal | BEKLİYOR | - |
 | 29.12 22:56 | SUI/USDT | SELL | 10x | 0.5466 | yönetici iptal | BEKLİYOR | - |
 | 29.12 22:56 | ADA/USDT | SELL | 10x | 0.1222 | yönetici iptal | BEKLİYOR | - |
+| 29.12 23:08 | UNI/USDT | SELL | 10x | 4.527 | yönetici iptal | BEKLİYOR | - |
+| 29.12 23:08 | LTC/USDT | SELL | 10x | 39.65 | yönetici iptal | BEKLİYOR | - |
+| 29.12 23:11 | FRAX/USDT | BUY | 9x | 0.3112 | ONAYLANDI | AÇIK | - |
 
 _Not: Bir günlük sonuç istatistiksel olarak çok küçük bir örnektir; şansla da yüksek/düşük çıkabilir._

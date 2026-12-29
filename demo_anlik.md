@@ -1,10 +1,10 @@
-# Kripto demo hesabı — 29.12.2026 23:24
+# Kripto demo hesabı — 29.12.2026 23:27
 
-## 💰 200$ → -105.18$ (-305.18$, %-152.6)
+## 💰 200$ → -105.07$ (-305.07$, %-152.5)
 
-- **Bugün: -34.16$**
+- **Bugün: -34.05$**
 - Kapanan işlemler (1201 adet; Binance'e göre 578 kârlı, 963 zararlı kapanış): **-307.58$** (komisyon dahil)
-- Açık pozisyonlar (6 adet, şu an kapatılsa): **+2.40$**
+- Açık pozisyonlar (6 adet, şu an kapatılsa): **+2.51$**
 - Kasa: -107.58$ · pozisyonlarda: 52.17$ · boş: 0.00$
 - Binance demo hesabındaki gerçek bakiye: 4,535.27 USDT · açık pozisyon 5
 
@@ -15,11 +15,11 @@ _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a gö
 | Coin | Yön | Yatırılan | İşlem büyüklüğü | Giriş | K/Z |
 |---|---|---|---|---|---|
 | UNI | LONG 10x | 2.64$ | 25$ | 4.2313 | +0.00$ |
-| NEAR | LONG 10x | 11.14$ | 111$ | 2.265 | -0.44$ |
-| ZEC | LONG 9x | 18.89$ | 170$ | 854.43 | -1.16$ |
+| NEAR | LONG 10x | 11.14$ | 111$ | 2.265 | -0.50$ |
+| ZEC | LONG 9x | 18.89$ | 170$ | 854.43 | -1.08$ |
 | TRX | LONG 10x | 1.67$ | 17$ | 0.2868 | +0.01$ |
-| HOME | LONG 10x | 16.12$ | 161$ | 0.014593 | +4.06$ |
-| FRAX | LONG 9x | 1.71$ | 15$ | 0.3052 | -0.06$ |
+| HOME | LONG 10x | 16.12$ | 161$ | 0.014593 | +4.15$ |
+| FRAX | LONG 9x | 1.71$ | 15$ | 0.3052 | -0.05$ |
 
 ## Son kapananlar
 | Saat | Coin | Yön | Sebep | K/Z |
