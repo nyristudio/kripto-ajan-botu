@@ -2376,3 +2376,4 @@
 {"type": "open", "id": "ETH/USDT-20261229081432", "symbol": "ETH/USDT", "action": "BUY", "qty": 0.117, "fill": 1554.34, "margin": 9.17, "lev": 20, "ts": "2026-12-29T08:14:44.905576+00:00"}
 {"type": "skip", "id": "BNB/USDT-20261229081432", "symbol": "BNB/USDT", "why": "işlem çok küçük (en az 5$ işlem büyüklüğü gerekiyor)", "ts": "2026-12-29T08:14:45.166743+00:00"}
 {"type": "open", "id": "BANK/USDT-20261229081432", "symbol": "BANK/USDT", "action": "BUY", "qty": 3403.0, "fill": 0.02327, "margin": 8.81, "lev": 9, "ts": "2026-12-29T08:14:46.532001+00:00"}
+{"type": "close", "id": "BANK/USDT-20261229081432", "symbol": "BANK/USDT", "action": "BUY", "fill": 0.02216, "reason": "STOP", "pnl": -3.8546, "ts": "2026-12-29T08:28:00.892343+00:00"}
