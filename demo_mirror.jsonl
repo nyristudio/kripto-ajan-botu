@@ -2264,3 +2264,5 @@
 {"type": "close", "id": "BNB/USDT-20261228233109", "symbol": "BNB/USDT", "action": "BUY", "fill": 461.64111, "reason": "STOP", "pnl": -0.3807, "ts": "2026-12-29T00:57:28.788247+00:00"}
 {"type": "open", "id": "BNB/USDT-20261229005731", "symbol": "BNB/USDT", "action": "BUY", "qty": 0.16, "fill": 461.69, "margin": 7.44, "lev": 10, "ts": "2026-12-29T00:57:38.407415+00:00"}
 {"type": "open", "id": "DOGE/USDT-20261229005731", "symbol": "DOGE/USDT", "action": "BUY", "qty": 196.0, "fill": 0.04724, "margin": 0.93, "lev": 10, "ts": "2026-12-29T00:57:39.503718+00:00"}
+{"type": "close", "id": "SOL/USDT-20261228233109", "symbol": "SOL/USDT", "action": "BUY", "fill": 59.73, "reason": "STOP", "pnl": -0.2647, "ts": "2026-12-29T01:01:22.788837+00:00"}
+{"type": "open", "id": "SOL/USDT-20261229010126", "symbol": "SOL/USDT", "action": "BUY", "qty": 1.38, "fill": 59.75, "margin": 8.25, "lev": 10, "ts": "2026-12-29T01:01:33.039784+00:00"}
