@@ -2386,3 +2386,4 @@
 {"type": "close", "id": "DOGE/USDT-20261229080154", "symbol": "DOGE/USDT", "action": "BUY", "fill": 0.0465, "reason": "STOP", "pnl": -0.4725, "ts": "2026-12-29T10:45:01.924378+00:00"}
 {"type": "skip", "id": "ANTB/USDT-20261229104505", "symbol": "ANTB/USDT", "why": "Binance demo 400: {\"code\":-1121,\"msg\":\"Invalid symbol.\"}", "ts": "2026-12-29T10:45:10.760217+00:00"}
 {"type": "close", "id": "BTC/USDT-20261229081432", "symbol": "BTC/USDT", "action": "BUY", "fill": 48358.3, "reason": "STOP", "pnl": -0.9919, "ts": "2026-12-29T10:46:19.756614+00:00"}
+{"type": "close", "id": "BANK/USDT-20261229104349", "symbol": "BANK/USDT", "action": "BUY", "fill": 0.02096, "reason": "STOP", "pnl": -1.8211, "ts": "2026-12-29T10:50:04.653193+00:00"}
