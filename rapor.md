@@ -1,7 +1,7 @@
 # Sinyal Doğruluk Raporu
-Oluşturulma: 2026-12-29 04:10  |  Değerlendirme süresi: 4 saat
-Takip edilen coinler: BTC, ETH, SOL, ZEC, XRP, HOME, BNB, NEAR, ENA, PUMP, DOGE, HYPE, TRX, LTC, UNI, BANK, STRK, SUI, TAO, FRAX
-Toplam sinyal: 2940  |  Puanlanan: 2911  |  Bekleyen/açık: 27
+Oluşturulma: 2026-12-29 04:21  |  Değerlendirme süresi: 4 saat
+Takip edilen coinler: BTC, ETH, SOL, ZEC, XRP, HOME, BNB, NEAR, ENA, PUMP, DOGE, HYPE, TRX, UNI, LTC, BANK, STRK, SUI, FRAX, TAO
+Toplam sinyal: 2943  |  Puanlanan: 2911  |  Bekleyen/açık: 30
 
 **Genel isabet: 1181/2911 (%41)**
 
@@ -4575,5 +4575,8 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 29.12 04:03 | BTC/USDT | BUY | 20x | 48854.3 | ONAYLANDI | AÇIK | - |
 | 29.12 04:03 | HYPE/USDT | BUY | 10x | 69.09 | ONAYLANDI | AÇIK | - |
 | 29.12 04:03 | SUI/USDT | BUY | 10x | 0.5515 | risk reddetti | BEKLİYOR | - |
+| 29.12 04:21 | STRK/USDT | SELL | 10x | 0.0555 | yönetici iptal | BEKLİYOR | - |
+| 29.12 04:21 | SUI/USDT | BUY | 10x | 0.5559 | risk reddetti | BEKLİYOR | - |
+| 29.12 04:21 | TAO/USDT | BUY | 10x | 177.7 | risk reddetti | BEKLİYOR | - |
 
 _Not: Bir günlük sonuç istatistiksel olarak çok küçük bir örnektir; şansla da yüksek/düşük çıkabilir._
