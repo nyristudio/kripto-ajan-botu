@@ -1,24 +1,25 @@
-# Anlık durum — 29.12.2026 19:29
+# Anlık durum — 29.12.2026 19:43
 
-## 💰 4,600$ → 1,875.84$ (-2724.16$)
+## 💰 4,600$ → 1,881.81$ (-2718.19$)
 
-- **Bugün: -398.41$** (hedef en az +200-300$, günlük zarar sınırı −0$)
-- Kapanan işlemler (1631 adet): **-2776.41$**
-- Açık pozisyonlar (4 adet, şu an kapatılsa): **+52.26$**
-- Kasa: 1,823.59$ · pozisyonlarda teminat: 1,276.51$ · boş: 547.08$
+- **Bugün: -392.44$** (hedef en az +200-300$, günlük zarar sınırı −0$)
+- Kapanan işlemler (1632 adet): **-2697.32$**
+- Açık pozisyonlar (4 adet, şu an kapatılsa): **-20.88$**
+- Kasa: 1,902.68$ · pozisyonlarda teminat: 1,331.88$ · boş: 570.80$
 
 ## Açık pozisyonlar
 Yatırılan: kasadan ayrılan para. İşlem büyüklüğü: yatırılan × kaldıraç.
 | Coin | Yön | Yatırılan (teminat) | İşlem büyüklüğü | Giriş saati | Giriş | Şu an | Stop | İlk hedef | K/Z |
 |---|---|---|---|---|---|---|---|---|---|
-| TRX | LONG 20x | 382.98$ | 7,660$ | 16:20 | 0.2864 | 0.2867 | 0.2858 | 0.2876 | +0.36$ |
-| LTC | LONG 20x | 434.56$ | 8,691$ | 18:15 | 40 | 40.01 | 39.7107 | 40.5787 | -6.52$ |
-| HOME | LONG 10x | 202.81$ | 2,028$ | 19:10 | 0.01423 | 0.01468 | 0.0139454 | 0.0147992 | +62.11$ |
-| NEAR | LONG 10x | 256.16$ | 2,562$ | 19:29 | 2.257 | 2.256 | 2.22685 | 2.3173 | -3.70$ |
+| TRX | LONG 20x | 382.98$ | 7,660$ | 16:20 | 0.2864 | 0.2868 | 0.2858 | 0.2876 | +3.04$ |
+| LTC | LONG 20x | 434.56$ | 8,691$ | 18:15 | 40 | 40.02 | 39.7107 | 40.5787 | -4.35$ |
+| NEAR | LONG 10x | 256.16$ | 2,562$ | 19:29 | 2.257 | 2.268 | 2.22685 | 2.3173 | +9.92$ |
+| HOME | LONG 9x | 258.18$ | 2,324$ | 19:42 | 0.01454 | 0.01437 | 0.0142492 | 0.0151216 | -29.49$ |
 
 ## Son kapanan işlemler
 | Çıkış saati | Coin | Yön | Yatırılan (teminat) | İşlem büyüklüğü | Sebep | Çıkış fiyatı | K/Z |
 |---|---|---|---|---|---|---|---|
+| 29.12 19:33 | HOME | LONG 10x | 202.81$ | 2,028$ | HEDEF | 0.0147992 | +79.10$ |
 | 29.12 19:16 | ZEC | LONG 10x | 207.88$ | 2,079$ | HEDEF | 859.95 | +60.29$ |
 | 29.12 19:16 | STRK | LONG 9x | 4.88$ | 44$ | HEDEF | 0.060372 | +1.71$ |
 | 29.12 19:09 | HOME | LONG 9x | 233.73$ | 2,104$ | STOP | 0.01421 | -44.17$ |
@@ -28,7 +29,6 @@ Yatırılan: kasadan ayrılan para. İşlem büyüklüğü: yatırılan × kald�
 | 29.12 18:41 | HOME | LONG 9x | 169.86$ | 1,529$ | HEDEF | 0.0146224 | +59.62$ |
 | 29.12 18:25 | NEAR | LONG 10x | 223.65$ | 2,236$ | STOP | 2.21175 | -22.53$ |
 | 29.12 18:14 | STRK | LONG 9x | 353.44$ | 3,181$ | HEDEF | 0.058864 | +124.06$ |
-| 29.12 17:52 | SUI | LONG 10x | 349.25$ | 3,492$ | SÜRE DOLDU (4s) | 0.5542 | +5.99$ |
 
 Komitenin son tartışmaları: tartisma.md
 

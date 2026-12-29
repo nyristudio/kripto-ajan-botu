@@ -1,12 +1,12 @@
-# Kripto demo hesabı — 29.12.2026 19:29
+# Kripto demo hesabı — 29.12.2026 19:43
 
-## 💰 200$ → -94.46$ (-294.46$, %-147.2)
+## 💰 200$ → -96.58$ (-296.58$, %-148.3)
 
-- **Bugün: -23.44$**
-- Kapanan işlemler (1187 adet; Binance'e göre 575 kârlı, 947 zararlı kapanış): **-297.39$** (komisyon dahil)
-- Açık pozisyonlar (5 adet, şu an kapatılsa): **+2.93$**
-- Kasa: -97.39$ · pozisyonlarda: 58.14$ · boş: 0.00$
-- Binance demo hesabındaki gerçek bakiye: 4,545.45 USDT · açık pozisyon 4
+- **Bugün: -25.56$**
+- Kapanan işlemler (1188 adet; Binance'e göre 576 kârlı, 947 zararlı kapanış): **-295.88$** (komisyon dahil)
+- Açık pozisyonlar (5 adet, şu an kapatılsa): **-0.70$**
+- Kasa: -95.88$ · pozisyonlarda: 60.55$ · boş: 0.00$
+- Binance demo hesabındaki gerçek bakiye: 4,546.96 USDT · açık pozisyon 4
 
 _Rakamlar Binance demo hesabının kendi kayıtlarından (gerçekleşen kâr/zarar, komisyon, fonlama) alınır._
 _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a göre küçültülür (×0.0435). İşlemler Binance demo hesabında gerçek emirle açılıp kapanır._
@@ -15,14 +15,15 @@ _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a gö
 | Coin | Yön | Yatırılan | İşlem büyüklüğü | Giriş | K/Z |
 |---|---|---|---|---|---|
 | UNI | LONG 10x | 2.64$ | 25$ | 4.2313 | +0.00$ |
-| TRX | LONG 20x | 16.65$ | 333$ | 0.28692 | -0.30$ |
-| LTC | LONG 20x | 18.89$ | 377$ | 39.96 | +0.97$ |
-| HOME | LONG 10x | 8.82$ | 89$ | 0.014286 | +2.60$ |
-| NEAR | LONG 10x | 11.14$ | 111$ | 2.265 | -0.34$ |
+| TRX | LONG 20x | 16.65$ | 333$ | 0.28692 | -0.16$ |
+| LTC | LONG 20x | 18.89$ | 377$ | 39.96 | +0.51$ |
+| NEAR | LONG 10x | 11.14$ | 111$ | 2.265 | +0.15$ |
+| HOME | LONG 9x | 11.23$ | 101$ | 0.014572 | -1.19$ |
 
 ## Son kapananlar
 | Saat | Coin | Yön | Sebep | K/Z |
 |---|---|---|---|---|
+| 29.12 19:42 | HOME | LONG | HEDEF | +1.52$ |
 | 29.12 19:29 | ZEC | LONG | HEDEF | +3.53$ |
 | 29.12 19:10 | HOME | LONG | STOP | -1.54$ |
 | 29.12 19:07 | HOME | LONG | STOP | -1.64$ |
@@ -37,6 +38,5 @@ _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a gö
 | 29.12 17:19 | HOME | LONG | HEDEF | +9.18$ |
 | 29.12 17:01 | HOME | LONG | HEDEF | +2.57$ |
 | 29.12 16:48 | LTC | LONG | STOP | -0.41$ |
-| 29.12 16:06 | TRX | LONG | STOP | -0.28$ |
 
 Demo'da açılamayanlar (son 5): SUI (işlem çok küçük (en az 5$ işlem büyüklüğü gerekiyor)); BNB (işlem çok küçük (en az 5$ işlem büyüklüğü gerekiyor)); ANTB (Binance demo 400: {"code":-1121,"msg":"Invalid symbol."}); STRK (işlem çok küçük (en az 5$ işlem büyüklüğü gerekiyor)); STRK (işlem çok küçük (en az 5$ işlem büyüklüğü gerekiyor))
