@@ -1,7 +1,7 @@
 # Sinyal Doğruluk Raporu
-Oluşturulma: 2026-12-29 12:54  |  Değerlendirme süresi: 4 saat
+Oluşturulma: 2026-12-29 13:21  |  Değerlendirme süresi: 4 saat
 Takip edilen coinler: BTC, ETH, ZEC, SOL, HOME, XRP, BNB, NEAR, ENA, BANK, UNI, PUMP, DOGE, FRAX, TRX, HYPE, STRK, LTC, SUI, ANTB
-Toplam sinyal: 3048  |  Puanlanan: 3013  |  Bekleyen/açık: 33
+Toplam sinyal: 3049  |  Puanlanan: 3013  |  Bekleyen/açık: 34
 
 **Genel isabet: 1216/3013 (%40)**
 
@@ -4741,5 +4741,6 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 29.12 12:24 | HYPE/USDT | SELL | 10x | 68.28 | yönetici iptal | BEKLİYOR | - |
 | 29.12 12:41 | TRX/USDT | BUY | 20x | 0.2866 | ONAYLANDI | AÇIK | - |
 | 29.12 12:52 | NEAR/USDT | BUY | 20x | 2.233 | risk reddetti | BEKLİYOR | - |
+| 29.12 13:15 | BANK/USDT | BUY | 9x | 0.021 | risk reddetti | BEKLİYOR | - |
 
 _Not: Bir günlük sonuç istatistiksel olarak çok küçük bir örnektir; şansla da yüksek/düşük çıkabilir._
