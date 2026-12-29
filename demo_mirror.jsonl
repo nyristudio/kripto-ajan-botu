@@ -2382,3 +2382,6 @@
 {"type": "open", "id": "NEAR/USDT-20261229084541", "symbol": "NEAR/USDT", "action": "BUY", "qty": 11.0, "fill": 2.243, "margin": 2.53, "lev": 10, "ts": "2026-12-29T08:45:49.919560+00:00"}
 {"type": "close", "id": "NEAR/USDT-20261229084541", "symbol": "NEAR/USDT", "action": "BUY", "fill": 2.223, "reason": "STOP", "pnl": -0.2421, "ts": "2026-12-29T09:41:10.468553+00:00"}
 {"type": "open", "id": "TRX/USDT-20261229094110", "symbol": "TRX/USDT", "action": "BUY", "qty": 162.0, "fill": 0.28645, "margin": 2.33, "lev": 20, "ts": "2026-12-29T09:41:16.932582+00:00"}
+{"type": "open", "id": "BANK/USDT-20261229104349", "symbol": "BANK/USDT", "action": "BUY", "qty": 3188.0, "fill": 0.02151, "margin": 6.86, "lev": 10, "ts": "2026-12-29T10:43:55.973002+00:00"}
+{"type": "close", "id": "DOGE/USDT-20261229080154", "symbol": "DOGE/USDT", "action": "BUY", "fill": 0.0465, "reason": "STOP", "pnl": -0.4725, "ts": "2026-12-29T10:45:01.924378+00:00"}
+{"type": "skip", "id": "ANTB/USDT-20261229104505", "symbol": "ANTB/USDT", "why": "Binance demo 400: {\"code\":-1121,\"msg\":\"Invalid symbol.\"}", "ts": "2026-12-29T10:45:10.760217+00:00"}
