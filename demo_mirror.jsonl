@@ -2258,3 +2258,6 @@
 {"type": "close", "id": "ZEC/USDT-20261228234613", "symbol": "ZEC/USDT", "action": "BUY", "fill": 814.51, "reason": "STOP", "pnl": -1.1045, "ts": "2026-12-29T00:24:13.050945+00:00"}
 {"type": "open", "id": "ZEC/USDT-20261229002413", "symbol": "ZEC/USDT", "action": "BUY", "qty": 0.069, "fill": 816.1, "margin": 5.69, "lev": 10, "ts": "2026-12-29T00:24:23.080558+00:00"}
 {"type": "open", "id": "NEAR/USDT-20261229002413", "symbol": "NEAR/USDT", "action": "BUY", "qty": 17.0, "fill": 2.192, "margin": 3.85, "lev": 10, "ts": "2026-12-29T00:24:24.281957+00:00"}
+{"type": "close", "id": "HOME/USDT-20261228234613", "symbol": "HOME/USDT", "action": "BUY", "fill": 0.013914, "reason": "STOP", "pnl": -2.2876, "ts": "2026-12-29T00:31:43.343921+00:00"}
+{"type": "open", "id": "ENA/USDT-20261229003144", "symbol": "ENA/USDT", "action": "BUY", "qty": 515.0, "fill": 0.1235, "margin": 6.37, "lev": 10, "ts": "2026-12-29T00:31:52.831038+00:00"}
+{"type": "skip", "id": "PUMP/USDT-20261229003144", "symbol": "PUMP/USDT", "why": "bu coin demo vadelide yok", "ts": "2026-12-29T00:31:52.987432+00:00"}
