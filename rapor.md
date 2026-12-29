@@ -1,26 +1,26 @@
 # Sinyal Doğruluk Raporu
-Oluşturulma: 2026-12-29 17:59  |  Değerlendirme süresi: 4 saat
-Takip edilen coinler: BTC, ETH, ZEC, SOL, HOME, XRP, BNB, NEAR, PUMP, ENA, BANK, UNI, DOGE, FRAX, HYPE, STRK, TRX, LTC, SUI, ADA
-Toplam sinyal: 3126  |  Puanlanan: 3076  |  Bekleyen/açık: 48
+Oluşturulma: 2026-12-29 18:16  |  Değerlendirme süresi: 4 saat
+Takip edilen coinler: BTC, ETH, ZEC, SOL, HOME, XRP, BNB, NEAR, BANK, PUMP, UNI, DOGE, ENA, FRAX, HYPE, STRK, TRX, LTC, SUI, ADA
+Toplam sinyal: 3136  |  Puanlanan: 3078  |  Bekleyen/açık: 56
 
-**Genel isabet: 1233/3076 (%40)**
+**Genel isabet: 1234/3078 (%40)**
 
 ## Sinyal türüne göre
 | Tür | Doğru | Yanlış | İsabet |
 |---|---|---|---|
-| BUY | 649 | 927 | %41 |
-| SELL | 584 | 916 | %39 |
+| BUY | 650 | 927 | %41 |
+| SELL | 584 | 917 | %39 |
 
 ## Ekip filtresi işe yaradı mı?
 Trader'ın AL/SAT önerileri hangi aşamada kaldı ve sonradan doğru mu çıktı:
 | Aşama | Doğru | Yanlış | İsabet |
 |---|---|---|---|
-| ONAYLANDI | 646 | 976 | %40 |
+| ONAYLANDI | 647 | 976 | %40 |
 | risk reddetti | 306 | 426 | %42 |
 | kırmızı takım veto | 19 | 18 | %51 |
-| yönetici iptal | 262 | 423 | %38 |
+| yönetici iptal | 262 | 424 | %38 |
 
-Engellenen 1454 sinyalin 867 tanesi gerçekten yanlış çıktı. Yani filtreler bu sinyallerin bu kadarında haklıydı.
+Engellenen 1455 sinyalin 868 tanesi gerçekten yanlış çıktı. Yani filtreler bu sinyallerin bu kadarında haklıydı.
 
 ## Coin bazında
 | Coin | Doğru | Yanlış | İsabet |
@@ -33,7 +33,7 @@ Engellenen 1454 sinyalin 867 tanesi gerçekten yanlış çıktı. Yani filtreler
 | BIGTIME/USDT | 5 | 9 | %36 |
 | BMT/USDT | 1 | 4 | %20 |
 | BNB/USDT | 49 | 79 | %38 |
-| BTC/USDT | 64 | 83 | %44 |
+| BTC/USDT | 64 | 84 | %43 |
 | CATI/USDT | 12 | 16 | %43 |
 | DIA/USDT | 9 | 19 | %32 |
 | DODO/USDT | 0 | 1 | %0 |
@@ -62,7 +62,7 @@ Engellenen 1454 sinyalin 867 tanesi gerçekten yanlış çıktı. Yani filtreler
 | RESOLV/USDT | 5 | 8 | %38 |
 | SAHARA/USDT | 15 | 22 | %41 |
 | SOL/USDT | 54 | 73 | %43 |
-| STRK/USDT | 60 | 89 | %40 |
+| STRK/USDT | 61 | 89 | %41 |
 | SUI/USDT | 53 | 80 | %40 |
 | SUPER/USDT | 1 | 0 | %100 |
 | TAO/USDT | 16 | 23 | %41 |
@@ -76,12 +76,12 @@ Engellenen 1454 sinyalin 867 tanesi gerçekten yanlış çıktı. Yani filtreler
 Her sinyal, sanal 4600$ hesabın `size_pct` kadarı teminat olarak kullanılıp önerilen kaldıraçla açılmış gibi hesaplanır. Komisyon dahil, fonlama ücreti hariç. Fiyatlar spot piyasadan alınır.
 | Aşama | İşlem | Kârlı | Toplam K/Z ($) |
 |---|---|---|---|
-| ONAYLANDI | 1622 | 623 | -2985.61 |
+| ONAYLANDI | 1623 | 624 | -2861.55 |
 | risk reddetti | 732 | 293 | +2689.67 |
 | kırmızı takım veto | 37 | 18 | -70.60 |
-| yönetici iptal | 685 | 255 | -10500.01 |
+| yönetici iptal | 686 | 255 | -10581.44 |
 
-**Sadece onaylanan sinyaller uygulansaydı: 4600$ → 1614.39$ (-64.9%)**
+**Sadece onaylanan sinyaller uygulansaydı: 4600$ → 1738.45$ (-62.2%)**
 En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 10x → -319.43$
 
 ## Canlı işlem günlüğü (Binance'ten saatine bakarak kontrol et)
@@ -1712,7 +1712,9 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 29.12 17:20 | HOME/USDT | LONG (AL) | 10x | 0.01461 | 0.0143178 | 0.0151944 | 29.12 17:22 | 0.0143178 | STOP | -21.0% |
 | 29.12 17:23 | HOME/USDT | LONG (AL) | 10x | 0.0143 | 0.014014 | 0.014872 | 29.12 17:24 | 0.014014 | STOP | -21.0% |
 | 29.12 17:24 | HOME/USDT | LONG (AL) | 9x | 0.01406 | 0.0137788 | 0.0146224 | açık | - | - | - |
-| 29.12 17:52 | STRK/USDT | LONG (AL) | 9x | 0.0566 | 0.055468 | 0.058864 | açık | - | - | - |
+| 29.12 17:52 | STRK/USDT | LONG (AL) | 9x | 0.0566 | 0.055468 | 0.058864 | 29.12 18:14 | 0.058864 | HEDEF | +35.1% |
+| 29.12 18:15 | STRK/USDT | LONG (AL) | 10x | 0.05901 | 0.0578298 | 0.0613704 | açık | - | - | - |
+| 29.12 18:15 | LTC/USDT | LONG (AL) | 20x | 40 | 39.7107 | 40.5787 | açık | - | - | - |
 
 ## Tüm sinyaller
 | Zaman | Coin | Sinyal | Kaldıraç | Fiyat | Aşama | Sonuç | Süre sonu hareket |
@@ -4779,7 +4781,7 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 29.12 13:51 | SUI/USDT | BUY | 10x | 0.5527 | ONAYLANDI | DOĞRU | +0.27% |
 | 29.12 13:52 | BANK/USDT | BUY | 10x | 0.0208 | ONAYLANDI | YANLIŞ | -2.00% |
 | 29.12 13:57 | ETH/USDT | SELL | 10x | 1550.51 | kırmızı takım veto | YANLIŞ | +0.06% |
-| 29.12 14:14 | BTC/USDT | SELL | 10x | 48230.1 | yönetici iptal | BEKLİYOR | - |
+| 29.12 14:14 | BTC/USDT | SELL | 10x | 48230.1 | yönetici iptal | YANLIŞ | -0.06% |
 | 29.12 14:14 | BANK/USDT | BUY | 9x | 0.02 | ONAYLANDI | YANLIŞ | -2.00% |
 | 29.12 14:17 | BANK/USDT | BUY | 10x | 0.0197 | ONAYLANDI | YANLIŞ | -2.00% |
 | 29.12 14:19 | BANK/USDT | BUY | 9x | 0.0188 | ONAYLANDI | YANLIŞ | -2.00% |
@@ -4841,7 +4843,17 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 29.12 17:24 | LTC/USDT | BUY | 20x | 39.87 | risk reddetti | BEKLİYOR | - |
 | 29.12 17:28 | STRK/USDT | BUY | 10x | 0.05837 | risk reddetti | BEKLİYOR | - |
 | 29.12 17:31 | ZEC/USDT | SELL | 10x | 839.7 | yönetici iptal | BEKLİYOR | - |
-| 29.12 17:52 | STRK/USDT | BUY | 9x | 0.0566 | ONAYLANDI | AÇIK | - |
+| 29.12 17:52 | STRK/USDT | BUY | 9x | 0.0566 | ONAYLANDI | DOĞRU | +4.00% |
 | 29.12 17:52 | SUI/USDT | SELL | 10x | 0.554 | yönetici iptal | BEKLİYOR | - |
+| 29.12 18:15 | BTC/USDT | SELL | 10x | 48271.8 | kırmızı takım veto | BEKLİYOR | - |
+| 29.12 18:15 | ETH/USDT | SELL | 10x | 1547.31 | kırmızı takım veto | BEKLİYOR | - |
+| 29.12 18:15 | XRP/USDT | SELL | 10x | 0.7521 | yönetici iptal | BEKLİYOR | - |
+| 29.12 18:15 | UNI/USDT | SELL | 10x | 4.63 | yönetici iptal | BEKLİYOR | - |
+| 29.12 18:15 | DOGE/USDT | SELL | 10x | 0.04619 | yönetici iptal | BEKLİYOR | - |
+| 29.12 18:15 | ENA/USDT | SELL | 10x | 0.1219 | yönetici iptal | BEKLİYOR | - |
+| 29.12 18:15 | STRK/USDT | BUY | 10x | 0.05901 | ONAYLANDI | AÇIK | - |
+| 29.12 18:15 | LTC/USDT | BUY | 20x | 40 | ONAYLANDI | AÇIK | - |
+| 29.12 18:15 | SUI/USDT | SELL | 10x | 0.5508 | yönetici iptal | BEKLİYOR | - |
+| 29.12 18:15 | ADA/USDT | SELL | 10x | 0.1225 | yönetici iptal | BEKLİYOR | - |
 
 _Not: Bir günlük sonuç istatistiksel olarak çok küçük bir örnektir; şansla da yüksek/düşük çıkabilir._
