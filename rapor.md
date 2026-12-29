@@ -1,7 +1,7 @@
 # Sinyal Doğruluk Raporu
-Oluşturulma: 2026-12-29 05:18  |  Değerlendirme süresi: 4 saat
-Takip edilen coinler: BTC, ETH, SOL, ZEC, XRP, HOME, BNB, NEAR, ENA, PUMP, DOGE, HYPE, TRX, UNI, LTC, BANK, STRK, SUI, FRAX, TAO
-Toplam sinyal: 2952  |  Puanlanan: 2913  |  Bekleyen/açık: 37
+Oluşturulma: 2026-12-29 05:46  |  Değerlendirme süresi: 4 saat
+Takip edilen coinler: BTC, ETH, SOL, ZEC, XRP, HOME, BNB, NEAR, ENA, PUMP, DOGE, HYPE, UNI, TRX, LTC, BANK, STRK, FRAX, SUI, TAO
+Toplam sinyal: 2959  |  Puanlanan: 2913  |  Bekleyen/açık: 44
 
 **Genel isabet: 1182/2913 (%41)**
 
@@ -4589,5 +4589,12 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 29.12 05:05 | TRX/USDT | BUY | 10x | 0.2848 | risk reddetti | BEKLİYOR | - |
 | 29.12 05:13 | TRX/USDT | BUY | 10x | 0.2848 | ONAYLANDI | AÇIK | - |
 | 29.12 05:16 | ETH/USDT | BUY | 10x | 1568.7 | risk reddetti | BEKLİYOR | - |
+| 29.12 05:45 | ETH/USDT | BUY | 10x | 1574.07 | risk reddetti | BEKLİYOR | - |
+| 29.12 05:45 | HOME/USDT | BUY | 9x | 0.01345 | risk reddetti | BEKLİYOR | - |
+| 29.12 05:45 | UNI/USDT | BUY | 10x | 4.683 | risk reddetti | BEKLİYOR | - |
+| 29.12 05:45 | LTC/USDT | BUY | 10x | 39.86 | risk reddetti | BEKLİYOR | - |
+| 29.12 05:45 | STRK/USDT | BUY | 10x | 0.05515 | risk reddetti | BEKLİYOR | - |
+| 29.12 05:45 | SUI/USDT | BUY | 10x | 0.5565 | risk reddetti | BEKLİYOR | - |
+| 29.12 05:45 | TAO/USDT | BUY | 10x | 176.8 | risk reddetti | BEKLİYOR | - |
 
 _Not: Bir günlük sonuç istatistiksel olarak çok küçük bir örnektir; şansla da yüksek/düşük çıkabilir._
