@@ -1,7 +1,7 @@
 # Sinyal Doğruluk Raporu
-Oluşturulma: 2026-12-29 22:45  |  Değerlendirme süresi: 4 saat
+Oluşturulma: 2026-12-29 22:57  |  Değerlendirme süresi: 4 saat
 Takip edilen coinler: BTC, ETH, ZEC, SOL, XRP, HOME, HYPE, NEAR, BNB, STRK, PUMP, UNI, DOGE, ENA, BANK, TRX, SUI, FRAX, LTC, ADA
-Toplam sinyal: 3207  |  Puanlanan: 3156  |  Bekleyen/açık: 49
+Toplam sinyal: 3215  |  Puanlanan: 3156  |  Bekleyen/açık: 57
 
 **Genel isabet: 1260/3156 (%40)**
 
@@ -4947,5 +4947,13 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 29.12 22:15 | HOME/USDT | BUY | 10x | 0.01462 | ONAYLANDI | AÇIK | - |
 | 29.12 22:15 | FRAX/USDT | BUY | 10x | 0.3076 | risk reddetti | BEKLİYOR | - |
 | 29.12 22:31 | FRAX/USDT | BUY | 9x | 0.314 | ONAYLANDI | AÇIK | - |
+| 29.12 22:56 | BTC/USDT | SELL | 10x | 47835.4 | yönetici iptal | BEKLİYOR | - |
+| 29.12 22:56 | ETH/USDT | SELL | 10x | 1531.76 | yönetici iptal | BEKLİYOR | - |
+| 29.12 22:56 | SOL/USDT | SELL | 10x | 59 | yönetici iptal | BEKLİYOR | - |
+| 29.12 22:56 | XRP/USDT | SELL | 10x | 0.7473 | yönetici iptal | BEKLİYOR | - |
+| 29.12 22:56 | BNB/USDT | SELL | 10x | 456.6 | yönetici iptal | BEKLİYOR | - |
+| 29.12 22:56 | DOGE/USDT | SELL | 10x | 0.04594 | yönetici iptal | BEKLİYOR | - |
+| 29.12 22:56 | SUI/USDT | SELL | 10x | 0.5466 | yönetici iptal | BEKLİYOR | - |
+| 29.12 22:56 | ADA/USDT | SELL | 10x | 0.1222 | yönetici iptal | BEKLİYOR | - |
 
 _Not: Bir günlük sonuç istatistiksel olarak çok küçük bir örnektir; şansla da yüksek/düşük çıkabilir._
