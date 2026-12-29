@@ -1,56 +1,57 @@
 # Sinyal Doğruluk Raporu
-Oluşturulma: 2026-12-30 01:19  |  Değerlendirme süresi: 4 saat
+Oluşturulma: 2026-12-30 01:49  |  Değerlendirme süresi: 4 saat
 Takip edilen coinler: BTC, ETH, ZEC, SOL, XRP, HYPE, HOME, NEAR, BNB, STRK, UNI, ENA, DOGE, PUMP, BANK, TRX, SUI, BANANA, WLD, ADA
-Toplam sinyal: 3237  |  Puanlanan: 3202  |  Bekleyen/açık: 33
+Toplam sinyal: 3241  |  Puanlanan: 3217  |  Bekleyen/açık: 22
 
-**Genel isabet: 1281/3202 (%40)**
+**Genel isabet: 1282/3217 (%40)**
 
 ## Sinyal türüne göre
 | Tür | Doğru | Yanlış | İsabet |
 |---|---|---|---|
-| BUY | 660 | 955 | %41 |
-| SELL | 621 | 966 | %39 |
+| BUY | 660 | 958 | %41 |
+| SELL | 622 | 977 | %39 |
 
 ## Ekip filtresi işe yaradı mı?
 Trader'ın AL/SAT önerileri hangi aşamada kaldı ve sonradan doğru mu çıktı:
 | Aşama | Doğru | Yanlış | İsabet |
 |---|---|---|---|
-| ONAYLANDI | 657 | 1002 | %40 |
+| ONAYLANDI | 657 | 1009 | %39 |
 | risk reddetti | 307 | 436 | %41 |
 | kırmızı takım veto | 23 | 27 | %46 |
-| yönetici iptal | 294 | 456 | %39 |
+| yönetici iptal | 295 | 463 | %39 |
 
-Engellenen 1543 sinyalin 919 tanesi gerçekten yanlış çıktı. Yani filtreler bu sinyallerin bu kadarında haklıydı.
+Engellenen 1551 sinyalin 926 tanesi gerçekten yanlış çıktı. Yani filtreler bu sinyallerin bu kadarında haklıydı.
 
 ## Coin bazında
 | Coin | Doğru | Yanlış | İsabet |
 |---|---|---|---|
 | AAVE/USDT | 4 | 3 | %57 |
-| ADA/USDT | 42 | 56 | %43 |
+| ADA/USDT | 42 | 57 | %42 |
 | ANTB/USDT | 20 | 32 | %38 |
 | AT/USDT | 3 | 14 | %18 |
-| BANK/USDT | 11 | 25 | %31 |
+| BANANA/USDT | 0 | 1 | %0 |
+| BANK/USDT | 12 | 26 | %32 |
 | BIGTIME/USDT | 5 | 9 | %36 |
 | BMT/USDT | 1 | 4 | %20 |
-| BNB/USDT | 52 | 82 | %39 |
-| BTC/USDT | 68 | 88 | %44 |
+| BNB/USDT | 52 | 84 | %38 |
+| BTC/USDT | 68 | 89 | %43 |
 | CATI/USDT | 12 | 16 | %43 |
 | DIA/USDT | 9 | 19 | %32 |
 | DODO/USDT | 0 | 1 | %0 |
-| DOGE/USDT | 63 | 100 | %39 |
+| DOGE/USDT | 63 | 101 | %38 |
 | DYM/USDT | 1 | 5 | %17 |
 | EDEN/USDT | 15 | 20 | %43 |
 | ENA/USDT | 61 | 100 | %38 |
 | ETH/USDT | 79 | 89 | %47 |
 | FET/USDT | 12 | 9 | %57 |
 | FRAX/USDT | 7 | 16 | %30 |
-| HOME/USDT | 64 | 113 | %36 |
+| HOME/USDT | 64 | 114 | %36 |
 | HYPE/USDT | 48 | 100 | %32 |
 | ID/USDT | 4 | 6 | %40 |
 | INIT/USDT | 46 | 93 | %33 |
 | LINK/USDT | 9 | 8 | %53 |
 | LISTA/USDT | 5 | 13 | %28 |
-| LTC/USDT | 40 | 67 | %37 |
+| LTC/USDT | 40 | 68 | %37 |
 | ME/USDT | 1 | 1 | %50 |
 | MIRA/USDT | 1 | 5 | %17 |
 | MMT/USDT | 26 | 39 | %40 |
@@ -61,27 +62,27 @@ Engellenen 1543 sinyalin 919 tanesi gerçekten yanlış çıktı. Yani filtreler
 | PUMP/USDT | 3 | 5 | %38 |
 | RESOLV/USDT | 5 | 8 | %38 |
 | SAHARA/USDT | 15 | 22 | %41 |
-| SOL/USDT | 57 | 78 | %42 |
+| SOL/USDT | 57 | 79 | %42 |
 | STRK/USDT | 63 | 96 | %40 |
-| SUI/USDT | 56 | 82 | %41 |
+| SUI/USDT | 56 | 83 | %40 |
 | SUPER/USDT | 1 | 0 | %100 |
 | TAO/USDT | 16 | 23 | %41 |
-| TRX/USDT | 38 | 75 | %34 |
+| TRX/USDT | 38 | 76 | %33 |
 | UNI/USDT | 72 | 84 | %46 |
-| WLD/USDT | 44 | 41 | %52 |
-| XRP/USDT | 73 | 72 | %50 |
+| WLD/USDT | 44 | 42 | %51 |
+| XRP/USDT | 73 | 73 | %50 |
 | ZEC/USDT | 57 | 85 | %40 |
 
 ## Kaldıraçlı sanal sonuç (gerçek işlem yok)
 Her sinyal, sanal 4600$ hesabın `size_pct` kadarı teminat olarak kullanılıp önerilen kaldıraçla açılmış gibi hesaplanır. Komisyon dahil, fonlama ücreti hariç. Fiyatlar spot piyasadan alınır.
 | Aşama | İşlem | Kârlı | Toplam K/Z ($) |
 |---|---|---|---|
-| ONAYLANDI | 1659 | 634 | -2945.71 |
+| ONAYLANDI | 1666 | 634 | -3068.69 |
 | risk reddetti | 743 | 294 | +1479.71 |
 | kırmızı takım veto | 50 | 22 | -204.31 |
-| yönetici iptal | 750 | 287 | -9938.70 |
+| yönetici iptal | 758 | 288 | -10156.52 |
 
-**Sadece onaylanan sinyaller uygulansaydı: 4600$ → 1654.29$ (-64.0%)**
+**Sadece onaylanan sinyaller uygulansaydı: 4600$ → 1531.31$ (-66.7%)**
 En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 10x → -319.43$
 
 ## Canlı işlem günlüğü (Binance'ten saatine bakarak kontrol et)
@@ -1733,17 +1734,17 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 29.12 21:07 | HOME/USDT | LONG (AL) | 9x | 0.01457 | 0.0142786 | 0.0151528 | 29.12 21:30 | 0.0142786 | STOP | -18.9% |
 | 29.12 21:48 | FRAX/USDT | LONG (AL) | 10x | 0.3158 | 0.309484 | 0.328432 | 29.12 22:15 | 0.309484 | STOP | -21.0% |
 | 29.12 22:00 | ZEC/USDT | LONG (AL) | 9x | 853.6 | 836.528 | 887.744 | açık | - | - | - |
-| 29.12 22:00 | TRX/USDT | LONG (AL) | 10x | 0.2868 | 0.28635 | 0.2877 | açık | - | - | - |
+| 29.12 22:00 | TRX/USDT | LONG (AL) | 10x | 0.2868 | 0.28635 | 0.2877 | 30.12 01:31 | 0.28635 | STOP | -2.6% |
 | 29.12 22:15 | HOME/USDT | LONG (AL) | 10x | 0.01462 | 0.0143276 | 0.0152048 | 30.12 00:02 | 0.0152048 | HEDEF | +39.0% |
 | 29.12 22:31 | FRAX/USDT | LONG (AL) | 9x | 0.314 | 0.30772 | 0.32656 | 29.12 23:10 | 0.30772 | STOP | -18.9% |
 | 29.12 23:11 | FRAX/USDT | LONG (AL) | 9x | 0.3112 | 0.304976 | 0.323648 | 30.12 00:10 | 0.304976 | STOP | -18.9% |
 | 29.12 23:38 | BTC/USDT | SHORT (SAT) | 10x | 47939 | 48171 | 47474.9 | 30.12 01:00 | 48171 | STOP | -5.8% |
 | 29.12 23:38 | ETH/USDT | SHORT (SAT) | 10x | 1534.23 | 1542.86 | 1516.97 | 30.12 01:15 | 1542.86 | STOP | -6.6% |
 | 29.12 23:38 | SOL/USDT | SHORT (SAT) | 10x | 58.93 | 59.3265 | 58.1371 | 30.12 00:54 | 59.3265 | STOP | -7.7% |
-| 29.12 23:38 | BNB/USDT | SHORT (SAT) | 10x | 457.3 | 459.357 | 453.186 | açık | - | - | - |
+| 29.12 23:38 | BNB/USDT | SHORT (SAT) | 10x | 457.3 | 459.357 | 453.186 | 30.12 01:22 | 459.357 | STOP | -5.5% |
 | 29.12 23:38 | BANK/USDT | SHORT (SAT) | 10x | 0.0192 | 0.019584 | 0.018432 | 29.12 23:43 | 0.019584 | STOP | -21.0% |
 | 29.12 23:38 | SUI/USDT | SHORT (SAT) | 10x | 0.5444 | 0.5489 | 0.5354 | 30.12 00:55 | 0.5489 | STOP | -9.3% |
-| 29.12 23:38 | LTC/USDT | SHORT (SAT) | 10x | 39.51 | 39.8731 | 38.7837 | açık | - | - | - |
+| 29.12 23:38 | LTC/USDT | SHORT (SAT) | 10x | 39.51 | 39.8731 | 38.7837 | 30.12 01:19 | 39.8731 | STOP | -10.2% |
 | 29.12 23:38 | ADA/USDT | SHORT (SAT) | 10x | 0.1222 | 0.12325 | 0.1201 | 30.12 01:15 | 0.12325 | STOP | -9.6% |
 | 29.12 23:43 | BANK/USDT | SHORT (SAT) | 10x | 0.0196 | 0.019992 | 0.018816 | 30.12 00:06 | 0.019992 | STOP | -21.0% |
 | 30.12 00:06 | HOME/USDT | LONG (AL) | 9x | 0.01527 | 0.0149646 | 0.0158808 | 30.12 01:06 | 0.0149646 | STOP | -18.9% |
@@ -1751,11 +1752,14 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 30.12 00:06 | NEAR/USDT | LONG (AL) | 10x | 2.274 | 2.24325 | 2.3355 | açık | - | - | - |
 | 30.12 00:06 | STRK/USDT | LONG (AL) | 9x | 0.05859 | 0.0574182 | 0.0609336 | 30.12 01:01 | 0.0574182 | STOP | -18.9% |
 | 30.12 00:06 | UNI/USDT | SHORT (SAT) | 10x | 4.532 | 4.5707 | 4.4546 | 30.12 01:15 | 4.5707 | STOP | -9.5% |
-| 30.12 00:06 | WLD/USDT | SHORT (SAT) | 10x | 0.2374 | 0.2407 | 0.2308 | açık | - | - | - |
+| 30.12 00:06 | WLD/USDT | SHORT (SAT) | 10x | 0.2374 | 0.2407 | 0.2308 | 30.12 01:22 | 0.2407 | STOP | -14.9% |
 | 30.12 00:24 | BANK/USDT | SHORT (SAT) | 10x | 0.0196 | 0.019992 | 0.018816 | 30.12 01:11 | 0.018816 | HEDEF | +39.0% |
 | 30.12 01:01 | STRK/USDT | LONG (AL) | 9x | 0.05747 | 0.0563206 | 0.0597688 | açık | - | - | - |
-| 30.12 01:18 | HOME/USDT | LONG (AL) | 10x | 0.01487 | 0.0145726 | 0.0154648 | açık | - | - | - |
-| 30.12 01:18 | BANK/USDT | SHORT (SAT) | 9x | 0.0191 | 0.019482 | 0.018336 | açık | - | - | - |
+| 30.12 01:18 | HOME/USDT | LONG (AL) | 10x | 0.01487 | 0.0145726 | 0.0154648 | 30.12 01:43 | 0.0145726 | STOP | -21.0% |
+| 30.12 01:18 | BANK/USDT | SHORT (SAT) | 9x | 0.0191 | 0.019482 | 0.018336 | 30.12 01:35 | 0.019482 | STOP | -18.9% |
+| 30.12 01:32 | BANANA/USDT | LONG (AL) | 9x | 3.668 | 3.59464 | 3.81472 | 30.12 01:40 | 3.59464 | STOP | -18.9% |
+| 30.12 01:35 | ENA/USDT | SHORT (SAT) | 10x | 0.1172 | 0.11855 | 0.1145 | açık | - | - | - |
+| 30.12 01:35 | BANK/USDT | SHORT (SAT) | 10x | 0.0194 | 0.019788 | 0.018624 | açık | - | - | - |
 
 ## Tüm sinyaller
 | Zaman | Coin | Sinyal | Kaldıraç | Fiyat | Aşama | Sonuç | Süre sonu hareket |
@@ -4949,20 +4953,20 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 29.12 20:55 | SOL/USDT | SELL | 10x | 59.2 | yönetici iptal | YANLIŞ | +0.27% |
 | 29.12 20:57 | SUI/USDT | SELL | 10x | 0.5515 | yönetici iptal | DOĞRU | -0.38% |
 | 29.12 21:07 | HOME/USDT | BUY | 9x | 0.01457 | ONAYLANDI | YANLIŞ | -2.00% |
-| 29.12 21:48 | BTC/USDT | SELL | 10x | 47847.5 | yönetici iptal | BEKLİYOR | - |
-| 29.12 21:48 | SOL/USDT | SELL | 10x | 58.98 | yönetici iptal | BEKLİYOR | - |
-| 29.12 21:48 | XRP/USDT | SELL | 10x | 0.7452 | yönetici iptal | BEKLİYOR | - |
-| 29.12 21:48 | BNB/USDT | SELL | 10x | 456.4 | yönetici iptal | BEKLİYOR | - |
-| 29.12 21:48 | DOGE/USDT | SELL | 10x | 0.04594 | yönetici iptal | BEKLİYOR | - |
-| 29.12 21:48 | BANK/USDT | SELL | 10x | 0.0201 | yönetici iptal | BEKLİYOR | - |
-| 29.12 21:48 | SUI/USDT | SELL | 10x | 0.5458 | yönetici iptal | BEKLİYOR | - |
+| 29.12 21:48 | BTC/USDT | SELL | 10x | 47847.5 | yönetici iptal | YANLIŞ | +0.64% |
+| 29.12 21:48 | SOL/USDT | SELL | 10x | 58.98 | yönetici iptal | YANLIŞ | +0.86% |
+| 29.12 21:48 | XRP/USDT | SELL | 10x | 0.7452 | yönetici iptal | YANLIŞ | +0.81% |
+| 29.12 21:48 | BNB/USDT | SELL | 10x | 456.4 | yönetici iptal | YANLIŞ | +0.28% |
+| 29.12 21:48 | DOGE/USDT | SELL | 10x | 0.04594 | yönetici iptal | YANLIŞ | +0.81% |
+| 29.12 21:48 | BANK/USDT | SELL | 10x | 0.0201 | yönetici iptal | DOĞRU | -4.48% |
+| 29.12 21:48 | SUI/USDT | SELL | 10x | 0.5458 | yönetici iptal | YANLIŞ | +0.93% |
 | 29.12 21:48 | FRAX/USDT | BUY | 10x | 0.3158 | ONAYLANDI | YANLIŞ | -2.00% |
-| 29.12 21:48 | ADA/USDT | SELL | 10x | 0.1218 | yönetici iptal | BEKLİYOR | - |
+| 29.12 21:48 | ADA/USDT | SELL | 10x | 0.1218 | yönetici iptal | YANLIŞ | +0.99% |
 | 29.12 22:00 | ETH/USDT | SELL | 10x | 1533.76 | yönetici iptal | BEKLİYOR | - |
 | 29.12 22:00 | ZEC/USDT | BUY | 9x | 853.6 | ONAYLANDI | AÇIK | - |
 | 29.12 22:00 | UNI/USDT | SELL | 10x | 4.531 | yönetici iptal | BEKLİYOR | - |
 | 29.12 22:00 | ENA/USDT | SELL | 10x | 0.1188 | yönetici iptal | BEKLİYOR | - |
-| 29.12 22:00 | TRX/USDT | BUY | 10x | 0.2868 | ONAYLANDI | AÇIK | - |
+| 29.12 22:00 | TRX/USDT | BUY | 10x | 0.2868 | ONAYLANDI | YANLIŞ | -0.16% |
 | 29.12 22:03 | HOME/USDT | BUY | 10x | 0.01458 | risk reddetti | BEKLİYOR | - |
 | 29.12 22:15 | HOME/USDT | BUY | 10x | 0.01462 | ONAYLANDI | DOĞRU | +4.00% |
 | 29.12 22:15 | FRAX/USDT | BUY | 10x | 0.3076 | risk reddetti | BEKLİYOR | - |
@@ -4981,10 +4985,10 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 29.12 23:38 | BTC/USDT | SELL | 10x | 47939 | ONAYLANDI | YANLIŞ | -0.48% |
 | 29.12 23:38 | ETH/USDT | SELL | 10x | 1534.23 | ONAYLANDI | YANLIŞ | -0.56% |
 | 29.12 23:38 | SOL/USDT | SELL | 10x | 58.93 | ONAYLANDI | YANLIŞ | -0.67% |
-| 29.12 23:38 | BNB/USDT | SELL | 10x | 457.3 | ONAYLANDI | AÇIK | - |
+| 29.12 23:38 | BNB/USDT | SELL | 10x | 457.3 | ONAYLANDI | YANLIŞ | -0.45% |
 | 29.12 23:38 | BANK/USDT | SELL | 10x | 0.0192 | ONAYLANDI | YANLIŞ | -2.00% |
 | 29.12 23:38 | SUI/USDT | SELL | 10x | 0.5444 | ONAYLANDI | YANLIŞ | -0.83% |
-| 29.12 23:38 | LTC/USDT | SELL | 10x | 39.51 | ONAYLANDI | AÇIK | - |
+| 29.12 23:38 | LTC/USDT | SELL | 10x | 39.51 | ONAYLANDI | YANLIŞ | -0.92% |
 | 29.12 23:38 | ADA/USDT | SELL | 10x | 0.1222 | ONAYLANDI | YANLIŞ | -0.86% |
 | 29.12 23:43 | BANK/USDT | SELL | 10x | 0.0196 | ONAYLANDI | YANLIŞ | -2.00% |
 | 30.12 00:06 | HOME/USDT | BUY | 9x | 0.01527 | ONAYLANDI | YANLIŞ | -2.00% |
@@ -4992,10 +4996,14 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 30.12 00:06 | NEAR/USDT | BUY | 10x | 2.274 | ONAYLANDI | AÇIK | - |
 | 30.12 00:06 | STRK/USDT | BUY | 9x | 0.05859 | ONAYLANDI | YANLIŞ | -2.00% |
 | 30.12 00:06 | UNI/USDT | SELL | 10x | 4.532 | ONAYLANDI | YANLIŞ | -0.85% |
-| 30.12 00:06 | WLD/USDT | SELL | 10x | 0.2374 | ONAYLANDI | AÇIK | - |
+| 30.12 00:06 | WLD/USDT | SELL | 10x | 0.2374 | ONAYLANDI | YANLIŞ | -1.39% |
 | 30.12 00:24 | BANK/USDT | SELL | 10x | 0.0196 | ONAYLANDI | DOĞRU | +4.00% |
 | 30.12 01:01 | STRK/USDT | BUY | 9x | 0.05747 | ONAYLANDI | AÇIK | - |
-| 30.12 01:18 | HOME/USDT | BUY | 10x | 0.01487 | ONAYLANDI | AÇIK | - |
-| 30.12 01:18 | BANK/USDT | SELL | 9x | 0.0191 | ONAYLANDI | AÇIK | - |
+| 30.12 01:18 | HOME/USDT | BUY | 10x | 0.01487 | ONAYLANDI | YANLIŞ | -2.00% |
+| 30.12 01:18 | BANK/USDT | SELL | 9x | 0.0191 | ONAYLANDI | YANLIŞ | -2.00% |
+| 30.12 01:32 | BANANA/USDT | BUY | 9x | 3.668 | ONAYLANDI | YANLIŞ | -2.00% |
+| 30.12 01:35 | ENA/USDT | SELL | 10x | 0.1172 | ONAYLANDI | AÇIK | - |
+| 30.12 01:35 | BANK/USDT | SELL | 10x | 0.0194 | ONAYLANDI | AÇIK | - |
+| 30.12 01:35 | TRX/USDT | BUY | 10x | 0.2862 | risk reddetti | BEKLİYOR | - |
 
 _Not: Bir günlük sonuç istatistiksel olarak çok küçük bir örnektir; şansla da yüksek/düşük çıkabilir._
