@@ -1,14 +1,14 @@
 # Sinyal Doğruluk Raporu
-Oluşturulma: 2026-12-29 02:57  |  Değerlendirme süresi: 4 saat
-Takip edilen coinler: BTC, ETH, SOL, ZEC, XRP, HOME, BNB, NEAR, ENA, DOGE, PUMP, HYPE, TRX, LTC, STRK, BANK, UNI, SUI, TAO, PEPE
-Toplam sinyal: 2920  |  Puanlanan: 2902  |  Bekleyen/açık: 16
+Oluşturulma: 2026-12-29 03:12  |  Değerlendirme süresi: 4 saat
+Takip edilen coinler: BTC, ETH, SOL, ZEC, XRP, HOME, BNB, NEAR, ENA, PUMP, DOGE, HYPE, TRX, LTC, UNI, BANK, STRK, SUI, TAO, FRAX
+Toplam sinyal: 2925  |  Puanlanan: 2904  |  Bekleyen/açık: 19
 
-**Genel isabet: 1178/2902 (%41)**
+**Genel isabet: 1180/2904 (%41)**
 
 ## Sinyal türüne göre
 | Tür | Doğru | Yanlış | İsabet |
 |---|---|---|---|
-| BUY | 605 | 821 | %42 |
+| BUY | 607 | 821 | %43 |
 | SELL | 573 | 903 | %39 |
 
 ## Ekip filtresi işe yaradı mı?
@@ -16,11 +16,11 @@ Trader'ın AL/SAT önerileri hangi aşamada kaldı ve sonradan doğru mu çıkt�
 | Aşama | Doğru | Yanlış | İsabet |
 |---|---|---|---|
 | ONAYLANDI | 622 | 905 | %41 |
-| risk reddetti | 284 | 390 | %42 |
+| risk reddetti | 286 | 390 | %42 |
 | kırmızı takım veto | 19 | 16 | %54 |
 | yönetici iptal | 253 | 413 | %38 |
 
-Engellenen 1375 sinyalin 819 tanesi gerçekten yanlış çıktı. Yani filtreler bu sinyallerin bu kadarında haklıydı.
+Engellenen 1377 sinyalin 819 tanesi gerçekten yanlış çıktı. Yani filtreler bu sinyallerin bu kadarında haklıydı.
 
 ## Coin bazında
 | Coin | Doğru | Yanlış | İsabet |
@@ -32,7 +32,7 @@ Engellenen 1375 sinyalin 819 tanesi gerçekten yanlış çıktı. Yani filtreler
 | BANK/USDT | 1 | 6 | %14 |
 | BIGTIME/USDT | 5 | 9 | %36 |
 | BMT/USDT | 1 | 4 | %20 |
-| BNB/USDT | 47 | 73 | %39 |
+| BNB/USDT | 48 | 73 | %40 |
 | BTC/USDT | 63 | 75 | %46 |
 | CATI/USDT | 12 | 16 | %43 |
 | DIA/USDT | 9 | 19 | %32 |
@@ -67,7 +67,7 @@ Engellenen 1375 sinyalin 819 tanesi gerçekten yanlış çıktı. Yani filtreler
 | SUPER/USDT | 1 | 0 | %100 |
 | TAO/USDT | 15 | 21 | %42 |
 | TRX/USDT | 34 | 64 | %35 |
-| UNI/USDT | 61 | 77 | %44 |
+| UNI/USDT | 62 | 77 | %45 |
 | WLD/USDT | 44 | 41 | %52 |
 | XRP/USDT | 64 | 66 | %49 |
 | ZEC/USDT | 54 | 77 | %41 |
@@ -77,7 +77,7 @@ Her sinyal, sanal 4600$ hesabın `size_pct` kadarı teminat olarak kullanılıp 
 | Aşama | İşlem | Kârlı | Toplam K/Z ($) |
 |---|---|---|---|
 | ONAYLANDI | 1527 | 601 | -2306.10 |
-| risk reddetti | 674 | 272 | +1469.87 |
+| risk reddetti | 676 | 274 | +1735.52 |
 | kırmızı takım veto | 35 | 18 | +86.48 |
 | yönetici iptal | 666 | 246 | -10572.52 |
 
@@ -4498,9 +4498,9 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 28.12 22:46 | TAO/USDT | SELL | 10x | 173.6 | ONAYLANDI | YANLIŞ | -0.77% |
 | 28.12 22:48 | ADA/USDT | SELL | 10x | 0.1224 | ONAYLANDI | YANLIŞ | -0.49% |
 | 28.12 23:03 | BTC/USDT | BUY | 10x | 48670.2 | ONAYLANDI | YANLIŞ | -0.39% |
-| 28.12 23:03 | BNB/USDT | BUY | 10x | 459.6 | risk reddetti | BEKLİYOR | - |
+| 28.12 23:03 | BNB/USDT | BUY | 10x | 459.6 | risk reddetti | DOĞRU | +0.63% |
 | 28.12 23:03 | DOGE/USDT | SELL | 10x | 0.04709 | ONAYLANDI | YANLIŞ | -0.64% |
-| 28.12 23:03 | UNI/USDT | BUY | 10x | 4.461 | risk reddetti | BEKLİYOR | - |
+| 28.12 23:03 | UNI/USDT | BUY | 10x | 4.461 | risk reddetti | DOĞRU | +3.12% |
 | 28.12 23:03 | TAO/USDT | SELL | 10x | 174.8 | ONAYLANDI | YANLIŞ | -0.83% |
 | 28.12 23:04 | XRP/USDT | SELL | 10x | 0.7658 | ONAYLANDI | YANLIŞ | -0.45% |
 | 28.12 23:04 | BNB/USDT | BUY | 10x | 460.4 | ONAYLANDI | YANLIŞ | -0.34% |
@@ -4546,5 +4546,10 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 29.12 02:48 | SUI/USDT | BUY | 10x | 0.5564 | ONAYLANDI | AÇIK | - |
 | 29.12 02:50 | TRX/USDT | BUY | 10x | 0.2848 | risk reddetti | BEKLİYOR | - |
 | 29.12 02:51 | UNI/USDT | BUY | 10x | 4.625 | risk reddetti | BEKLİYOR | - |
+| 29.12 03:12 | NEAR/USDT | BUY | 10x | 2.195 | risk reddetti | BEKLİYOR | - |
+| 29.12 03:12 | ENA/USDT | BUY | 10x | 0.1237 | risk reddetti | BEKLİYOR | - |
+| 29.12 03:12 | PUMP/USDT | BUY | 10x | 0.003477 | risk reddetti | BEKLİYOR | - |
+| 29.12 03:12 | UNI/USDT | BUY | 10x | 4.596 | risk reddetti | BEKLİYOR | - |
+| 29.12 03:12 | TAO/USDT | BUY | 10x | 177 | risk reddetti | BEKLİYOR | - |
 
 _Not: Bir günlük sonuç istatistiksel olarak çok küçük bir örnektir; şansla da yüksek/düşük çıkabilir._
