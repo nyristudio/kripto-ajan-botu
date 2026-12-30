@@ -2565,3 +2565,6 @@
 {"type": "close", "id": "ETH/USDT-20261229230213", "symbol": "ETH/USDT", "action": "SELL", "fill": 1539.82, "reason": "STOP", "pnl": -0.0365, "ts": "2026-12-30T02:38:34.511671+00:00"}
 {"type": "open", "id": "ETH/USDT-20261230023840", "symbol": "ETH/USDT", "action": "BUY", "qty": 0.085, "fill": 1539.94, "margin": 13.13, "lev": 10, "ts": "2026-12-30T02:38:45.506550+00:00"}
 {"type": "open", "id": "ENA/USDT-20261230023840", "symbol": "ENA/USDT", "action": "SELL", "qty": 1170.0, "fill": 0.1169, "margin": 13.7, "lev": 10, "ts": "2026-12-30T02:38:46.505210+00:00"}
+{"type": "close", "id": "NEAR/USDT-20261230010549", "symbol": "NEAR/USDT", "action": "BUY", "fill": 2.284, "reason": "STOP", "pnl": -0.6664, "ts": "2026-12-30T02:49:12.316319+00:00"}
+{"type": "close", "id": "XRP/USDT-20261230015443", "symbol": "XRP/USDT", "action": "BUY", "fill": 0.7477, "reason": "STOP", "pnl": -0.2221, "ts": "2026-12-30T02:49:14.187908+00:00"}
+{"type": "close", "id": "SUI/USDT-20261230015443", "symbol": "SUI/USDT", "action": "BUY", "fill": 0.5462, "reason": "STOP", "pnl": -0.4212, "ts": "2026-12-30T02:49:16.082501+00:00"}
