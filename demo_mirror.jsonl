@@ -2765,3 +2765,6 @@
 {"type": "close", "id": "HYPE/USDT-20261230155245", "symbol": "HYPE/USDT", "action": "BUY", "fill": 65.063, "reason": "STOP", "pnl": -0.6702, "ts": "2026-12-30T16:46:19.252725+00:00"}
 {"type": "open", "id": "SOL/USDT-20261230164623", "symbol": "SOL/USDT", "action": "SELL", "qty": 3.65, "fill": 59.52, "margin": 10.86, "lev": 20, "ts": "2026-12-30T16:46:31.285627+00:00"}
 {"type": "close", "id": "RED/USDT-20261230163517", "symbol": "RED/USDT", "action": "BUY", "fill": 0.1256, "reason": "HEDEF", "pnl": 1.4381, "ts": "2026-12-30T16:47:42.644783+00:00"}
+{"type": "close", "id": "BTC/USDT-20261230155245", "symbol": "BTC/USDT", "action": "BUY", "fill": 48629.4, "reason": "STOP", "pnl": -0.8739, "ts": "2026-12-30T17:05:40.548103+00:00"}
+{"type": "open", "id": "BANANA/USDT-20261230170544", "symbol": "BANANA/USDT", "action": "SELL", "qty": 15.3, "fill": 5.387, "margin": 9.19, "lev": 9, "ts": "2026-12-30T17:05:54.337941+00:00"}
+{"type": "open", "id": "RED/USDT-20261230170544", "symbol": "RED/USDT", "action": "BUY", "qty": 754.0, "fill": 0.1288, "margin": 10.08, "lev": 10, "ts": "2026-12-30T17:05:55.650092+00:00"}
