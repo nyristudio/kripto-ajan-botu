@@ -2623,3 +2623,5 @@
 {"type": "close", "id": "BANK/USDT-20261230050211", "symbol": "BANK/USDT", "action": "SELL", "fill": 0.01754, "reason": "HEDEF", "pnl": 0.229, "ts": "2026-12-30T07:32:45.118787+00:00"}
 {"type": "open", "id": "NEAR/USDT-20261230073245", "symbol": "NEAR/USDT", "action": "SELL", "qty": 61.0, "fill": 2.315, "margin": 14.25, "lev": 10, "ts": "2026-12-30T07:33:02.869957+00:00"}
 {"type": "open", "id": "BANK/USDT-20261230073245", "symbol": "BANK/USDT", "action": "SELL", "qty": 9950.0, "fill": 0.01751, "margin": 17.41, "lev": 10, "ts": "2026-12-30T07:33:04.158803+00:00"}
+{"type": "close", "id": "NEAR/USDT-20261230073245", "symbol": "NEAR/USDT", "action": "SELL", "fill": 2.368, "reason": "STOP", "pnl": -3.3614, "ts": "2026-12-30T07:53:16.429081+00:00"}
+{"type": "open", "id": "TAO/USDT-20261230075317", "symbol": "TAO/USDT", "action": "SELL", "qty": 0.772, "fill": 164.31, "margin": 12.71, "lev": 10, "ts": "2026-12-30T07:53:34.725201+00:00"}
