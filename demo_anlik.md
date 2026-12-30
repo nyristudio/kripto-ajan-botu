@@ -1,10 +1,10 @@
-# Kripto demo hesabı — 30.12.2026 15:54
+# Kripto demo hesabı — 30.12.2026 15:56
 
-## 💰 200$ → -93.01$ (-293.01$, %-146.5)
+## 💰 200$ → -93.27$ (-293.27$, %-146.6)
 
-- **Bugün: +16.32$**
+- **Bugün: +16.05$**
 - Kapanan işlemler (1289 adet; Binance'e göre 614 kârlı, 1035 zararlı kapanış): **-296.76$** (komisyon dahil)
-- Açık pozisyonlar (16 adet, şu an kapatılsa): **+3.75$**
+- Açık pozisyonlar (16 adet, şu an kapatılsa): **+3.49$**
 - Kasa: -96.76$ · pozisyonlarda: 79.19$ · boş: 0.00$
 - Binance demo hesabındaki gerçek bakiye: 4,546.04 USDT · açık pozisyon 15
 
@@ -14,21 +14,21 @@ _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a gö
 ## Açık (demo hesapta)
 | Coin | Yön | Yatırılan | İşlem büyüklüğü | Giriş | K/Z |
 |---|---|---|---|---|---|
-| UNI | LONG 10x | 2.64$ | 25$ | 4.2313 | +0.43$ |
-| ZEC | LONG 10x | 5.87$ | 59$ | 944.04 | +0.62$ |
-| UNI | LONG 10x | 5.96$ | 56$ | 4.626 | +0.43$ |
+| UNI | LONG 10x | 2.64$ | 25$ | 4.2313 | +0.49$ |
+| ZEC | LONG 10x | 5.87$ | 59$ | 944.04 | +0.63$ |
+| UNI | LONG 10x | 5.96$ | 56$ | 4.626 | +0.49$ |
 | ETH | LONG 10x | 3.23$ | 32$ | 1578.7 | -0.01$ |
-| SOL | LONG 10x | 3.33$ | 33$ | 60.54 | -0.11$ |
+| SOL | LONG 10x | 3.33$ | 33$ | 60.54 | -0.10$ |
 | XRP | LONG 10x | 3.33$ | 33$ | 0.7571 | -0.07$ |
-| TAO | SHORT 9x | 3.62$ | 32$ | 159.12 | +0.85$ |
+| TAO | SHORT 9x | 3.62$ | 32$ | 159.12 | +0.83$ |
 | BNB | LONG 10x | 3.33$ | 32$ | 461.893 | -0.04$ |
-| DOGE | LONG 10x | 3.33$ | 33$ | 0.04686 | +0.00$ |
-| SUI | LONG 10x | 3.33$ | 33$ | 0.5618 | +0.04$ |
-| HYPE | SHORT 10x | 6.14$ | 61$ | 65.301 | +0.08$ |
-| WLD | LONG 10x | 6.73$ | 67$ | 0.2519 | +0.49$ |
-| NEAR | LONG 10x | 9.58$ | 96$ | 2.462 | +0.29$ |
-| CETUS | SHORT 9x | 8.74$ | 78$ | 0.01433 | +1.20$ |
-| STRK | LONG 10x | 5.97$ | 60$ | 0.0683 | -0.07$ |
+| DOGE | LONG 10x | 3.33$ | 33$ | 0.04686 | +0.01$ |
+| SUI | LONG 10x | 3.33$ | 33$ | 0.5618 | +0.02$ |
+| HYPE | SHORT 10x | 6.14$ | 61$ | 65.301 | +0.05$ |
+| WLD | LONG 10x | 6.73$ | 67$ | 0.2519 | +0.45$ |
+| NEAR | LONG 10x | 9.58$ | 96$ | 2.462 | +0.00$ |
+| CETUS | SHORT 9x | 8.74$ | 78$ | 0.01433 | +1.31$ |
+| STRK | LONG 10x | 5.97$ | 60$ | 0.0683 | -0.16$ |
 | ENA | LONG 10x | 4.06$ | 40$ | 0.1252 | +0.06$ |
 
 ## Son kapananlar
