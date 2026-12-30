@@ -2558,3 +2558,4 @@
 {"type": "close", "id": "BANK/USDT-20261230015443", "symbol": "BANK/USDT", "action": "SELL", "fill": 0.0184875, "reason": "STOP", "pnl": -0.6222, "ts": "2026-12-30T02:07:40.341604+00:00"}
 {"type": "skip", "id": "HYPE/USDT-20261230020740", "symbol": "HYPE/USDT", "why": "işlem çok küçük (en az 5$ işlem büyüklüğü gerekiyor)", "ts": "2026-12-30T02:07:43.677209+00:00"}
 {"type": "open", "id": "BANK/USDT-20261230020740", "symbol": "BANK/USDT", "action": "SELL", "qty": 1528.0, "fill": 0.0184, "margin": 3.12, "lev": 9, "ts": "2026-12-30T02:07:44.704481+00:00"}
+{"type": "close", "id": "STRK/USDT-20261230015443", "symbol": "STRK/USDT", "action": "SELL", "fill": 0.0617, "reason": "STOP", "pnl": -0.1284, "ts": "2026-12-30T02:12:33.878277+00:00"}
