@@ -2544,3 +2544,4 @@
 {"type": "skip", "id": "ANTB/USDT-20261230010549", "symbol": "ANTB/USDT", "why": "Binance demo 400: {\"code\":-1121,\"msg\":\"Invalid symbol.\"}", "ts": "2026-12-30T01:06:00.876952+00:00"}
 {"type": "open", "id": "SUI/USDT-20261230010549", "symbol": "SUI/USDT", "action": "SELL", "qty": 21.9, "fill": 0.5478, "margin": 1.2, "lev": 10, "ts": "2026-12-30T01:06:01.998146+00:00"}
 {"type": "close", "id": "HYPE/USDT-20261229210604", "symbol": "HYPE/USDT", "action": "SELL", "fill": 64.805, "reason": "SÜRE DOLDU (4s)", "pnl": -0.2591, "ts": "2026-12-30T01:07:09.581518+00:00"}
+{"type": "open", "id": "HYPE/USDT-20261230010952", "symbol": "HYPE/USDT", "action": "SELL", "qty": 0.61, "fill": 64.728, "margin": 4.01, "lev": 10, "ts": "2026-12-30T01:09:58.797569+00:00"}
