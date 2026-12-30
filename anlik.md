@@ -1,17 +1,17 @@
-# Anlık durum — 30.12.2026 10:01
+# Anlık durum — 30.12.2026 10:03
 
-## 💰 4,600$ → 1,591.59$ (-3008.41$)
+## 💰 4,600$ → 1,595.89$ (-3004.11$)
 
-- **Bugün: -6.53$** (hedef en az +200-300$, günlük zarar sınırı −0$)
+- **Bugün: -2.22$** (hedef en az +200-300$, günlük zarar sınırı −0$)
 - Kapanan işlemler (1718 adet): **-3019.27$**
-- Açık pozisyonlar (2 adet, şu an kapatılsa): **+10.86$**
+- Açık pozisyonlar (2 adet, şu an kapatılsa): **+15.16$**
 - Kasa: 1,580.73$ · pozisyonlarda teminat: 499.44$ · boş: 1,081.29$
 
 ## Açık pozisyonlar
 Yatırılan: kasadan ayrılan para. İşlem büyüklüğü: yatırılan × kaldıraç.
 | Coin | Yön | Yatırılan (teminat) | İşlem büyüklüğü | Giriş saati | Giriş | Şu an | Stop | İlk hedef | K/Z |
 |---|---|---|---|---|---|---|---|---|---|
-| BANK | SHORT 9x | 84.66$ | 762$ | 08:02 | 0.0177 | 0.0173 | 0.018054 | 0.016992 | +16.46$ |
+| BANK | SHORT 9x | 84.66$ | 762$ | 08:02 | 0.0177 | 0.0172 | 0.018054 | 0.016992 | +20.76$ |
 | TRX | SHORT 10x | 414.78$ | 4,148$ | 08:49 | 0.286 | 0.2861 | 0.2863 | 0.2854 | -5.60$ |
 
 ## Son kapanan işlemler
