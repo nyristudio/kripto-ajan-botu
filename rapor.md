@@ -1,7 +1,7 @@
 # Sinyal Doğruluk Raporu
-Oluşturulma: 2026-12-30 03:25  |  Değerlendirme süresi: 4 saat
-Takip edilen coinler: BTC, ETH, ZEC, SOL, XRP, HYPE, HOME, NEAR, BNB, STRK, UNI, ENA, DOGE, PUMP, BANK, TRX, BANANA, SUI, WLD, LTC
-Toplam sinyal: 3254  |  Puanlanan: 3236  |  Bekleyen/açık: 16
+Oluşturulma: 2026-12-30 03:41  |  Değerlendirme süresi: 4 saat
+Takip edilen coinler: BTC, ETH, ZEC, SOL, XRP, HYPE, HOME, NEAR, BNB, STRK, ENA, UNI, DOGE, PUMP, BANK, TRX, BANANA, ANTB, WLD, SUI
+Toplam sinyal: 3257  |  Puanlanan: 3236  |  Bekleyen/açık: 19
 
 **Genel isabet: 1289/3236 (%40)**
 
@@ -1770,6 +1770,7 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 30.12 03:14 | BNB/USDT | SHORT (SAT) | 10x | 457 | 458.586 | 453.829 | açık | - | - | - |
 | 30.12 03:14 | STRK/USDT | LONG (AL) | 9x | 0.05923 | 0.0580454 | 0.0615992 | açık | - | - | - |
 | 30.12 03:23 | LTC/USDT | SHORT (SAT) | 10x | 39.39 | 39.6621 | 38.8458 | açık | - | - | - |
+| 30.12 03:40 | BANANA/USDT | LONG (AL) | 9x | 3.339 | 3.27222 | 3.47256 | açık | - | - | - |
 
 ## Tüm sinyaller
 | Zaman | Coin | Sinyal | Kaldıraç | Fiyat | Aşama | Sonuç | Süre sonu hareket |
@@ -5028,5 +5029,8 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 30.12 03:14 | TRX/USDT | SELL | 10x | 0.2857 | risk reddetti | BEKLİYOR | - |
 | 30.12 03:14 | LTC/USDT | SELL | 10x | 39.38 | risk reddetti | BEKLİYOR | - |
 | 30.12 03:23 | LTC/USDT | SELL | 10x | 39.39 | ONAYLANDI | AÇIK | - |
+| 30.12 03:40 | TRX/USDT | SELL | 10x | 0.2854 | risk reddetti | BEKLİYOR | - |
+| 30.12 03:40 | BANANA/USDT | BUY | 9x | 3.339 | ONAYLANDI | AÇIK | - |
+| 30.12 03:40 | ANTB/USDT | SELL | 10x | 150.48 | risk reddetti | BEKLİYOR | - |
 
 _Not: Bir günlük sonuç istatistiksel olarak çok küçük bir örnektir; şansla da yüksek/düşük çıkabilir._
