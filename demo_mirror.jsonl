@@ -2613,3 +2613,4 @@
 {"type": "close", "id": "UNI/USDT-20261230015443", "symbol": "UNI/USDT", "action": "SELL", "fill": 4.596, "reason": "STOP", "pnl": -0.6489, "ts": "2026-12-30T05:27:31.141300+00:00"}
 {"type": "close", "id": "BNB/USDT-20261230050451", "symbol": "BNB/USDT", "action": "SELL", "fill": 460.29273, "reason": "STOP", "pnl": -0.4494, "ts": "2026-12-30T05:27:34.281922+00:00"}
 {"type": "open", "id": "ENA/USDT-20261230052734", "symbol": "ENA/USDT", "action": "SELL", "qty": 1551.0, "fill": 0.12, "margin": 18.61, "lev": 10, "ts": "2026-12-30T05:27:48.539053+00:00"}
+{"type": "close", "id": "TRX/USDT-20261230012816", "symbol": "TRX/USDT", "action": "SELL", "fill": 0.28601, "reason": "SÜRE DOLDU (4s)", "pnl": -0.067, "ts": "2026-12-30T05:42:02.477689+00:00"}
