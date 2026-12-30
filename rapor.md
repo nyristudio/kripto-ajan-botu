@@ -1,26 +1,26 @@
 # Sinyal Doğruluk Raporu
-Oluşturulma: 2026-12-31 01:46  |  Değerlendirme süresi: 4 saat
+Oluşturulma: 2026-12-31 02:13  |  Değerlendirme süresi: 4 saat
 Takip edilen coinler: BTC, ETH, ZEC, SOL, NEAR, HYPE, XRP, TAO, STRK, BANANA, BNB, HOME, ENA, RED, UNI, DOGE, SUI, TRX, PUMP, ALGO
-Toplam sinyal: 3514  |  Puanlanan: 3488  |  Bekleyen/açık: 24
+Toplam sinyal: 3515  |  Puanlanan: 3490  |  Bekleyen/açık: 23
 
-**Genel isabet: 1396/3488 (%40)**
+**Genel isabet: 1396/3490 (%40)**
 
 ## Sinyal türüne göre
 | Tür | Doğru | Yanlış | İsabet |
 |---|---|---|---|
 | BUY | 740 | 1032 | %42 |
-| SELL | 656 | 1060 | %38 |
+| SELL | 656 | 1062 | %38 |
 
 ## Ekip filtresi işe yaradı mı?
 Trader'ın AL/SAT önerileri hangi aşamada kaldı ve sonradan doğru mu çıktı:
 | Aşama | Doğru | Yanlış | İsabet |
 |---|---|---|---|
 | ONAYLANDI | 719 | 1118 | %39 |
-| risk reddetti | 310 | 449 | %41 |
+| risk reddetti | 310 | 451 | %41 |
 | kırmızı takım veto | 27 | 27 | %50 |
 | yönetici iptal | 340 | 498 | %41 |
 
-Engellenen 1651 sinyalin 974 tanesi gerçekten yanlış çıktı. Yani filtreler bu sinyallerin bu kadarında haklıydı.
+Engellenen 1653 sinyalin 976 tanesi gerçekten yanlış çıktı. Yani filtreler bu sinyallerin bu kadarında haklıydı.
 
 ## Coin bazında
 | Coin | Doğru | Yanlış | İsabet |
@@ -43,7 +43,7 @@ Engellenen 1651 sinyalin 974 tanesi gerçekten yanlış çıktı. Yani filtreler
 | DOGE/USDT | 69 | 105 | %40 |
 | DYM/USDT | 1 | 5 | %17 |
 | EDEN/USDT | 15 | 20 | %43 |
-| ENA/USDT | 65 | 104 | %38 |
+| ENA/USDT | 65 | 105 | %38 |
 | ETH/USDT | 87 | 96 | %48 |
 | FET/USDT | 12 | 9 | %57 |
 | FRAX/USDT | 7 | 17 | %29 |
@@ -65,7 +65,7 @@ Engellenen 1651 sinyalin 974 tanesi gerçekten yanlış çıktı. Yani filtreler
 | RED/USDT | 5 | 13 | %28 |
 | RESOLV/USDT | 5 | 8 | %38 |
 | SAHARA/USDT | 15 | 22 | %41 |
-| SOL/USDT | 64 | 85 | %43 |
+| SOL/USDT | 64 | 86 | %43 |
 | STRK/USDT | 73 | 106 | %41 |
 | SUI/USDT | 60 | 92 | %39 |
 | SUPER/USDT | 1 | 0 | %100 |
@@ -81,7 +81,7 @@ Her sinyal, sanal 4600$ hesabın `size_pct` kadarı teminat olarak kullanılıp 
 | Aşama | İşlem | Kârlı | Toplam K/Z ($) |
 |---|---|---|---|
 | ONAYLANDI | 1837 | 694 | -2581.42 |
-| risk reddetti | 759 | 297 | +1175.13 |
+| risk reddetti | 761 | 297 | +657.65 |
 | kırmızı takım veto | 54 | 26 | -35.19 |
 | yönetici iptal | 838 | 329 | -9561.71 |
 
@@ -1940,6 +1940,7 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 31.12 01:15 | RED/USDT | SHORT (SAT) | 9x | 0.11993 | 0.122329 | 0.115133 | açık | - | - | - |
 | 31.12 01:15 | DOGE/USDT | SHORT (SAT) | 10x | 0.04688 | 0.04733 | 0.04598 | açık | - | - | - |
 | 31.12 01:15 | ALGO/USDT | SHORT (SAT) | 10x | 0.1167 | 0.1185 | 0.1131 | açık | - | - | - |
+| 31.12 02:00 | HOME/USDT | SHORT (SAT) | 9x | 0.01345 | 0.013719 | 0.012912 | açık | - | - | - |
 
 ## Tüm sinyaller
 | Zaman | Coin | Sinyal | Kaldıraç | Fiyat | Aşama | Sonuç | Süre sonu hareket |
@@ -5408,8 +5409,8 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 30.12 21:17 | ALGO/USDT | SELL | 10x | 0.1184 | ONAYLANDI | DOĞRU | +3.29% |
 | 30.12 21:26 | ETH/USDT | SELL | 10x | 1560.5 | ONAYLANDI | YANLIŞ | -0.85% |
 | 30.12 21:43 | BANANA/USDT | SELL | 10x | 4.853 | risk reddetti | YANLIŞ | -16.67% |
-| 30.12 21:55 | ENA/USDT | SELL | 10x | 0.1219 | risk reddetti | BEKLİYOR | - |
-| 30.12 22:01 | SOL/USDT | SELL | 20x | 58.83 | risk reddetti | BEKLİYOR | - |
+| 30.12 21:55 | ENA/USDT | SELL | 10x | 0.1219 | risk reddetti | YANLIŞ | +3.45% |
+| 30.12 22:01 | SOL/USDT | SELL | 20x | 58.83 | risk reddetti | YANLIŞ | +2.14% |
 | 30.12 22:26 | ZEC/USDT | SELL | 10x | 940.1 | risk reddetti | BEKLİYOR | - |
 | 30.12 22:26 | HYPE/USDT | SELL | 10x | 64.58 | risk reddetti | BEKLİYOR | - |
 | 30.12 22:32 | ZEC/USDT | SELL | 10x | 940.2 | ONAYLANDI | YANLIŞ | -1.28% |
@@ -5458,5 +5459,6 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 31.12 01:15 | RED/USDT | SELL | 9x | 0.11993 | ONAYLANDI | AÇIK | - |
 | 31.12 01:15 | DOGE/USDT | SELL | 10x | 0.04688 | ONAYLANDI | AÇIK | - |
 | 31.12 01:15 | ALGO/USDT | SELL | 10x | 0.1167 | ONAYLANDI | AÇIK | - |
+| 31.12 02:00 | HOME/USDT | SELL | 9x | 0.01345 | ONAYLANDI | AÇIK | - |
 
 _Not: Bir günlük sonuç istatistiksel olarak çok küçük bir örnektir; şansla da yüksek/düşük çıkabilir._
