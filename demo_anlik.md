@@ -1,10 +1,10 @@
-# Kripto demo hesabı — 30.12.2026 05:18
+# Kripto demo hesabı — 30.12.2026 05:21
 
-## 💰 200$ → -101.47$ (-301.47$, %-150.7)
+## 💰 200$ → -101.68$ (-301.68$, %-150.8)
 
-- **Bugün: +7.85$**
+- **Bugün: +7.65$**
 - Kapanan işlemler (1235 adet; Binance'e göre 589 kârlı, 991 zararlı kapanış): **-301.79$** (komisyon dahil)
-- Açık pozisyonlar (16 adet, şu an kapatılsa): **+0.32$**
+- Açık pozisyonlar (16 adet, şu an kapatılsa): **+0.11$**
 - Kasa: -101.79$ · pozisyonlarda: 73.27$ · boş: 0.00$
 - Binance demo hesabındaki gerçek bakiye: 4,541.00 USDT · açık pozisyon 15
 
@@ -15,20 +15,20 @@ _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a gö
 | Coin | Yön | Yatırılan | İşlem büyüklüğü | Giriş | K/Z |
 |---|---|---|---|---|---|
 | UNI | LONG 10x | 2.64$ | 25$ | 4.2313 | +0.14$ |
-| ENA | SHORT 10x | 7.62$ | 76$ | 0.1172 | +0.13$ |
-| BTC | SHORT 10x | 6.32$ | 63$ | 48146.3 | -0.10$ |
-| ETH | SHORT 10x | 3.62$ | 35$ | 1539.62 | -0.04$ |
-| SOL | SHORT 10x | 6.50$ | 65$ | 59.3029 | -0.08$ |
-| DOGE | SHORT 10x | 6.41$ | 64$ | 0.0463 | +0.28$ |
-| WLD | SHORT 10x | 6.41$ | 64$ | 0.23909 | +0.29$ |
-| ZEC | LONG 10x | 3.53$ | 35$ | 863.07 | +0.28$ |
+| ENA | SHORT 10x | 7.62$ | 76$ | 0.1172 | -0.06$ |
+| BTC | SHORT 10x | 6.32$ | 63$ | 48146.3 | -0.08$ |
+| ETH | SHORT 10x | 3.62$ | 35$ | 1539.62 | -0.06$ |
+| SOL | SHORT 10x | 6.50$ | 65$ | 59.3029 | -0.10$ |
+| DOGE | SHORT 10x | 6.41$ | 64$ | 0.0463 | +0.25$ |
+| WLD | SHORT 10x | 6.41$ | 64$ | 0.23909 | +0.24$ |
+| ZEC | LONG 10x | 3.53$ | 35$ | 863.07 | +0.29$ |
 | BNB | SHORT 10x | 3.46$ | 32$ | 457.32 | +0.01$ |
 | LTC | SHORT 10x | 0.78$ | 8$ | 39.34 | -0.01$ |
-| NEAR | LONG 10x | 4.54$ | 44$ | 2.317 | -0.30$ |
+| NEAR | LONG 10x | 4.54$ | 44$ | 2.317 | -0.27$ |
 | TRX | SHORT 10x | 5.63$ | 56$ | 0.28593 | -0.00$ |
-| XRP | LONG 10x | 4.15$ | 41$ | 0.75105 | -0.06$ |
+| XRP | LONG 10x | 4.15$ | 41$ | 0.75105 | -0.05$ |
 | UNI | SHORT 10x | 4.39$ | 41$ | 4.528 | +0.14$ |
-| SUI | LONG 10x | 4.15$ | 42$ | 0.5513 | -0.24$ |
+| SUI | LONG 10x | 4.15$ | 42$ | 0.5513 | -0.21$ |
 | BANK | SHORT 9x | 3.12$ | 28$ | 0.0184 | +0.02$ |
 
 ## Son kapananlar
