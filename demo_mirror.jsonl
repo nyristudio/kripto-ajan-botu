@@ -2777,3 +2777,5 @@
 {"type": "close", "id": "TAO/USDT-20261230173112", "symbol": "TAO/USDT", "action": "SELL", "fill": 155.03, "reason": "STOP", "pnl": -1.9875, "ts": "2026-12-30T17:46:56.884858+00:00"}
 {"type": "open", "id": "TAO/USDT-20261230174657", "symbol": "TAO/USDT", "action": "SELL", "qty": 0.789, "fill": 154.69, "margin": 13.57, "lev": 9, "ts": "2026-12-30T17:47:07.879860+00:00"}
 {"type": "open", "id": "ALGO/USDT-20261230174657", "symbol": "ALGO/USDT", "action": "BUY", "qty": 1003.1, "fill": 0.12084, "margin": 12.14, "lev": 10, "ts": "2026-12-30T17:47:09.165319+00:00"}
+{"type": "close", "id": "SUI/USDT-20261230161818", "symbol": "SUI/USDT", "action": "BUY", "fill": 0.5463, "reason": "STOP", "pnl": -0.4057, "ts": "2026-12-30T17:56:34.531392+00:00"}
+{"type": "close", "id": "ALGO/USDT-20261230174657", "symbol": "ALGO/USDT", "action": "BUY", "fill": 0.11929, "reason": "STOP", "pnl": -1.6633, "ts": "2026-12-30T17:57:53.731220+00:00"}
