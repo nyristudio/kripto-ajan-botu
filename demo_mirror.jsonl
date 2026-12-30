@@ -2666,3 +2666,4 @@
 {"type": "close", "id": "TRX/USDT-20261230111043", "symbol": "TRX/USDT", "action": "SELL", "fill": 0.2861, "reason": "STOP", "pnl": -0.2228, "ts": "2026-12-30T12:14:19.151193+00:00"}
 {"type": "open", "id": "NEAR/USDT-20261230121532", "symbol": "NEAR/USDT", "action": "BUY", "qty": 39.0, "fill": 2.462, "margin": 9.58, "lev": 10, "ts": "2026-12-30T12:15:36.972763+00:00"}
 {"type": "open", "id": "CETUS/USDT-20261230121532", "symbol": "CETUS/USDT", "action": "SELL", "qty": 5444.0, "fill": 0.01433, "margin": 8.74, "lev": 9, "ts": "2026-12-30T12:15:38.089977+00:00"}
+{"type": "close", "id": "HOME/USDT-20261230113105", "symbol": "HOME/USDT", "action": "SELL", "fill": 0.013783, "reason": "HEDEF", "pnl": 1.6505, "ts": "2026-12-30T12:40:20.680760+00:00"}
