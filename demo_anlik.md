@@ -1,10 +1,10 @@
-# Kripto demo hesabı — 31.12.2026 01:38
+# Kripto demo hesabı — 31.12.2026 01:40
 
-## 💰 200$ → -97.20$ (-297.20$, %-148.6)
+## 💰 200$ → -98.89$ (-298.89$, %-149.4)
 
-- **Bugün: +6.63$**
+- **Bugün: +4.94$**
 - Kapanan işlemler (1385 adet; Binance'e göre 652 kârlı, 1123 zararlı kapanış): **-302.95$** (komisyon dahil)
-- Açık pozisyonlar (14 adet, şu an kapatılsa): **+5.74$**
+- Açık pozisyonlar (14 adet, şu an kapatılsa): **+4.06$**
 - Kasa: -102.95$ · pozisyonlarda: 84.58$ · boş: 0.00$
 - Binance demo hesabındaki gerçek bakiye: 4,539.85 USDT · açık pozisyon 13
 
@@ -15,19 +15,19 @@ _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a gö
 | Coin | Yön | Yatırılan | İşlem büyüklüğü | Giriş | K/Z |
 |---|---|---|---|---|---|
 | UNI | LONG 10x | 2.64$ | 25$ | 4.2313 | +0.00$ |
-| NEAR | LONG 10x | 3.41$ | 32$ | 2.499 | +0.97$ |
+| NEAR | LONG 10x | 3.41$ | 32$ | 2.499 | +1.03$ |
 | TRX | LONG 10x | 3.41$ | 34$ | 0.28655 | +0.05$ |
 | HOME | SHORT 9x | 3.42$ | 31$ | 0.013852 | +0.65$ |
-| ZEC | LONG 10x | 20.82$ | 207$ | 968.44 | +2.30$ |
-| ETH | SHORT 10x | 5.15$ | 51$ | 1585.91 | +0.04$ |
-| SOL | SHORT 10x | 5.65$ | 56$ | 60.0317 | +0.10$ |
-| XRP | SHORT 10x | 5.15$ | 51$ | 0.7569 | +0.24$ |
-| STRK | LONG 10x | 5.82$ | 58$ | 0.0738 | +0.24$ |
-| BNB | SHORT 10x | 5.99$ | 56$ | 463.97 | +0.21$ |
-| ENA | SHORT 10x | 5.99$ | 60$ | 0.1279 | +0.42$ |
-| RED | SHORT 9x | 5.99$ | 53$ | 0.1177 | +0.41$ |
-| DOGE | SHORT 10x | 5.15$ | 51$ | 0.04689 | +0.24$ |
-| ALGO | SHORT 10x | 5.99$ | 60$ | 0.11623 | -0.13$ |
+| ZEC | LONG 10x | 20.82$ | 207$ | 968.44 | +1.98$ |
+| ETH | SHORT 10x | 5.15$ | 51$ | 1585.91 | -0.08$ |
+| SOL | SHORT 10x | 5.65$ | 56$ | 60.0317 | -0.04$ |
+| XRP | SHORT 10x | 5.15$ | 51$ | 0.7569 | +0.13$ |
+| STRK | LONG 10x | 5.82$ | 58$ | 0.0738 | -0.32$ |
+| BNB | SHORT 10x | 5.99$ | 56$ | 463.97 | +0.06$ |
+| ENA | SHORT 10x | 5.99$ | 60$ | 0.1279 | +0.28$ |
+| RED | SHORT 9x | 5.99$ | 53$ | 0.1177 | +0.45$ |
+| DOGE | SHORT 10x | 5.15$ | 51$ | 0.04689 | +0.12$ |
+| ALGO | SHORT 10x | 5.99$ | 60$ | 0.11623 | -0.25$ |
 
 ## Son kapananlar
 | Saat | Coin | Yön | Sebep | K/Z |
