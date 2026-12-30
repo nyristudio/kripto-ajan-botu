@@ -1,23 +1,24 @@
-# Anlık durum — 30.12.2026 13:20
+# Anlık durum — 30.12.2026 13:35
 
-## 💰 4,600$ → 1,778.47$ (-2821.53$)
+## 💰 4,600$ → 1,834.51$ (-2765.49$)
 
-- **Bugün: +180.35$** (hedef en az +200-300$, günlük zarar sınırı −0$)
-- Kapanan işlemler (1722 adet): **-2892.47$**
-- Açık pozisyonlar (3 adet, şu an kapatılsa): **+70.93$**
-- Kasa: 1,707.53$ · pozisyonlarda teminat: 1,112.33$ · boş: 595.20$
+- **Bugün: +236.40$** (hedef en az +200-300$, günlük zarar sınırı −0$)
+- Kapanan işlemler (1723 adet): **-2778.44$**
+- Açık pozisyonlar (3 adet, şu an kapatılsa): **+12.95$**
+- Kasa: 1,821.56$ · pozisyonlarda teminat: 1,275.09$ · boş: 546.47$
 
 ## Açık pozisyonlar
 Yatırılan: kasadan ayrılan para. İşlem büyüklüğü: yatırılan × kaldıraç.
 | Coin | Yön | Yatırılan (teminat) | İşlem büyüklüğü | Giriş saati | Giriş | Şu an | Stop | İlk hedef | K/Z |
 |---|---|---|---|---|---|---|---|---|---|
-| TRX | SHORT 10x | 393.06$ | 3,931$ | 10:09 | 0.2861 | 0.286 | 0.28655 | 0.2852 | -2.56$ |
-| TAO | SHORT 10x | 292.39$ | 2,924$ | 10:53 | 164.5 | 160.7 | 167.79 | 157.92 | +64.62$ |
-| HOME | SHORT 9x | 426.88$ | 3,842$ | 12:54 | 0.01511 | 0.01506 | 0.0154122 | 0.0145056 | +8.87$ |
+| TRX | SHORT 10x | 393.06$ | 3,931$ | 10:09 | 0.2861 | 0.2859 | 0.28655 | 0.2852 | -1.18$ |
+| HOME | SHORT 9x | 426.88$ | 3,842$ | 12:54 | 0.01511 | 0.01501 | 0.0154122 | 0.0145056 | +21.58$ |
+| TAO | SHORT 10x | 455.15$ | 4,552$ | 13:33 | 156.8 | 156.9 | 159.936 | 150.528 | -7.45$ |
 
 ## Son kapanan işlemler
 | Çıkış saati | Coin | Yön | Yatırılan (teminat) | İşlem büyüklüğü | Sebep | Çıkış fiyatı | K/Z |
 |---|---|---|---|---|---|---|---|
+| 30.12 13:30 | TAO | SHORT 10x | 292.39$ | 2,924$ | HEDEF | 157.92 | +114.03$ |
 | 30.12 12:48 | BANK | SHORT 10x | 400.49$ | 4,005$ | HEDEF | 0.0168 | +156.19$ |
 | 30.12 10:41 | NEAR | SHORT 10x | 327.81$ | 3,278$ | STOP | 2.35045 | -50.60$ |
 | 30.12 10:15 | BANK | SHORT 9x | 84.66$ | 762$ | HEDEF | 0.016992 | +29.72$ |
@@ -27,7 +28,6 @@ Yatırılan: kasadan ayrılan para. İşlem büyüklüğü: yatırılan × kald�
 | 30.12 08:29 | TRX | SHORT 10x | 129.51$ | 1,295$ | SÜRE DOLDU (4s) | 0.286 | -0.84$ |
 | 30.12 08:15 | BNB | SHORT 10x | 119.57$ | 1,196$ | STOP | 458.879 | -7.43$ |
 | 30.12 08:14 | ANTB | SHORT 10x | 149.27$ | 1,493$ | STOP | 151.901 | -9.60$ |
-| 30.12 08:12 | UNI | SHORT 10x | 100.96$ | 1,010$ | STOP | 4.567 | -9.03$ |
 
 Komitenin son tartışmaları: tartisma.md
 
