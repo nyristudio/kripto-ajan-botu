@@ -1,21 +1,21 @@
 # Sinyal Doğruluk Raporu
-Oluşturulma: 2026-12-30 20:31  |  Değerlendirme süresi: 4 saat
+Oluşturulma: 2026-12-30 21:01  |  Değerlendirme süresi: 4 saat
 Takip edilen coinler: BTC, ETH, ZEC, SOL, HYPE, NEAR, XRP, TAO, STRK, BANANA, BNB, HOME, ENA, RED, UNI, DOGE, PUMP, WLD, ALGO, SUI
-Toplam sinyal: 3455  |  Puanlanan: 3442  |  Bekleyen/açık: 11
+Toplam sinyal: 3457  |  Puanlanan: 3445  |  Bekleyen/açık: 10
 
-**Genel isabet: 1382/3442 (%40)**
+**Genel isabet: 1382/3445 (%40)**
 
 ## Sinyal türüne göre
 | Tür | Doğru | Yanlış | İsabet |
 |---|---|---|---|
-| BUY | 735 | 1021 | %42 |
-| SELL | 647 | 1039 | %38 |
+| BUY | 735 | 1023 | %42 |
+| SELL | 647 | 1040 | %38 |
 
 ## Ekip filtresi işe yaradı mı?
 Trader'ın AL/SAT önerileri hangi aşamada kaldı ve sonradan doğru mu çıktı:
 | Aşama | Doğru | Yanlış | İsabet |
 |---|---|---|---|
-| ONAYLANDI | 705 | 1089 | %39 |
+| ONAYLANDI | 705 | 1092 | %39 |
 | risk reddetti | 310 | 446 | %41 |
 | kırmızı takım veto | 27 | 27 | %50 |
 | yönetici iptal | 340 | 498 | %41 |
@@ -27,7 +27,7 @@ Engellenen 1648 sinyalin 971 tanesi gerçekten yanlış çıktı. Yani filtreler
 |---|---|---|---|
 | AAVE/USDT | 4 | 3 | %57 |
 | ADA/USDT | 42 | 58 | %42 |
-| ALGO/USDT | 1 | 0 | %100 |
+| ALGO/USDT | 1 | 1 | %50 |
 | ANTB/USDT | 21 | 35 | %38 |
 | AT/USDT | 3 | 14 | %18 |
 | BANANA/USDT | 6 | 17 | %26 |
@@ -67,9 +67,9 @@ Engellenen 1648 sinyalin 971 tanesi gerçekten yanlış çıktı. Yani filtreler
 | SAHARA/USDT | 15 | 22 | %41 |
 | SOL/USDT | 63 | 83 | %43 |
 | STRK/USDT | 72 | 104 | %41 |
-| SUI/USDT | 60 | 89 | %40 |
+| SUI/USDT | 60 | 90 | %40 |
 | SUPER/USDT | 1 | 0 | %100 |
-| TAO/USDT | 21 | 28 | %43 |
+| TAO/USDT | 21 | 29 | %42 |
 | TRX/USDT | 40 | 81 | %33 |
 | UNI/USDT | 79 | 88 | %47 |
 | WLD/USDT | 47 | 44 | %52 |
@@ -80,12 +80,12 @@ Engellenen 1648 sinyalin 971 tanesi gerçekten yanlış çıktı. Yani filtreler
 Her sinyal, sanal 4600$ hesabın `size_pct` kadarı teminat olarak kullanılıp önerilen kaldıraçla açılmış gibi hesaplanır. Komisyon dahil, fonlama ücreti hariç. Fiyatlar spot piyasadan alınır.
 | Aşama | İşlem | Kârlı | Toplam K/Z ($) |
 |---|---|---|---|
-| ONAYLANDI | 1794 | 680 | -2727.12 |
+| ONAYLANDI | 1797 | 680 | -2863.96 |
 | risk reddetti | 756 | 297 | +1715.35 |
 | kırmızı takım veto | 54 | 26 | -35.19 |
 | yönetici iptal | 838 | 329 | -9561.71 |
 
-**Sadece onaylanan sinyaller uygulansaydı: 4600$ → 1872.88$ (-59.3%)**
+**Sadece onaylanan sinyaller uygulansaydı: 4600$ → 1736.04$ (-62.3%)**
 En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 10x → -319.43$
 
 ## Canlı işlem günlüğü (Binance'ten saatine bakarak kontrol et)
@@ -1884,7 +1884,7 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 30.12 19:18 | RED/USDT | LONG (AL) | 10x | 0.12132 | 0.118894 | 0.126173 | 30.12 19:22 | 0.118894 | STOP | -21.0% |
 | 30.12 19:18 | UNI/USDT | LONG (AL) | 10x | 4.767 | 4.68825 | 4.9245 | açık | - | - | - |
 | 30.12 19:18 | DOGE/USDT | SHORT (SAT) | 10x | 0.04632 | 0.04677 | 0.04542 | açık | - | - | - |
-| 30.12 19:18 | SUI/USDT | LONG (AL) | 10x | 0.5512 | 0.5464 | 0.5608 | açık | - | - | - |
+| 30.12 19:18 | SUI/USDT | LONG (AL) | 10x | 0.5512 | 0.5464 | 0.5608 | 30.12 20:56 | 0.5464 | STOP | -9.7% |
 | 30.12 19:35 | STRK/USDT | LONG (AL) | 10x | 0.07111 | 0.0696878 | 0.0739544 | açık | - | - | - |
 | 30.12 19:35 | HOME/USDT | SHORT (SAT) | 9x | 0.01459 | 0.0148818 | 0.0140064 | 30.12 19:42 | 0.0148818 | STOP | -18.9% |
 | 30.12 19:35 | RED/USDT | LONG (AL) | 9x | 0.12392 | 0.121442 | 0.128877 | 30.12 19:47 | 0.128877 | HEDEF | +35.1% |
@@ -1892,8 +1892,10 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 30.12 19:46 | SOL/USDT | SHORT (SAT) | 20x | 59.52 | 59.9764 | 58.6071 | açık | - | - | - |
 | 30.12 20:05 | BANANA/USDT | SHORT (SAT) | 9x | 5.397 | 5.50494 | 5.18112 | 30.12 20:20 | 5.18112 | HEDEF | +35.1% |
 | 30.12 20:05 | RED/USDT | LONG (AL) | 10x | 0.13366 | 0.130987 | 0.139006 | 30.12 20:18 | 0.130987 | STOP | -21.0% |
-| 30.12 20:31 | TAO/USDT | SHORT (SAT) | 9x | 153.7 | 156.774 | 147.552 | açık | - | - | - |
+| 30.12 20:31 | TAO/USDT | SHORT (SAT) | 9x | 153.7 | 156.774 | 147.552 | 30.12 20:39 | 156.774 | STOP | -18.9% |
 | 30.12 20:31 | BNB/USDT | SHORT (SAT) | 10x | 457.8 | 460.254 | 452.893 | açık | - | - | - |
+| 30.12 20:46 | TAO/USDT | SHORT (SAT) | 9x | 154.6 | 157.692 | 148.416 | açık | - | - | - |
+| 30.12 20:46 | ALGO/USDT | LONG (AL) | 10x | 0.121 | 0.11905 | 0.1249 | 30.12 20:57 | 0.11905 | STOP | -17.1% |
 
 ## Tüm sinyaller
 | Zaman | Coin | Sinyal | Kaldıraç | Fiyat | Aşama | Sonuç | Süre sonu hareket |
@@ -5343,7 +5345,7 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 30.12 19:18 | RED/USDT | BUY | 10x | 0.12132 | ONAYLANDI | YANLIŞ | -2.00% |
 | 30.12 19:18 | UNI/USDT | BUY | 10x | 4.767 | ONAYLANDI | AÇIK | - |
 | 30.12 19:18 | DOGE/USDT | SELL | 10x | 0.04632 | ONAYLANDI | AÇIK | - |
-| 30.12 19:18 | SUI/USDT | BUY | 10x | 0.5512 | ONAYLANDI | AÇIK | - |
+| 30.12 19:18 | SUI/USDT | BUY | 10x | 0.5512 | ONAYLANDI | YANLIŞ | -0.87% |
 | 30.12 19:35 | STRK/USDT | BUY | 10x | 0.07111 | ONAYLANDI | AÇIK | - |
 | 30.12 19:35 | HOME/USDT | SELL | 9x | 0.01459 | ONAYLANDI | YANLIŞ | -2.00% |
 | 30.12 19:35 | RED/USDT | BUY | 9x | 0.12392 | ONAYLANDI | DOĞRU | +4.00% |
@@ -5351,7 +5353,9 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 30.12 19:46 | SOL/USDT | SELL | 20x | 59.52 | ONAYLANDI | AÇIK | - |
 | 30.12 20:05 | BANANA/USDT | SELL | 9x | 5.397 | ONAYLANDI | DOĞRU | +4.00% |
 | 30.12 20:05 | RED/USDT | BUY | 10x | 0.13366 | ONAYLANDI | YANLIŞ | -2.00% |
-| 30.12 20:31 | TAO/USDT | SELL | 9x | 153.7 | ONAYLANDI | AÇIK | - |
+| 30.12 20:31 | TAO/USDT | SELL | 9x | 153.7 | ONAYLANDI | YANLIŞ | -2.00% |
 | 30.12 20:31 | BNB/USDT | SELL | 10x | 457.8 | ONAYLANDI | AÇIK | - |
+| 30.12 20:46 | TAO/USDT | SELL | 9x | 154.6 | ONAYLANDI | AÇIK | - |
+| 30.12 20:46 | ALGO/USDT | BUY | 10x | 0.121 | ONAYLANDI | YANLIŞ | -1.61% |
 
 _Not: Bir günlük sonuç istatistiksel olarak çok küçük bir örnektir; şansla da yüksek/düşük çıkabilir._
