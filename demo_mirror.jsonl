@@ -2653,3 +2653,4 @@
 {"type": "close", "id": "TRX/USDT-20261230070902", "symbol": "TRX/USDT", "action": "SELL", "fill": 0.28581, "reason": "SÜRE DOLDU (4s)", "pnl": -0.0249, "ts": "2026-12-30T11:10:36.425842+00:00"}
 {"type": "open", "id": "BANANA/USDT-20261230111043", "symbol": "BANANA/USDT", "action": "BUY", "qty": 11.3, "fill": 4.416, "margin": 5.62, "lev": 9, "ts": "2026-12-30T11:10:47.041799+00:00"}
 {"type": "open", "id": "TRX/USDT-20261230111043", "symbol": "TRX/USDT", "action": "SELL", "qty": 329.0, "fill": 0.28568, "margin": 9.41, "lev": 10, "ts": "2026-12-30T11:10:48.203866+00:00"}
+{"type": "close", "id": "WLD/USDT-20261230110404", "symbol": "WLD/USDT", "action": "BUY", "fill": 0.2509, "reason": "STOP", "pnl": -0.5932, "ts": "2026-12-30T11:14:24.830562+00:00"}
