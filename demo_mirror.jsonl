@@ -2840,3 +2840,4 @@
 {"type": "close", "id": "SUI/USDT-20261230211903", "symbol": "SUI/USDT", "action": "SELL", "fill": 0.5424, "reason": "STOP", "pnl": -0.5741, "ts": "2026-12-30T21:50:04.403751+00:00"}
 {"type": "open", "id": "ZEC/USDT-20261230215006", "symbol": "ZEC/USDT", "action": "BUY", "qty": 0.214, "fill": 968.44, "margin": 20.82, "lev": 10, "ts": "2026-12-30T21:50:17.651870+00:00"}
 {"type": "open", "id": "BANANA/USDT-20261230215006", "symbol": "BANANA/USDT", "action": "BUY", "qty": 50.7, "fill": 4.094, "margin": 20.82, "lev": 10, "ts": "2026-12-30T21:50:18.864714+00:00"}
+{"type": "open", "id": "TAO/USDT-20261230215245", "symbol": "TAO/USDT", "action": "SELL", "qty": 0.464, "fill": 152.73, "margin": 6.45, "lev": 11, "ts": "2026-12-30T21:52:54.443748+00:00"}

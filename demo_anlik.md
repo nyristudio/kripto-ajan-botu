@@ -1,12 +1,12 @@
-# Kripto demo hesabı — 31.12.2026 00:50
+# Kripto demo hesabı — 31.12.2026 00:52
 
-## 💰 200$ → -101.79$ (-301.79$, %-150.9)
+## 💰 200$ → -100.88$ (-300.88$, %-150.4)
 
-- **Bugün: +2.04$**
-- Kapanan işlemler (1376 adet; Binance'e göre 651 kârlı, 1114 zararlı kapanış): **-301.54$** (komisyon dahil)
-- Açık pozisyonlar (10 adet, şu an kapatılsa): **-0.25$**
-- Kasa: -101.54$ · pozisyonlarda: 79.46$ · boş: 0.00$
-- Binance demo hesabındaki gerçek bakiye: 4,541.26 USDT · açık pozisyon 9
+- **Bugün: +2.95$**
+- Kapanan işlemler (1376 adet; Binance'e göre 651 kârlı, 1114 zararlı kapanış): **-301.57$** (komisyon dahil)
+- Açık pozisyonlar (11 adet, şu an kapatılsa): **+0.69$**
+- Kasa: -101.57$ · pozisyonlarda: 85.91$ · boş: 0.00$
+- Binance demo hesabındaki gerçek bakiye: 4,541.22 USDT · açık pozisyon 10
 
 _Rakamlar Binance demo hesabının kendi kayıtlarından (gerçekleşen kâr/zarar, komisyon, fonlama) alınır._
 _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a göre küçültülür (×0.0435). İşlemler Binance demo hesabında gerçek emirle açılıp kapanır._
@@ -15,15 +15,16 @@ _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a gö
 | Coin | Yön | Yatırılan | İşlem büyüklüğü | Giriş | K/Z |
 |---|---|---|---|---|---|
 | UNI | LONG 10x | 2.64$ | 25$ | 4.2313 | +0.00$ |
-| NEAR | LONG 10x | 3.41$ | 32$ | 2.499 | +0.48$ |
-| TRX | LONG 10x | 3.41$ | 34$ | 0.28655 | +0.03$ |
+| NEAR | LONG 10x | 3.41$ | 32$ | 2.499 | +0.38$ |
+| TRX | LONG 10x | 3.41$ | 34$ | 0.28655 | +0.02$ |
 | HOME | SHORT 9x | 3.42$ | 31$ | 0.013852 | +0.17$ |
-| RED | SHORT 10x | 2.70$ | 26$ | 0.1159 | +0.18$ |
-| SOL | SHORT 10x | 9.93$ | 99$ | 59.3 | -0.30$ |
-| HYPE | SHORT 10x | 1.62$ | 16$ | 65.313 | -0.10$ |
-| BNB | SHORT 10x | 10.69$ | 105$ | 457.94 | -0.51$ |
-| ZEC | LONG 10x | 20.82$ | 207$ | 968.44 | +0.00$ |
-| BANANA | LONG 10x | 20.82$ | 208$ | 4.094 | -0.20$ |
+| RED | SHORT 10x | 2.70$ | 26$ | 0.1159 | -0.02$ |
+| SOL | SHORT 10x | 9.93$ | 99$ | 59.3 | -0.13$ |
+| HYPE | SHORT 10x | 1.62$ | 16$ | 65.313 | -0.09$ |
+| BNB | SHORT 10x | 10.69$ | 105$ | 457.94 | -0.34$ |
+| ZEC | LONG 10x | 20.82$ | 207$ | 968.44 | -0.62$ |
+| BANANA | LONG 10x | 20.82$ | 208$ | 4.094 | +1.39$ |
+| TAO | SHORT 11x | 6.45$ | 71$ | 152.73 | -0.08$ |
 
 ## Son kapananlar
 | Saat | Coin | Yön | Sebep | K/Z |
