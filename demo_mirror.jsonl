@@ -2808,3 +2808,6 @@
 {"type": "open", "id": "DOGE/USDT-20261230202005", "symbol": "DOGE/USDT", "action": "SELL", "qty": 266.0, "fill": 0.0458, "margin": 1.22, "lev": 10, "ts": "2026-12-30T20:20:17.942327+00:00"}
 {"type": "open", "id": "UNI/USDT-20261230202005", "symbol": "UNI/USDT", "action": "BUY", "qty": 7.0, "fill": 4.76, "margin": 3.41, "lev": 10, "ts": "2026-12-30T20:20:19.002173+00:00"}
 {"type": "open", "id": "TRX/USDT-20261230202005", "symbol": "TRX/USDT", "action": "BUY", "qty": 119.0, "fill": 0.28655, "margin": 3.41, "lev": 10, "ts": "2026-12-30T20:20:20.078181+00:00"}
+{"type": "close", "id": "RED/USDT-20261230200516", "symbol": "RED/USDT", "action": "SELL", "fill": 0.1205, "reason": "STOP", "pnl": -0.8563, "ts": "2026-12-30T21:02:11.074290+00:00"}
+{"type": "open", "id": "HYPE/USDT-20261230210214", "symbol": "HYPE/USDT", "action": "SELL", "qty": 0.51, "fill": 64.592, "margin": 3.32, "lev": 10, "ts": "2026-12-30T21:02:23.943188+00:00"}
+{"type": "open", "id": "RED/USDT-20261230210214", "symbol": "RED/USDT", "action": "SELL", "qty": 92.0, "fill": 0.1204, "margin": 1.15, "lev": 10, "ts": "2026-12-30T21:02:25.152246+00:00"}
