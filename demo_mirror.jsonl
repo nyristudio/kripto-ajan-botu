@@ -2618,3 +2618,4 @@
 {"type": "open", "id": "TRX/USDT-20261230054942", "symbol": "TRX/USDT", "action": "SELL", "qty": 630.0, "fill": 0.2859, "margin": 18.03, "lev": 10, "ts": "2026-12-30T05:49:55.472527+00:00"}
 {"type": "open", "id": "TAO/USDT-20261230061657", "symbol": "TAO/USDT", "action": "SELL", "qty": 0.98, "fill": 165.16, "margin": 18.03, "lev": 9, "ts": "2026-12-30T06:17:10.511082+00:00"}
 {"type": "close", "id": "TAO/USDT-20261230061657", "symbol": "TAO/USDT", "action": "SELL", "fill": 167.18, "reason": "STOP", "pnl": -2.1424, "ts": "2026-12-30T06:38:21.130496+00:00"}
+{"type": "close", "id": "TRX/USDT-20261230054942", "symbol": "TRX/USDT", "action": "SELL", "fill": 0.28604, "reason": "STOP", "pnl": -0.2503, "ts": "2026-12-30T07:06:11.957481+00:00"}
