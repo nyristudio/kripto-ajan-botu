@@ -1,10 +1,10 @@
-# Kripto demo hesabı — 30.12.2026 04:10
+# Kripto demo hesabı — 30.12.2026 04:11
 
-## 💰 200$ → -100.47$ (-300.47$, %-150.2)
+## 💰 200$ → -100.46$ (-300.46$, %-150.2)
 
-- **Bugün: +8.85$**
+- **Bugün: +8.86$**
 - Kapanan işlemler (1228 adet; Binance'e göre 587 kârlı, 985 zararlı kapanış): **-302.31$** (komisyon dahil)
-- Açık pozisyonlar (16 adet, şu an kapatılsa): **+1.84$**
+- Açık pozisyonlar (16 adet, şu an kapatılsa): **+1.85$**
 - Kasa: -102.31$ · pozisyonlarda: 70.07$ · boş: 0.00$
 - Binance demo hesabındaki gerçek bakiye: 4,540.48 USDT · açık pozisyon 15
 
@@ -16,20 +16,20 @@ _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a gö
 |---|---|---|---|---|---|
 | UNI | LONG 10x | 2.64$ | 25$ | 4.2313 | +0.00$ |
 | ENA | SHORT 10x | 7.62$ | 76$ | 0.1172 | +0.39$ |
-| BTC | SHORT 10x | 6.32$ | 63$ | 48146.3 | +0.19$ |
-| ETH | SHORT 10x | 3.62$ | 35$ | 1539.62 | +0.10$ |
-| SOL | SHORT 10x | 6.50$ | 65$ | 59.3029 | +0.10$ |
+| BTC | SHORT 10x | 6.32$ | 63$ | 48146.3 | +0.16$ |
+| ETH | SHORT 10x | 3.62$ | 35$ | 1539.62 | +0.09$ |
+| SOL | SHORT 10x | 6.50$ | 65$ | 59.3029 | +0.09$ |
 | DOGE | SHORT 10x | 6.41$ | 64$ | 0.0463 | +0.29$ |
-| WLD | SHORT 10x | 6.41$ | 64$ | 0.23909 | +0.22$ |
-| ZEC | LONG 10x | 3.53$ | 35$ | 863.07 | +0.15$ |
+| WLD | SHORT 10x | 6.41$ | 64$ | 0.23909 | +0.20$ |
+| ZEC | LONG 10x | 3.53$ | 35$ | 863.07 | +0.18$ |
 | BNB | SHORT 10x | 3.46$ | 32$ | 457.32 | +0.08$ |
 | STRK | LONG 9x | 3.82$ | 35$ | 0.0594 | +0.35$ |
 | LTC | SHORT 10x | 0.78$ | 8$ | 39.34 | +0.00$ |
 | XRP | SHORT 10x | 4.67$ | 47$ | 0.7477 | -0.02$ |
-| NEAR | LONG 10x | 4.54$ | 44$ | 2.317 | -0.07$ |
-| BANANA | LONG 10x | 4.54$ | 45$ | 3.308 | +0.06$ |
+| NEAR | LONG 10x | 4.54$ | 44$ | 2.317 | +0.01$ |
+| BANANA | LONG 10x | 4.54$ | 45$ | 3.308 | +0.07$ |
 | SUI | SHORT 10x | 1.20$ | 12$ | 0.5478 | +0.02$ |
-| HYPE | SHORT 10x | 4.01$ | 39$ | 64.728 | -0.03$ |
+| HYPE | SHORT 10x | 4.01$ | 39$ | 64.728 | -0.07$ |
 
 ## Son kapananlar
 | Saat | Coin | Yön | Sebep | K/Z |
