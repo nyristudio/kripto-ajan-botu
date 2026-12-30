@@ -2629,3 +2629,7 @@
 {"type": "open", "id": "HOME/USDT-20261230095422", "symbol": "HOME/USDT", "action": "SELL", "qty": 11054.0, "fill": 0.01512, "margin": 18.56, "lev": 9, "ts": "2026-12-30T09:54:37.498419+00:00"}
 {"type": "close", "id": "TAO/USDT-20261230075317", "symbol": "TAO/USDT", "action": "SELL", "fill": 156.9, "reason": "HEDEF", "pnl": 5.5965, "ts": "2026-12-30T10:33:54.670338+00:00"}
 {"type": "open", "id": "TAO/USDT-20261230103355", "symbol": "TAO/USDT", "action": "SELL", "qty": 1.262, "fill": 156.73, "margin": 19.79, "lev": 10, "ts": "2026-12-30T10:34:07.282042+00:00"}
+{"type": "open", "id": "ZEC/USDT-20261230103627", "symbol": "ZEC/USDT", "action": "BUY", "qty": 0.062, "fill": 944.04, "margin": 5.87, "lev": 10, "ts": "2026-12-30T10:36:39.560513+00:00"}
+{"type": "open", "id": "NEAR/USDT-20261230103627", "symbol": "NEAR/USDT", "action": "BUY", "qty": 25.0, "fill": 2.375, "margin": 5.96, "lev": 10, "ts": "2026-12-30T10:36:40.680905+00:00"}
+{"type": "open", "id": "STRK/USDT-20261230103627", "symbol": "STRK/USDT", "action": "BUY", "qty": 906.0, "fill": 0.0657, "margin": 5.96, "lev": 10, "ts": "2026-12-30T10:36:41.789962+00:00"}
+{"type": "open", "id": "UNI/USDT-20261230103627", "symbol": "UNI/USDT", "action": "BUY", "qty": 12.0, "fill": 4.626, "margin": 5.96, "lev": 10, "ts": "2026-12-30T10:36:42.868824+00:00"}
