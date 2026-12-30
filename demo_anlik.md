@@ -1,10 +1,10 @@
-# Kripto demo hesabı — 30.12.2026 17:10
+# Kripto demo hesabı — 30.12.2026 17:12
 
-## 💰 200$ → -97.72$ (-297.72$, %-148.9)
+## 💰 200$ → -98.00$ (-298.00$, %-149.0)
 
-- **Bugün: +11.61$**
+- **Bugün: +11.33$**
 - Kapanan işlemler (1305 adet; Binance'e göre 620 kârlı, 1045 zararlı kapanış): **-299.59$** (komisyon dahil)
-- Açık pozisyonlar (14 adet, şu an kapatılsa): **+1.87$**
+- Açık pozisyonlar (14 adet, şu an kapatılsa): **+1.59$**
 - Kasa: -99.59$ · pozisyonlarda: 69.11$ · boş: 0.00$
 - Binance demo hesabındaki gerçek bakiye: 4,543.21 USDT · açık pozisyon 13
 
@@ -15,18 +15,18 @@ _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a gö
 | Coin | Yön | Yatırılan | İşlem büyüklüğü | Giriş | K/Z |
 |---|---|---|---|---|---|
 | UNI | LONG 10x | 2.64$ | 25$ | 4.2313 | +0.18$ |
-| ZEC | LONG 10x | 5.87$ | 59$ | 944.04 | +0.96$ |
-| SOL | LONG 10x | 3.33$ | 33$ | 60.54 | -0.06$ |
+| ZEC | LONG 10x | 5.87$ | 59$ | 944.04 | +0.95$ |
+| SOL | LONG 10x | 3.33$ | 33$ | 60.54 | -0.05$ |
 | DOGE | LONG 10x | 3.33$ | 33$ | 0.04686 | -0.02$ |
-| SUI | LONG 10x | 3.33$ | 33$ | 0.5618 | +0.03$ |
-| WLD | LONG 10x | 6.73$ | 67$ | 0.2519 | +0.35$ |
-| NEAR | LONG 10x | 9.58$ | 96$ | 2.462 | -0.04$ |
-| CETUS | SHORT 9x | 8.74$ | 78$ | 0.01433 | +0.93$ |
-| ENA | LONG 10x | 4.06$ | 40$ | 0.1252 | +0.29$ |
-| TAO | SHORT 10x | 5.20$ | 52$ | 155.88 | -0.29$ |
-| ETH | LONG 10x | 3.96$ | 39$ | 1577.22 | +0.04$ |
-| HOME | SHORT 9x | 4.19$ | 38$ | 0.014335 | -0.13$ |
-| BANANA | SHORT 9x | 4.19$ | 38$ | 4.422 | -0.36$ |
+| SUI | LONG 10x | 3.33$ | 33$ | 0.5618 | +0.00$ |
+| WLD | LONG 10x | 6.73$ | 67$ | 0.2519 | +0.37$ |
+| NEAR | LONG 10x | 9.58$ | 96$ | 2.462 | -0.28$ |
+| CETUS | SHORT 9x | 8.74$ | 78$ | 0.01433 | +0.98$ |
+| ENA | LONG 10x | 4.06$ | 40$ | 0.1252 | +0.26$ |
+| TAO | SHORT 10x | 5.20$ | 52$ | 155.88 | -0.33$ |
+| ETH | LONG 10x | 3.96$ | 39$ | 1577.22 | +0.08$ |
+| HOME | SHORT 9x | 4.19$ | 38$ | 0.014335 | -0.27$ |
+| BANANA | SHORT 9x | 4.19$ | 38$ | 4.422 | -0.28$ |
 | UNI | LONG 10x | 3.96$ | 38$ | 4.701 | +0.18$ |
 
 ## Son kapananlar
