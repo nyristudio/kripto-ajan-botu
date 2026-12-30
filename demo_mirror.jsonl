@@ -2603,3 +2603,6 @@
 {"type": "close", "id": "BANK/USDT-20261230020740", "symbol": "BANK/USDT", "action": "SELL", "fill": 0.01778, "reason": "HEDEF", "pnl": 0.9197, "ts": "2026-12-30T05:02:07.819593+00:00"}
 {"type": "open", "id": "DOGE/USDT-20261230050211", "symbol": "DOGE/USDT", "action": "SELL", "qty": 777.0, "fill": 0.04607, "margin": 3.58, "lev": 10, "ts": "2026-12-30T05:02:24.443763+00:00"}
 {"type": "open", "id": "BANK/USDT-20261230050211", "symbol": "BANK/USDT", "action": "SELL", "qty": 1871.0, "fill": 0.01768, "margin": 3.68, "lev": 9, "ts": "2026-12-30T05:02:25.573608+00:00"}
+{"type": "close", "id": "HYPE/USDT-20261230041218", "symbol": "HYPE/USDT", "action": "SELL", "fill": 65.398, "reason": "STOP", "pnl": -0.2585, "ts": "2026-12-30T05:04:48.571820+00:00"}
+{"type": "close", "id": "BNB/USDT-20261230041218", "symbol": "BNB/USDT", "action": "SELL", "fill": 456.63, "reason": "STOP", "pnl": -0.1612, "ts": "2026-12-30T05:04:50.380534+00:00"}
+{"type": "open", "id": "BNB/USDT-20261230050451", "symbol": "BNB/USDT", "action": "SELL", "qty": 0.11, "fill": 456.62, "margin": 5.2, "lev": 10, "ts": "2026-12-30T05:05:03.255760+00:00"}
