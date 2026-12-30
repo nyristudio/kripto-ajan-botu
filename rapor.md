@@ -1,21 +1,21 @@
 # Sinyal Doğruluk Raporu
-Oluşturulma: 2026-12-30 04:54  |  Değerlendirme süresi: 4 saat
+Oluşturulma: 2026-12-30 05:25  |  Değerlendirme süresi: 4 saat
 Takip edilen coinler: BTC, ETH, ZEC, SOL, XRP, HYPE, HOME, NEAR, BNB, STRK, DOGE, UNI, ENA, PUMP, BANK, TRX, ANTB, BANANA, WLD, SUI
-Toplam sinyal: 3271  |  Puanlanan: 3244  |  Bekleyen/açık: 25
+Toplam sinyal: 3273  |  Puanlanan: 3247  |  Bekleyen/açık: 24
 
-**Genel isabet: 1291/3244 (%40)**
+**Genel isabet: 1292/3247 (%40)**
 
 ## Sinyal türüne göre
 | Tür | Doğru | Yanlış | İsabet |
 |---|---|---|---|
-| BUY | 665 | 960 | %41 |
-| SELL | 626 | 993 | %39 |
+| BUY | 666 | 960 | %41 |
+| SELL | 626 | 995 | %39 |
 
 ## Ekip filtresi işe yaradı mı?
 Trader'ın AL/SAT önerileri hangi aşamada kaldı ve sonradan doğru mu çıktı:
 | Aşama | Doğru | Yanlış | İsabet |
 |---|---|---|---|
-| ONAYLANDI | 663 | 1015 | %40 |
+| ONAYLANDI | 664 | 1017 | %40 |
 | risk reddetti | 308 | 437 | %41 |
 | kırmızı takım veto | 23 | 27 | %46 |
 | yönetici iptal | 297 | 474 | %39 |
@@ -29,8 +29,8 @@ Engellenen 1566 sinyalin 938 tanesi gerçekten yanlış çıktı. Yani filtreler
 | ADA/USDT | 42 | 58 | %42 |
 | ANTB/USDT | 20 | 33 | %38 |
 | AT/USDT | 3 | 14 | %18 |
-| BANANA/USDT | 0 | 2 | %0 |
-| BANK/USDT | 14 | 26 | %35 |
+| BANANA/USDT | 1 | 2 | %33 |
+| BANK/USDT | 14 | 27 | %34 |
 | BIGTIME/USDT | 5 | 9 | %36 |
 | BMT/USDT | 1 | 4 | %20 |
 | BNB/USDT | 52 | 85 | %38 |
@@ -63,7 +63,7 @@ Engellenen 1566 sinyalin 938 tanesi gerçekten yanlış çıktı. Yani filtreler
 | RESOLV/USDT | 5 | 8 | %38 |
 | SAHARA/USDT | 15 | 22 | %41 |
 | SOL/USDT | 57 | 80 | %42 |
-| STRK/USDT | 65 | 96 | %40 |
+| STRK/USDT | 65 | 97 | %40 |
 | SUI/USDT | 56 | 85 | %40 |
 | SUPER/USDT | 1 | 0 | %100 |
 | TAO/USDT | 16 | 23 | %41 |
@@ -77,12 +77,12 @@ Engellenen 1566 sinyalin 938 tanesi gerçekten yanlış çıktı. Yani filtreler
 Her sinyal, sanal 4600$ hesabın `size_pct` kadarı teminat olarak kullanılıp önerilen kaldıraçla açılmış gibi hesaplanır. Komisyon dahil, fonlama ücreti hariç. Fiyatlar spot piyasadan alınır.
 | Aşama | İşlem | Kârlı | Toplam K/Z ($) |
 |---|---|---|---|
-| ONAYLANDI | 1678 | 640 | -2764.73 |
+| ONAYLANDI | 1681 | 641 | -2746.37 |
 | risk reddetti | 745 | 295 | +1760.40 |
 | kırmızı takım veto | 50 | 22 | -204.31 |
 | yönetici iptal | 771 | 290 | -11134.06 |
 
-**Sadece onaylanan sinyaller uygulansaydı: 4600$ → 1835.27$ (-60.1%)**
+**Sadece onaylanan sinyaller uygulansaydı: 4600$ → 1853.63$ (-59.7%)**
 En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 10x → -319.43$
 
 ## Canlı işlem günlüğü (Binance'ten saatine bakarak kontrol et)
@@ -1773,16 +1773,18 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 30.12 03:40 | BANANA/USDT | LONG (AL) | 9x | 3.339 | 3.27222 | 3.47256 | 30.12 03:46 | 3.27222 | STOP | -18.9% |
 | 30.12 04:05 | XRP/USDT | SHORT (SAT) | 10x | 0.7481 | 0.7514 | 0.7415 | 30.12 04:24 | 0.7514 | STOP | -5.4% |
 | 30.12 04:05 | NEAR/USDT | LONG (AL) | 10x | 2.317 | 2.28235 | 2.3863 | açık | - | - | - |
-| 30.12 04:05 | BANANA/USDT | LONG (AL) | 10x | 3.301 | 3.23498 | 3.43304 | açık | - | - | - |
+| 30.12 04:05 | BANANA/USDT | LONG (AL) | 10x | 3.301 | 3.23498 | 3.43304 | 30.12 05:18 | 3.43304 | HEDEF | +39.0% |
 | 30.12 04:05 | ANTB/USDT | SHORT (SAT) | 10x | 150.66 | 151.634 | 148.712 | 30.12 04:43 | 151.634 | STOP | -7.5% |
 | 30.12 04:05 | SUI/USDT | SHORT (SAT) | 10x | 0.5474 | 0.55115 | 0.5399 | 30.12 04:24 | 0.55115 | STOP | -7.8% |
 | 30.12 04:09 | HYPE/USDT | SHORT (SAT) | 10x | 64.76 | 65.3504 | 63.5792 | 30.12 04:37 | 65.3504 | STOP | -10.1% |
 | 30.12 04:28 | TRX/USDT | SHORT (SAT) | 10x | 0.2861 | 0.2867 | 0.2849 | açık | - | - | - |
 | 30.12 04:54 | XRP/USDT | LONG (AL) | 10x | 0.7508 | 0.7478 | 0.7568 | açık | - | - | - |
-| 30.12 04:54 | STRK/USDT | SHORT (SAT) | 9x | 0.06074 | 0.0619548 | 0.0583104 | açık | - | - | - |
+| 30.12 04:54 | STRK/USDT | SHORT (SAT) | 9x | 0.06074 | 0.0619548 | 0.0583104 | 30.12 05:12 | 0.0619548 | STOP | -18.9% |
 | 30.12 04:54 | UNI/USDT | SHORT (SAT) | 10x | 4.531 | 4.567 | 4.459 | açık | - | - | - |
-| 30.12 04:54 | BANK/USDT | SHORT (SAT) | 10x | 0.0182 | 0.018564 | 0.017472 | açık | - | - | - |
+| 30.12 04:54 | BANK/USDT | SHORT (SAT) | 10x | 0.0182 | 0.018564 | 0.017472 | 30.12 05:00 | 0.018564 | STOP | -21.0% |
 | 30.12 04:54 | SUI/USDT | LONG (AL) | 10x | 0.55 | 0.54655 | 0.5569 | açık | - | - | - |
+| 30.12 05:07 | HYPE/USDT | SHORT (SAT) | 10x | 64.92 | 65.4054 | 63.9492 | açık | - | - | - |
+| 30.12 05:07 | BANK/USDT | SHORT (SAT) | 9x | 0.0184 | 0.018768 | 0.017664 | açık | - | - | - |
 
 ## Tüm sinyaller
 | Zaman | Coin | Sinyal | Kaldıraç | Fiyat | Aşama | Sonuç | Süre sonu hareket |
@@ -5048,15 +5050,17 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 30.12 04:03 | SUI/USDT | SELL | 10x | 0.548 | risk reddetti | BEKLİYOR | - |
 | 30.12 04:05 | XRP/USDT | SELL | 10x | 0.7481 | ONAYLANDI | YANLIŞ | -0.44% |
 | 30.12 04:05 | NEAR/USDT | BUY | 10x | 2.317 | ONAYLANDI | AÇIK | - |
-| 30.12 04:05 | BANANA/USDT | BUY | 10x | 3.301 | ONAYLANDI | AÇIK | - |
+| 30.12 04:05 | BANANA/USDT | BUY | 10x | 3.301 | ONAYLANDI | DOĞRU | +4.00% |
 | 30.12 04:05 | ANTB/USDT | SELL | 10x | 150.66 | ONAYLANDI | YANLIŞ | -0.65% |
 | 30.12 04:05 | SUI/USDT | SELL | 10x | 0.5474 | ONAYLANDI | YANLIŞ | -0.69% |
 | 30.12 04:09 | HYPE/USDT | SELL | 10x | 64.76 | ONAYLANDI | YANLIŞ | -0.91% |
 | 30.12 04:28 | TRX/USDT | SELL | 10x | 0.2861 | ONAYLANDI | AÇIK | - |
 | 30.12 04:54 | XRP/USDT | BUY | 10x | 0.7508 | ONAYLANDI | AÇIK | - |
-| 30.12 04:54 | STRK/USDT | SELL | 9x | 0.06074 | ONAYLANDI | AÇIK | - |
+| 30.12 04:54 | STRK/USDT | SELL | 9x | 0.06074 | ONAYLANDI | YANLIŞ | -2.00% |
 | 30.12 04:54 | UNI/USDT | SELL | 10x | 4.531 | ONAYLANDI | AÇIK | - |
-| 30.12 04:54 | BANK/USDT | SELL | 10x | 0.0182 | ONAYLANDI | AÇIK | - |
+| 30.12 04:54 | BANK/USDT | SELL | 10x | 0.0182 | ONAYLANDI | YANLIŞ | -2.00% |
 | 30.12 04:54 | SUI/USDT | BUY | 10x | 0.55 | ONAYLANDI | AÇIK | - |
+| 30.12 05:07 | HYPE/USDT | SELL | 10x | 64.92 | ONAYLANDI | AÇIK | - |
+| 30.12 05:07 | BANK/USDT | SELL | 9x | 0.0184 | ONAYLANDI | AÇIK | - |
 
 _Not: Bir günlük sonuç istatistiksel olarak çok küçük bir örnektir; şansla da yüksek/düşük çıkabilir._
