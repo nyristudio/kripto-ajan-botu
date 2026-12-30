@@ -1,7 +1,7 @@
 # Sinyal Doğruluk Raporu
-Oluşturulma: 2026-12-30 08:58  |  Değerlendirme süresi: 4 saat
+Oluşturulma: 2026-12-30 09:24  |  Değerlendirme süresi: 4 saat
 Takip edilen coinler: BTC, ETH, ZEC, SOL, HYPE, XRP, HOME, NEAR, STRK, BNB, BANANA, DOGE, PUMP, ENA, TAO, BANK, UNI, ANTB, TRX, SUI
-Toplam sinyal: 3316  |  Puanlanan: 3291  |  Bekleyen/açık: 23
+Toplam sinyal: 3318  |  Puanlanan: 3291  |  Bekleyen/açık: 25
 
 **Genel isabet: 1303/3291 (%40)**
 
@@ -1807,6 +1807,7 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 30.12 08:04 | BNB/USDT | SHORT (SAT) | 10x | 456.5 | 458.879 | 451.743 | 30.12 08:15 | 458.879 | STOP | -6.2% |
 | 30.12 08:27 | ENA/USDT | SHORT (SAT) | 10x | 0.12 | 0.12135 | 0.1173 | 30.12 08:45 | 0.12135 | STOP | -12.2% |
 | 30.12 08:49 | TRX/USDT | SHORT (SAT) | 10x | 0.286 | 0.2863 | 0.2854 | açık | - | - | - |
+| 30.12 09:16 | TAO/USDT | SHORT (SAT) | 9x | 165.5 | 168.81 | 158.88 | açık | - | - | - |
 
 ## Tüm sinyaller
 | Zaman | Coin | Sinyal | Kaldıraç | Fiyat | Aşama | Sonuç | Süre sonu hareket |
@@ -5127,5 +5128,7 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 30.12 08:43 | TAO/USDT | BUY | 9x | 166.2 | yönetici iptal | BEKLİYOR | - |
 | 30.12 08:45 | ETH/USDT | BUY | 10x | 1572.57 | yönetici iptal | BEKLİYOR | - |
 | 30.12 08:49 | TRX/USDT | SELL | 10x | 0.286 | ONAYLANDI | AÇIK | - |
+| 30.12 09:15 | DOGE/USDT | BUY | 10x | 0.04676 | yönetici iptal | BEKLİYOR | - |
+| 30.12 09:16 | TAO/USDT | SELL | 9x | 165.5 | ONAYLANDI | AÇIK | - |
 
 _Not: Bir günlük sonuç istatistiksel olarak çok küçük bir örnektir; şansla da yüksek/düşük çıkabilir._
