@@ -1,26 +1,26 @@
 # Sinyal Doğruluk Raporu
-Oluşturulma: 2026-12-31 02:13  |  Değerlendirme süresi: 4 saat
-Takip edilen coinler: BTC, ETH, ZEC, SOL, NEAR, HYPE, XRP, TAO, STRK, BANANA, BNB, HOME, ENA, RED, UNI, DOGE, SUI, TRX, PUMP, ALGO
-Toplam sinyal: 3515  |  Puanlanan: 3490  |  Bekleyen/açık: 23
+Oluşturulma: 2026-12-31 02:26  |  Değerlendirme süresi: 4 saat
+Takip edilen coinler: BTC, ETH, ZEC, SOL, NEAR, HYPE, XRP, TAO, STRK, BANANA, BNB, ENA, HOME, RED, UNI, DOGE, SUI, PUMP, TRX, PEPE
+Toplam sinyal: 3515  |  Puanlanan: 3492  |  Bekleyen/açık: 21
 
-**Genel isabet: 1396/3490 (%40)**
+**Genel isabet: 1396/3492 (%40)**
 
 ## Sinyal türüne göre
 | Tür | Doğru | Yanlış | İsabet |
 |---|---|---|---|
 | BUY | 740 | 1032 | %42 |
-| SELL | 656 | 1062 | %38 |
+| SELL | 656 | 1064 | %38 |
 
 ## Ekip filtresi işe yaradı mı?
 Trader'ın AL/SAT önerileri hangi aşamada kaldı ve sonradan doğru mu çıktı:
 | Aşama | Doğru | Yanlış | İsabet |
 |---|---|---|---|
 | ONAYLANDI | 719 | 1118 | %39 |
-| risk reddetti | 310 | 451 | %41 |
+| risk reddetti | 310 | 453 | %41 |
 | kırmızı takım veto | 27 | 27 | %50 |
 | yönetici iptal | 340 | 498 | %41 |
 
-Engellenen 1653 sinyalin 976 tanesi gerçekten yanlış çıktı. Yani filtreler bu sinyallerin bu kadarında haklıydı.
+Engellenen 1655 sinyalin 978 tanesi gerçekten yanlış çıktı. Yani filtreler bu sinyallerin bu kadarında haklıydı.
 
 ## Coin bazında
 | Coin | Doğru | Yanlış | İsabet |
@@ -48,7 +48,7 @@ Engellenen 1653 sinyalin 976 tanesi gerçekten yanlış çıktı. Yani filtreler
 | FET/USDT | 12 | 9 | %57 |
 | FRAX/USDT | 7 | 17 | %29 |
 | HOME/USDT | 71 | 120 | %37 |
-| HYPE/USDT | 49 | 114 | %30 |
+| HYPE/USDT | 49 | 115 | %30 |
 | ID/USDT | 4 | 6 | %40 |
 | INIT/USDT | 46 | 93 | %33 |
 | LINK/USDT | 9 | 8 | %53 |
@@ -74,14 +74,14 @@ Engellenen 1653 sinyalin 976 tanesi gerçekten yanlış çıktı. Yani filtreler
 | UNI/USDT | 80 | 89 | %47 |
 | WLD/USDT | 47 | 46 | %51 |
 | XRP/USDT | 76 | 83 | %48 |
-| ZEC/USDT | 63 | 88 | %42 |
+| ZEC/USDT | 63 | 89 | %41 |
 
 ## Kaldıraçlı sanal sonuç (gerçek işlem yok)
 Her sinyal, sanal 4600$ hesabın `size_pct` kadarı teminat olarak kullanılıp önerilen kaldıraçla açılmış gibi hesaplanır. Komisyon dahil, fonlama ücreti hariç. Fiyatlar spot piyasadan alınır.
 | Aşama | İşlem | Kârlı | Toplam K/Z ($) |
 |---|---|---|---|
 | ONAYLANDI | 1837 | 694 | -2581.42 |
-| risk reddetti | 761 | 297 | +657.65 |
+| risk reddetti | 763 | 297 | +297.59 |
 | kırmızı takım veto | 54 | 26 | -35.19 |
 | yönetici iptal | 838 | 329 | -9561.71 |
 
@@ -5411,8 +5411,8 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 30.12 21:43 | BANANA/USDT | SELL | 10x | 4.853 | risk reddetti | YANLIŞ | -16.67% |
 | 30.12 21:55 | ENA/USDT | SELL | 10x | 0.1219 | risk reddetti | YANLIŞ | +3.45% |
 | 30.12 22:01 | SOL/USDT | SELL | 20x | 58.83 | risk reddetti | YANLIŞ | +2.14% |
-| 30.12 22:26 | ZEC/USDT | SELL | 10x | 940.1 | risk reddetti | BEKLİYOR | - |
-| 30.12 22:26 | HYPE/USDT | SELL | 10x | 64.58 | risk reddetti | BEKLİYOR | - |
+| 30.12 22:26 | ZEC/USDT | SELL | 10x | 940.1 | risk reddetti | YANLIŞ | +4.07% |
+| 30.12 22:26 | HYPE/USDT | SELL | 10x | 64.58 | risk reddetti | YANLIŞ | +2.42% |
 | 30.12 22:32 | ZEC/USDT | SELL | 10x | 940.2 | ONAYLANDI | YANLIŞ | -1.28% |
 | 30.12 22:32 | NEAR/USDT | BUY | 10x | 2.461 | ONAYLANDI | DOĞRU | +3.01% |
 | 30.12 22:32 | HYPE/USDT | SELL | 10x | 64.48 | ONAYLANDI | YANLIŞ | -0.76% |
