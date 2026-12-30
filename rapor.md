@@ -1,7 +1,7 @@
 # Sinyal Doğruluk Raporu
-Oluşturulma: 2026-12-30 21:28  |  Değerlendirme süresi: 4 saat
-Takip edilen coinler: BTC, ETH, ZEC, SOL, HYPE, NEAR, XRP, TAO, STRK, BANANA, BNB, HOME, ENA, RED, UNI, DOGE, PUMP, WLD, ALGO, SUI
-Toplam sinyal: 3463  |  Puanlanan: 3449  |  Bekleyen/açık: 12
+Oluşturulma: 2026-12-30 21:43  |  Değerlendirme süresi: 4 saat
+Takip edilen coinler: BTC, ETH, ZEC, SOL, NEAR, HYPE, XRP, TAO, STRK, BANANA, BNB, HOME, ENA, RED, UNI, DOGE, PUMP, WLD, ALGO, PEPE
+Toplam sinyal: 3464  |  Puanlanan: 3449  |  Bekleyen/açık: 13
 
 **Genel isabet: 1384/3449 (%40)**
 
@@ -5369,5 +5369,6 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 30.12 21:17 | WLD/USDT | BUY | 10x | 0.2471 | ONAYLANDI | AÇIK | - |
 | 30.12 21:17 | ALGO/USDT | SELL | 10x | 0.1184 | ONAYLANDI | AÇIK | - |
 | 30.12 21:26 | ETH/USDT | SELL | 10x | 1560.5 | ONAYLANDI | AÇIK | - |
+| 30.12 21:43 | BANANA/USDT | SELL | 10x | 4.853 | risk reddetti | BEKLİYOR | - |
 
 _Not: Bir günlük sonuç istatistiksel olarak çok küçük bir örnektir; şansla da yüksek/düşük çıkabilir._
