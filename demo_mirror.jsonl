@@ -2779,3 +2779,11 @@
 {"type": "open", "id": "ALGO/USDT-20261230174657", "symbol": "ALGO/USDT", "action": "BUY", "qty": 1003.1, "fill": 0.12084, "margin": 12.14, "lev": 10, "ts": "2026-12-30T17:47:09.165319+00:00"}
 {"type": "close", "id": "SUI/USDT-20261230161818", "symbol": "SUI/USDT", "action": "BUY", "fill": 0.5463, "reason": "STOP", "pnl": -0.4057, "ts": "2026-12-30T17:56:34.531392+00:00"}
 {"type": "close", "id": "ALGO/USDT-20261230174657", "symbol": "ALGO/USDT", "action": "BUY", "fill": 0.11929, "reason": "STOP", "pnl": -1.6633, "ts": "2026-12-30T17:57:53.731220+00:00"}
+{"type": "close", "id": "UNI/USDT-20261230161818", "symbol": "UNI/USDT", "action": "BUY", "fill": 4.691, "reason": "STOP", "pnl": -1.0676, "ts": "2026-12-30T18:17:16.798713+00:00"}
+{"type": "close", "id": "HOME/USDT-20261230164244", "symbol": "HOME/USDT", "action": "SELL", "fill": 0.014404, "reason": "HEDEF", "pnl": 1.2321, "ts": "2026-12-30T18:17:19.800081+00:00"}
+{"type": "close", "id": "SOL/USDT-20261230164623", "symbol": "SOL/USDT", "action": "SELL", "fill": 58.55, "reason": "HEDEF", "pnl": 3.3464, "ts": "2026-12-30T18:17:21.669918+00:00"}
+{"type": "open", "id": "BTC/USDT-20261230181722", "symbol": "BTC/USDT", "action": "BUY", "qty": 0.0033, "fill": 48230.3, "margin": 7.99, "lev": 20, "ts": "2026-12-30T18:17:34.792645+00:00"}
+{"type": "open", "id": "HOME/USDT-20261230181722", "symbol": "HOME/USDT", "action": "SELL", "qty": 5194.0, "fill": 0.014398, "margin": 7.47, "lev": 10, "ts": "2026-12-30T18:17:36.001240+00:00"}
+{"type": "open", "id": "RED/USDT-20261230181722", "symbol": "RED/USDT", "action": "BUY", "qty": 484.0, "fill": 0.1267, "margin": 7.06, "lev": 9, "ts": "2026-12-30T18:17:37.196737+00:00"}
+{"type": "open", "id": "WLD/USDT-20261230181722", "symbol": "WLD/USDT", "action": "BUY", "qty": 285.0, "fill": 0.247, "margin": 7.06, "lev": 10, "ts": "2026-12-30T18:17:38.472280+00:00"}
+{"type": "open", "id": "ALGO/USDT-20261230181722", "symbol": "ALGO/USDT", "action": "SELL", "qty": 631.2, "fill": 0.11834, "margin": 7.47, "lev": 10, "ts": "2026-12-30T18:17:39.677547+00:00"}
