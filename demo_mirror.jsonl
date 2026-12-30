@@ -2709,3 +2709,4 @@
 {"type": "open", "id": "XRP/USDT-20261230141636", "symbol": "XRP/USDT", "action": "BUY", "qty": 83.0, "fill": 0.7599, "margin": 6.31, "lev": 10, "ts": "2026-12-30T14:16:47.048536+00:00"}
 {"type": "open", "id": "STRK/USDT-20261230141636", "symbol": "STRK/USDT", "action": "BUY", "qty": 883.1, "fill": 0.0715, "margin": 6.31, "lev": 10, "ts": "2026-12-30T14:16:48.204691+00:00"}
 {"type": "open", "id": "BNB/USDT-20261230141636", "symbol": "BNB/USDT", "action": "BUY", "qty": 0.13, "fill": 462.43231, "margin": 6.31, "lev": 10, "ts": "2026-12-30T14:16:49.404072+00:00"}
+{"type": "close", "id": "HOME/USDT-20261230135011", "symbol": "HOME/USDT", "action": "SELL", "fill": 0.014626, "reason": "STOP", "pnl": -0.8068, "ts": "2026-12-30T14:20:29.266239+00:00"}
