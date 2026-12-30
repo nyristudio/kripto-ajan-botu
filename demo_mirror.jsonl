@@ -2600,3 +2600,6 @@
 {"type": "open", "id": "BANANA/USDT-20261230041218", "symbol": "BANANA/USDT", "action": "SELL", "qty": 6.3, "fill": 3.953, "margin": 2.82, "lev": 9, "ts": "2026-12-30T04:12:34.863491+00:00"}
 {"type": "close", "id": "LTC/USDT-20261230002324", "symbol": "LTC/USDT", "action": "SELL", "fill": 39.41, "reason": "SÜRE DOLDU (4s)", "pnl": -0.0208, "ts": "2026-12-30T04:31:16.928007+00:00"}
 {"type": "close", "id": "BANANA/USDT-20261230041218", "symbol": "BANANA/USDT", "action": "SELL", "fill": 4.752, "reason": "STOP", "pnl": -5.0611, "ts": "2026-12-30T04:31:25.225009+00:00"}
+{"type": "close", "id": "BANK/USDT-20261230020740", "symbol": "BANK/USDT", "action": "SELL", "fill": 0.01778, "reason": "HEDEF", "pnl": 0.9197, "ts": "2026-12-30T05:02:07.819593+00:00"}
+{"type": "open", "id": "DOGE/USDT-20261230050211", "symbol": "DOGE/USDT", "action": "SELL", "qty": 777.0, "fill": 0.04607, "margin": 3.58, "lev": 10, "ts": "2026-12-30T05:02:24.443763+00:00"}
+{"type": "open", "id": "BANK/USDT-20261230050211", "symbol": "BANK/USDT", "action": "SELL", "qty": 1871.0, "fill": 0.01768, "margin": 3.68, "lev": 9, "ts": "2026-12-30T05:02:25.573608+00:00"}
