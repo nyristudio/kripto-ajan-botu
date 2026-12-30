@@ -1,12 +1,12 @@
-# Kripto demo hesabı — 31.12.2026 00:59
+# Kripto demo hesabı — 31.12.2026 01:16
 
-## 💰 200$ → -97.61$ (-297.61$, %-148.8)
+## 💰 200$ → -98.13$ (-298.13$, %-149.1)
 
-- **Bugün: +6.22$**
-- Kapanan işlemler (1377 adet; Binance'e göre 651 kârlı, 1115 zararlı kapanış): **-302.16$** (komisyon dahil)
-- Açık pozisyonlar (12 adet, şu an kapatılsa): **+4.55$**
-- Kasa: -102.16$ · pozisyonlarda: 85.35$ · boş: 0.00$
-- Binance demo hesabındaki gerçek bakiye: 4,540.63 USDT · açık pozisyon 11
+- **Bugün: +5.70$**
+- Kapanan işlemler (1384 adet; Binance'e göre 652 kârlı, 1122 zararlı kapanış): **-301.58$** (komisyon dahil)
+- Açık pozisyonlar (15 adet, şu an kapatılsa): **+3.45$**
+- Kasa: -101.58$ · pozisyonlarda: 90.40$ · boş: 0.00$
+- Binance demo hesabındaki gerçek bakiye: 4,541.21 USDT · açık pozisyon 14
 
 _Rakamlar Binance demo hesabının kendi kayıtlarından (gerçekleşen kâr/zarar, komisyon, fonlama) alınır._
 _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a göre küçültülür (×0.0435). İşlemler Binance demo hesabında gerçek emirle açılıp kapanır._
@@ -15,21 +15,31 @@ _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a gö
 | Coin | Yön | Yatırılan | İşlem büyüklüğü | Giriş | K/Z |
 |---|---|---|---|---|---|
 | UNI | LONG 10x | 2.64$ | 25$ | 4.2313 | +0.00$ |
-| NEAR | LONG 10x | 3.41$ | 32$ | 2.499 | +0.35$ |
-| TRX | LONG 10x | 3.41$ | 34$ | 0.28655 | +0.03$ |
-| HOME | SHORT 9x | 3.42$ | 31$ | 0.013852 | +0.29$ |
-| SOL | SHORT 10x | 9.93$ | 99$ | 59.3 | +0.40$ |
-| HYPE | SHORT 10x | 1.62$ | 16$ | 65.313 | -0.03$ |
-| BNB | SHORT 10x | 10.69$ | 105$ | 457.94 | -0.18$ |
-| ZEC | LONG 10x | 20.82$ | 207$ | 968.44 | -0.77$ |
-| BANANA | LONG 10x | 20.82$ | 208$ | 4.094 | +4.11$ |
-| TAO | SHORT 11x | 6.45$ | 71$ | 152.73 | +0.33$ |
-| RED | SHORT 9x | 1.07$ | 9$ | 0.1179 | +0.05$ |
-| SUI | SHORT 10x | 1.07$ | 11$ | 0.5391 | -0.02$ |
+| NEAR | LONG 10x | 3.41$ | 32$ | 2.499 | +0.87$ |
+| TRX | LONG 10x | 3.41$ | 34$ | 0.28655 | +0.05$ |
+| HOME | SHORT 9x | 3.42$ | 31$ | 0.013852 | +0.19$ |
+| ZEC | LONG 10x | 20.82$ | 207$ | 968.44 | +2.94$ |
+| ETH | SHORT 10x | 5.15$ | 51$ | 1585.91 | -0.12$ |
+| SOL | SHORT 10x | 5.65$ | 56$ | 60.0317 | -0.04$ |
+| XRP | SHORT 10x | 5.15$ | 51$ | 0.7569 | -0.04$ |
+| STRK | LONG 10x | 5.82$ | 58$ | 0.0738 | +0.00$ |
+| BANANA | LONG 10x | 5.82$ | 58$ | 4.2 | -0.06$ |
+| BNB | SHORT 10x | 5.99$ | 56$ | 463.97 | +0.00$ |
+| ENA | SHORT 10x | 5.99$ | 60$ | 0.1279 | -0.05$ |
+| RED | SHORT 9x | 5.99$ | 53$ | 0.1177 | -0.23$ |
+| DOGE | SHORT 10x | 5.15$ | 51$ | 0.04689 | +0.03$ |
+| ALGO | SHORT 10x | 5.99$ | 60$ | 0.11623 | -0.11$ |
 
 ## Son kapananlar
 | Saat | Coin | Yön | Sebep | K/Z |
 |---|---|---|---|---|
+| 31.12 01:15 | SUI | SHORT | STOP | -0.27$ |
+| 31.12 01:15 | RED | SHORT | STOP | -0.01$ |
+| 31.12 01:15 | TAO | SHORT | STOP | -1.28$ |
+| 31.12 01:15 | BANANA | LONG | HEDEF | +5.32$ |
+| 31.12 01:15 | BNB | SHORT | STOP | -1.51$ |
+| 31.12 01:15 | HYPE | SHORT | STOP | -0.21$ |
+| 31.12 01:15 | SOL | SHORT | STOP | -1.47$ |
 | 31.12 00:56 | RED | SHORT | STOP | -0.59$ |
 | 31.12 00:50 | SUI | SHORT | STOP | -0.57$ |
 | 31.12 00:50 | BANANA | LONG | STOP | -0.60$ |
@@ -38,12 +48,5 @@ _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a gö
 | 31.12 00:49 | DOGE | SHORT | STOP | -0.11$ |
 | 31.12 00:49 | ETH | SHORT | STOP | -0.32$ |
 | 31.12 00:49 | ALGO | SHORT | HEDEF | +1.81$ |
-| 31.12 00:49 | TAO | SHORT | SÜRE DOLDU (4s) | +0.80$ |
-| 31.12 00:33 | XRP | SHORT | STOP | -0.26$ |
-| 31.12 00:33 | SOL | SHORT | STOP | -0.58$ |
-| 31.12 00:33 | BNB | SHORT | SÜRE DOLDU (4s) | -0.12$ |
-| 31.12 00:30 | BTC | LONG | HEDEF | +1.19$ |
-| 31.12 00:28 | HYPE | SHORT | STOP | -0.23$ |
-| 31.12 00:28 | ENA | SHORT | STOP | -0.35$ |
 
 Demo'da açılamayanlar (son 5): HYPE (işlem çok küçük (en az 5$ işlem büyüklüğü gerekiyor)); ANTB (Binance demo 400: {"code":-1121,"msg":"Invalid symbol."}); BTC (işlem çok küçük (en az 50$ işlem büyüklüğü gerekiyor)); BTC (işlem çok küçük (en az 50$ işlem büyüklüğü gerekiyor)); BTC (işlem çok küçük (en az 50$ işlem büyüklüğü gerekiyor))
