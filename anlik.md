@@ -1,19 +1,19 @@
-# Anlık durum — 30.12.2026 11:19
+# Anlık durum — 30.12.2026 11:21
 
-## 💰 4,600$ → 1,681.17$ (-2918.83$)
+## 💰 4,600$ → 1,650.77$ (-2949.23$)
 
-- **Bugün: +83.05$** (hedef en az +200-300$, günlük zarar sınırı −0$)
+- **Bugün: +52.65$** (hedef en az +200-300$, günlük zarar sınırı −0$)
 - Kapanan işlemler (1721 adet): **-3048.66$**
-- Açık pozisyonlar (3 adet, şu an kapatılsa): **+129.82$**
+- Açık pozisyonlar (3 adet, şu an kapatılsa): **+99.43$**
 - Kasa: 1,551.34$ · pozisyonlarda teminat: 1,085.94$ · boş: 465.40$
 
 ## Açık pozisyonlar
 Yatırılan: kasadan ayrılan para. İşlem büyüklüğü: yatırılan × kaldıraç.
 | Coin | Yön | Yatırılan (teminat) | İşlem büyüklüğü | Giriş saati | Giriş | Şu an | Stop | İlk hedef | K/Z |
 |---|---|---|---|---|---|---|---|---|---|
-| TRX | SHORT 10x | 393.06$ | 3,931$ | 10:09 | 0.2861 | 0.286 | 0.28655 | 0.2852 | -2.56$ |
-| BANK | SHORT 10x | 400.49$ | 4,005$ | 10:32 | 0.0175 | 0.017 | 0.01785 | 0.0168 | +110.42$ |
-| TAO | SHORT 10x | 292.39$ | 2,924$ | 10:53 | 164.5 | 163.1 | 167.79 | 157.92 | +21.96$ |
+| TRX | SHORT 10x | 393.06$ | 3,931$ | 10:09 | 0.2861 | 0.2859 | 0.28655 | 0.2852 | -1.18$ |
+| BANK | SHORT 10x | 400.49$ | 4,005$ | 10:32 | 0.0175 | 0.0171 | 0.01785 | 0.0168 | +87.54$ |
+| TAO | SHORT 10x | 292.39$ | 2,924$ | 10:53 | 164.5 | 163.6 | 167.79 | 157.92 | +13.07$ |
 
 ## Son kapanan işlemler
 | Çıkış saati | Coin | Yön | Yatırılan (teminat) | İşlem büyüklüğü | Sebep | Çıkış fiyatı | K/Z |
