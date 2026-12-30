@@ -1,21 +1,21 @@
 # Sinyal Doğruluk Raporu
-Oluşturulma: 2026-12-30 07:00  |  Değerlendirme süresi: 4 saat
-Takip edilen coinler: BTC, ETH, ZEC, SOL, XRP, HYPE, HOME, NEAR, STRK, BNB, DOGE, UNI, ENA, PUMP, BANK, TRX, BANANA, ANTB, SUI, TAO
-Toplam sinyal: 3287  |  Puanlanan: 3268  |  Bekleyen/açık: 17
+Oluşturulma: 2026-12-30 07:12  |  Değerlendirme süresi: 4 saat
+Takip edilen coinler: BTC, ETH, ZEC, SOL, HYPE, XRP, HOME, NEAR, STRK, BNB, DOGE, PUMP, ENA, BANK, UNI, BANANA, ANTB, TRX, TAO, SUI
+Toplam sinyal: 3290  |  Puanlanan: 3270  |  Bekleyen/açık: 18
 
-**Genel isabet: 1297/3268 (%40)**
+**Genel isabet: 1299/3270 (%40)**
 
 ## Sinyal türüne göre
 | Tür | Doğru | Yanlış | İsabet |
 |---|---|---|---|
 | BUY | 667 | 967 | %41 |
-| SELL | 630 | 1004 | %39 |
+| SELL | 632 | 1004 | %39 |
 
 ## Ekip filtresi işe yaradı mı?
 Trader'ın AL/SAT önerileri hangi aşamada kaldı ve sonradan doğru mu çıktı:
 | Aşama | Doğru | Yanlış | İsabet |
 |---|---|---|---|
-| ONAYLANDI | 669 | 1032 | %39 |
+| ONAYLANDI | 671 | 1032 | %39 |
 | risk reddetti | 308 | 438 | %41 |
 | kırmızı takım veto | 23 | 27 | %46 |
 | yönetici iptal | 297 | 474 | %39 |
@@ -29,11 +29,11 @@ Engellenen 1567 sinyalin 939 tanesi gerçekten yanlış çıktı. Yani filtreler
 | ADA/USDT | 42 | 58 | %42 |
 | ANTB/USDT | 20 | 33 | %38 |
 | AT/USDT | 3 | 14 | %18 |
-| BANANA/USDT | 1 | 8 | %11 |
+| BANANA/USDT | 2 | 8 | %20 |
 | BANK/USDT | 14 | 27 | %34 |
 | BIGTIME/USDT | 5 | 9 | %36 |
 | BMT/USDT | 1 | 4 | %20 |
-| BNB/USDT | 52 | 85 | %38 |
+| BNB/USDT | 53 | 85 | %38 |
 | BTC/USDT | 68 | 92 | %42 |
 | CATI/USDT | 12 | 16 | %43 |
 | DIA/USDT | 9 | 19 | %32 |
@@ -77,12 +77,12 @@ Engellenen 1567 sinyalin 939 tanesi gerçekten yanlış çıktı. Yani filtreler
 Her sinyal, sanal 4600$ hesabın `size_pct` kadarı teminat olarak kullanılıp önerilen kaldıraçla açılmış gibi hesaplanır. Komisyon dahil, fonlama ücreti hariç. Fiyatlar spot piyasadan alınır.
 | Aşama | İşlem | Kârlı | Toplam K/Z ($) |
 |---|---|---|---|
-| ONAYLANDI | 1701 | 646 | -2969.87 |
+| ONAYLANDI | 1703 | 648 | -2936.55 |
 | risk reddetti | 746 | 295 | +1746.08 |
 | kırmızı takım veto | 50 | 22 | -204.31 |
 | yönetici iptal | 771 | 290 | -11134.06 |
 
-**Sadece onaylanan sinyaller uygulansaydı: 4600$ → 1630.13$ (-64.6%)**
+**Sadece onaylanan sinyaller uygulansaydı: 4600$ → 1663.45$ (-63.8%)**
 En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 10x → -319.43$
 
 ## Canlı işlem günlüğü (Binance'ten saatine bakarak kontrol et)
@@ -1767,7 +1767,7 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 30.12 02:02 | WLD/USDT | SHORT (SAT) | 10x | 0.2406 | 0.2433 | 0.2352 | 30.12 06:03 | 0.2399 | SÜRE DOLDU (4s) | +1.9% |
 | 30.12 02:03 | BANK/USDT | SHORT (SAT) | 10x | 0.0189 | 0.019278 | 0.018144 | 30.12 04:05 | 0.018144 | HEDEF | +39.0% |
 | 30.12 02:28 | ZEC/USDT | LONG (AL) | 10x | 863.6 | 850.743 | 889.314 | 30.12 06:29 | 876.3 | SÜRE DOLDU (4s) | +13.7% |
-| 30.12 03:14 | BNB/USDT | SHORT (SAT) | 10x | 457 | 458.586 | 453.829 | açık | - | - | - |
+| 30.12 03:14 | BNB/USDT | SHORT (SAT) | 10x | 457 | 458.586 | 453.829 | 30.12 07:04 | 453.829 | HEDEF | +5.9% |
 | 30.12 03:14 | STRK/USDT | LONG (AL) | 9x | 0.05923 | 0.0580454 | 0.0615992 | 30.12 04:41 | 0.0615992 | HEDEF | +35.1% |
 | 30.12 03:23 | LTC/USDT | SHORT (SAT) | 10x | 39.39 | 39.6621 | 38.8458 | açık | - | - | - |
 | 30.12 03:40 | BANANA/USDT | LONG (AL) | 9x | 3.339 | 3.27222 | 3.47256 | 30.12 03:46 | 3.27222 | STOP | -18.9% |
@@ -1797,8 +1797,11 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 30.12 06:31 | BANANA/USDT | SHORT (SAT) | 10x | 3.856 | 3.93312 | 3.70176 | 30.12 06:32 | 3.93312 | STOP | -21.0% |
 | 30.12 06:32 | BANANA/USDT | SHORT (SAT) | 9x | 3.972 | 4.05144 | 3.81312 | 30.12 06:45 | 4.05144 | STOP | -18.9% |
 | 30.12 06:46 | BANANA/USDT | SHORT (SAT) | 9x | 3.951 | 4.03002 | 3.79296 | 30.12 06:49 | 4.03002 | STOP | -18.9% |
-| 30.12 06:50 | BANANA/USDT | SHORT (SAT) | 9x | 4.021 | 4.10142 | 3.86016 | açık | - | - | - |
+| 30.12 06:50 | BANANA/USDT | SHORT (SAT) | 9x | 4.021 | 4.10142 | 3.86016 | 30.12 07:00 | 3.86016 | HEDEF | +35.1% |
 | 30.12 06:57 | ZEC/USDT | LONG (AL) | 10x | 872.3 | 862.786 | 891.329 | açık | - | - | - |
+| 30.12 07:12 | HYPE/USDT | SHORT (SAT) | 10x | 64.97 | 65.4981 | 63.9137 | açık | - | - | - |
+| 30.12 07:12 | BNB/USDT | SHORT (SAT) | 10x | 454.1 | 456.479 | 449.343 | açık | - | - | - |
+| 30.12 07:12 | BANANA/USDT | SHORT (SAT) | 9x | 3.974 | 4.05348 | 3.81504 | açık | - | - | - |
 
 ## Tüm sinyaller
 | Zaman | Coin | Sinyal | Kaldıraç | Fiyat | Aşama | Sonuç | Süre sonu hareket |
@@ -5051,7 +5054,7 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 30.12 02:02 | WLD/USDT | SELL | 10x | 0.2406 | ONAYLANDI | DOĞRU | +0.29% |
 | 30.12 02:03 | BANK/USDT | SELL | 10x | 0.0189 | ONAYLANDI | DOĞRU | +4.00% |
 | 30.12 02:28 | ZEC/USDT | BUY | 10x | 863.6 | ONAYLANDI | DOĞRU | +1.47% |
-| 30.12 03:14 | BNB/USDT | SELL | 10x | 457 | ONAYLANDI | AÇIK | - |
+| 30.12 03:14 | BNB/USDT | SELL | 10x | 457 | ONAYLANDI | DOĞRU | +0.69% |
 | 30.12 03:14 | STRK/USDT | BUY | 9x | 0.05923 | ONAYLANDI | DOĞRU | +4.00% |
 | 30.12 03:14 | UNI/USDT | SELL | 10x | 4.518 | risk reddetti | BEKLİYOR | - |
 | 30.12 03:14 | TRX/USDT | SELL | 10x | 0.2857 | risk reddetti | BEKLİYOR | - |
@@ -5088,7 +5091,10 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 30.12 06:31 | BANANA/USDT | SELL | 10x | 3.856 | ONAYLANDI | YANLIŞ | -2.00% |
 | 30.12 06:32 | BANANA/USDT | SELL | 9x | 3.972 | ONAYLANDI | YANLIŞ | -2.00% |
 | 30.12 06:46 | BANANA/USDT | SELL | 9x | 3.951 | ONAYLANDI | YANLIŞ | -2.00% |
-| 30.12 06:50 | BANANA/USDT | SELL | 9x | 4.021 | ONAYLANDI | AÇIK | - |
+| 30.12 06:50 | BANANA/USDT | SELL | 9x | 4.021 | ONAYLANDI | DOĞRU | +4.00% |
 | 30.12 06:57 | ZEC/USDT | BUY | 10x | 872.3 | ONAYLANDI | AÇIK | - |
+| 30.12 07:12 | HYPE/USDT | SELL | 10x | 64.97 | ONAYLANDI | AÇIK | - |
+| 30.12 07:12 | BNB/USDT | SELL | 10x | 454.1 | ONAYLANDI | AÇIK | - |
+| 30.12 07:12 | BANANA/USDT | SELL | 9x | 3.974 | ONAYLANDI | AÇIK | - |
 
 _Not: Bir günlük sonuç istatistiksel olarak çok küçük bir örnektir; şansla da yüksek/düşük çıkabilir._
