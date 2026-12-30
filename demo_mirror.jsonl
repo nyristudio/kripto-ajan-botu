@@ -2787,3 +2787,5 @@
 {"type": "open", "id": "RED/USDT-20261230181722", "symbol": "RED/USDT", "action": "BUY", "qty": 484.0, "fill": 0.1267, "margin": 7.06, "lev": 9, "ts": "2026-12-30T18:17:37.196737+00:00"}
 {"type": "open", "id": "WLD/USDT-20261230181722", "symbol": "WLD/USDT", "action": "BUY", "qty": 285.0, "fill": 0.247, "margin": 7.06, "lev": 10, "ts": "2026-12-30T18:17:38.472280+00:00"}
 {"type": "open", "id": "ALGO/USDT-20261230181722", "symbol": "ALGO/USDT", "action": "SELL", "qty": 631.2, "fill": 0.11834, "margin": 7.47, "lev": 10, "ts": "2026-12-30T18:17:39.677547+00:00"}
+{"type": "close", "id": "RED/USDT-20261230181722", "symbol": "RED/USDT", "action": "BUY", "fill": 0.1239, "reason": "STOP", "pnl": -1.4158, "ts": "2026-12-30T18:26:00.061389+00:00"}
+{"type": "open", "id": "ETH/USDT-20261230182601", "symbol": "ETH/USDT", "action": "SELL", "qty": 0.019, "fill": 1559.61, "margin": 3.0, "lev": 10, "ts": "2026-12-30T18:26:10.245910+00:00"}
