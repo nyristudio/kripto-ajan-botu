@@ -2973,3 +2973,4 @@
 {"type": "close", "id": "BANANA/USDT-20261231065845", "symbol": "BANANA/USDT", "action": "SELL", "fill": 3.745, "reason": "STOP", "pnl": -2.076, "ts": "2026-12-31T07:04:10.329504+00:00"}
 {"type": "open", "id": "BANANA/USDT-20261231070411", "symbol": "BANANA/USDT", "action": "SELL", "qty": 70.2, "fill": 3.748, "margin": 26.86, "lev": 10, "ts": "2026-12-31T07:04:18.292969+00:00"}
 {"type": "close", "id": "SUI/USDT-20261231064131", "symbol": "SUI/USDT", "action": "BUY", "fill": 0.5692, "reason": "STOP", "pnl": -0.422, "ts": "2026-12-31T07:06:45.503016+00:00"}
+{"type": "close", "id": "ETH/USDT-20261231050148", "symbol": "ETH/USDT", "action": "BUY", "fill": 1638.6, "reason": "STOP", "pnl": -1.2585, "ts": "2026-12-31T07:09:17.223686+00:00"}
