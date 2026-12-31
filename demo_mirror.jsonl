@@ -3093,3 +3093,8 @@
 {"type": "open", "id": "ENJ/USDT-20261231145051", "symbol": "ENJ/USDT", "action": "SELL", "qty": 5034.0, "fill": 0.0216, "margin": 10.98, "lev": 10, "ts": "2026-12-31T14:51:08.538898+00:00"}
 {"type": "open", "id": "BANANA/USDT-20261231145051", "symbol": "BANANA/USDT", "action": "BUY", "qty": 29.7, "fill": 4.071, "margin": 12.31, "lev": 10, "ts": "2026-12-31T14:51:09.671139+00:00"}
 {"type": "skip", "id": "PUMP/USDT-20261231145051", "symbol": "PUMP/USDT", "why": "bu coin demo vadelide yok", "ts": "2026-12-31T14:51:09.865054+00:00"}
+{"type": "close", "id": "BNB/USDT-20261231123138", "symbol": "BNB/USDT", "action": "SELL", "fill": 472.84429, "reason": "HEDEF", "pnl": 0.2045, "ts": "2026-12-31T14:52:20.771032+00:00"}
+{"type": "close", "id": "ADA/USDT-20261231142537", "symbol": "ADA/USDT", "action": "BUY", "fill": 0.1287, "reason": "STOP", "pnl": -2.184, "ts": "2026-12-31T14:52:24.415194+00:00"}
+{"type": "close", "id": "HYPE/USDT-20261231133536", "symbol": "HYPE/USDT", "action": "BUY", "fill": 70.271, "reason": "STOP", "pnl": -0.7079, "ts": "2026-12-31T14:53:42.245552+00:00"}
+{"type": "open", "id": "ZEC/USDT-20261231145347", "symbol": "ZEC/USDT", "action": "BUY", "qty": 0.148, "fill": 1025.38, "margin": 15.18, "lev": 10, "ts": "2026-12-31T14:53:57.445347+00:00"}
+{"type": "open", "id": "BNB/USDT-20261231145347", "symbol": "BNB/USDT", "action": "SELL", "qty": 0.31, "fill": 470.52, "margin": 14.95, "lev": 10, "ts": "2026-12-31T14:53:58.762012+00:00"}
