@@ -3183,3 +3183,7 @@
 {"type": "open", "id": "HOME/USDT-20261231202222", "symbol": "HOME/USDT", "action": "BUY", "qty": 7003.0, "fill": 0.010567, "margin": 7.4, "lev": 10, "ts": "2026-12-31T20:22:27.228382+00:00"}
 {"type": "close", "id": "ZEC/USDT-20261231163210", "symbol": "ZEC/USDT", "action": "BUY", "fill": 1028.04, "reason": "SÜRE DOLDU (4s)", "pnl": 3.5792, "ts": "2026-12-31T20:33:48.032486+00:00"}
 {"type": "open", "id": "TAO/USDT-20261231203352", "symbol": "TAO/USDT", "action": "SELL", "qty": 0.124, "fill": 154.53, "margin": 1.93, "lev": 10, "ts": "2026-12-31T20:33:57.852842+00:00"}
+{"type": "close", "id": "ENJ/USDT-20261231191330", "symbol": "ENJ/USDT", "action": "SELL", "fill": 0.01907, "reason": "HEDEF", "pnl": 2.8056, "ts": "2026-12-31T21:18:34.466013+00:00"}
+{"type": "close", "id": "HOME/USDT-20261231202222", "symbol": "HOME/USDT", "action": "BUY", "fill": 0.010436, "reason": "STOP", "pnl": -0.9909, "ts": "2026-12-31T21:18:41.198423+00:00"}
+{"type": "open", "id": "HOME/USDT-20261231211841", "symbol": "HOME/USDT", "action": "BUY", "qty": 18482.0, "fill": 0.010452, "margin": 19.2, "lev": 10, "ts": "2026-12-31T21:18:52.215109+00:00"}
+{"type": "open", "id": "WLD/USDT-20261231211841", "symbol": "WLD/USDT", "action": "SELL", "qty": 534.0, "fill": 0.2230195, "margin": 12.03, "lev": 10, "ts": "2026-12-31T21:18:53.446683+00:00"}
