@@ -1,21 +1,21 @@
 # Sinyal Doğruluk Raporu
-Oluşturulma: 2026-12-31 21:11  |  Değerlendirme süresi: 4 saat
+Oluşturulma: 2026-12-31 21:38  |  Değerlendirme süresi: 4 saat
 Takip edilen coinler: BTC, ETH, ZEC, SOL, XRP, HYPE, NEAR, BNB, STRK, ENA, SUI, PEPE, DOGE, ENJ, HOME, ADA, TAO, UNI, WLD, PUMP
-Toplam sinyal: 3692  |  Puanlanan: 3684  |  Bekleyen/açık: 6
+Toplam sinyal: 3696  |  Puanlanan: 3686  |  Bekleyen/açık: 8
 
-**Genel isabet: 1464/3684 (%40)**
+**Genel isabet: 1464/3686 (%40)**
 
 ## Sinyal türüne göre
 | Tür | Doğru | Yanlış | İsabet |
 |---|---|---|---|
 | BUY | 767 | 1097 | %41 |
-| SELL | 697 | 1123 | %38 |
+| SELL | 697 | 1125 | %38 |
 
 ## Ekip filtresi işe yaradı mı?
 Trader'ın AL/SAT önerileri hangi aşamada kaldı ve sonradan doğru mu çıktı:
 | Aşama | Doğru | Yanlış | İsabet |
 |---|---|---|---|
-| ONAYLANDI | 779 | 1211 | %39 |
+| ONAYLANDI | 779 | 1213 | %39 |
 | risk reddetti | 313 | 464 | %40 |
 | kırmızı takım veto | 28 | 32 | %47 |
 | yönetici iptal | 344 | 513 | %40 |
@@ -48,7 +48,7 @@ Engellenen 1694 sinyalin 1009 tanesi gerçekten yanlış çıktı. Yani filtrele
 | ETH/USDT | 88 | 102 | %46 |
 | FET/USDT | 12 | 9 | %57 |
 | FRAX/USDT | 7 | 17 | %29 |
-| HOME/USDT | 82 | 126 | %39 |
+| HOME/USDT | 82 | 128 | %39 |
 | HYPE/USDT | 50 | 119 | %30 |
 | ID/USDT | 4 | 6 | %40 |
 | INIT/USDT | 46 | 93 | %33 |
@@ -81,12 +81,12 @@ Engellenen 1694 sinyalin 1009 tanesi gerçekten yanlış çıktı. Yani filtrele
 Her sinyal, sanal 4600$ hesabın `size_pct` kadarı teminat olarak kullanılıp önerilen kaldıraçla açılmış gibi hesaplanır. Komisyon dahil, fonlama ücreti hariç. Fiyatlar spot piyasadan alınır.
 | Aşama | İşlem | Kârlı | Toplam K/Z ($) |
 |---|---|---|---|
-| ONAYLANDI | 1990 | 754 | -1267.70 |
+| ONAYLANDI | 1992 | 754 | -1505.23 |
 | risk reddetti | 777 | 300 | +377.11 |
 | kırmızı takım veto | 60 | 27 | -342.86 |
 | yönetici iptal | 857 | 332 | -10716.24 |
 
-**Sadece onaylanan sinyaller uygulansaydı: 4600$ → 3332.30$ (-27.6%)**
+**Sadece onaylanan sinyaller uygulansaydı: 4600$ → 3094.77$ (-32.7%)**
 En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 10x → -319.43$
 
 ## Canlı işlem günlüğü (Binance'ten saatine bakarak kontrol et)
@@ -2086,7 +2086,11 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 31.12 20:19 | HOME/USDT | SHORT (SAT) | 9x | 0.01 | 0.0102 | 0.0096 | 31.12 20:25 | 0.0102 | STOP | -18.9% |
 | 31.12 20:27 | HOME/USDT | SHORT (SAT) | 9x | 0.01026 | 0.0104652 | 0.0098496 | 31.12 20:44 | 0.0098496 | HEDEF | +35.1% |
 | 31.12 21:00 | HOME/USDT | SHORT (SAT) | 9x | 0.01016 | 0.0103632 | 0.0097536 | 31.12 21:05 | 0.0097536 | HEDEF | +35.1% |
-| 31.12 21:06 | HOME/USDT | SHORT (SAT) | 10x | 0.00986 | 0.0100572 | 0.0094656 | açık | - | - | - |
+| 31.12 21:06 | HOME/USDT | SHORT (SAT) | 10x | 0.00986 | 0.0100572 | 0.0094656 | 31.12 21:16 | 0.0100572 | STOP | -21.0% |
+| 31.12 21:27 | NEAR/USDT | SHORT (SAT) | 10x | 2.533 | 2.5786 | 2.4418 | açık | - | - | - |
+| 31.12 21:27 | HOME/USDT | SHORT (SAT) | 10x | 0.01008 | 0.0102816 | 0.0096768 | 31.12 21:33 | 0.0102816 | STOP | -21.0% |
+| 31.12 21:27 | TAO/USDT | LONG (AL) | 10x | 157.7 | 154.925 | 163.25 | açık | - | - | - |
+| 31.12 21:27 | WLD/USDT | SHORT (SAT) | 10x | 0.2257 | 0.230214 | 0.216672 | açık | - | - | - |
 
 ## Tüm sinyaller
 | Zaman | Coin | Sinyal | Kaldıraç | Fiyat | Aşama | Sonuç | Süre sonu hareket |
@@ -5782,6 +5786,10 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 31.12 20:19 | HOME/USDT | SELL | 9x | 0.01 | ONAYLANDI | YANLIŞ | -2.00% |
 | 31.12 20:27 | HOME/USDT | SELL | 9x | 0.01026 | ONAYLANDI | DOĞRU | +4.00% |
 | 31.12 21:00 | HOME/USDT | SELL | 9x | 0.01016 | ONAYLANDI | DOĞRU | +4.00% |
-| 31.12 21:06 | HOME/USDT | SELL | 10x | 0.00986 | ONAYLANDI | AÇIK | - |
+| 31.12 21:06 | HOME/USDT | SELL | 10x | 0.00986 | ONAYLANDI | YANLIŞ | -2.00% |
+| 31.12 21:27 | NEAR/USDT | SELL | 10x | 2.533 | ONAYLANDI | AÇIK | - |
+| 31.12 21:27 | HOME/USDT | SELL | 10x | 0.01008 | ONAYLANDI | YANLIŞ | -2.00% |
+| 31.12 21:27 | TAO/USDT | BUY | 10x | 157.7 | ONAYLANDI | AÇIK | - |
+| 31.12 21:27 | WLD/USDT | SELL | 10x | 0.2257 | ONAYLANDI | AÇIK | - |
 
 _Not: Bir günlük sonuç istatistiksel olarak çok küçük bir örnektir; şansla da yüksek/düşük çıkabilir._
