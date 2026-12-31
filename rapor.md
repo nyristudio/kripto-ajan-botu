@@ -1,21 +1,21 @@
 # Sinyal Doğruluk Raporu
-Oluşturulma: 2026-12-31 12:11  |  Değerlendirme süresi: 4 saat
+Oluşturulma: 2026-12-31 12:42  |  Değerlendirme süresi: 4 saat
 Takip edilen coinler: BTC, ETH, ZEC, SOL, NEAR, XRP, HYPE, STRK, BNB, TAO, ENA, RED, UNI, BANANA, DOGE, HOME, SUI, PEPE, ENJ, ADA
-Toplam sinyal: 3602  |  Puanlanan: 3586  |  Bekleyen/açık: 14
+Toplam sinyal: 3604  |  Puanlanan: 3590  |  Bekleyen/açık: 12
 
-**Genel isabet: 1433/3586 (%40)**
+**Genel isabet: 1433/3590 (%40)**
 
 ## Sinyal türüne göre
 | Tür | Doğru | Yanlış | İsabet |
 |---|---|---|---|
-| BUY | 758 | 1054 | %42 |
+| BUY | 758 | 1058 | %42 |
 | SELL | 675 | 1099 | %38 |
 
 ## Ekip filtresi işe yaradı mı?
 Trader'ın AL/SAT önerileri hangi aşamada kaldı ve sonradan doğru mu çıktı:
 | Aşama | Doğru | Yanlış | İsabet |
 |---|---|---|---|
-| ONAYLANDI | 749 | 1163 | %39 |
+| ONAYLANDI | 749 | 1167 | %39 |
 | risk reddetti | 312 | 457 | %41 |
 | kırmızı takım veto | 28 | 30 | %48 |
 | yönetici iptal | 344 | 503 | %41 |
@@ -34,13 +34,13 @@ Engellenen 1674 sinyalin 990 tanesi gerçekten yanlış çıktı. Yani filtreler
 | BANK/USDT | 17 | 27 | %39 |
 | BIGTIME/USDT | 5 | 9 | %36 |
 | BMT/USDT | 1 | 4 | %20 |
-| BNB/USDT | 56 | 94 | %37 |
-| BTC/USDT | 75 | 100 | %43 |
+| BNB/USDT | 56 | 95 | %37 |
+| BTC/USDT | 75 | 101 | %43 |
 | CATI/USDT | 12 | 16 | %43 |
 | CETUS/USDT | 0 | 2 | %0 |
 | DIA/USDT | 9 | 19 | %32 |
 | DODO/USDT | 0 | 1 | %0 |
-| DOGE/USDT | 71 | 109 | %39 |
+| DOGE/USDT | 71 | 110 | %39 |
 | DYM/USDT | 1 | 5 | %17 |
 | EDEN/USDT | 15 | 20 | %43 |
 | ENA/USDT | 65 | 109 | %37 |
@@ -67,7 +67,7 @@ Engellenen 1674 sinyalin 990 tanesi gerçekten yanlış çıktı. Yani filtreler
 | RESOLV/USDT | 5 | 8 | %38 |
 | SAHARA/USDT | 15 | 22 | %41 |
 | SOL/USDT | 65 | 92 | %41 |
-| STRK/USDT | 76 | 107 | %42 |
+| STRK/USDT | 76 | 108 | %41 |
 | SUI/USDT | 60 | 96 | %38 |
 | SUPER/USDT | 1 | 0 | %100 |
 | TAO/USDT | 22 | 33 | %40 |
@@ -81,12 +81,12 @@ Engellenen 1674 sinyalin 990 tanesi gerçekten yanlış çıktı. Yani filtreler
 Her sinyal, sanal 4600$ hesabın `size_pct` kadarı teminat olarak kullanılıp önerilen kaldıraçla açılmış gibi hesaplanır. Komisyon dahil, fonlama ücreti hariç. Fiyatlar spot piyasadan alınır.
 | Aşama | İşlem | Kârlı | Toplam K/Z ($) |
 |---|---|---|---|
-| ONAYLANDI | 1912 | 724 | -1745.32 |
+| ONAYLANDI | 1916 | 724 | -1933.11 |
 | risk reddetti | 769 | 299 | +885.81 |
 | kırmızı takım veto | 58 | 27 | -248.63 |
 | yönetici iptal | 847 | 332 | -9673.14 |
 
-**Sadece onaylanan sinyaller uygulansaydı: 4600$ → 2854.68$ (-37.9%)**
+**Sadece onaylanan sinyaller uygulansaydı: 4600$ → 2666.89$ (-42.0%)**
 En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 10x → -319.43$
 
 ## Canlı işlem günlüğü (Binance'ten saatine bakarak kontrol et)
@@ -1986,7 +1986,7 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 31.12 09:15 | RED/USDT | SHORT (SAT) | 10x | 0.11628 | 0.118606 | 0.111629 | 31.12 09:35 | 0.111629 | HEDEF | +39.0% |
 | 31.12 09:18 | HOME/USDT | SHORT (SAT) | 9x | 0.01231 | 0.0125562 | 0.0118176 | 31.12 09:57 | 0.0118176 | HEDEF | +35.1% |
 | 31.12 09:41 | BTC/USDT | LONG (AL) | 20x | 51185.8 | 50903.9 | 51749.5 | 31.12 10:02 | 50903.9 | STOP | -13.0% |
-| 31.12 09:41 | BNB/USDT | LONG (AL) | 10x | 476.4 | 473.882 | 481.436 | açık | - | - | - |
+| 31.12 09:41 | BNB/USDT | LONG (AL) | 10x | 476.4 | 473.882 | 481.436 | 31.12 12:19 | 473.882 | STOP | -6.3% |
 | 31.12 09:41 | TAO/USDT | LONG (AL) | 10x | 156.8 | 154.871 | 160.657 | 31.12 09:55 | 154.871 | STOP | -13.3% |
 | 31.12 09:41 | BANANA/USDT | SHORT (SAT) | 9x | 3.974 | 4.05348 | 3.81504 | 31.12 09:49 | 3.81504 | HEDEF | +35.1% |
 | 31.12 09:41 | RED/USDT | SHORT (SAT) | 9x | 0.11207 | 0.114311 | 0.107587 | 31.12 11:00 | 0.107587 | HEDEF | +35.1% |
@@ -2003,15 +2003,17 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 31.12 10:28 | BANANA/USDT | SHORT (SAT) | 9x | 3.841 | 3.91782 | 3.68736 | 31.12 10:32 | 3.91782 | STOP | -18.9% |
 | 31.12 10:28 | ENJ/USDT | LONG (AL) | 9x | 0.02278 | 0.0223244 | 0.0236912 | 31.12 11:03 | 0.0236912 | HEDEF | +35.1% |
 | 31.12 10:32 | BANANA/USDT | SHORT (SAT) | 10x | 3.907 | 3.98514 | 3.75072 | 31.12 12:06 | 3.75072 | HEDEF | +39.0% |
-| 31.12 10:34 | BTC/USDT | LONG (AL) | 20x | 51218.4 | 50938.5 | 51778.1 | açık | - | - | - |
+| 31.12 10:34 | BTC/USDT | LONG (AL) | 20x | 51218.4 | 50938.5 | 51778.1 | 31.12 12:19 | 50938.5 | STOP | -12.9% |
 | 31.12 11:15 | ENA/USDT | LONG (AL) | 10x | 0.1262 | 0.125 | 0.1286 | açık | - | - | - |
 | 31.12 11:15 | RED/USDT | SHORT (SAT) | 9x | 0.10992 | 0.112118 | 0.105523 | 31.12 11:47 | 0.105523 | HEDEF | +35.1% |
 | 31.12 11:15 | ENJ/USDT | LONG (AL) | 9x | 0.02398 | 0.0235004 | 0.0249392 | 31.12 12:04 | 0.0235004 | STOP | -18.9% |
 | 31.12 11:47 | TAO/USDT | SHORT (SAT) | 16x | 154.6 | 156.443 | 150.914 | açık | - | - | - |
-| 31.12 11:47 | DOGE/USDT | LONG (AL) | 10x | 0.04814 | 0.04784 | 0.04874 | açık | - | - | - |
+| 31.12 11:47 | DOGE/USDT | LONG (AL) | 10x | 0.04814 | 0.04784 | 0.04874 | 31.12 12:26 | 0.04784 | STOP | -7.2% |
 | 31.12 11:47 | HOME/USDT | SHORT (SAT) | 9x | 0.01137 | 0.0115974 | 0.0109152 | 31.12 11:58 | 0.0109152 | HEDEF | +35.1% |
-| 31.12 12:11 | STRK/USDT | LONG (AL) | 9x | 0.07932 | 0.0777336 | 0.0824928 | açık | - | - | - |
+| 31.12 12:11 | STRK/USDT | LONG (AL) | 9x | 0.07932 | 0.0777336 | 0.0824928 | 31.12 12:27 | 0.0777336 | STOP | -18.9% |
 | 31.12 12:11 | HOME/USDT | SHORT (SAT) | 9x | 0.01086 | 0.0110772 | 0.0104256 | açık | - | - | - |
+| 31.12 12:27 | BANANA/USDT | LONG (AL) | 10x | 3.755 | 3.6799 | 3.9052 | açık | - | - | - |
+| 31.12 12:28 | STRK/USDT | LONG (AL) | 9x | 0.07727 | 0.0757246 | 0.0803608 | açık | - | - | - |
 
 ## Tüm sinyaller
 | Zaman | Coin | Sinyal | Kaldıraç | Fiyat | Aşama | Sonuç | Süre sonu hareket |
@@ -5588,7 +5590,7 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 31.12 09:15 | RED/USDT | SELL | 10x | 0.11628 | ONAYLANDI | DOĞRU | +4.00% |
 | 31.12 09:18 | HOME/USDT | SELL | 9x | 0.01231 | ONAYLANDI | DOĞRU | +4.00% |
 | 31.12 09:41 | BTC/USDT | BUY | 20x | 51185.8 | ONAYLANDI | YANLIŞ | -0.55% |
-| 31.12 09:41 | BNB/USDT | BUY | 10x | 476.4 | ONAYLANDI | AÇIK | - |
+| 31.12 09:41 | BNB/USDT | BUY | 10x | 476.4 | ONAYLANDI | YANLIŞ | -0.53% |
 | 31.12 09:41 | TAO/USDT | BUY | 10x | 156.8 | ONAYLANDI | YANLIŞ | -1.23% |
 | 31.12 09:41 | BANANA/USDT | SELL | 9x | 3.974 | ONAYLANDI | DOĞRU | +4.00% |
 | 31.12 09:41 | RED/USDT | SELL | 9x | 0.11207 | ONAYLANDI | DOĞRU | +4.00% |
@@ -5607,16 +5609,18 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 31.12 10:30 | BTC/USDT | BUY | 20x | 51142.4 | risk reddetti | BEKLİYOR | - |
 | 31.12 10:32 | ETH/USDT | BUY | 10x | 1648.37 | risk reddetti | BEKLİYOR | - |
 | 31.12 10:32 | BANANA/USDT | SELL | 10x | 3.907 | ONAYLANDI | DOĞRU | +4.00% |
-| 31.12 10:34 | BTC/USDT | BUY | 20x | 51218.4 | ONAYLANDI | AÇIK | - |
+| 31.12 10:34 | BTC/USDT | BUY | 20x | 51218.4 | ONAYLANDI | YANLIŞ | -0.55% |
 | 31.12 11:15 | ENA/USDT | BUY | 10x | 0.1262 | ONAYLANDI | AÇIK | - |
 | 31.12 11:15 | RED/USDT | SELL | 9x | 0.10992 | ONAYLANDI | DOĞRU | +4.00% |
 | 31.12 11:15 | ENJ/USDT | BUY | 9x | 0.02398 | ONAYLANDI | YANLIŞ | -2.00% |
 | 31.12 11:47 | TAO/USDT | SELL | 16x | 154.6 | ONAYLANDI | AÇIK | - |
-| 31.12 11:47 | DOGE/USDT | BUY | 10x | 0.04814 | ONAYLANDI | AÇIK | - |
+| 31.12 11:47 | DOGE/USDT | BUY | 10x | 0.04814 | ONAYLANDI | YANLIŞ | -0.62% |
 | 31.12 11:47 | HOME/USDT | SELL | 9x | 0.01137 | ONAYLANDI | DOĞRU | +4.00% |
 | 31.12 11:47 | ADA/USDT | BUY | 10x | 0.1298 | kırmızı takım veto | BEKLİYOR | - |
-| 31.12 12:11 | STRK/USDT | BUY | 9x | 0.07932 | ONAYLANDI | AÇIK | - |
+| 31.12 12:11 | STRK/USDT | BUY | 9x | 0.07932 | ONAYLANDI | YANLIŞ | -2.00% |
 | 31.12 12:11 | HOME/USDT | SELL | 9x | 0.01086 | ONAYLANDI | AÇIK | - |
 | 31.12 12:11 | ADA/USDT | BUY | 10x | 0.1296 | kırmızı takım veto | BEKLİYOR | - |
+| 31.12 12:27 | BANANA/USDT | BUY | 10x | 3.755 | ONAYLANDI | AÇIK | - |
+| 31.12 12:28 | STRK/USDT | BUY | 9x | 0.07727 | ONAYLANDI | AÇIK | - |
 
 _Not: Bir günlük sonuç istatistiksel olarak çok küçük bir örnektir; şansla da yüksek/düşük çıkabilir._
