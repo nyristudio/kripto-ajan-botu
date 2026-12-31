@@ -2974,3 +2974,6 @@
 {"type": "open", "id": "BANANA/USDT-20261231070411", "symbol": "BANANA/USDT", "action": "SELL", "qty": 70.2, "fill": 3.748, "margin": 26.86, "lev": 10, "ts": "2026-12-31T07:04:18.292969+00:00"}
 {"type": "close", "id": "SUI/USDT-20261231064131", "symbol": "SUI/USDT", "action": "BUY", "fill": 0.5692, "reason": "STOP", "pnl": -0.422, "ts": "2026-12-31T07:06:45.503016+00:00"}
 {"type": "close", "id": "ETH/USDT-20261231050148", "symbol": "ETH/USDT", "action": "BUY", "fill": 1638.6, "reason": "STOP", "pnl": -1.2585, "ts": "2026-12-31T07:09:17.223686+00:00"}
+{"type": "close", "id": "ENJ/USDT-20261231070015", "symbol": "ENJ/USDT", "action": "BUY", "fill": 0.0227, "reason": "STOP", "pnl": -0.2582, "ts": "2026-12-31T07:11:54.398068+00:00"}
+{"type": "open", "id": "HOME/USDT-20261231071154", "symbol": "HOME/USDT", "action": "SELL", "qty": 11786.0, "fill": 0.011998, "margin": 14.16, "lev": 10, "ts": "2026-12-31T07:12:03.261820+00:00"}
+{"type": "open", "id": "ENJ/USDT-20261231071154", "symbol": "ENJ/USDT", "action": "BUY", "qty": 5958.0, "fill": 0.02271, "margin": 15.05, "lev": 9, "ts": "2026-12-31T07:12:04.595595+00:00"}
