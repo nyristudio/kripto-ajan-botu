@@ -3180,3 +3180,4 @@
 {"type": "open", "id": "ADA/USDT-20261231200930", "symbol": "ADA/USDT", "action": "SELL", "qty": 640.0, "fill": 0.1235, "margin": 7.92, "lev": 10, "ts": "2026-12-31T20:09:42.907702+00:00"}
 {"type": "open", "id": "DOGE/USDT-20261231200930", "symbol": "DOGE/USDT", "action": "SELL", "qty": 1723.0, "fill": 0.04593, "margin": 7.92, "lev": 10, "ts": "2026-12-31T20:09:43.880139+00:00"}
 {"type": "skip", "id": "UNI/USDT-20261231200930", "symbol": "UNI/USDT", "why": "işlem çok küçük (en az 5$ işlem büyüklüğü gerekiyor)", "ts": "2026-12-31T20:09:44.000893+00:00"}
+{"type": "open", "id": "HOME/USDT-20261231202222", "symbol": "HOME/USDT", "action": "BUY", "qty": 7003.0, "fill": 0.010567, "margin": 7.4, "lev": 10, "ts": "2026-12-31T20:22:27.228382+00:00"}
