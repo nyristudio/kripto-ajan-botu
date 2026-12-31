@@ -1,21 +1,21 @@
 # Sinyal Doğruluk Raporu
-Oluşturulma: 2026-12-31 20:03  |  Değerlendirme süresi: 4 saat
+Oluşturulma: 2026-12-31 20:29  |  Değerlendirme süresi: 4 saat
 Takip edilen coinler: BTC, ETH, SOL, ZEC, XRP, HYPE, NEAR, BNB, STRK, ENA, SUI, TAO, PEPE, DOGE, ENJ, HOME, ADA, UNI, PUMP, BANANA
-Toplam sinyal: 3688  |  Puanlanan: 3679  |  Bekleyen/açık: 7
+Toplam sinyal: 3690  |  Puanlanan: 3681  |  Bekleyen/açık: 7
 
-**Genel isabet: 1462/3679 (%40)**
+**Genel isabet: 1462/3681 (%40)**
 
 ## Sinyal türüne göre
 | Tür | Doğru | Yanlış | İsabet |
 |---|---|---|---|
-| BUY | 767 | 1095 | %41 |
-| SELL | 695 | 1122 | %38 |
+| BUY | 767 | 1096 | %41 |
+| SELL | 695 | 1123 | %38 |
 
 ## Ekip filtresi işe yaradı mı?
 Trader'ın AL/SAT önerileri hangi aşamada kaldı ve sonradan doğru mu çıktı:
 | Aşama | Doğru | Yanlış | İsabet |
 |---|---|---|---|
-| ONAYLANDI | 777 | 1208 | %39 |
+| ONAYLANDI | 777 | 1210 | %39 |
 | risk reddetti | 313 | 464 | %40 |
 | kırmızı takım veto | 28 | 32 | %47 |
 | yönetici iptal | 344 | 513 | %40 |
@@ -30,7 +30,7 @@ Engellenen 1694 sinyalin 1009 tanesi gerçekten yanlış çıktı. Yani filtrele
 | ALGO/USDT | 2 | 2 | %50 |
 | ANTB/USDT | 21 | 35 | %38 |
 | AT/USDT | 3 | 14 | %18 |
-| BANANA/USDT | 14 | 36 | %28 |
+| BANANA/USDT | 14 | 37 | %27 |
 | BANK/USDT | 17 | 27 | %39 |
 | BIGTIME/USDT | 5 | 9 | %36 |
 | BMT/USDT | 1 | 4 | %20 |
@@ -48,7 +48,7 @@ Engellenen 1694 sinyalin 1009 tanesi gerçekten yanlış çıktı. Yani filtrele
 | ETH/USDT | 88 | 102 | %46 |
 | FET/USDT | 12 | 9 | %57 |
 | FRAX/USDT | 7 | 17 | %29 |
-| HOME/USDT | 80 | 125 | %39 |
+| HOME/USDT | 80 | 126 | %39 |
 | HYPE/USDT | 50 | 119 | %30 |
 | ID/USDT | 4 | 6 | %40 |
 | INIT/USDT | 46 | 93 | %33 |
@@ -81,12 +81,12 @@ Engellenen 1694 sinyalin 1009 tanesi gerçekten yanlış çıktı. Yani filtrele
 Her sinyal, sanal 4600$ hesabın `size_pct` kadarı teminat olarak kullanılıp önerilen kaldıraçla açılmış gibi hesaplanır. Komisyon dahil, fonlama ücreti hariç. Fiyatlar spot piyasadan alınır.
 | Aşama | İşlem | Kârlı | Toplam K/Z ($) |
 |---|---|---|---|
-| ONAYLANDI | 1985 | 752 | -1578.27 |
+| ONAYLANDI | 1987 | 752 | -1762.03 |
 | risk reddetti | 777 | 300 | +377.11 |
 | kırmızı takım veto | 60 | 27 | -342.86 |
 | yönetici iptal | 857 | 332 | -10716.24 |
 
-**Sadece onaylanan sinyaller uygulansaydı: 4600$ → 3021.73$ (-34.3%)**
+**Sadece onaylanan sinyaller uygulansaydı: 4600$ → 2837.97$ (-38.3%)**
 En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 10x → -319.43$
 
 ## Canlı işlem günlüğü (Binance'ten saatine bakarak kontrol et)
@@ -2082,7 +2082,9 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 31.12 19:32 | ZEC/USDT | LONG (AL) | 9x | 1017.7 | 997.346 | 1058.41 | açık | - | - | - |
 | 31.12 19:32 | BANANA/USDT | LONG (AL) | 10x | 4.2 | 4.116 | 4.368 | 31.12 19:39 | 4.116 | STOP | -21.0% |
 | 31.12 19:45 | BANANA/USDT | LONG (AL) | 10x | 4.254 | 4.16892 | 4.42416 | 31.12 20:01 | 4.16892 | STOP | -21.0% |
-| 31.12 20:02 | BANANA/USDT | LONG (AL) | 10x | 4.18 | 4.0964 | 4.3472 | açık | - | - | - |
+| 31.12 20:02 | BANANA/USDT | LONG (AL) | 10x | 4.18 | 4.0964 | 4.3472 | 31.12 20:24 | 4.0964 | STOP | -21.0% |
+| 31.12 20:19 | HOME/USDT | SHORT (SAT) | 9x | 0.01 | 0.0102 | 0.0096 | 31.12 20:25 | 0.0102 | STOP | -18.9% |
+| 31.12 20:27 | HOME/USDT | SHORT (SAT) | 9x | 0.01026 | 0.0104652 | 0.0098496 | açık | - | - | - |
 
 ## Tüm sinyaller
 | Zaman | Coin | Sinyal | Kaldıraç | Fiyat | Aşama | Sonuç | Süre sonu hareket |
@@ -5774,6 +5776,8 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 31.12 19:32 | ZEC/USDT | BUY | 9x | 1017.7 | ONAYLANDI | AÇIK | - |
 | 31.12 19:32 | BANANA/USDT | BUY | 10x | 4.2 | ONAYLANDI | YANLIŞ | -2.00% |
 | 31.12 19:45 | BANANA/USDT | BUY | 10x | 4.254 | ONAYLANDI | YANLIŞ | -2.00% |
-| 31.12 20:02 | BANANA/USDT | BUY | 10x | 4.18 | ONAYLANDI | AÇIK | - |
+| 31.12 20:02 | BANANA/USDT | BUY | 10x | 4.18 | ONAYLANDI | YANLIŞ | -2.00% |
+| 31.12 20:19 | HOME/USDT | SELL | 9x | 0.01 | ONAYLANDI | YANLIŞ | -2.00% |
+| 31.12 20:27 | HOME/USDT | SELL | 9x | 0.01026 | ONAYLANDI | AÇIK | - |
 
 _Not: Bir günlük sonuç istatistiksel olarak çok küçük bir örnektir; şansla da yüksek/düşük çıkabilir._
