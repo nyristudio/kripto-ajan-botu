@@ -3074,3 +3074,4 @@
 {"type": "open", "id": "UNI/USDT-20261231133536", "symbol": "UNI/USDT", "action": "BUY", "qty": 15.0, "fill": 5.008, "margin": 7.65, "lev": 10, "ts": "2026-12-31T13:35:52.799097+00:00"}
 {"type": "open", "id": "ENJ/USDT-20261231133536", "symbol": "ENJ/USDT", "action": "SELL", "qty": 3295.0, "fill": 0.0217, "margin": 7.22, "lev": 10, "ts": "2026-12-31T13:35:53.965484+00:00"}
 {"type": "close", "id": "ENJ/USDT-20261231133536", "symbol": "ENJ/USDT", "action": "SELL", "fill": 0.02209, "reason": "STOP", "pnl": -1.3499, "ts": "2026-12-31T13:38:25.423204+00:00"}
+{"type": "close", "id": "ENA/USDT-20261231130514", "symbol": "ENA/USDT", "action": "SELL", "fill": 0.1297, "reason": "HEDEF", "pnl": 1.666, "ts": "2026-12-31T13:39:42.393497+00:00"}
