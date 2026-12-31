@@ -2904,3 +2904,6 @@
 {"type": "close", "id": "TAO/USDT-20261231003601", "symbol": "TAO/USDT", "action": "SELL", "fill": 160.17, "reason": "STOP", "pnl": -1.2361, "ts": "2026-12-31T01:05:48.314669+00:00"}
 {"type": "open", "id": "ZEC/USDT-20261231010550", "symbol": "ZEC/USDT", "action": "BUY", "qty": 0.106, "fill": 1001.96, "margin": 11.8, "lev": 9, "ts": "2026-12-31T01:06:02.789959+00:00"}
 {"type": "open", "id": "BANANA/USDT-20261231010550", "symbol": "BANANA/USDT", "action": "SELL", "qty": 26.4, "fill": 3.763, "margin": 11.1, "lev": 9, "ts": "2026-12-31T01:06:04.075391+00:00"}
+{"type": "close", "id": "BANANA/USDT-20261231010550", "symbol": "BANANA/USDT", "action": "SELL", "fill": 3.838, "reason": "STOP", "pnl": -2.0803, "ts": "2026-12-31T02:16:38.502920+00:00"}
+{"type": "open", "id": "BANANA/USDT-20261231021638", "symbol": "BANANA/USDT", "action": "SELL", "qty": 10.4, "fill": 3.844, "margin": 4.5, "lev": 9, "ts": "2026-12-31T02:16:49.753234+00:00"}
+{"type": "skip", "id": "PUMP/USDT-20261231021638", "symbol": "PUMP/USDT", "why": "bu coin demo vadelide yok", "ts": "2026-12-31T02:16:49.981238+00:00"}
