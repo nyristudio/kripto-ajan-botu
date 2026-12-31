@@ -2899,3 +2899,5 @@
 {"type": "close", "id": "ZEC/USDT-20261230215006", "symbol": "ZEC/USDT", "action": "BUY", "fill": 986.40131, "reason": "HEDEF", "pnl": 3.6557, "ts": "2026-12-31T00:56:28.507659+00:00"}
 {"type": "close", "id": "SUI/USDT-20261231003601", "symbol": "SUI/USDT", "action": "SELL", "fill": 0.5684, "reason": "STOP", "pnl": -0.78, "ts": "2026-12-31T00:57:54.002700+00:00"}
 {"type": "open", "id": "SUI/USDT-20261231005755", "symbol": "SUI/USDT", "action": "SELL", "qty": 415.9, "fill": 0.5686, "margin": 23.7, "lev": 10, "ts": "2026-12-31T00:58:05.249168+00:00"}
+{"type": "close", "id": "SOL/USDT-20261231003601", "symbol": "SOL/USDT", "action": "SELL", "fill": 61.52, "reason": "STOP", "pnl": -0.9417, "ts": "2026-12-31T01:00:30.546416+00:00"}
+{"type": "close", "id": "DOGE/USDT-20261231003601", "symbol": "DOGE/USDT", "action": "SELL", "fill": 0.04804, "reason": "STOP", "pnl": -0.7369, "ts": "2026-12-31T01:00:34.748082+00:00"}
