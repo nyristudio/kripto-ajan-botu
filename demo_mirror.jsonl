@@ -3171,3 +3171,4 @@
 {"type": "open", "id": "ENJ/USDT-20261231191330", "symbol": "ENJ/USDT", "action": "SELL", "qty": 4763.0, "fill": 0.01968, "margin": 10.53, "lev": 9, "ts": "2026-12-31T19:13:47.036601+00:00"}
 {"type": "close", "id": "WLD/USDT-20261231182745", "symbol": "WLD/USDT", "action": "SELL", "fill": 0.2287, "reason": "STOP", "pnl": -2.252, "ts": "2026-12-31T19:43:44.599864+00:00"}
 {"type": "open", "id": "BTC/USDT-20261231194346", "symbol": "BTC/USDT", "action": "SELL", "qty": 0.0021, "fill": 49357.2, "margin": 10.56, "lev": 10, "ts": "2026-12-31T19:43:57.945310+00:00"}
+{"type": "close", "id": "TAO/USDT-20261231182745", "symbol": "TAO/USDT", "action": "BUY", "fill": 154.49, "reason": "STOP", "pnl": -2.6544, "ts": "2026-12-31T19:48:34.752273+00:00"}
