@@ -1,10 +1,10 @@
-# Kripto demo hesabı — 31.12.2026 23:39
+# Kripto demo hesabı — 31.12.2026 23:53
 
-## 💰 200$ → -87.80$ (-287.80$, %-143.9)
+## 💰 200$ → -86.04$ (-286.04$, %-143.0)
 
-- **Bugün: +16.03$**
+- **Bugün: +17.79$**
 - Kapanan işlemler (1544 adet; Binance'e göre 729 kârlı, 1238 zararlı kapanış): **-288.48$** (komisyon dahil)
-- Açık pozisyonlar (13 adet, şu an kapatılsa): **+0.68$**
+- Açık pozisyonlar (13 adet, şu an kapatılsa): **+2.44$**
 - Kasa: -88.48$ · pozisyonlarda: 107.09$ · boş: 0.00$
 - Binance demo hesabındaki gerçek bakiye: 4,554.17 USDT · açık pozisyon 12
 
@@ -15,18 +15,18 @@ _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a gö
 | Coin | Yön | Yatırılan | İşlem büyüklüğü | Giriş | K/Z |
 |---|---|---|---|---|---|
 | UNI | LONG 10x | 2.64$ | 25$ | 4.2313 | +0.00$ |
-| NEAR | SHORT 10x | 13.37$ | 132$ | 2.531 | +0.73$ |
-| ENA | SHORT 10x | 10.53$ | 105$ | 0.1215 | -0.35$ |
-| SUI | SHORT 10x | 10.53$ | 105$ | 0.544993 | -0.60$ |
-| ENJ | SHORT 9x | 10.53$ | 94$ | 0.01968 | +1.27$ |
-| BTC | SHORT 10x | 10.56$ | 104$ | 49357.2 | +0.14$ |
-| SOL | SHORT 10x | 7.92$ | 79$ | 59.35 | -0.06$ |
-| BNB | SHORT 10x | 7.92$ | 78$ | 461.175 | +0.06$ |
-| STRK | SHORT 9x | 7.92$ | 71$ | 0.075 | -0.61$ |
-| ADA | SHORT 10x | 7.92$ | 79$ | 0.1235 | -0.06$ |
-| DOGE | SHORT 10x | 7.92$ | 79$ | 0.04593 | +0.09$ |
-| HOME | LONG 10x | 7.40$ | 74$ | 0.010567 | +0.12$ |
-| TAO | SHORT 10x | 1.93$ | 19$ | 154.53 | -0.05$ |
+| NEAR | SHORT 10x | 13.37$ | 132$ | 2.531 | +0.52$ |
+| ENA | SHORT 10x | 10.53$ | 105$ | 0.1215 | -0.09$ |
+| SUI | SHORT 10x | 10.53$ | 105$ | 0.544993 | -0.35$ |
+| ENJ | SHORT 9x | 10.53$ | 94$ | 0.01968 | +2.30$ |
+| BTC | SHORT 10x | 10.56$ | 104$ | 49357.2 | +0.29$ |
+| SOL | SHORT 10x | 7.92$ | 79$ | 59.35 | +0.09$ |
+| BNB | SHORT 10x | 7.92$ | 78$ | 461.175 | +0.25$ |
+| STRK | SHORT 9x | 7.92$ | 71$ | 0.075 | -0.66$ |
+| ADA | SHORT 10x | 7.92$ | 79$ | 0.1235 | +0.13$ |
+| DOGE | SHORT 10x | 7.92$ | 79$ | 0.04593 | +0.17$ |
+| HOME | LONG 10x | 7.40$ | 74$ | 0.010567 | -0.18$ |
+| TAO | SHORT 10x | 1.93$ | 19$ | 154.53 | -0.04$ |
 
 ## Son kapananlar
 | Saat | Coin | Yön | Sebep | K/Z |
