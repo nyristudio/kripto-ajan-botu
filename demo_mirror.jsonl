@@ -3172,3 +3172,11 @@
 {"type": "close", "id": "WLD/USDT-20261231182745", "symbol": "WLD/USDT", "action": "SELL", "fill": 0.2287, "reason": "STOP", "pnl": -2.252, "ts": "2026-12-31T19:43:44.599864+00:00"}
 {"type": "open", "id": "BTC/USDT-20261231194346", "symbol": "BTC/USDT", "action": "SELL", "qty": 0.0021, "fill": 49357.2, "margin": 10.56, "lev": 10, "ts": "2026-12-31T19:43:57.945310+00:00"}
 {"type": "close", "id": "TAO/USDT-20261231182745", "symbol": "TAO/USDT", "action": "BUY", "fill": 154.49, "reason": "STOP", "pnl": -2.6544, "ts": "2026-12-31T19:48:34.752273+00:00"}
+{"type": "close", "id": "SOL/USDT-20261231160751", "symbol": "SOL/USDT", "action": "BUY", "fill": 59.33, "reason": "SÜRE DOLDU (4s)", "pnl": -1.619, "ts": "2026-12-31T20:09:26.469304+00:00"}
+{"type": "close", "id": "HYPE/USDT-20261231160751", "symbol": "HYPE/USDT", "action": "BUY", "fill": 70.546, "reason": "SÜRE DOLDU (4s)", "pnl": 1.6035, "ts": "2026-12-31T20:09:27.976194+00:00"}
+{"type": "open", "id": "SOL/USDT-20261231200930", "symbol": "SOL/USDT", "action": "SELL", "qty": 1.33, "fill": 59.35, "margin": 7.92, "lev": 10, "ts": "2026-12-31T20:09:39.847256+00:00"}
+{"type": "open", "id": "BNB/USDT-20261231200930", "symbol": "BNB/USDT", "action": "SELL", "qty": 0.17, "fill": 461.17529, "margin": 7.92, "lev": 10, "ts": "2026-12-31T20:09:40.828470+00:00"}
+{"type": "open", "id": "STRK/USDT-20261231200930", "symbol": "STRK/USDT", "action": "SELL", "qty": 949.2, "fill": 0.075, "margin": 7.92, "lev": 9, "ts": "2026-12-31T20:09:41.802209+00:00"}
+{"type": "open", "id": "ADA/USDT-20261231200930", "symbol": "ADA/USDT", "action": "SELL", "qty": 640.0, "fill": 0.1235, "margin": 7.92, "lev": 10, "ts": "2026-12-31T20:09:42.907702+00:00"}
+{"type": "open", "id": "DOGE/USDT-20261231200930", "symbol": "DOGE/USDT", "action": "SELL", "qty": 1723.0, "fill": 0.04593, "margin": 7.92, "lev": 10, "ts": "2026-12-31T20:09:43.880139+00:00"}
+{"type": "skip", "id": "UNI/USDT-20261231200930", "symbol": "UNI/USDT", "why": "işlem çok küçük (en az 5$ işlem büyüklüğü gerekiyor)", "ts": "2026-12-31T20:09:44.000893+00:00"}
