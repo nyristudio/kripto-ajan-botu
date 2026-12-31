@@ -3164,3 +3164,4 @@
 {"type": "open", "id": "HOME/USDT-20261231182745", "symbol": "HOME/USDT", "action": "SELL", "qty": 12858.0, "fill": 0.010058, "margin": 12.96, "lev": 10, "ts": "2026-12-31T18:27:59.299812+00:00"}
 {"type": "open", "id": "TAO/USDT-20261231182745", "symbol": "TAO/USDT", "action": "BUY", "qty": 0.898, "fill": 157.29, "margin": 14.18, "lev": 10, "ts": "2026-12-31T18:28:00.635904+00:00"}
 {"type": "open", "id": "WLD/USDT-20261231182745", "symbol": "WLD/USDT", "action": "SELL", "qty": 592.0, "fill": 0.2251, "margin": 13.37, "lev": 10, "ts": "2026-12-31T18:28:01.887384+00:00"}
+{"type": "close", "id": "HOME/USDT-20261231182745", "symbol": "HOME/USDT", "action": "SELL", "fill": 0.010331, "reason": "STOP", "pnl": -3.6413, "ts": "2026-12-31T18:33:44.596636+00:00"}
