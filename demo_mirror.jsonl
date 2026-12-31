@@ -2931,3 +2931,6 @@
 {"type": "skip", "id": "PUMP/USDT-20261231033222", "symbol": "PUMP/USDT", "why": "bu coin demo vadelide yok", "ts": "2026-12-31T03:32:34.002018+00:00"}
 {"type": "open", "id": "ADA/USDT-20261231033222", "symbol": "ADA/USDT", "action": "BUY", "qty": 243.0, "fill": 0.1294, "margin": 3.15, "lev": 10, "ts": "2026-12-31T03:32:34.978252+00:00"}
 {"type": "close", "id": "UNI/USDT-20261231000959", "symbol": "UNI/USDT", "action": "BUY", "fill": 4.986, "reason": "SÜRE DOLDU (4s)", "pnl": 0.3953, "ts": "2026-12-31T04:13:46.689784+00:00"}
+{"type": "open", "id": "BANANA/USDT-20261231043040", "symbol": "BANANA/USDT", "action": "SELL", "qty": 6.7, "fill": 4.122, "margin": 2.79, "lev": 10, "ts": "2026-12-31T04:30:50.315237+00:00"}
+{"type": "open", "id": "RED/USDT-20261231043040", "symbol": "RED/USDT", "action": "SELL", "qty": 207.0, "fill": 0.123, "margin": 2.79, "lev": 10, "ts": "2026-12-31T04:30:51.737184+00:00"}
+{"type": "close", "id": "RED/USDT-20261231043040", "symbol": "RED/USDT", "action": "SELL", "fill": 0.1209, "reason": "HEDEF", "pnl": 0.4095, "ts": "2026-12-31T04:32:05.394198+00:00"}
