@@ -1,15 +1,15 @@
 # Sinyal Doğruluk Raporu
-Oluşturulma: 2026-12-31 21:38  |  Değerlendirme süresi: 4 saat
-Takip edilen coinler: BTC, ETH, ZEC, SOL, XRP, HYPE, NEAR, BNB, STRK, ENA, SUI, PEPE, DOGE, ENJ, HOME, ADA, TAO, UNI, WLD, PUMP
-Toplam sinyal: 3696  |  Puanlanan: 3686  |  Bekleyen/açık: 8
+Oluşturulma: 2026-12-31 21:54  |  Değerlendirme süresi: 4 saat
+Takip edilen coinler: BTC, ETH, ZEC, SOL, XRP, HYPE, NEAR, BNB, STRK, ENA, SUI, PEPE, HOME, DOGE, ADA, ENJ, UNI, TAO, WLD, PUMP
+Toplam sinyal: 3696  |  Puanlanan: 3687  |  Bekleyen/açık: 7
 
-**Genel isabet: 1464/3686 (%40)**
+**Genel isabet: 1465/3687 (%40)**
 
 ## Sinyal türüne göre
 | Tür | Doğru | Yanlış | İsabet |
 |---|---|---|---|
 | BUY | 767 | 1097 | %41 |
-| SELL | 697 | 1125 | %38 |
+| SELL | 698 | 1125 | %38 |
 
 ## Ekip filtresi işe yaradı mı?
 Trader'ın AL/SAT önerileri hangi aşamada kaldı ve sonradan doğru mu çıktı:
@@ -17,10 +17,10 @@ Trader'ın AL/SAT önerileri hangi aşamada kaldı ve sonradan doğru mu çıkt�
 |---|---|---|---|
 | ONAYLANDI | 779 | 1213 | %39 |
 | risk reddetti | 313 | 464 | %40 |
-| kırmızı takım veto | 28 | 32 | %47 |
+| kırmızı takım veto | 29 | 32 | %48 |
 | yönetici iptal | 344 | 513 | %40 |
 
-Engellenen 1694 sinyalin 1009 tanesi gerçekten yanlış çıktı. Yani filtreler bu sinyallerin bu kadarında haklıydı.
+Engellenen 1695 sinyalin 1009 tanesi gerçekten yanlış çıktı. Yani filtreler bu sinyallerin bu kadarında haklıydı.
 
 ## Coin bazında
 | Coin | Doğru | Yanlış | İsabet |
@@ -45,7 +45,7 @@ Engellenen 1694 sinyalin 1009 tanesi gerçekten yanlış çıktı. Yani filtrele
 | EDEN/USDT | 15 | 20 | %43 |
 | ENA/USDT | 67 | 109 | %38 |
 | ENJ/USDT | 4 | 6 | %40 |
-| ETH/USDT | 88 | 102 | %46 |
+| ETH/USDT | 89 | 102 | %47 |
 | FET/USDT | 12 | 9 | %57 |
 | FRAX/USDT | 7 | 17 | %29 |
 | HOME/USDT | 82 | 128 | %39 |
@@ -83,7 +83,7 @@ Her sinyal, sanal 4600$ hesabın `size_pct` kadarı teminat olarak kullanılıp 
 |---|---|---|---|
 | ONAYLANDI | 1992 | 754 | -1505.23 |
 | risk reddetti | 777 | 300 | +377.11 |
-| kırmızı takım veto | 60 | 27 | -342.86 |
+| kırmızı takım veto | 61 | 28 | -227.84 |
 | yönetici iptal | 857 | 332 | -10716.24 |
 
 **Sadece onaylanan sinyaller uygulansaydı: 4600$ → 3094.77$ (-32.7%)**
@@ -5750,7 +5750,7 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 31.12 17:01 | ADA/USDT | BUY | 10x | 0.1311 | ONAYLANDI | YANLIŞ | -0.80% |
 | 31.12 17:21 | XRP/USDT | SELL | 10x | 0.7579 | ONAYLANDI | DOĞRU | +1.15% |
 | 31.12 17:25 | ADA/USDT | BUY | 10x | 0.13 | ONAYLANDI | YANLIŞ | -0.81% |
-| 31.12 17:50 | ETH/USDT | SELL | 10x | 1636.55 | kırmızı takım veto | BEKLİYOR | - |
+| 31.12 17:50 | ETH/USDT | SELL | 10x | 1636.55 | kırmızı takım veto | DOĞRU | -3.42% |
 | 31.12 17:50 | SOL/USDT | BUY | 10x | 61.8 | ONAYLANDI | YANLIŞ | -1.08% |
 | 31.12 17:50 | SUI/USDT | SELL | 10x | 0.5646 | ONAYLANDI | DOĞRU | +1.86% |
 | 31.12 17:50 | DOGE/USDT | SELL | 10x | 0.04757 | ONAYLANDI | DOĞRU | +1.26% |
