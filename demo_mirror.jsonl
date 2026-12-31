@@ -3146,3 +3146,5 @@
 {"type": "close", "id": "BANANA/USDT-20261231160751", "symbol": "BANANA/USDT", "action": "BUY", "fill": 4.156, "reason": "HEDEF", "pnl": 4.4835, "ts": "2026-12-31T16:32:10.269160+00:00"}
 {"type": "open", "id": "ZEC/USDT-20261231163210", "symbol": "ZEC/USDT", "action": "BUY", "qty": 0.297, "fill": 1015.07, "margin": 33.6, "lev": 9, "ts": "2026-12-31T16:32:20.905494+00:00"}
 {"type": "open", "id": "BANANA/USDT-20261231163210", "symbol": "BANANA/USDT", "action": "BUY", "qty": 44.8, "fill": 4.193, "margin": 18.83, "lev": 10, "ts": "2026-12-31T16:32:22.030825+00:00"}
+{"type": "close", "id": "BANANA/USDT-20261231163210", "symbol": "BANANA/USDT", "action": "BUY", "fill": 4.231, "reason": "STOP", "pnl": 1.5137, "ts": "2026-12-31T16:45:00.336803+00:00"}
+{"type": "open", "id": "BANANA/USDT-20261231164500", "symbol": "BANANA/USDT", "action": "BUY", "qty": 37.7, "fill": 4.233, "margin": 16.06, "lev": 10, "ts": "2026-12-31T16:45:10.510325+00:00"}
