@@ -1,21 +1,21 @@
 # Sinyal Doğruluk Raporu
-Oluşturulma: 2026-12-31 20:41  |  Değerlendirme süresi: 4 saat
+Oluşturulma: 2026-12-31 21:11  |  Değerlendirme süresi: 4 saat
 Takip edilen coinler: BTC, ETH, ZEC, SOL, XRP, HYPE, NEAR, BNB, STRK, ENA, SUI, PEPE, DOGE, ENJ, HOME, ADA, TAO, UNI, WLD, PUMP
-Toplam sinyal: 3690  |  Puanlanan: 3682  |  Bekleyen/açık: 6
+Toplam sinyal: 3692  |  Puanlanan: 3684  |  Bekleyen/açık: 6
 
-**Genel isabet: 1462/3682 (%40)**
+**Genel isabet: 1464/3684 (%40)**
 
 ## Sinyal türüne göre
 | Tür | Doğru | Yanlış | İsabet |
 |---|---|---|---|
 | BUY | 767 | 1097 | %41 |
-| SELL | 695 | 1123 | %38 |
+| SELL | 697 | 1123 | %38 |
 
 ## Ekip filtresi işe yaradı mı?
 Trader'ın AL/SAT önerileri hangi aşamada kaldı ve sonradan doğru mu çıktı:
 | Aşama | Doğru | Yanlış | İsabet |
 |---|---|---|---|
-| ONAYLANDI | 777 | 1211 | %39 |
+| ONAYLANDI | 779 | 1211 | %39 |
 | risk reddetti | 313 | 464 | %40 |
 | kırmızı takım veto | 28 | 32 | %47 |
 | yönetici iptal | 344 | 513 | %40 |
@@ -48,7 +48,7 @@ Engellenen 1694 sinyalin 1009 tanesi gerçekten yanlış çıktı. Yani filtrele
 | ETH/USDT | 88 | 102 | %46 |
 | FET/USDT | 12 | 9 | %57 |
 | FRAX/USDT | 7 | 17 | %29 |
-| HOME/USDT | 80 | 126 | %39 |
+| HOME/USDT | 82 | 126 | %39 |
 | HYPE/USDT | 50 | 119 | %30 |
 | ID/USDT | 4 | 6 | %40 |
 | INIT/USDT | 46 | 93 | %33 |
@@ -81,12 +81,12 @@ Engellenen 1694 sinyalin 1009 tanesi gerçekten yanlış çıktı. Yani filtrele
 Her sinyal, sanal 4600$ hesabın `size_pct` kadarı teminat olarak kullanılıp önerilen kaldıraçla açılmış gibi hesaplanır. Komisyon dahil, fonlama ücreti hariç. Fiyatlar spot piyasadan alınır.
 | Aşama | İşlem | Kârlı | Toplam K/Z ($) |
 |---|---|---|---|
-| ONAYLANDI | 1988 | 752 | -1785.50 |
+| ONAYLANDI | 1990 | 754 | -1267.70 |
 | risk reddetti | 777 | 300 | +377.11 |
 | kırmızı takım veto | 60 | 27 | -342.86 |
 | yönetici iptal | 857 | 332 | -10716.24 |
 
-**Sadece onaylanan sinyaller uygulansaydı: 4600$ → 2814.50$ (-38.8%)**
+**Sadece onaylanan sinyaller uygulansaydı: 4600$ → 3332.30$ (-27.6%)**
 En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 10x → -319.43$
 
 ## Canlı işlem günlüğü (Binance'ten saatine bakarak kontrol et)
@@ -2084,7 +2084,9 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 31.12 19:45 | BANANA/USDT | LONG (AL) | 10x | 4.254 | 4.16892 | 4.42416 | 31.12 20:01 | 4.16892 | STOP | -21.0% |
 | 31.12 20:02 | BANANA/USDT | LONG (AL) | 10x | 4.18 | 4.0964 | 4.3472 | 31.12 20:24 | 4.0964 | STOP | -21.0% |
 | 31.12 20:19 | HOME/USDT | SHORT (SAT) | 9x | 0.01 | 0.0102 | 0.0096 | 31.12 20:25 | 0.0102 | STOP | -18.9% |
-| 31.12 20:27 | HOME/USDT | SHORT (SAT) | 9x | 0.01026 | 0.0104652 | 0.0098496 | açık | - | - | - |
+| 31.12 20:27 | HOME/USDT | SHORT (SAT) | 9x | 0.01026 | 0.0104652 | 0.0098496 | 31.12 20:44 | 0.0098496 | HEDEF | +35.1% |
+| 31.12 21:00 | HOME/USDT | SHORT (SAT) | 9x | 0.01016 | 0.0103632 | 0.0097536 | 31.12 21:05 | 0.0097536 | HEDEF | +35.1% |
+| 31.12 21:06 | HOME/USDT | SHORT (SAT) | 10x | 0.00986 | 0.0100572 | 0.0094656 | açık | - | - | - |
 
 ## Tüm sinyaller
 | Zaman | Coin | Sinyal | Kaldıraç | Fiyat | Aşama | Sonuç | Süre sonu hareket |
@@ -5778,6 +5780,8 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 31.12 19:45 | BANANA/USDT | BUY | 10x | 4.254 | ONAYLANDI | YANLIŞ | -2.00% |
 | 31.12 20:02 | BANANA/USDT | BUY | 10x | 4.18 | ONAYLANDI | YANLIŞ | -2.00% |
 | 31.12 20:19 | HOME/USDT | SELL | 9x | 0.01 | ONAYLANDI | YANLIŞ | -2.00% |
-| 31.12 20:27 | HOME/USDT | SELL | 9x | 0.01026 | ONAYLANDI | AÇIK | - |
+| 31.12 20:27 | HOME/USDT | SELL | 9x | 0.01026 | ONAYLANDI | DOĞRU | +4.00% |
+| 31.12 21:00 | HOME/USDT | SELL | 9x | 0.01016 | ONAYLANDI | DOĞRU | +4.00% |
+| 31.12 21:06 | HOME/USDT | SELL | 10x | 0.00986 | ONAYLANDI | AÇIK | - |
 
 _Not: Bir günlük sonuç istatistiksel olarak çok küçük bir örnektir; şansla da yüksek/düşük çıkabilir._
