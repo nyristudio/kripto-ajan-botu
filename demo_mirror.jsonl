@@ -3009,3 +3009,5 @@
 {"type": "open", "id": "HOME/USDT-20261231091107", "symbol": "HOME/USDT", "action": "SELL", "qty": 25712.0, "fill": 0.010883, "margin": 31.03, "lev": 9, "ts": "2026-12-31T09:11:17.383428+00:00"}
 {"type": "close", "id": "BNB/USDT-20261231064131", "symbol": "BNB/USDT", "action": "BUY", "fill": 474.17, "reason": "STOP", "pnl": -0.4379, "ts": "2026-12-31T09:23:43.133716+00:00"}
 {"type": "close", "id": "BTC/USDT-20261231073421", "symbol": "BTC/USDT", "action": "BUY", "fill": 50853.2, "reason": "STOP", "pnl": -1.1122, "ts": "2026-12-31T09:23:44.903782+00:00"}
+{"type": "close", "id": "DOGE/USDT-20261231084742", "symbol": "DOGE/USDT", "action": "BUY", "fill": 0.04795, "reason": "STOP", "pnl": -0.4079, "ts": "2026-12-31T09:27:26.345169+00:00"}
+{"type": "open", "id": "BANANA/USDT-20261231092727", "symbol": "BANANA/USDT", "action": "BUY", "qty": 70.6, "fill": 3.74273938, "margin": 26.54, "lev": 10, "ts": "2026-12-31T09:27:35.809237+00:00"}
