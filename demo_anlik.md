@@ -1,12 +1,12 @@
-# Kripto demo hesabı — 31.12.2026 13:03
+# Kripto demo hesabı — 31.12.2026 13:05
 
-## 💰 200$ → -95.98$ (-295.98$, %-148.0)
+## 💰 200$ → -97.32$ (-297.32$, %-148.7)
 
-- **Bugün: +7.85$**
-- Kapanan işlemler (1467 adet; Binance'e göre 685 kârlı, 1188 zararlı kapanış): **-301.65$** (komisyon dahil)
-- Açık pozisyonlar (8 adet, şu an kapatılsa): **+5.67$**
-- Kasa: -101.65$ · pozisyonlarda: 103.26$ · boş: 0.00$
-- Binance demo hesabındaki gerçek bakiye: 4,541.15 USDT · açık pozisyon 7
+- **Bugün: +6.51$**
+- Kapanan işlemler (1467 adet; Binance'e göre 685 kârlı, 1188 zararlı kapanış): **-301.71$** (komisyon dahil)
+- Açık pozisyonlar (9 adet, şu an kapatılsa): **+4.39$**
+- Kasa: -101.71$ · pozisyonlarda: 116.51$ · boş: 0.00$
+- Binance demo hesabındaki gerçek bakiye: 4,541.08 USDT · açık pozisyon 8
 
 _Rakamlar Binance demo hesabının kendi kayıtlarından (gerçekleşen kâr/zarar, komisyon, fonlama) alınır._
 _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a göre küçültülür (×0.0435). İşlemler Binance demo hesabında gerçek emirle açılıp kapanır._
@@ -15,13 +15,14 @@ _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a gö
 | Coin | Yön | Yatırılan | İşlem büyüklüğü | Giriş | K/Z |
 |---|---|---|---|---|---|
 | UNI | LONG 10x | 2.64$ | 25$ | 4.2313 | +0.00$ |
-| ZEC | LONG 10x | 2.87$ | 28$ | 1037.93 | +0.26$ |
-| ENA | LONG 10x | 21.03$ | 210$ | 0.1262 | +0.90$ |
-| TAO | SHORT 16x | 9.32$ | 148$ | 153.556 | -1.52$ |
-| STRK | LONG 9x | 25.16$ | 227$ | 0.0774 | +4.10$ |
-| NEAR | LONG 10x | 15.40$ | 153$ | 2.641 | +0.05$ |
-| ENJ | LONG 9x | 15.40$ | 138$ | 0.02203 | +0.40$ |
-| HOME | SHORT 10x | 11.44$ | 115$ | 0.011232 | +1.47$ |
+| ZEC | LONG 10x | 2.87$ | 28$ | 1037.93 | +0.24$ |
+| ENA | LONG 10x | 21.03$ | 210$ | 0.1262 | +0.39$ |
+| TAO | SHORT 16x | 9.32$ | 148$ | 153.556 | -1.45$ |
+| STRK | LONG 9x | 25.16$ | 227$ | 0.0774 | +3.32$ |
+| NEAR | LONG 10x | 15.40$ | 153$ | 2.641 | -0.04$ |
+| ENJ | LONG 9x | 15.40$ | 138$ | 0.02203 | -1.18$ |
+| HOME | SHORT 10x | 11.44$ | 115$ | 0.011232 | +2.18$ |
+| BANANA | SHORT 10x | 13.25$ | 133$ | 3.952 | +0.94$ |
 
 ## Son kapananlar
 | Saat | Coin | Yön | Sebep | K/Z |
