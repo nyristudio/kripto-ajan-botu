@@ -3201,3 +3201,11 @@
 {"type": "close", "id": "ENJ/USDT-20261231213924", "symbol": "ENJ/USDT", "action": "SELL", "fill": 0.01941, "reason": "STOP", "pnl": -1.2433, "ts": "2026-12-31T22:09:27.763167+00:00"}
 {"type": "open", "id": "SOL/USDT-20261231220927", "symbol": "SOL/USDT", "action": "SELL", "qty": 5.32, "fill": 60.05, "margin": 31.99, "lev": 10, "ts": "2026-12-31T22:09:43.309210+00:00"}
 {"type": "open", "id": "ENJ/USDT-20261231220927", "symbol": "ENJ/USDT", "action": "SELL", "qty": 9904.0, "fill": 0.01928, "margin": 21.37, "lev": 9, "ts": "2026-12-31T22:09:44.436301+00:00"}
+{"type": "close", "id": "NEAR/USDT-20261231182745", "symbol": "NEAR/USDT", "action": "SELL", "fill": 2.538, "reason": "SÜRE DOLDU (4s)", "pnl": -0.4826, "ts": "2026-12-31T22:34:13.328315+00:00"}
+{"type": "close", "id": "BTC/USDT-20261231194346", "symbol": "BTC/USDT", "action": "SELL", "fill": 49573.0, "reason": "STOP", "pnl": -0.5466, "ts": "2026-12-31T22:34:14.842107+00:00"}
+{"type": "close", "id": "ADA/USDT-20261231200930", "symbol": "ADA/USDT", "action": "SELL", "fill": 0.1248, "reason": "STOP", "pnl": -0.9035, "ts": "2026-12-31T22:34:16.335141+00:00"}
+{"type": "close", "id": "SOL/USDT-20261231220927", "symbol": "SOL/USDT", "action": "SELL", "fill": 60.37, "reason": "STOP", "pnl": -1.9906, "ts": "2026-12-31T22:34:18.107713+00:00"}
+{"type": "open", "id": "BTC/USDT-20261231223418", "symbol": "BTC/USDT", "action": "SELL", "qty": 0.002, "fill": 49557.7, "margin": 10.24, "lev": 10, "ts": "2026-12-31T22:34:30.168355+00:00"}
+{"type": "open", "id": "ETH/USDT-20261231223418", "symbol": "ETH/USDT", "action": "SELL", "qty": 0.155, "fill": 1605.16, "margin": 24.94, "lev": 10, "ts": "2026-12-31T22:34:31.181639+00:00"}
+{"type": "open", "id": "SOL/USDT-20261231223418", "symbol": "SOL/USDT", "action": "SELL", "qty": 4.25, "fill": 60.280212, "margin": 25.7, "lev": 10, "ts": "2026-12-31T22:34:32.321621+00:00"}
+{"type": "open", "id": "HOME/USDT-20261231223418", "symbol": "HOME/USDT", "action": "BUY", "qty": 24248.0, "fill": 0.010415, "margin": 27.97, "lev": 9, "ts": "2026-12-31T22:34:33.318457+00:00"}
