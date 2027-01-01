@@ -3348,3 +3348,4 @@
 {"type": "close", "id": "ADA/USDT-20270101092423", "symbol": "ADA/USDT", "action": "BUY", "fill": 0.1262, "reason": "HEDEF", "pnl": 0.6395, "ts": "2027-01-01T09:50:50.609975+00:00"}
 {"type": "open", "id": "ZEC/USDT-20270101095052", "symbol": "ZEC/USDT", "action": "BUY", "qty": 0.198, "fill": 1026.93, "margin": 20.38, "lev": 10, "ts": "2027-01-01T09:51:00.439883+00:00"}
 {"type": "open", "id": "DOGE/USDT-20270101095052", "symbol": "DOGE/USDT", "action": "BUY", "qty": 4374.0, "fill": 0.04657, "margin": 20.38, "lev": 10, "ts": "2027-01-01T09:51:01.664316+00:00"}
+{"type": "close", "id": "HOME/USDT-20270101080903", "symbol": "HOME/USDT", "action": "SELL", "fill": 0.009393, "reason": "HEDEF", "pnl": 1.4607, "ts": "2027-01-01T09:55:42.225307+00:00"}
