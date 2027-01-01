@@ -1,12 +1,12 @@
-# Kripto demo hesabı — 01.01.2027 21:53
+# Kripto demo hesabı — 01.01.2027 21:56
 
-## 💰 200$ → -77.89$ (-277.89$, %-138.9)
+## 💰 200$ → -77.44$ (-277.44$, %-138.7)
 
-- **Bugün: +10.60$**
-- Kapanan işlemler (1659 adet; Binance'e göre 802 kârlı, 1323 zararlı kapanış): **-277.88$** (komisyon dahil)
-- Açık pozisyonlar (6 adet, şu an kapatılsa): **-0.00$**
-- Kasa: -77.88$ · pozisyonlarda: 91.03$ · boş: 0.00$
-- Binance demo hesabındaki gerçek bakiye: 4,564.77 USDT · açık pozisyon 5
+- **Bugün: +11.04$**
+- Kapanan işlemler (1660 adet; Binance'e göre 802 kârlı, 1324 zararlı kapanış): **-280.19$** (komisyon dahil)
+- Açık pozisyonlar (6 adet, şu an kapatılsa): **+2.76$**
+- Kasa: -80.19$ · pozisyonlarda: 88.46$ · boş: 0.00$
+- Binance demo hesabındaki gerçek bakiye: 4,562.46 USDT · açık pozisyon 5
 
 _Rakamlar Binance demo hesabının kendi kayıtlarından (gerçekleşen kâr/zarar, komisyon, fonlama) alınır._
 _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a göre küçültülür (×0.0435). İşlemler Binance demo hesabında gerçek emirle açılıp kapanır._
@@ -15,15 +15,16 @@ _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a gö
 | Coin | Yön | Yatırılan | İşlem büyüklüğü | Giriş | K/Z |
 |---|---|---|---|---|---|
 | UNI | LONG 10x | 2.64$ | 25$ | 4.2313 | +0.00$ |
-| BTC | SHORT 20x | 35.92$ | 713$ | 49146.1 | +1.03$ |
-| STRK | SHORT 10x | 14.71$ | 147$ | 0.079 | +1.84$ |
-| TRX | SHORT 20x | 5.68$ | 114$ | 0.2867 | +0.07$ |
-| BANANA | SHORT 10x | 17.49$ | 173$ | 4.984 | -2.51$ |
-| WLD | SHORT 19x | 14.59$ | 276$ | 0.2285 | -0.43$ |
+| BTC | SHORT 20x | 35.92$ | 713$ | 49146.1 | +1.58$ |
+| STRK | SHORT 10x | 14.71$ | 147$ | 0.079 | +1.75$ |
+| TRX | SHORT 20x | 5.68$ | 114$ | 0.2867 | +0.04$ |
+| WLD | SHORT 19x | 14.59$ | 276$ | 0.2285 | -0.31$ |
+| BANANA | SHORT 9x | 14.92$ | 133$ | 5.027 | -0.31$ |
 
 ## Son kapananlar
 | Saat | Coin | Yön | Sebep | K/Z |
 |---|---|---|---|---|
+| 01.01 21:55 | BANANA | SHORT | STOP | -2.33$ |
 | 01.01 21:51 | HOME | SHORT | STOP | -5.03$ |
 | 01.01 21:20 | TAO | SHORT | SÜRE DOLDU (4s) | -0.18$ |
 | 01.01 20:16 | BANANA | SHORT | STOP | -2.98$ |
@@ -38,6 +39,5 @@ _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a gö
 | 01.01 16:30 | STRK | LONG | STOP | -3.35$ |
 | 01.01 16:27 | HOME | SHORT | STOP | -3.93$ |
 | 01.01 16:27 | BANANA | SHORT | HEDEF | +7.91$ |
-| 01.01 16:25 | BNB | SHORT | STOP | -0.55$ |
 
 Demo'da açılamayanlar (son 5): UNI (işlem çok küçük (en az 5$ işlem büyüklüğü gerekiyor)); ETH (işlem çok küçük (en az 20$ işlem büyüklüğü gerekiyor)); ETH (işlem çok küçük (en az 20$ işlem büyüklüğü gerekiyor)); BTC (işlem çok küçük (en az 50$ işlem büyüklüğü gerekiyor)); PUMP (bu coin demo vadelide yok)
