@@ -3326,3 +3326,13 @@
 {"type": "open", "id": "DOGE/USDT-20270101085956", "symbol": "DOGE/USDT", "action": "BUY", "qty": 1332.0, "fill": 0.04632, "margin": 6.17, "lev": 10, "ts": "2027-01-01T09:00:09.195603+00:00"}
 {"type": "close", "id": "TAO/USDT-20270101071244", "symbol": "TAO/USDT", "action": "SELL", "fill": 155.18, "reason": "STOP", "pnl": -0.3743, "ts": "2027-01-01T09:03:50.383863+00:00"}
 {"type": "open", "id": "HYPE/USDT-20270101090357", "symbol": "HYPE/USDT", "action": "BUY", "qty": 0.68, "fill": 70.507, "margin": 4.86, "lev": 10, "ts": "2027-01-01T09:04:02.913185+00:00"}
+{"type": "close", "id": "XRP/USDT-20270101060231", "symbol": "XRP/USDT", "action": "BUY", "fill": 0.7443, "reason": "HEDEF", "pnl": 1.526, "ts": "2027-01-01T09:24:11.225982+00:00"}
+{"type": "close", "id": "ZEC/USDT-20270101065925", "symbol": "ZEC/USDT", "action": "SELL", "fill": 1027.56, "reason": "STOP", "pnl": -2.0945, "ts": "2027-01-01T09:24:13.940108+00:00"}
+{"type": "close", "id": "ADA/USDT-20270101071244", "symbol": "ADA/USDT", "action": "BUY", "fill": 0.1251, "reason": "STOP", "pnl": -0.2482, "ts": "2027-01-01T09:24:15.813585+00:00"}
+{"type": "close", "id": "ENA/USDT-20270101083202", "symbol": "ENA/USDT", "action": "SELL", "fill": 0.1242, "reason": "STOP", "pnl": -0.1654, "ts": "2027-01-01T09:24:21.115967+00:00"}
+{"type": "open", "id": "BTC/USDT-20270101092423", "symbol": "BTC/USDT", "action": "SELL", "qty": 0.0021, "fill": 49442.795238, "margin": 10.53, "lev": 10, "ts": "2027-01-01T09:24:33.672336+00:00"}
+{"type": "open", "id": "ETH/USDT-20270101092423", "symbol": "ETH/USDT", "action": "BUY", "qty": 0.056, "fill": 1603.83, "margin": 9.03, "lev": 10, "ts": "2027-01-01T09:24:35.001224+00:00"}
+{"type": "open", "id": "ENA/USDT-20270101092423", "symbol": "ENA/USDT", "action": "SELL", "qty": 846.0, "fill": 0.1241, "margin": 10.53, "lev": 10, "ts": "2027-01-01T09:24:36.131095+00:00"}
+{"type": "open", "id": "BANANA/USDT-20270101092423", "symbol": "BANANA/USDT", "action": "BUY", "qty": 19.9, "fill": 5.264, "margin": 10.53, "lev": 10, "ts": "2027-01-01T09:24:37.469772+00:00"}
+{"type": "open", "id": "ADA/USDT-20270101092423", "symbol": "ADA/USDT", "action": "BUY", "qty": 721.0, "fill": 0.1252, "margin": 9.03, "lev": 10, "ts": "2027-01-01T09:24:38.632849+00:00"}
+{"type": "open", "id": "TAO/USDT-20270101092423", "symbol": "TAO/USDT", "action": "SELL", "qty": 0.677, "fill": 155.12, "margin": 10.53, "lev": 10, "ts": "2027-01-01T09:24:39.815988+00:00"}
