@@ -1,21 +1,21 @@
 # Sinyal Doğruluk Raporu
-Oluşturulma: 2027-01-01 10:30  |  Değerlendirme süresi: 4 saat
+Oluşturulma: 2027-01-01 10:56  |  Değerlendirme süresi: 4 saat
 Takip edilen coinler: BTC, ETH, ZEC, SOL, XRP, HYPE, NEAR, BNB, STRK, HOME, ENA, WLD, ADA, SUI, PEPE, DOGE, PUMP, BANANA, TAO, UNI
-Toplam sinyal: 3813  |  Puanlanan: 3776  |  Bekleyen/açık: 35
+Toplam sinyal: 3816  |  Puanlanan: 3778  |  Bekleyen/açık: 36
 
-**Genel isabet: 1492/3776 (%40)**
+**Genel isabet: 1492/3778 (%39)**
 
 ## Sinyal türüne göre
 | Tür | Doğru | Yanlış | İsabet |
 |---|---|---|---|
-| BUY | 775 | 1121 | %41 |
-| SELL | 717 | 1163 | %38 |
+| BUY | 775 | 1122 | %41 |
+| SELL | 717 | 1164 | %38 |
 
 ## Ekip filtresi işe yaradı mı?
 Trader'ın AL/SAT önerileri hangi aşamada kaldı ve sonradan doğru mu çıktı:
 | Aşama | Doğru | Yanlış | İsabet |
 |---|---|---|---|
-| ONAYLANDI | 802 | 1258 | %39 |
+| ONAYLANDI | 802 | 1260 | %39 |
 | risk reddetti | 317 | 480 | %40 |
 | kırmızı takım veto | 29 | 33 | %47 |
 | yönetici iptal | 344 | 513 | %40 |
@@ -35,7 +35,7 @@ Engellenen 1716 sinyalin 1026 tanesi gerçekten yanlış çıktı. Yani filtrele
 | BIGTIME/USDT | 5 | 9 | %36 |
 | BMT/USDT | 1 | 4 | %20 |
 | BNB/USDT | 58 | 101 | %36 |
-| BTC/USDT | 78 | 107 | %42 |
+| BTC/USDT | 78 | 108 | %42 |
 | CATI/USDT | 12 | 16 | %43 |
 | CETUS/USDT | 0 | 2 | %0 |
 | DIA/USDT | 9 | 19 | %32 |
@@ -72,7 +72,7 @@ Engellenen 1716 sinyalin 1026 tanesi gerçekten yanlış çıktı. Yani filtrele
 | SUPER/USDT | 1 | 0 | %100 |
 | TAO/USDT | 25 | 38 | %40 |
 | TRX/USDT | 40 | 83 | %33 |
-| UNI/USDT | 81 | 98 | %45 |
+| UNI/USDT | 81 | 99 | %45 |
 | WLD/USDT | 49 | 50 | %49 |
 | XRP/USDT | 79 | 91 | %46 |
 | ZEC/USDT | 70 | 93 | %43 |
@@ -81,12 +81,12 @@ Engellenen 1716 sinyalin 1026 tanesi gerçekten yanlış çıktı. Yani filtrele
 Her sinyal, sanal 4600$ hesabın `size_pct` kadarı teminat olarak kullanılıp önerilen kaldıraçla açılmış gibi hesaplanır. Komisyon dahil, fonlama ücreti hariç. Fiyatlar spot piyasadan alınır.
 | Aşama | İşlem | Kârlı | Toplam K/Z ($) |
 |---|---|---|---|
-| ONAYLANDI | 2060 | 777 | -1963.88 |
+| ONAYLANDI | 2062 | 777 | -1979.52 |
 | risk reddetti | 797 | 304 | -1433.98 |
 | kırmızı takım veto | 62 | 28 | -306.10 |
 | yönetici iptal | 857 | 332 | -10716.24 |
 
-**Sadece onaylanan sinyaller uygulansaydı: 4600$ → 2636.12$ (-42.7%)**
+**Sadece onaylanan sinyaller uygulansaydı: 4600$ → 2620.48$ (-43.0%)**
 En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 10x → -319.43$
 
 ## Canlı işlem günlüğü (Binance'ten saatine bakarak kontrol et)
@@ -2136,7 +2136,7 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 01.01 06:24 | HOME/USDT | LONG (AL) | 9x | 0.01051 | 0.0102998 | 0.0109304 | 01.01 06:27 | 0.0102998 | STOP | -18.9% |
 | 01.01 06:24 | WLD/USDT | LONG (AL) | 10x | 0.2299 | 0.2278 | 0.2341 | 01.01 09:34 | 0.2341 | HEDEF | +17.3% |
 | 01.01 06:24 | BANANA/USDT | LONG (AL) | 10x | 5.19 | 5.0862 | 5.3976 | 01.01 06:27 | 5.3976 | HEDEF | +39.0% |
-| 01.01 06:44 | BTC/USDT | SHORT (SAT) | 10x | 49280.5 | 49475.5 | 48890.5 | açık | - | - | - |
+| 01.01 06:44 | BTC/USDT | SHORT (SAT) | 10x | 49280.5 | 49475.5 | 48890.5 | 01.01 10:45 | 49355 | SÜRE DOLDU (4s) | -2.5% |
 | 01.01 06:44 | HOME/USDT | LONG (AL) | 9x | 0.01051 | 0.0102998 | 0.0109304 | 01.01 06:56 | 0.0102998 | STOP | -18.9% |
 | 01.01 06:44 | BANANA/USDT | LONG (AL) | 9x | 5.397 | 5.28906 | 5.61288 | 01.01 06:51 | 5.28906 | STOP | -18.9% |
 | 01.01 06:52 | TAO/USDT | SHORT (SAT) | 10x | 155.5 | 156.743 | 153.014 | 01.01 07:41 | 153.014 | HEDEF | +15.0% |
@@ -2162,8 +2162,11 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 01.01 10:12 | ADA/USDT | LONG (AL) | 10x | 0.1257 | 0.1251 | 0.1269 | açık | - | - | - |
 | 01.01 10:12 | DOGE/USDT | LONG (AL) | 10x | 0.04651 | 0.04636 | 0.04681 | açık | - | - | - |
 | 01.01 10:12 | TAO/USDT | SHORT (SAT) | 10x | 154.7 | 155.782 | 152.536 | açık | - | - | - |
-| 01.01 10:12 | UNI/USDT | LONG (AL) | 10x | 4.825 | 4.7986 | 4.8778 | açık | - | - | - |
+| 01.01 10:12 | UNI/USDT | LONG (AL) | 10x | 4.825 | 4.7986 | 4.8778 | 01.01 10:37 | 4.7986 | STOP | -6.5% |
 | 01.01 10:19 | ETH/USDT | LONG (AL) | 10x | 1598.75 | 1593.72 | 1608.81 | açık | - | - | - |
+| 01.01 10:43 | NEAR/USDT | LONG (AL) | 10x | 2.559 | 2.5287 | 2.6196 | açık | - | - | - |
+| 01.01 10:43 | WLD/USDT | LONG (AL) | 10x | 0.2379 | 0.23475 | 0.2442 | açık | - | - | - |
+| 01.01 10:49 | STRK/USDT | LONG (AL) | 9x | 0.07882 | 0.0772436 | 0.0819728 | açık | - | - | - |
 
 ## Tüm sinyaller
 | Zaman | Coin | Sinyal | Kaldıraç | Fiyat | Aşama | Sonuç | Süre sonu hareket |
@@ -5930,7 +5933,7 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 01.01 06:24 | HOME/USDT | BUY | 9x | 0.01051 | ONAYLANDI | YANLIŞ | -2.00% |
 | 01.01 06:24 | WLD/USDT | BUY | 10x | 0.2299 | ONAYLANDI | DOĞRU | +1.83% |
 | 01.01 06:24 | BANANA/USDT | BUY | 10x | 5.19 | ONAYLANDI | DOĞRU | +4.00% |
-| 01.01 06:44 | BTC/USDT | SELL | 10x | 49280.5 | ONAYLANDI | AÇIK | - |
+| 01.01 06:44 | BTC/USDT | SELL | 10x | 49280.5 | ONAYLANDI | YANLIŞ | -0.15% |
 | 01.01 06:44 | HOME/USDT | BUY | 9x | 0.01051 | ONAYLANDI | YANLIŞ | -2.00% |
 | 01.01 06:44 | BANANA/USDT | BUY | 9x | 5.397 | ONAYLANDI | YANLIŞ | -2.00% |
 | 01.01 06:52 | TAO/USDT | SELL | 10x | 155.5 | ONAYLANDI | DOĞRU | +1.60% |
@@ -5979,7 +5982,10 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 01.01 10:12 | ADA/USDT | BUY | 10x | 0.1257 | ONAYLANDI | AÇIK | - |
 | 01.01 10:12 | DOGE/USDT | BUY | 10x | 0.04651 | ONAYLANDI | AÇIK | - |
 | 01.01 10:12 | TAO/USDT | SELL | 10x | 154.7 | ONAYLANDI | AÇIK | - |
-| 01.01 10:12 | UNI/USDT | BUY | 10x | 4.825 | ONAYLANDI | AÇIK | - |
+| 01.01 10:12 | UNI/USDT | BUY | 10x | 4.825 | ONAYLANDI | YANLIŞ | -0.55% |
 | 01.01 10:19 | ETH/USDT | BUY | 10x | 1598.75 | ONAYLANDI | AÇIK | - |
+| 01.01 10:43 | NEAR/USDT | BUY | 10x | 2.559 | ONAYLANDI | AÇIK | - |
+| 01.01 10:43 | WLD/USDT | BUY | 10x | 0.2379 | ONAYLANDI | AÇIK | - |
+| 01.01 10:49 | STRK/USDT | BUY | 9x | 0.07882 | ONAYLANDI | AÇIK | - |
 
 _Not: Bir günlük sonuç istatistiksel olarak çok küçük bir örnektir; şansla da yüksek/düşük çıkabilir._
