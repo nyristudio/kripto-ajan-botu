@@ -3427,3 +3427,6 @@
 {"type": "close", "id": "BTC/USDT-20270101205239", "symbol": "BTC/USDT", "action": "SELL", "fill": 48298.672093, "reason": "HEDEF", "pnl": 2.3734, "ts": "2027-01-01T21:23:13.531500+00:00"}
 {"type": "open", "id": "HOME/USDT-20270101212313", "symbol": "HOME/USDT", "action": "SELL", "qty": 30377.0, "fill": 0.0091391, "margin": 30.85, "lev": 9, "ts": "2027-01-01T21:23:29.654088+00:00"}
 {"type": "open", "id": "BICO/USDT-20270101212313", "symbol": "BICO/USDT", "action": "SELL", "qty": 21378.0, "fill": 0.00903, "margin": 21.57, "lev": 9, "ts": "2027-01-01T21:23:30.925908+00:00"}
+{"type": "close", "id": "STRK/USDT-20270101203121", "symbol": "STRK/USDT", "action": "SELL", "fill": 0.076, "reason": "HEDEF", "pnl": 9.7581, "ts": "2027-01-01T22:05:05.322657+00:00"}
+{"type": "open", "id": "STRK/USDT-20270101220506", "symbol": "STRK/USDT", "action": "SELL", "qty": 4406.4, "fill": 0.0759, "margin": 33.47, "lev": 10, "ts": "2027-01-01T22:05:21.591477+00:00"}
+{"type": "open", "id": "SUI/USDT-20270101220506", "symbol": "SUI/USDT", "action": "SELL", "qty": 39.2, "fill": 0.5452401, "margin": 2.14, "lev": 10, "ts": "2027-01-01T22:05:22.861601+00:00"}
