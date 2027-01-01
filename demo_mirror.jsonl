@@ -3349,3 +3349,9 @@
 {"type": "open", "id": "ZEC/USDT-20270101095052", "symbol": "ZEC/USDT", "action": "BUY", "qty": 0.198, "fill": 1026.93, "margin": 20.38, "lev": 10, "ts": "2027-01-01T09:51:00.439883+00:00"}
 {"type": "open", "id": "DOGE/USDT-20270101095052", "symbol": "DOGE/USDT", "action": "BUY", "qty": 4374.0, "fill": 0.04657, "margin": 20.38, "lev": 10, "ts": "2027-01-01T09:51:01.664316+00:00"}
 {"type": "close", "id": "HOME/USDT-20270101080903", "symbol": "HOME/USDT", "action": "SELL", "fill": 0.009393, "reason": "HEDEF", "pnl": 1.4607, "ts": "2027-01-01T09:55:42.225307+00:00"}
+{"type": "close", "id": "HYPE/USDT-20270101090357", "symbol": "HYPE/USDT", "action": "BUY", "fill": 71.049, "reason": "HEDEF", "pnl": 0.3204, "ts": "2027-01-01T10:13:04.315911+00:00"}
+{"type": "close", "id": "TAO/USDT-20270101092423", "symbol": "TAO/USDT", "action": "SELL", "fill": 154.99, "reason": "STOP", "pnl": -0.017, "ts": "2027-01-01T10:13:06.677731+00:00"}
+{"type": "close", "id": "DOGE/USDT-20270101095052", "symbol": "DOGE/USDT", "action": "BUY", "fill": 0.04654, "reason": "STOP", "pnl": -0.3145, "ts": "2027-01-01T10:13:10.109888+00:00"}
+{"type": "open", "id": "HYPE/USDT-20270101101310", "symbol": "HYPE/USDT", "action": "BUY", "qty": 1.9, "fill": 71.142, "margin": 13.58, "lev": 10, "ts": "2027-01-01T10:13:20.694141+00:00"}
+{"type": "open", "id": "HOME/USDT-20270101101310", "symbol": "HOME/USDT", "action": "SELL", "qty": 12882.0, "fill": 0.009494, "margin": 13.58, "lev": 9, "ts": "2027-01-01T10:13:21.950649+00:00"}
+{"type": "open", "id": "DOGE/USDT-20270101101310", "symbol": "DOGE/USDT", "action": "BUY", "qty": 2778.0, "fill": 0.04656, "margin": 12.94, "lev": 10, "ts": "2027-01-01T10:13:23.192231+00:00"}
