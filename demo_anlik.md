@@ -1,12 +1,12 @@
-# Kripto demo hesabı — 01.01.2027 14:30
+# Kripto demo hesabı — 01.01.2027 14:32
 
-## 💰 200$ → -88.05$ (-288.05$, %-144.0)
+## 💰 200$ → -87.85$ (-287.85$, %-143.9)
 
-- **Bugün: +0.43$**
-- Kapanan işlemler (1636 adet; Binance'e göre 795 kârlı, 1305 zararlı kapanış): **-292.76$** (komisyon dahil)
-- Açık pozisyonlar (10 adet, şu an kapatılsa): **+4.71$**
-- Kasa: -92.76$ · pozisyonlarda: 119.34$ · boş: 0.00$
-- Binance demo hesabındaki gerçek bakiye: 4,549.89 USDT · açık pozisyon 9
+- **Bugün: +0.63$**
+- Kapanan işlemler (1636 adet; Binance'e göre 795 kârlı, 1305 zararlı kapanış): **-292.78$** (komisyon dahil)
+- Açık pozisyonlar (11 adet, şu an kapatılsa): **+4.93$**
+- Kasa: -92.78$ · pozisyonlarda: 124.30$ · boş: 0.00$
+- Binance demo hesabındaki gerçek bakiye: 4,549.87 USDT · açık pozisyon 10
 
 _Rakamlar Binance demo hesabının kendi kayıtlarından (gerçekleşen kâr/zarar, komisyon, fonlama) alınır._
 _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a göre küçültülür (×0.0435). İşlemler Binance demo hesabında gerçek emirle açılıp kapanır._
@@ -15,15 +15,16 @@ _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a gö
 | Coin | Yön | Yatırılan | İşlem büyüklüğü | Giriş | K/Z |
 |---|---|---|---|---|---|
 | UNI | LONG 10x | 2.64$ | 25$ | 4.2313 | +0.00$ |
-| WLD | LONG 10x | 1.19$ | 12$ | 0.2343 | +2.13$ |
-| ZEC | LONG 10x | 20.38$ | 203$ | 1026.93 | -0.18$ |
-| HOME | SHORT 9x | 13.58$ | 122$ | 0.009494 | +2.33$ |
-| DOGE | LONG 10x | 12.94$ | 129$ | 0.04656 | +0.16$ |
-| SUI | LONG 10x | 6.55$ | 65$ | 0.5587 | +0.06$ |
-| TAO | SHORT 10x | 9.22$ | 92$ | 154.07 | +0.19$ |
-| BNB | SHORT 10x | 13.95$ | 139$ | 464.12 | +0.02$ |
-| STRK | LONG 10x | 16.28$ | 163$ | 0.0818 | +0.06$ |
-| BTC | LONG 10x | 22.61$ | 223$ | 49571.8 | -0.07$ |
+| WLD | LONG 10x | 1.19$ | 12$ | 0.2343 | +2.17$ |
+| ZEC | LONG 10x | 20.38$ | 203$ | 1026.93 | -0.73$ |
+| HOME | SHORT 9x | 13.58$ | 122$ | 0.009494 | +3.12$ |
+| DOGE | LONG 10x | 12.94$ | 129$ | 0.04656 | +0.06$ |
+| SUI | LONG 10x | 6.55$ | 65$ | 0.5587 | +0.12$ |
+| TAO | SHORT 10x | 9.22$ | 92$ | 154.07 | +0.26$ |
+| BNB | SHORT 10x | 13.95$ | 139$ | 464.12 | +0.13$ |
+| STRK | LONG 10x | 16.28$ | 163$ | 0.0818 | +0.60$ |
+| BTC | LONG 10x | 22.61$ | 223$ | 49571.8 | -0.09$ |
+| BANANA | SHORT 10x | 4.96$ | 49$ | 4.753 | -0.70$ |
 
 ## Son kapananlar
 | Saat | Coin | Yön | Sebep | K/Z |
