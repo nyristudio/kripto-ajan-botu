@@ -3341,3 +3341,10 @@
 {"type": "close", "id": "BNB/USDT-20270101061722", "symbol": "BNB/USDT", "action": "BUY", "fill": 464.63154, "reason": "HEDEF", "pnl": 0.2346, "ts": "2027-01-01T09:46:48.705754+00:00"}
 {"type": "close", "id": "NEAR/USDT-20270101074330", "symbol": "NEAR/USDT", "action": "BUY", "fill": 2.613, "reason": "HEDEF", "pnl": 0.4167, "ts": "2027-01-01T09:46:50.494623+00:00"}
 {"type": "open", "id": "NEAR/USDT-20270101094658", "symbol": "NEAR/USDT", "action": "BUY", "qty": 37.0, "fill": 2.616, "margin": 9.8, "lev": 10, "ts": "2027-01-01T09:47:03.609898+00:00"}
+{"type": "close", "id": "BANANA/USDT-20270101092423", "symbol": "BANANA/USDT", "action": "BUY", "fill": 5.147, "reason": "STOP", "pnl": -2.4319, "ts": "2027-01-01T09:49:28.813426+00:00"}
+{"type": "close", "id": "SOL/USDT-20270101085956", "symbol": "SOL/USDT", "action": "BUY", "fill": 60.72, "reason": "HEDEF", "pnl": 0.4137, "ts": "2027-01-01T09:50:43.704917+00:00"}
+{"type": "close", "id": "DOGE/USDT-20270101085956", "symbol": "DOGE/USDT", "action": "BUY", "fill": 0.04657, "reason": "HEDEF", "pnl": 0.2773, "ts": "2027-01-01T09:50:46.020907+00:00"}
+{"type": "close", "id": "ETH/USDT-20270101092423", "symbol": "ETH/USDT", "action": "BUY", "fill": 1614.32, "reason": "HEDEF", "pnl": 0.5064, "ts": "2027-01-01T09:50:48.866335+00:00"}
+{"type": "close", "id": "ADA/USDT-20270101092423", "symbol": "ADA/USDT", "action": "BUY", "fill": 0.1262, "reason": "HEDEF", "pnl": 0.6395, "ts": "2027-01-01T09:50:50.609975+00:00"}
+{"type": "open", "id": "ZEC/USDT-20270101095052", "symbol": "ZEC/USDT", "action": "BUY", "qty": 0.198, "fill": 1026.93, "margin": 20.38, "lev": 10, "ts": "2027-01-01T09:51:00.439883+00:00"}
+{"type": "open", "id": "DOGE/USDT-20270101095052", "symbol": "DOGE/USDT", "action": "BUY", "qty": 4374.0, "fill": 0.04657, "margin": 20.38, "lev": 10, "ts": "2027-01-01T09:51:01.664316+00:00"}
