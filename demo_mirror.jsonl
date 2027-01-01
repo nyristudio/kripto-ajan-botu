@@ -3398,3 +3398,5 @@
 {"type": "close", "id": "HOME/USDT-20270101140100", "symbol": "HOME/USDT", "action": "SELL", "fill": 0.009114, "reason": "STOP", "pnl": -3.8252, "ts": "2027-01-01T15:48:36.837138+00:00"}
 {"type": "open", "id": "BTC/USDT-20270101154837", "symbol": "BTC/USDT", "action": "SELL", "qty": 0.0153, "fill": 48983.5, "margin": 37.61, "lev": 20, "ts": "2027-01-01T15:48:53.521343+00:00"}
 {"type": "open", "id": "HOME/USDT-20270101154837", "symbol": "HOME/USDT", "action": "SELL", "qty": 41197.0, "fill": 0.009106, "margin": 37.61, "lev": 10, "ts": "2027-01-01T15:48:54.815238+00:00"}
+{"type": "close", "id": "BTC/USDT-20270101154837", "symbol": "BTC/USDT", "action": "SELL", "fill": 49147.1, "reason": "STOP", "pnl": -3.1786, "ts": "2027-01-01T16:19:38.159971+00:00"}
+{"type": "open", "id": "BTC/USDT-20270101161938", "symbol": "BTC/USDT", "action": "SELL", "qty": 0.0145, "fill": 49146.1, "margin": 35.92, "lev": 20, "ts": "2027-01-01T16:19:53.589862+00:00"}
