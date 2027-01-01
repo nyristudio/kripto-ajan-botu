@@ -3365,3 +3365,4 @@
 {"type": "open", "id": "STRK/USDT-20270101105827", "symbol": "STRK/USDT", "action": "BUY", "qty": 1994.5, "fill": 0.0818, "margin": 16.28, "lev": 10, "ts": "2027-01-01T10:58:39.450501+00:00"}
 {"type": "close", "id": "BTC/USDT-20270101092423", "symbol": "BTC/USDT", "action": "SELL", "fill": 49562.1, "reason": "STOP", "pnl": -0.3441, "ts": "2027-01-01T11:00:59.623314+00:00"}
 {"type": "close", "id": "NEAR/USDT-20270101094658", "symbol": "NEAR/USDT", "action": "BUY", "fill": 2.687, "reason": "HEDEF", "pnl": 2.5388, "ts": "2027-01-01T11:02:19.860582+00:00"}
+{"type": "open", "id": "BTC/USDT-20270101110741", "symbol": "BTC/USDT", "action": "BUY", "qty": 0.0045, "fill": 49571.8, "margin": 22.61, "lev": 10, "ts": "2027-01-01T11:07:51.711978+00:00"}
