@@ -3291,3 +3291,6 @@
 {"type": "close", "id": "BANANA/USDT-20270101061226", "symbol": "BANANA/USDT", "action": "BUY", "fill": 5.068, "reason": "STOP", "pnl": -1.4535, "ts": "2027-01-01T06:17:22.451791+00:00"}
 {"type": "open", "id": "BNB/USDT-20270101061722", "symbol": "BNB/USDT", "action": "BUY", "qty": 0.13, "fill": 462.41, "margin": 6.08, "lev": 10, "ts": "2027-01-01T06:17:30.996973+00:00"}
 {"type": "close", "id": "UNI/USDT-20270101035210", "symbol": "UNI/USDT", "action": "SELL", "fill": 4.839, "reason": "STOP", "pnl": -0.834, "ts": "2027-01-01T06:32:49.083410+00:00"}
+{"type": "close", "id": "WLD/USDT-20270101032409", "symbol": "WLD/USDT", "action": "BUY", "fill": 0.2323, "reason": "HEDEF", "pnl": 1.1216, "ts": "2027-01-01T06:35:15.793507+00:00"}
+{"type": "skip", "id": "ETH/USDT-20270101063517", "symbol": "ETH/USDT", "why": "işlem çok küçük (en az 20$ işlem büyüklüğü gerekiyor)", "ts": "2027-01-01T06:35:25.531778+00:00"}
+{"type": "open", "id": "STRK/USDT-20270101063517", "symbol": "STRK/USDT", "action": "BUY", "qty": 1538.2, "fill": 0.0795, "margin": 13.58, "lev": 9, "ts": "2027-01-01T06:35:26.557434+00:00"}
