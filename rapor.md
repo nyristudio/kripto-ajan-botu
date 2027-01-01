@@ -1,7 +1,7 @@
 # Sinyal Doğruluk Raporu
-Oluşturulma: 2027-01-01 15:51  |  Değerlendirme süresi: 4 saat
-Takip edilen coinler: BTC, ETH, SOL, ZEC, XRP, NEAR, HYPE, BNB, STRK, ENA, WLD, HOME, BANANA, PEPE, ADA, SUI, PUMP, DOGE, TAO, UNI
-Toplam sinyal: 3858  |  Puanlanan: 3840  |  Bekleyen/açık: 16
+Oluşturulma: 2027-01-01 16:07  |  Değerlendirme süresi: 4 saat
+Takip edilen coinler: BTC, ETH, ZEC, SOL, XRP, NEAR, HYPE, BNB, STRK, WLD, HOME, ENA, BANANA, PEPE, ADA, DOGE, SUI, PUMP, UNI, TAO
+Toplam sinyal: 3866  |  Puanlanan: 3840  |  Bekleyen/açık: 24
 
 **Genel isabet: 1519/3840 (%40)**
 
@@ -6063,5 +6063,13 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 01.01 15:41 | WLD/USDT | BUY | 10x | 0.2364 | yönetici iptal | BEKLİYOR | - |
 | 01.01 15:46 | HOME/USDT | SELL | 10x | 0.00928 | ONAYLANDI | AÇIK | - |
 | 01.01 15:47 | ADA/USDT | BUY | 10x | 0.1285 | yönetici iptal | BEKLİYOR | - |
+| 01.01 16:07 | ETH/USDT | BUY | 10x | 1618.7 | yönetici iptal | BEKLİYOR | - |
+| 01.01 16:07 | SOL/USDT | BUY | 10x | 60.92 | yönetici iptal | BEKLİYOR | - |
+| 01.01 16:07 | XRP/USDT | BUY | 10x | 0.7491 | yönetici iptal | BEKLİYOR | - |
+| 01.01 16:07 | HYPE/USDT | BUY | 10x | 72.04 | yönetici iptal | BEKLİYOR | - |
+| 01.01 16:07 | WLD/USDT | BUY | 10x | 0.2362 | yönetici iptal | BEKLİYOR | - |
+| 01.01 16:07 | ENA/USDT | BUY | 10x | 0.1285 | yönetici iptal | BEKLİYOR | - |
+| 01.01 16:07 | ADA/USDT | BUY | 10x | 0.1288 | yönetici iptal | BEKLİYOR | - |
+| 01.01 16:07 | DOGE/USDT | BUY | 10x | 0.04662 | yönetici iptal | BEKLİYOR | - |
 
 _Not: Bir günlük sonuç istatistiksel olarak çok küçük bir örnektir; şansla da yüksek/düşük çıkabilir._
