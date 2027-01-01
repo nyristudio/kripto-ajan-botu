@@ -3391,3 +3391,4 @@
 {"type": "skip", "id": "PUMP/USDT-20270101135601", "symbol": "PUMP/USDT", "why": "bu coin demo vadelide yok", "ts": "2027-01-01T13:56:11.433496+00:00"}
 {"type": "close", "id": "HOME/USDT-20270101132759", "symbol": "HOME/USDT", "action": "SELL", "fill": 0.009014, "reason": "HEDEF", "pnl": 12.849, "ts": "2027-01-01T14:00:59.578089+00:00"}
 {"type": "open", "id": "HOME/USDT-20270101140100", "symbol": "HOME/USDT", "action": "SELL", "qty": 32959.0, "fill": 0.009007, "margin": 33.0, "lev": 9, "ts": "2027-01-01T14:01:11.290728+00:00"}
+{"type": "open", "id": "TAO/USDT-20270101141757", "symbol": "TAO/USDT", "action": "SELL", "qty": 0.358, "fill": 154.11, "margin": 5.55, "lev": 10, "ts": "2027-01-01T14:18:12.422309+00:00"}

@@ -1,7 +1,7 @@
 # Sinyal Doğruluk Raporu
-Oluşturulma: 2027-01-01 17:04  |  Değerlendirme süresi: 4 saat
-Takip edilen coinler: BTC, ETH, ZEC, SOL, XRP, NEAR, HYPE, BNB, STRK, WLD, HOME, ENA, BANANA, PEPE, ADA, DOGE, SUI, PUMP, UNI, TAO
-Toplam sinyal: 3876  |  Puanlanan: 3848  |  Bekleyen/açık: 26
+Oluşturulma: 2027-01-01 17:18  |  Değerlendirme süresi: 4 saat
+Takip edilen coinler: BTC, ETH, ZEC, SOL, NEAR, XRP, HYPE, BNB, STRK, WLD, ENA, HOME, ADA, BANANA, PEPE, SUI, PUMP, DOGE, UNI, TAO
+Toplam sinyal: 3886  |  Puanlanan: 3848  |  Bekleyen/açık: 36
 
 **Genel isabet: 1523/3848 (%40)**
 
@@ -2205,6 +2205,7 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 01.01 16:27 | BANANA/USDT | SHORT (SAT) | 10x | 4.643 | 4.73586 | 4.45728 | açık | - | - | - |
 | 01.01 16:56 | PUMP/USDT | SHORT (SAT) | 9x | 0.003841 | 0.00391782 | 0.00368736 | açık | - | - | - |
 | 01.01 17:01 | HOME/USDT | SHORT (SAT) | 9x | 0.00901 | 0.0091902 | 0.0086496 | açık | - | - | - |
+| 01.01 17:17 | TAO/USDT | SHORT (SAT) | 10x | 154.6 | 155.671 | 152.457 | açık | - | - | - |
 
 ## Tüm sinyaller
 | Zaman | Coin | Sinyal | Kaldıraç | Fiyat | Aşama | Sonuç | Süre sonu hareket |
@@ -6085,5 +6086,15 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 01.01 16:56 | ZEC/USDT | BUY | 10x | 1027 | yönetici iptal | BEKLİYOR | - |
 | 01.01 16:56 | PUMP/USDT | SELL | 9x | 0.003841 | ONAYLANDI | AÇIK | - |
 | 01.01 17:01 | HOME/USDT | SELL | 9x | 0.00901 | ONAYLANDI | AÇIK | - |
+| 01.01 17:17 | ETH/USDT | BUY | 10x | 1617.6 | yönetici iptal | BEKLİYOR | - |
+| 01.01 17:17 | SOL/USDT | BUY | 10x | 61.01 | yönetici iptal | BEKLİYOR | - |
+| 01.01 17:17 | NEAR/USDT | BUY | 10x | 2.701 | yönetici iptal | BEKLİYOR | - |
+| 01.01 17:17 | HYPE/USDT | BUY | 10x | 72.68 | yönetici iptal | BEKLİYOR | - |
+| 01.01 17:17 | BNB/USDT | BUY | 10x | 464.1 | yönetici iptal | BEKLİYOR | - |
+| 01.01 17:17 | ADA/USDT | BUY | 10x | 0.1301 | yönetici iptal | BEKLİYOR | - |
+| 01.01 17:17 | SUI/USDT | BUY | 10x | 0.5623 | yönetici iptal | BEKLİYOR | - |
+| 01.01 17:17 | DOGE/USDT | BUY | 10x | 0.04663 | yönetici iptal | BEKLİYOR | - |
+| 01.01 17:17 | UNI/USDT | BUY | 10x | 4.884 | yönetici iptal | BEKLİYOR | - |
+| 01.01 17:17 | TAO/USDT | SELL | 10x | 154.6 | ONAYLANDI | AÇIK | - |
 
 _Not: Bir günlük sonuç istatistiksel olarak çok küçük bir örnektir; şansla da yüksek/düşük çıkabilir._
