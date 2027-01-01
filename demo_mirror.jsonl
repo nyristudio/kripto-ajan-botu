@@ -3264,3 +3264,12 @@
 {"type": "close", "id": "XRP/USDT-20270101030015", "symbol": "XRP/USDT", "action": "BUY", "fill": 0.7392, "reason": "STOP", "pnl": -0.2734, "ts": "2027-01-01T04:39:17.971774+00:00"}
 {"type": "close", "id": "BANANA/USDT-20270101041440", "symbol": "BANANA/USDT", "action": "BUY", "fill": 5.022, "reason": "STOP", "pnl": -6.8794, "ts": "2027-01-01T04:39:22.461111+00:00"}
 {"type": "open", "id": "BANANA/USDT-20270101043922", "symbol": "BANANA/USDT", "action": "BUY", "qty": 35.3, "fill": 5.038, "margin": 19.98, "lev": 9, "ts": "2027-01-01T04:39:29.214834+00:00"}
+{"type": "close", "id": "TAO/USDT-20270101035210", "symbol": "TAO/USDT", "action": "SELL", "fill": 153.72, "reason": "HEDEF", "pnl": 0.6138, "ts": "2027-01-01T04:53:03.589745+00:00"}
+{"type": "close", "id": "BANANA/USDT-20270101043922", "symbol": "BANANA/USDT", "action": "BUY", "fill": 5.143, "reason": "STOP", "pnl": 3.5268, "ts": "2027-01-01T04:53:05.501257+00:00"}
+{"type": "open", "id": "SOL/USDT-20270101045305", "symbol": "SOL/USDT", "action": "BUY", "qty": 2.21, "fill": 59.92, "margin": 13.25, "lev": 10, "ts": "2027-01-01T04:53:11.517984+00:00"}
+{"type": "open", "id": "BANANA/USDT-20270101045305", "symbol": "BANANA/USDT", "action": "BUY", "qty": 25.6, "fill": 5.144, "margin": 13.25, "lev": 10, "ts": "2027-01-01T04:53:12.515968+00:00"}
+{"type": "close", "id": "HYPE/USDT-20270101005324", "symbol": "HYPE/USDT", "action": "BUY", "fill": 70.2596512, "reason": "SÜRE DOLDU (4s)", "pnl": 0.1744, "ts": "2027-01-01T04:54:16.627766+00:00"}
+{"type": "close", "id": "ENA/USDT-20270101005324", "symbol": "ENA/USDT", "action": "SELL", "fill": 0.1210927, "reason": "SÜRE DOLDU (4s)", "pnl": 0.4089, "ts": "2027-01-01T04:54:18.102035+00:00"}
+{"type": "close", "id": "DOGE/USDT-20270101005324", "symbol": "DOGE/USDT", "action": "SELL", "fill": 0.04598, "reason": "SÜRE DOLDU (4s)", "pnl": 0.0714, "ts": "2027-01-01T04:54:19.530941+00:00"}
+{"type": "close", "id": "SUI/USDT-20270101005324", "symbol": "SUI/USDT", "action": "SELL", "fill": 0.5482, "reason": "SÜRE DOLDU (4s)", "pnl": 0.2334, "ts": "2027-01-01T04:54:20.930051+00:00"}
+{"type": "close", "id": "ADA/USDT-20270101005324", "symbol": "ADA/USDT", "action": "SELL", "fill": 0.1237, "reason": "SÜRE DOLDU (4s)", "pnl": 0.0153, "ts": "2027-01-01T04:54:22.344180+00:00"}
