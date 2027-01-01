@@ -1,20 +1,20 @@
-# Anlık durum — 01.01.2027 18:52
+# Anlık durum — 01.01.2027 18:55
 
-## 💰 4,600$ → 3,493.00$ (-1107.00$)
+## 💰 4,600$ → 3,478.49$ (-1121.51$)
 
-- **Bugün: +286.37$** (hedef en az +200-300$, günlük zarar sınırı −0$)
+- **Bugün: +271.86$** (hedef en az +200-300$, günlük zarar sınırı −0$)
 - Kapanan işlemler (2112 adet): **-1139.59$**
-- Açık pozisyonlar (4 adet, şu an kapatılsa): **+32.59$**
+- Açık pozisyonlar (4 adet, şu an kapatılsa): **+18.08$**
 - Kasa: 3,460.41$ · pozisyonlarda teminat: 2,384.60$ · boş: 1,075.81$
 
 ## Açık pozisyonlar
 Yatırılan: kasadan ayrılan para. İşlem büyüklüğü: yatırılan × kaldıraç.
 | Coin | Yön | Yatırılan (teminat) | İşlem büyüklüğü | Giriş saati | Giriş | Şu an | Stop | İlk hedef | K/Z |
 |---|---|---|---|---|---|---|---|---|---|
-| PUMP | SHORT 9x | 526.85$ | 4,742$ | 16:56 | 0.003841 | 0.003766 | 0.00391782 | 0.00368736 | +87.84$ |
-| TAO | SHORT 10x | 127.55$ | 1,276$ | 17:17 | 154.6 | 154 | 155.671 | 152.457 | +3.67$ |
-| BTC | SHORT 20x | 865.10$ | 17,302$ | 18:48 | 48978.2 | 49017.9 | 49239.2 | 48456.1 | -31.33$ |
-| HOME | SHORT 10x | 865.10$ | 8,651$ | 18:48 | 0.00913 | 0.00915 | 0.0093126 | 0.0087648 | -27.60$ |
+| PUMP | SHORT 9x | 526.85$ | 4,742$ | 16:56 | 0.003841 | 0.003767 | 0.00391782 | 0.00368736 | +86.61$ |
+| TAO | SHORT 10x | 127.55$ | 1,276$ | 17:17 | 154.6 | 154.2 | 155.671 | 152.457 | +2.02$ |
+| BTC | SHORT 20x | 865.10$ | 17,302$ | 18:48 | 48978.2 | 49023.9 | 49239.2 | 48456.1 | -33.47$ |
+| HOME | SHORT 10x | 865.10$ | 8,651$ | 18:48 | 0.00913 | 0.00916 | 0.0093126 | 0.0087648 | -37.08$ |
 
 ## Son kapanan işlemler
 | Çıkış saati | Coin | Yön | Yatırılan (teminat) | İşlem büyüklüğü | Sebep | Çıkış fiyatı | K/Z |
