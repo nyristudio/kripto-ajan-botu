@@ -3223,3 +3223,8 @@
 {"type": "open", "id": "ADA/USDT-20270101005324", "symbol": "ADA/USDT", "action": "SELL", "qty": 81.0, "fill": 0.124, "margin": 1.01, "lev": 10, "ts": "2027-01-01T00:53:42.284499+00:00"}
 {"type": "close", "id": "WLD/USDT-20261231211841", "symbol": "WLD/USDT", "action": "SELL", "fill": 0.2286, "reason": "STOP", "pnl": -3.0884, "ts": "2027-01-01T01:13:18.128454+00:00"}
 {"type": "open", "id": "ENJ/USDT-20270101011325", "symbol": "ENJ/USDT", "action": "SELL", "qty": 5660.0, "fill": 0.01865, "margin": 10.6, "lev": 10, "ts": "2027-01-01T01:13:35.125247+00:00"}
+{"type": "close", "id": "BTC/USDT-20261231223418", "symbol": "BTC/USDT", "action": "SELL", "fill": 49204.8, "reason": "HEDEF", "pnl": 0.6169, "ts": "2027-01-01T01:17:21.032191+00:00"}
+{"type": "close", "id": "ETH/USDT-20261231223418", "symbol": "ETH/USDT", "action": "SELL", "fill": 1589.0, "reason": "HEDEF", "pnl": 2.2819, "ts": "2027-01-01T01:17:23.020754+00:00"}
+{"type": "open", "id": "BTC/USDT-20270101011729", "symbol": "BTC/USDT", "action": "SELL", "qty": 0.0029, "fill": 49199.3, "margin": 14.51, "lev": 10, "ts": "2027-01-01T01:17:39.295115+00:00"}
+{"type": "open", "id": "ETH/USDT-20270101011729", "symbol": "ETH/USDT", "action": "SELL", "qty": 0.088, "fill": 1588.99, "margin": 14.09, "lev": 10, "ts": "2027-01-01T01:17:40.514449+00:00"}
+{"type": "open", "id": "BNB/USDT-20270101011729", "symbol": "BNB/USDT", "action": "SELL", "qty": 0.18, "fill": 463.02333, "margin": 8.69, "lev": 10, "ts": "2027-01-01T01:17:41.717375+00:00"}
