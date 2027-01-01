@@ -3308,3 +3308,4 @@
 {"type": "open", "id": "NEAR/USDT-20270101074330", "symbol": "NEAR/USDT", "action": "BUY", "qty": 10.0, "fill": 2.569, "margin": 2.78, "lev": 10, "ts": "2027-01-01T07:43:37.566489+00:00"}
 {"type": "open", "id": "WLD/USDT-20270101074330", "symbol": "WLD/USDT", "action": "BUY", "qty": 116.0, "fill": 0.2379, "margin": 2.78, "lev": 10, "ts": "2027-01-01T07:43:38.765720+00:00"}
 {"type": "close", "id": "BTC/USDT-20270101034408", "symbol": "BTC/USDT", "action": "SELL", "fill": 49353.6, "reason": "SÜRE DOLDU (4s)", "pnl": -0.3725, "ts": "2027-01-01T07:45:53.891106+00:00"}
+{"type": "open", "id": "STRK/USDT-20270101074935", "symbol": "STRK/USDT", "action": "BUY", "qty": 1309.7, "fill": 0.0786, "margin": 11.47, "lev": 9, "ts": "2027-01-01T07:49:41.368585+00:00"}
