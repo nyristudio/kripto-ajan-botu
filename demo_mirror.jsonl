@@ -3379,3 +3379,4 @@
 {"type": "close", "id": "HOME/USDT-20270101121037", "symbol": "HOME/USDT", "action": "SELL", "fill": 0.009214, "reason": "STOP", "pnl": -1.3339, "ts": "2027-01-01T12:41:24.053200+00:00"}
 {"type": "open", "id": "HOME/USDT-20270101124637", "symbol": "HOME/USDT", "action": "SELL", "qty": 19122.0, "fill": 0.009267, "margin": 17.75, "lev": 10, "ts": "2027-01-01T12:46:48.223105+00:00"}
 {"type": "close", "id": "DOGE/USDT-20270101101310", "symbol": "DOGE/USDT", "action": "BUY", "fill": 0.0464, "reason": "STOP", "pnl": -0.5607, "ts": "2027-01-01T12:47:55.351705+00:00"}
+{"type": "close", "id": "TAO/USDT-20270101103837", "symbol": "TAO/USDT", "action": "SELL", "fill": 154.97, "reason": "STOP", "pnl": -0.6285, "ts": "2027-01-01T13:22:59.867151+00:00"}
