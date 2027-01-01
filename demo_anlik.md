@@ -1,12 +1,12 @@
-# Kripto demo hesabı — 01.01.2027 17:49
+# Kripto demo hesabı — 01.01.2027 18:07
 
-## 💰 200$ → -71.04$ (-271.04$, %-135.5)
+## 💰 200$ → -70.50$ (-270.50$, %-135.3)
 
-- **Bugün: +17.44$**
-- Kapanan işlemler (1651 adet; Binance'e göre 800 kârlı, 1316 zararlı kapanış): **-279.92$** (komisyon dahil)
-- Açık pozisyonlar (4 adet, şu an kapatılsa): **+8.89$**
-- Kasa: -79.92$ · pozisyonlarda: 72.13$ · boş: 0.00$
-- Binance demo hesabındaki gerçek bakiye: 4,562.73 USDT · açık pozisyon 4
+- **Bugün: +17.98$**
+- Kapanan işlemler (1652 adet; Binance'e göre 801 kârlı, 1316 zararlı kapanış): **-269.71$** (komisyon dahil)
+- Açık pozisyonlar (4 adet, şu an kapatılsa): **-0.79$**
+- Kasa: -69.71$ · pozisyonlarda: 77.20$ · boş: 0.00$
+- Binance demo hesabındaki gerçek bakiye: 4,572.94 USDT · açık pozisyon 4
 
 _Rakamlar Binance demo hesabının kendi kayıtlarından (gerçekleşen kâr/zarar, komisyon, fonlama) alınır._
 _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a göre küçültülür (×0.0435). İşlemler Binance demo hesabında gerçek emirle açılıp kapanır._
@@ -15,13 +15,14 @@ _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a gö
 | Coin | Yön | Yatırılan | İşlem büyüklüğü | Giriş | K/Z |
 |---|---|---|---|---|---|
 | UNI | LONG 10x | 2.64$ | 25$ | 4.2313 | +0.00$ |
-| BANANA | SHORT 10x | 30.94$ | 308$ | 4.624 | +6.66$ |
-| HOME | SHORT 9x | 33.00$ | 297$ | 0.009007 | +1.02$ |
-| TAO | SHORT 10x | 5.55$ | 55$ | 154.11 | +0.21$ |
+| HOME | SHORT 9x | 33.00$ | 297$ | 0.009007 | -1.19$ |
+| TAO | SHORT 10x | 5.55$ | 55$ | 154.11 | +0.27$ |
+| BANANA | SHORT 9x | 36.01$ | 323$ | 4.463 | -0.35$ |
 
 ## Son kapananlar
 | Saat | Coin | Yön | Sebep | K/Z |
 |---|---|---|---|---|
+| 01.01 18:05 | BANANA | SHORT | HEDEF | +10.22$ |
 | 01.01 17:00 | HOME | SHORT | HEDEF | +12.85$ |
 | 01.01 16:52 | SUI | LONG | HEDEF | +0.66$ |
 | 01.01 16:52 | ZEC | LONG | SÜRE DOLDU (4s) | -0.56$ |
@@ -36,6 +37,5 @@ _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a gö
 | 01.01 15:10 | BANANA | SHORT | STOP | -0.70$ |
 | 01.01 15:10 | BTC | LONG | STOP | -0.56$ |
 | 01.01 15:10 | HOME | SHORT | HEDEF | +3.49$ |
-| 01.01 14:53 | BANANA | SHORT | STOP | -0.35$ |
 
 Demo'da açılamayanlar (son 5): UNI (işlem çok küçük (en az 5$ işlem büyüklüğü gerekiyor)); ETH (işlem çok küçük (en az 20$ işlem büyüklüğü gerekiyor)); ETH (işlem çok küçük (en az 20$ işlem büyüklüğü gerekiyor)); BTC (işlem çok küçük (en az 50$ işlem büyüklüğü gerekiyor)); PUMP (bu coin demo vadelide yok)
