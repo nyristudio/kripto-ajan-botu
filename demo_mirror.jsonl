@@ -3389,3 +3389,5 @@
 {"type": "close", "id": "ZEC/USDT-20270101095052", "symbol": "ZEC/USDT", "action": "BUY", "fill": 1025.0, "reason": "SÜRE DOLDU (4s)", "pnl": -0.565, "ts": "2027-01-01T13:52:17.772427+00:00"}
 {"type": "close", "id": "SUI/USDT-20270101101942", "symbol": "SUI/USDT", "action": "BUY", "fill": 0.5648, "reason": "HEDEF", "pnl": 0.6551, "ts": "2027-01-01T13:52:19.271070+00:00"}
 {"type": "skip", "id": "PUMP/USDT-20270101135601", "symbol": "PUMP/USDT", "why": "bu coin demo vadelide yok", "ts": "2027-01-01T13:56:11.433496+00:00"}
+{"type": "close", "id": "HOME/USDT-20270101132759", "symbol": "HOME/USDT", "action": "SELL", "fill": 0.009014, "reason": "HEDEF", "pnl": 12.849, "ts": "2027-01-01T14:00:59.578089+00:00"}
+{"type": "open", "id": "HOME/USDT-20270101140100", "symbol": "HOME/USDT", "action": "SELL", "qty": 32959.0, "fill": 0.009007, "margin": 33.0, "lev": 9, "ts": "2027-01-01T14:01:11.290728+00:00"}
