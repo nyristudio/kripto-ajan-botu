@@ -3381,3 +3381,7 @@
 {"type": "close", "id": "DOGE/USDT-20270101101310", "symbol": "DOGE/USDT", "action": "BUY", "fill": 0.0464, "reason": "STOP", "pnl": -0.5607, "ts": "2027-01-01T12:47:55.351705+00:00"}
 {"type": "close", "id": "TAO/USDT-20270101103837", "symbol": "TAO/USDT", "action": "SELL", "fill": 154.97, "reason": "STOP", "pnl": -0.6285, "ts": "2027-01-01T13:22:59.867151+00:00"}
 {"type": "close", "id": "BNB/USDT-20270101105827", "symbol": "BNB/USDT", "action": "SELL", "fill": 465.55, "reason": "STOP", "pnl": -0.5545, "ts": "2027-01-01T13:25:28.788467+00:00"}
+{"type": "close", "id": "BANANA/USDT-20270101121037", "symbol": "BANANA/USDT", "action": "SELL", "fill": 4.63, "reason": "HEDEF", "pnl": 7.9108, "ts": "2027-01-01T13:27:58.334826+00:00"}
+{"type": "close", "id": "HOME/USDT-20270101124637", "symbol": "HOME/USDT", "action": "SELL", "fill": 0.009463, "reason": "STOP", "pnl": -3.927, "ts": "2027-01-01T13:27:59.784324+00:00"}
+{"type": "open", "id": "HOME/USDT-20270101132759", "symbol": "HOME/USDT", "action": "SELL", "qty": 29622.0, "fill": 0.009457, "margin": 30.94, "lev": 9, "ts": "2027-01-01T13:28:10.415750+00:00"}
+{"type": "open", "id": "BANANA/USDT-20270101132759", "symbol": "BANANA/USDT", "action": "SELL", "qty": 66.6, "fill": 4.624, "margin": 30.94, "lev": 10, "ts": "2027-01-01T13:28:11.602562+00:00"}
