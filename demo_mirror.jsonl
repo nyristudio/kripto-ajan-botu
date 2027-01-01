@@ -3281,3 +3281,6 @@
 {"type": "close", "id": "STRK/USDT-20270101030015", "symbol": "STRK/USDT", "action": "BUY", "fill": 0.0762, "reason": "STOP", "pnl": -0.78, "ts": "2027-01-01T05:49:23.087817+00:00"}
 {"type": "close", "id": "BANANA/USDT-20270101045653", "symbol": "BANANA/USDT", "action": "BUY", "fill": 5.215, "reason": "HEDEF", "pnl": 7.8038, "ts": "2027-01-01T05:49:26.363977+00:00"}
 {"type": "open", "id": "BANANA/USDT-20270101054926", "symbol": "BANANA/USDT", "action": "BUY", "qty": 53.2, "fill": 5.24, "margin": 31.13, "lev": 9, "ts": "2027-01-01T05:49:37.029974+00:00"}
+{"type": "close", "id": "BANANA/USDT-20270101054926", "symbol": "BANANA/USDT", "action": "BUY", "fill": 5.323, "reason": "STOP", "pnl": 4.1346, "ts": "2027-01-01T06:02:31.024706+00:00"}
+{"type": "open", "id": "XRP/USDT-20270101060231", "symbol": "XRP/USDT", "action": "BUY", "qty": 683.8, "fill": 0.7414, "margin": 25.36, "lev": 20, "ts": "2027-01-01T06:02:40.091276+00:00"}
+{"type": "open", "id": "BANANA/USDT-20270101060231", "symbol": "BANANA/USDT", "action": "BUY", "qty": 17.5, "fill": 5.386, "margin": 9.47, "lev": 10, "ts": "2027-01-01T06:02:41.103983+00:00"}
