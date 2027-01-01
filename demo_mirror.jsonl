@@ -3275,3 +3275,4 @@
 {"type": "close", "id": "ADA/USDT-20270101005324", "symbol": "ADA/USDT", "action": "SELL", "fill": 0.1237, "reason": "SÜRE DOLDU (4s)", "pnl": 0.0153, "ts": "2027-01-01T04:54:22.344180+00:00"}
 {"type": "close", "id": "BANANA/USDT-20270101045305", "symbol": "BANANA/USDT", "action": "BUY", "fill": 5.031, "reason": "STOP", "pnl": -3.023, "ts": "2027-01-01T04:55:40.900397+00:00"}
 {"type": "open", "id": "BANANA/USDT-20270101045653", "symbol": "BANANA/USDT", "action": "BUY", "qty": 56.2, "fill": 5.071, "margin": 28.62, "lev": 10, "ts": "2027-01-01T04:57:01.554894+00:00"}
+{"type": "close", "id": "BNB/USDT-20270101030015", "symbol": "BNB/USDT", "action": "BUY", "fill": 463.55, "reason": "STOP", "pnl": -0.1355, "ts": "2027-01-01T04:58:07.513190+00:00"}
