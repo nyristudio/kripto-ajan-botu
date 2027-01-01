@@ -3314,3 +3314,6 @@
 {"type": "open", "id": "HYPE/USDT-20270101080903", "symbol": "HYPE/USDT", "action": "SELL", "qty": 0.63, "fill": 70.201, "margin": 4.49, "lev": 10, "ts": "2027-01-01T08:09:14.300995+00:00"}
 {"type": "open", "id": "HOME/USDT-20270101080903", "symbol": "HOME/USDT", "action": "SELL", "qty": 4133.0, "fill": 0.009756, "margin": 4.49, "lev": 9, "ts": "2027-01-01T08:09:15.521068+00:00"}
 {"type": "open", "id": "UNI/USDT-20270101080903", "symbol": "UNI/USDT", "action": "BUY", "qty": 9.0, "fill": 4.816, "margin": 4.49, "lev": 10, "ts": "2027-01-01T08:09:16.626212+00:00"}
+{"type": "close", "id": "WLD/USDT-20270101074330", "symbol": "WLD/USDT", "action": "BUY", "fill": 0.234, "reason": "STOP", "pnl": 0.2789, "ts": "2027-01-01T08:31:59.883557+00:00"}
+{"type": "open", "id": "WLD/USDT-20270101083202", "symbol": "WLD/USDT", "action": "BUY", "qty": 50.0, "fill": 0.2343, "margin": 1.19, "lev": 10, "ts": "2027-01-01T08:32:09.362812+00:00"}
+{"type": "open", "id": "ENA/USDT-20270101083202", "symbol": "ENA/USDT", "action": "SELL", "qty": 96.0, "fill": 0.1226, "margin": 1.19, "lev": 10, "ts": "2027-01-01T08:32:10.624999+00:00"}
