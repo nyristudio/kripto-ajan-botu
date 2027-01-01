@@ -3303,3 +3303,4 @@
 {"type": "open", "id": "DOGE/USDT-20270101071244", "symbol": "DOGE/USDT", "action": "BUY", "qty": 1278.0, "fill": 0.04648, "margin": 5.94, "lev": 10, "ts": "2027-01-01T07:12:57.666789+00:00"}
 {"type": "open", "id": "TAO/USDT-20270101071244", "symbol": "TAO/USDT", "action": "SELL", "qty": 0.384, "fill": 154.36, "margin": 5.94, "lev": 10, "ts": "2027-01-01T07:12:59.033360+00:00"}
 {"type": "open", "id": "UNI/USDT-20270101071244", "symbol": "UNI/USDT", "action": "BUY", "qty": 12.0, "fill": 4.823, "margin": 5.94, "lev": 10, "ts": "2027-01-01T07:13:00.336195+00:00"}
+{"type": "skip", "id": "ETH/USDT-20270101071959", "symbol": "ETH/USDT", "why": "işlem çok küçük (en az 20$ işlem büyüklüğü gerekiyor)", "ts": "2027-01-01T07:20:05.438429+00:00"}
