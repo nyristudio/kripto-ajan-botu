@@ -1,10 +1,10 @@
-# Kripto demo hesabı — 01.01.2027 04:45
+# Kripto demo hesabı — 01.01.2027 04:47
 
-## 💰 200$ → -92.71$ (-292.71$, %-146.4)
+## 💰 200$ → -92.75$ (-292.75$, %-146.4)
 
-- **Bugün: -4.23$**
+- **Bugün: -4.27$**
 - Kapanan işlemler (1566 adet; Binance'e göre 735 kârlı, 1268 zararlı kapanış): **-297.75$** (komisyon dahil)
-- Açık pozisyonlar (14 adet, şu an kapatılsa): **+5.04$**
+- Açık pozisyonlar (14 adet, şu an kapatılsa): **+5.00$**
 - Kasa: -97.75$ · pozisyonlarda: 110.18$ · boş: 0.00$
 - Binance demo hesabındaki gerçek bakiye: 4,544.91 USDT · açık pozisyon 13
 
@@ -15,19 +15,19 @@ _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a gö
 | Coin | Yön | Yatırılan | İşlem büyüklüğü | Giriş | K/Z |
 |---|---|---|---|---|---|
 | UNI | LONG 10x | 2.64$ | 25$ | 4.2313 | +0.00$ |
-| ZEC | SHORT 10x | 7.05$ | 70$ | 1012.06 | +1.50$ |
-| SOL | SHORT 10x | 7.05$ | 70$ | 59.6 | +0.14$ |
-| NEAR | SHORT 10x | 2.42$ | 23$ | 2.51 | +0.23$ |
+| ZEC | SHORT 10x | 7.05$ | 70$ | 1012.06 | +1.53$ |
+| SOL | SHORT 10x | 7.05$ | 70$ | 59.6 | +0.10$ |
+| NEAR | SHORT 10x | 2.42$ | 23$ | 2.51 | +0.27$ |
 | TAO | SHORT 10x | 7.46$ | 74$ | 155.38 | +0.58$ |
-| HYPE | LONG 10x | 9.04$ | 90$ | 70.0543 | -0.36$ |
-| ENA | SHORT 10x | 8.54$ | 85$ | 0.1218 | +0.21$ |
-| DOGE | SHORT 10x | 8.54$ | 85$ | 0.04606 | +0.11$ |
-| SUI | SHORT 10x | 8.54$ | 85$ | 0.5502 | +0.41$ |
+| HYPE | LONG 10x | 9.04$ | 90$ | 70.0543 | -0.37$ |
+| ENA | SHORT 10x | 8.54$ | 85$ | 0.1218 | +0.31$ |
+| DOGE | SHORT 10x | 8.54$ | 85$ | 0.04606 | +0.06$ |
+| SUI | SHORT 10x | 8.54$ | 85$ | 0.5502 | +0.46$ |
 | ADA | SHORT 10x | 1.01$ | 10$ | 0.124 | +0.05$ |
-| ENJ | SHORT 10x | 10.60$ | 106$ | 0.01865 | +1.81$ |
-| BTC | SHORT 10x | 14.51$ | 143$ | 49199.3 | +0.13$ |
-| ETH | SHORT 10x | 14.09$ | 140$ | 1588.99 | +0.20$ |
-| BNB | SHORT 10x | 8.69$ | 83$ | 463.023 | +0.03$ |
+| ENJ | SHORT 10x | 10.60$ | 106$ | 0.01865 | +1.73$ |
+| BTC | SHORT 10x | 14.51$ | 143$ | 49199.3 | +0.07$ |
+| ETH | SHORT 10x | 14.09$ | 140$ | 1588.99 | +0.15$ |
+| BNB | SHORT 10x | 8.69$ | 83$ | 463.023 | +0.06$ |
 
 ## Son kapananlar
 | Saat | Coin | Yön | Sebep | K/Z |
