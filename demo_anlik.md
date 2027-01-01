@@ -1,12 +1,12 @@
-# Kripto demo hesabı — 01.01.2027 09:11
+# Kripto demo hesabı — 01.01.2027 09:13
 
-## 💰 200$ → -93.87$ (-293.87$, %-146.9)
+## 💰 200$ → -94.35$ (-294.35$, %-147.2)
 
-- **Bugün: -5.39$**
-- Kapanan işlemler (1599 adet; Binance'e göre 771 kârlı, 1287 zararlı kapanış): **-296.61$** (komisyon dahil)
-- Açık pozisyonlar (7 adet, şu an kapatılsa): **+2.74$**
-- Kasa: -96.61$ · pozisyonlarda: 96.95$ · boş: 0.00$
-- Binance demo hesabındaki gerçek bakiye: 4,546.04 USDT · açık pozisyon 6
+- **Bugün: -5.87$**
+- Kapanan işlemler (1599 adet; Binance'e göre 771 kârlı, 1287 zararlı kapanış): **-296.64$** (komisyon dahil)
+- Açık pozisyonlar (8 adet, şu an kapatılsa): **+2.29$**
+- Kasa: -96.64$ · pozisyonlarda: 103.96$ · boş: 0.00$
+- Binance demo hesabındaki gerçek bakiye: 4,546.01 USDT · açık pozisyon 7
 
 _Rakamlar Binance demo hesabının kendi kayıtlarından (gerçekleşen kâr/zarar, komisyon, fonlama) alınır._
 _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a göre küçültülür (×0.0435). İşlemler Binance demo hesabında gerçek emirle açılıp kapanır._
@@ -14,13 +14,14 @@ _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a gö
 ## Açık (demo hesapta)
 | Coin | Yön | Yatırılan | İşlem büyüklüğü | Giriş | K/Z |
 |---|---|---|---|---|---|
-| UNI | LONG 10x | 2.64$ | 25$ | 4.2313 | -0.17$ |
-| WLD | LONG 10x | 12.99$ | 129$ | 0.229508 | +2.03$ |
-| BTC | SHORT 10x | 11.77$ | 113$ | 49236 | +0.12$ |
-| UNI | SHORT 10x | 8.96$ | 86$ | 4.797 | -0.17$ |
-| SOL | LONG 10x | 13.25$ | 132$ | 59.92 | +0.00$ |
-| SUI | LONG 10x | 21.98$ | 220$ | 0.549 | +0.68$ |
-| XRP | LONG 20x | 25.36$ | 507$ | 0.7414 | +0.08$ |
+| UNI | LONG 10x | 2.64$ | 25$ | 4.2313 | -0.23$ |
+| WLD | LONG 10x | 12.99$ | 129$ | 0.229508 | +2.01$ |
+| BTC | SHORT 10x | 11.77$ | 113$ | 49236 | +0.10$ |
+| UNI | SHORT 10x | 8.96$ | 86$ | 4.797 | -0.23$ |
+| SOL | LONG 10x | 13.25$ | 132$ | 59.92 | +0.04$ |
+| SUI | LONG 10x | 21.98$ | 220$ | 0.549 | +0.61$ |
+| XRP | LONG 20x | 25.36$ | 507$ | 0.7414 | +0.09$ |
+| BANANA | LONG 9x | 7.01$ | 62$ | 5.184 | -0.33$ |
 
 ## Son kapananlar
 | Saat | Coin | Yön | Sebep | K/Z |
