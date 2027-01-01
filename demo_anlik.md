@@ -1,10 +1,10 @@
-# Kripto demo hesabı — 01.01.2027 06:47
+# Kripto demo hesabı — 01.01.2027 06:49
 
-## 💰 200$ → -95.00$ (-295.00$, %-147.5)
+## 💰 200$ → -95.91$ (-295.91$, %-148.0)
 
-- **Bugün: -6.52$**
+- **Bugün: -7.43$**
 - Kapanan işlemler (1578 adet; Binance'e göre 741 kârlı, 1275 zararlı kapanış): **-294.71$** (komisyon dahil)
-- Açık pozisyonlar (15 adet, şu an kapatılsa): **-0.29$**
+- Açık pozisyonlar (15 adet, şu an kapatılsa): **-1.20$**
 - Kasa: -94.71$ · pozisyonlarda: 114.60$ · boş: 0.00$
 - Binance demo hesabındaki gerçek bakiye: 4,547.94 USDT · açık pozisyon 14
 
@@ -15,20 +15,20 @@ _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a gö
 | Coin | Yön | Yatırılan | İşlem büyüklüğü | Giriş | K/Z |
 |---|---|---|---|---|---|
 | UNI | LONG 10x | 2.64$ | 25$ | 4.2313 | +0.00$ |
-| HYPE | LONG 10x | 9.04$ | 90$ | 70.0543 | +0.24$ |
+| HYPE | LONG 10x | 9.04$ | 90$ | 70.0543 | +0.25$ |
 | ENA | SHORT 10x | 8.54$ | 85$ | 0.1218 | -0.07$ |
-| DOGE | SHORT 10x | 8.54$ | 85$ | 0.04606 | -0.22$ |
-| SUI | SHORT 10x | 8.54$ | 85$ | 0.5502 | +0.12$ |
+| DOGE | SHORT 10x | 8.54$ | 85$ | 0.04606 | -0.24$ |
+| SUI | SHORT 10x | 8.54$ | 85$ | 0.5502 | +0.11$ |
 | ADA | SHORT 10x | 1.01$ | 10$ | 0.124 | +0.00$ |
-| ETH | SHORT 10x | 14.09$ | 140$ | 1588.99 | -0.36$ |
+| ETH | SHORT 10x | 14.09$ | 140$ | 1588.99 | -0.35$ |
 | SOL | LONG 10x | 2.94$ | 29$ | 60.14 | -0.03$ |
-| XRP | LONG 20x | 3.02$ | 60$ | 0.7419 | -0.05$ |
-| BNB | LONG 10x | 2.94$ | 28$ | 465.39 | +0.03$ |
-| STRK | LONG 10x | 2.94$ | 29$ | 0.0782 | -0.20$ |
-| WLD | LONG 10x | 12.99$ | 129$ | 0.229508 | -0.47$ |
+| XRP | LONG 20x | 3.02$ | 60$ | 0.7419 | -0.04$ |
+| BNB | LONG 10x | 2.94$ | 28$ | 465.39 | +0.04$ |
+| STRK | LONG 10x | 2.94$ | 29$ | 0.0782 | -0.19$ |
+| WLD | LONG 10x | 12.99$ | 129$ | 0.229508 | -0.27$ |
 | BTC | SHORT 10x | 11.77$ | 113$ | 49236 | -0.00$ |
-| HOME | LONG 9x | 12.80$ | 115$ | 0.010508 | -0.61$ |
-| BANANA | LONG 9x | 12.80$ | 115$ | 5.386 | +1.32$ |
+| HOME | LONG 9x | 12.80$ | 115$ | 0.010508 | -0.55$ |
+| BANANA | LONG 9x | 12.80$ | 115$ | 5.386 | +0.15$ |
 
 ## Son kapananlar
 | Saat | Coin | Yön | Sebep | K/Z |
