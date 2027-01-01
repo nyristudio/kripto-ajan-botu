@@ -1,12 +1,12 @@
-# Kripto demo hesabı — 01.01.2027 19:26
+# Kripto demo hesabı — 01.01.2027 19:27
 
-## 💰 200$ → -63.22$ (-263.22$, %-131.6)
+## 💰 200$ → -63.28$ (-263.28$, %-131.6)
 
-- **Bugün: +25.26$**
-- Kapanan işlemler (1655 adet; Binance'e göre 802 kârlı, 1318 zararlı kapanış): **-266.58$** (komisyon dahil)
-- Açık pozisyonlar (4 adet, şu an kapatılsa): **+3.36$**
-- Kasa: -66.58$ · pozisyonlarda: 81.72$ · boş: 0.00$
-- Binance demo hesabındaki gerçek bakiye: 4,576.07 USDT · açık pozisyon 4
+- **Bugün: +25.20$**
+- Kapanan işlemler (1655 adet; Binance'e göre 802 kârlı, 1318 zararlı kapanış): **-266.68$** (komisyon dahil)
+- Açık pozisyonlar (5 adet, şu an kapatılsa): **+3.40$**
+- Kasa: -66.68$ · pozisyonlarda: 101.60$ · boş: 0.00$
+- Binance demo hesabındaki gerçek bakiye: 4,575.97 USDT · açık pozisyon 5
 
 _Rakamlar Binance demo hesabının kendi kayıtlarından (gerçekleşen kâr/zarar, komisyon, fonlama) alınır._
 _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a göre küçültülür (×0.0435). İşlemler Binance demo hesabında gerçek emirle açılıp kapanır._
@@ -16,8 +16,9 @@ _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a gö
 |---|---|---|---|---|---|
 | UNI | LONG 10x | 2.64$ | 25$ | 4.2313 | +0.00$ |
 | TAO | SHORT 10x | 5.55$ | 55$ | 154.11 | -0.05$ |
-| HOME | SHORT 10x | 37.61$ | 375$ | 0.009106 | +3.42$ |
-| BTC | SHORT 20x | 35.92$ | 713$ | 49146.1 | -0.42$ |
+| HOME | SHORT 10x | 37.61$ | 375$ | 0.009106 | +4.04$ |
+| BTC | SHORT 20x | 35.92$ | 713$ | 49146.1 | -0.95$ |
+| BANANA | SHORT 10x | 19.88$ | 198$ | 4.44208 | -0.04$ |
 
 ## Son kapananlar
 | Saat | Coin | Yön | Sebep | K/Z |
