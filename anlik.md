@@ -1,24 +1,25 @@
-# Anlık durum — 01.01.2027 19:27
+# Anlık durum — 01.01.2027 19:46
 
-## 💰 4,600$ → 3,351.79$ (-1248.21$)
+## 💰 4,600$ → 3,391.96$ (-1208.04$)
 
-- **Bugün: +145.16$** (hedef en az +200-300$, günlük zarar sınırı −0$)
-- Kapanan işlemler (2114 adet): **-1348.67$**
-- Açık pozisyonlar (4 adet, şu an kapatılsa): **+100.46$**
-- Kasa: 3,251.33$ · pozisyonlarda teminat: 2,275.93$ · boş: 975.40$
+- **Bugün: +185.33$** (hedef en az +200-300$, günlük zarar sınırı −0$)
+- Kapanan işlemler (2115 adet): **-1444.68$**
+- Açık pozisyonlar (4 adet, şu an kapatılsa): **+236.63$**
+- Kasa: 3,155.32$ · pozisyonlarda teminat: 2,208.73$ · boş: 946.59$
 
 ## Açık pozisyonlar
 Yatırılan: kasadan ayrılan para. İşlem büyüklüğü: yatırılan × kaldıraç.
 | Coin | Yön | Yatırılan (teminat) | İşlem büyüklüğü | Giriş saati | Giriş | Şu an | Stop | İlk hedef | K/Z |
 |---|---|---|---|---|---|---|---|---|---|
-| TAO | SHORT 10x | 127.55$ | 1,276$ | 17:17 | 154.6 | 154.7 | 155.671 | 152.457 | -2.10$ |
-| HOME | SHORT 10x | 865.10$ | 8,651$ | 18:48 | 0.00913 | 0.009 | 0.0093126 | 0.0087648 | +114.53$ |
-| BTC | SHORT 20x | 826.13$ | 16,523$ | 19:19 | 49219.6 | 49213.8 | 49501.4 | 48655.9 | -14.57$ |
-| BANANA | SHORT 10x | 457.15$ | 4,572$ | 19:27 | 4.459 | 4.452 | 4.54818 | 4.28064 | +2.61$ |
+| TAO | SHORT 10x | 127.55$ | 1,276$ | 17:17 | 154.6 | 153.3 | 155.671 | 152.457 | +9.45$ |
+| HOME | SHORT 10x | 865.10$ | 8,651$ | 18:48 | 0.00913 | 0.00891 | 0.0093126 | 0.0087648 | +199.81$ |
+| BTC | SHORT 20x | 826.13$ | 16,523$ | 19:19 | 49219.6 | 49073.7 | 49501.4 | 48655.9 | +32.45$ |
+| BANANA | SHORT 9x | 389.95$ | 3,510$ | 19:46 | 4.481 | 4.483 | 4.57062 | 4.30176 | -5.08$ |
 
 ## Son kapanan işlemler
 | Çıkış saati | Coin | Yön | Yatırılan (teminat) | İşlem büyüklüğü | Sebep | Çıkış fiyatı | K/Z |
 |---|---|---|---|---|---|---|---|
+| 01.01 19:32 | BANANA | SHORT 10x | 457.15$ | 4,572$ | STOP | 4.54818 | -96.00$ |
 | 01.01 19:20 | PUMP | SHORT 9x | 526.85$ | 4,742$ | STOP | 0.00391782 | -99.58$ |
 | 01.01 19:18 | BTC | SHORT 20x | 865.10$ | 17,302$ | STOP | 49239.2 | -109.51$ |
 | 01.01 18:34 | HOME | SHORT 9x | 758.90$ | 6,830$ | STOP | 0.0091902 | -143.43$ |
@@ -28,7 +29,6 @@ Yatırılan: kasadan ayrılan para. İşlem büyüklüğü: yatırılan × kald�
 | 01.01 16:51 | ZEC | LONG 10x | 468.76$ | 4,688$ | SÜRE DOLDU (4s) | 1025.6 | -1.94$ |
 | 01.01 16:41 | SUI | LONG 10x | 150.71$ | 1,507$ | HEDEF | 0.5648 | +13.86$ |
 | 01.01 16:30 | STRK | LONG 10x | 374.33$ | 3,743$ | STOP | 0.0801 | -72.55$ |
-| 01.01 16:27 | BANANA | SHORT 9x | 535.85$ | 4,823$ | HEDEF | 4.62912 | +188.08$ |
 
 Komitenin son tartışmaları: tartisma.md
 
