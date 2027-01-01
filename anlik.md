@@ -1,20 +1,20 @@
-# Anlık durum — 02.01.2027 00:23
+# Anlık durum — 02.01.2027 00:26
 
-## 💰 4,600$ → 3,011.45$ (-1588.55$)
+## 💰 4,600$ → 3,003.15$ (-1596.85$)
 
-- **Bugün: +409.80$** (hedef en az +200-300$, günlük zarar sınırı −0$)
+- **Bugün: +401.50$** (hedef en az +200-300$, günlük zarar sınırı −0$)
 - Kapanan işlemler (2127 adet): **-1761.82$**
-- Açık pozisyonlar (4 adet, şu an kapatılsa): **+173.28$**
+- Açık pozisyonlar (4 adet, şu an kapatılsa): **+164.97$**
 - Kasa: 2,838.18$ · pozisyonlarda teminat: 1,986.72$ · boş: 851.46$
 
 ## Açık pozisyonlar
 Yatırılan: kasadan ayrılan para. İşlem büyüklüğü: yatırılan × kaldıraç.
 | Coin | Yön | Yatırılan (teminat) | İşlem büyüklüğü | Giriş saati | Giriş | Şu an | Stop | İlk hedef | K/Z |
 |---|---|---|---|---|---|---|---|---|---|
-| TRX | SHORT 20x | 130.70$ | 2,614$ | 21:20 | 0.2869 | 0.2865 | 0.28855 | 0.2836 | +1.03$ |
-| STRK | SHORT 10x | 650.41$ | 6,504$ | 23:31 | 0.0789 | 0.0766 | 0.0804 | 0.0759 | +183.10$ |
+| TRX | SHORT 20x | 130.70$ | 2,614$ | 21:20 | 0.2869 | 0.2866 | 0.28855 | 0.2836 | +0.12$ |
+| STRK | SHORT 10x | 650.41$ | 6,504$ | 23:31 | 0.0789 | 0.07663 | 0.0804 | 0.0759 | +180.62$ |
 | HOME | SHORT 9x | 709.54$ | 6,386$ | 00:23 | 0.00914 | 0.00914 | 0.0093228 | 0.0087744 | -6.39$ |
-| BICO | SHORT 9x | 496.07$ | 4,465$ | 00:23 | 0.00908 | 0.00908 | 0.0092616 | 0.0087168 | -4.46$ |
+| BICO | SHORT 9x | 496.07$ | 4,465$ | 00:23 | 0.00908 | 0.00909 | 0.0092616 | 0.0087168 | -9.38$ |
 
 ## Son kapanan işlemler
 | Çıkış saati | Coin | Yön | Yatırılan (teminat) | İşlem büyüklüğü | Sebep | Çıkış fiyatı | K/Z |
