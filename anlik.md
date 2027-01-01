@@ -1,21 +1,21 @@
-# Anlık durum — 01.01.2027 22:38
+# Anlık durum — 01.01.2027 22:41
 
-## 💰 4,600$ → 2,816.28$ (-1783.72$)
+## 💰 4,600$ → 2,781.04$ (-1818.96$)
 
-- **Bugün: -390.35$** (hedef en az +200-300$, günlük zarar sınırı −0$)
+- **Bugün: -425.59$** (hedef en az +200-300$, günlük zarar sınırı −0$)
 - Kapanan işlemler (2119 adet): **-1780.03$**
-- Açık pozisyonlar (5 adet, şu an kapatılsa): **-3.69$**
+- Açık pozisyonlar (5 adet, şu an kapatılsa): **-38.92$**
 - Kasa: 2,819.97$ · pozisyonlarda teminat: 1,973.98$ · boş: 845.99$
 
 ## Açık pozisyonlar
 Yatırılan: kasadan ayrılan para. İşlem büyüklüğü: yatırılan × kaldıraç.
 | Coin | Yön | Yatırılan (teminat) | İşlem büyüklüğü | Giriş saati | Giriş | Şu an | Stop | İlk hedef | K/Z |
 |---|---|---|---|---|---|---|---|---|---|
-| BTC | SHORT 20x | 826.13$ | 16,523$ | 19:19 | 49219.6 | 49142.2 | 49501.4 | 48655.9 | +9.47$ |
-| STRK | SHORT 10x | 338.36$ | 3,384$ | 20:35 | 0.07907 | 0.07972 | 0.0806514 | 0.0759072 | -31.20$ |
+| BTC | SHORT 20x | 826.13$ | 16,523$ | 19:19 | 49219.6 | 49135.5 | 49501.4 | 48655.9 | +11.71$ |
+| STRK | SHORT 10x | 338.36$ | 3,384$ | 20:35 | 0.07907 | 0.08001 | 0.0806514 | 0.0759072 | -43.61$ |
 | TRX | SHORT 20x | 130.70$ | 2,614$ | 21:20 | 0.2869 | 0.2872 | 0.28855 | 0.2836 | -5.35$ |
 | WLD | SHORT 19x | 335.61$ | 6,377$ | 21:51 | 0.2294 | 0.2289 | 0.2318 | 0.2246 | +7.52$ |
-| BANANA | SHORT 9x | 343.18$ | 3,089$ | 21:55 | 5.052 | 5.021 | 5.15304 | 4.84992 | +15.86$ |
+| BANANA | SHORT 9x | 343.18$ | 3,089$ | 21:55 | 5.052 | 5.062 | 5.15304 | 4.84992 | -9.20$ |
 
 ## Son kapanan işlemler
 | Çıkış saati | Coin | Yön | Yatırılan (teminat) | İşlem büyüklüğü | Sebep | Çıkış fiyatı | K/Z |
