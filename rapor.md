@@ -1,7 +1,7 @@
 # Sinyal Doğruluk Raporu
-Oluşturulma: 2027-01-01 09:47  |  Değerlendirme süresi: 4 saat
-Takip edilen coinler: BTC, ETH, ZEC, SOL, XRP, HYPE, NEAR, BNB, STRK, HOME, ENA, WLD, ADA, SUI, PEPE, DOGE, PUMP, TAO, BANANA, MINA
-Toplam sinyal: 3802  |  Puanlanan: 3773  |  Bekleyen/açık: 27
+Oluşturulma: 2027-01-01 09:59  |  Değerlendirme süresi: 4 saat
+Takip edilen coinler: BTC, ETH, ZEC, SOL, XRP, HYPE, NEAR, BNB, STRK, HOME, ENA, WLD, ADA, SUI, PEPE, DOGE, PUMP, BANANA, TAO, UNI
+Toplam sinyal: 3806  |  Puanlanan: 3773  |  Bekleyen/açık: 31
 
 **Genel isabet: 1491/3773 (%40)**
 
@@ -2156,6 +2156,7 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 01.01 09:17 | BNB/USDT | LONG (AL) | 10x | 462 | 460.607 | 464.786 | açık | - | - | - |
 | 01.01 09:35 | ETH/USDT | LONG (AL) | 10x | 1604.85 | 1599.84 | 1614.88 | açık | - | - | - |
 | 01.01 09:35 | STRK/USDT | LONG (AL) | 9x | 0.07947 | 0.0778806 | 0.0826488 | açık | - | - | - |
+| 01.01 09:59 | ZEC/USDT | SHORT (SAT) | 10x | 1019.1 | 1027.37 | 1002.56 | açık | - | - | - |
 
 ## Tüm sinyaller
 | Zaman | Coin | Sinyal | Kaldıraç | Fiyat | Aşama | Sonuç | Süre sonu hareket |
@@ -5962,5 +5963,9 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 01.01 09:35 | WLD/USDT | BUY | 10x | 0.2341 | risk reddetti | BEKLİYOR | - |
 | 01.01 09:44 | ADA/USDT | BUY | 10x | 0.1253 | risk reddetti | BEKLİYOR | - |
 | 01.01 09:44 | DOGE/USDT | BUY | 10x | 0.04643 | risk reddetti | BEKLİYOR | - |
+| 01.01 09:59 | ZEC/USDT | SELL | 10x | 1019.1 | ONAYLANDI | AÇIK | - |
+| 01.01 09:59 | ADA/USDT | BUY | 10x | 0.1256 | risk reddetti | BEKLİYOR | - |
+| 01.01 09:59 | DOGE/USDT | BUY | 10x | 0.04652 | risk reddetti | BEKLİYOR | - |
+| 01.01 09:59 | UNI/USDT | BUY | 10x | 4.834 | risk reddetti | BEKLİYOR | - |
 
 _Not: Bir günlük sonuç istatistiksel olarak çok küçük bir örnektir; şansla da yüksek/düşük çıkabilir._

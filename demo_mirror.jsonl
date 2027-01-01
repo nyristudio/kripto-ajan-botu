@@ -3294,3 +3294,4 @@
 {"type": "close", "id": "WLD/USDT-20270101032409", "symbol": "WLD/USDT", "action": "BUY", "fill": 0.2323, "reason": "HEDEF", "pnl": 1.1216, "ts": "2027-01-01T06:35:15.793507+00:00"}
 {"type": "skip", "id": "ETH/USDT-20270101063517", "symbol": "ETH/USDT", "why": "işlem çok küçük (en az 20$ işlem büyüklüğü gerekiyor)", "ts": "2027-01-01T06:35:25.531778+00:00"}
 {"type": "open", "id": "STRK/USDT-20270101063517", "symbol": "STRK/USDT", "action": "BUY", "qty": 1538.2, "fill": 0.0795, "margin": 13.58, "lev": 9, "ts": "2027-01-01T06:35:26.557434+00:00"}
+{"type": "open", "id": "ZEC/USDT-20270101065925", "symbol": "ZEC/USDT", "action": "SELL", "qty": 0.224, "fill": 1019.13, "margin": 22.84, "lev": 10, "ts": "2027-01-01T06:59:34.709753+00:00"}
