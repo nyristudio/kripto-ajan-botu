@@ -3324,3 +3324,5 @@
 {"type": "open", "id": "SOL/USDT-20270101085956", "symbol": "SOL/USDT", "action": "BUY", "qty": 1.02, "fill": 60.26, "margin": 6.17, "lev": 10, "ts": "2027-01-01T09:00:06.586404+00:00"}
 {"type": "open", "id": "SUI/USDT-20270101085956", "symbol": "SUI/USDT", "action": "BUY", "qty": 111.5, "fill": 0.5531, "margin": 6.17, "lev": 10, "ts": "2027-01-01T09:00:07.875036+00:00"}
 {"type": "open", "id": "DOGE/USDT-20270101085956", "symbol": "DOGE/USDT", "action": "BUY", "qty": 1332.0, "fill": 0.04632, "margin": 6.17, "lev": 10, "ts": "2027-01-01T09:00:09.195603+00:00"}
+{"type": "close", "id": "TAO/USDT-20270101071244", "symbol": "TAO/USDT", "action": "SELL", "fill": 155.18, "reason": "STOP", "pnl": -0.3743, "ts": "2027-01-01T09:03:50.383863+00:00"}
+{"type": "open", "id": "HYPE/USDT-20270101090357", "symbol": "HYPE/USDT", "action": "BUY", "qty": 0.68, "fill": 70.507, "margin": 4.86, "lev": 10, "ts": "2027-01-01T09:04:02.913185+00:00"}
