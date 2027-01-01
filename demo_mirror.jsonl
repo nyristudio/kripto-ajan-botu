@@ -3421,3 +3421,4 @@
 {"type": "close", "id": "BTC/USDT-20270101161938", "symbol": "BTC/USDT", "action": "SELL", "fill": 48906.4, "reason": "SÜRE DOLDU (4s)", "pnl": 2.8357, "ts": "2027-01-01T20:31:17.381167+00:00"}
 {"type": "close", "id": "BANANA/USDT-20270101201244", "symbol": "BANANA/USDT", "action": "SELL", "fill": 5.367, "reason": "STOP", "pnl": 0.112, "ts": "2027-01-01T20:31:20.879511+00:00"}
 {"type": "open", "id": "STRK/USDT-20270101203121", "symbol": "STRK/USDT", "action": "SELL", "qty": 3584.1, "fill": 0.0788, "margin": 28.28, "lev": 10, "ts": "2027-01-01T20:31:38.255724+00:00"}
+{"type": "open", "id": "BTC/USDT-20270101205239", "symbol": "BTC/USDT", "action": "SELL", "qty": 0.0043, "fill": 48894.4, "margin": 21.36, "lev": 10, "ts": "2027-01-01T20:52:55.069733+00:00"}
