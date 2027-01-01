@@ -1,10 +1,10 @@
-# Kripto demo hesabı — 01.01.2027 11:38
+# Kripto demo hesabı — 01.01.2027 11:39
 
-## 💰 200$ → -96.67$ (-296.67$, %-148.3)
+## 💰 200$ → -96.84$ (-296.84$, %-148.4)
 
-- **Bugün: -8.19$**
+- **Bugün: -8.36$**
 - Kapanan işlemler (1609 adet; Binance'e göre 775 kârlı, 1293 zararlı kapanış): **-298.66$** (komisyon dahil)
-- Açık pozisyonlar (15 adet, şu an kapatılsa): **+1.99$**
+- Açık pozisyonlar (15 adet, şu an kapatılsa): **+1.82$**
 - Kasa: -98.66$ · pozisyonlarda: 117.25$ · boş: 0.00$
 - Binance demo hesabındaki gerçek bakiye: 4,543.99 USDT · açık pozisyon 14
 
@@ -15,19 +15,19 @@ _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a gö
 | Coin | Yön | Yatırılan | İşlem büyüklüğü | Giriş | K/Z |
 |---|---|---|---|---|---|
 | UNI | LONG 10x | 2.64$ | 25$ | 4.2313 | -0.03$ |
-| SOL | LONG 10x | 13.25$ | 132$ | 59.92 | +0.57$ |
-| XRP | LONG 20x | 25.36$ | 507$ | 0.7414 | +1.30$ |
-| BNB | LONG 10x | 6.08$ | 60$ | 462.41 | +0.11$ |
-| ZEC | SHORT 10x | 22.84$ | 228$ | 1019.13 | -1.31$ |
+| SOL | LONG 10x | 13.25$ | 132$ | 59.92 | +0.55$ |
+| XRP | LONG 20x | 25.36$ | 507$ | 0.7414 | +1.23$ |
+| BNB | LONG 10x | 6.08$ | 60$ | 462.41 | +0.10$ |
+| ZEC | SHORT 10x | 22.84$ | 228$ | 1019.13 | -1.38$ |
 | ADA | LONG 10x | 5.10$ | 51$ | 0.1256 | -0.04$ |
-| DOGE | LONG 10x | 5.94$ | 59$ | 0.04648 | -0.08$ |
-| TAO | SHORT 10x | 5.94$ | 59$ | 154.36 | -0.23$ |
-| NEAR | LONG 10x | 2.78$ | 26$ | 2.569 | +0.28$ |
+| DOGE | LONG 10x | 5.94$ | 59$ | 0.04648 | -0.09$ |
+| TAO | SHORT 10x | 5.94$ | 59$ | 154.36 | -0.21$ |
+| NEAR | LONG 10x | 2.78$ | 26$ | 2.569 | +0.26$ |
 | STRK | LONG 9x | 11.47$ | 103$ | 0.0786 | -0.79$ |
-| HYPE | SHORT 10x | 4.49$ | 44$ | 70.201 | -0.13$ |
-| HOME | SHORT 9x | 4.49$ | 40$ | 0.009756 | +0.76$ |
+| HYPE | SHORT 10x | 4.49$ | 44$ | 70.201 | -0.12$ |
+| HOME | SHORT 9x | 4.49$ | 40$ | 0.009756 | +0.86$ |
 | UNI | LONG 10x | 4.49$ | 43$ | 4.816 | -0.03$ |
-| WLD | LONG 10x | 1.19$ | 12$ | 0.2343 | +1.59$ |
+| WLD | LONG 10x | 1.19$ | 12$ | 0.2343 | +1.50$ |
 | ENA | SHORT 10x | 1.19$ | 12$ | 0.1226 | -0.02$ |
 
 ## Son kapananlar
