@@ -1,10 +1,10 @@
-# Kripto demo hesabı — 01.01.2027 13:19
+# Kripto demo hesabı — 01.01.2027 13:21
 
-## 💰 200$ → -92.77$ (-292.77$, %-146.4)
+## 💰 200$ → -92.86$ (-292.86$, %-146.4)
 
-- **Bugün: -4.29$**
+- **Bugün: -4.38$**
 - Kapanan işlemler (1630 adet; Binance'e göre 790 kârlı, 1303 zararlı kapanış): **-298.98$** (komisyon dahil)
-- Açık pozisyonlar (12 adet, şu an kapatılsa): **+6.21$**
+- Açık pozisyonlar (12 adet, şu an kapatılsa): **+6.13$**
 - Kasa: -98.98$ · pozisyonlarda: 116.69$ · boş: 0.00$
 - Binance demo hesabındaki gerçek bakiye: 4,543.67 USDT · açık pozisyon 11
 
@@ -14,18 +14,18 @@ _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a gö
 ## Açık (demo hesapta)
 | Coin | Yön | Yatırılan | İşlem büyüklüğü | Giriş | K/Z |
 |---|---|---|---|---|---|
-| UNI | LONG 10x | 2.64$ | 25$ | 4.2313 | +0.22$ |
-| STRK | LONG 9x | 11.47$ | 103$ | 0.0786 | +0.65$ |
-| UNI | LONG 10x | 4.49$ | 43$ | 4.816 | +0.22$ |
-| WLD | LONG 10x | 1.19$ | 12$ | 0.2343 | +3.61$ |
-| BTC | SHORT 10x | 10.53$ | 104$ | 49442.8 | -0.18$ |
-| ENA | SHORT 10x | 9.54$ | 95$ | 0.1253 | -0.40$ |
-| NEAR | LONG 10x | 9.80$ | 97$ | 2.616 | +0.78$ |
-| ZEC | LONG 10x | 20.38$ | 203$ | 1026.93 | +0.31$ |
-| HYPE | LONG 10x | 13.58$ | 135$ | 71.142 | +0.04$ |
-| HOME | SHORT 9x | 13.58$ | 122$ | 0.009494 | +0.93$ |
-| DOGE | LONG 10x | 12.94$ | 129$ | 0.04656 | +0.26$ |
-| SUI | LONG 10x | 6.55$ | 65$ | 0.5587 | -0.01$ |
+| UNI | LONG 10x | 2.64$ | 25$ | 4.2313 | +0.19$ |
+| STRK | LONG 9x | 11.47$ | 103$ | 0.0786 | +0.69$ |
+| UNI | LONG 10x | 4.49$ | 43$ | 4.816 | +0.19$ |
+| WLD | LONG 10x | 1.19$ | 12$ | 0.2343 | +3.53$ |
+| BTC | SHORT 10x | 10.53$ | 104$ | 49442.8 | -0.17$ |
+| ENA | SHORT 10x | 9.54$ | 95$ | 0.1253 | -0.38$ |
+| NEAR | LONG 10x | 9.80$ | 97$ | 2.616 | +0.81$ |
+| ZEC | LONG 10x | 20.38$ | 203$ | 1026.93 | +0.21$ |
+| HYPE | LONG 10x | 13.58$ | 135$ | 71.142 | -0.01$ |
+| HOME | SHORT 9x | 13.58$ | 122$ | 0.009494 | +1.13$ |
+| DOGE | LONG 10x | 12.94$ | 129$ | 0.04656 | +0.11$ |
+| SUI | LONG 10x | 6.55$ | 65$ | 0.5587 | +0.02$ |
 
 ## Son kapananlar
 | Saat | Coin | Yön | Sebep | K/Z |
