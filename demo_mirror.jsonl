@@ -3228,3 +3228,4 @@
 {"type": "open", "id": "BTC/USDT-20270101011729", "symbol": "BTC/USDT", "action": "SELL", "qty": 0.0029, "fill": 49199.3, "margin": 14.51, "lev": 10, "ts": "2027-01-01T01:17:39.295115+00:00"}
 {"type": "open", "id": "ETH/USDT-20270101011729", "symbol": "ETH/USDT", "action": "SELL", "qty": 0.088, "fill": 1588.99, "margin": 14.09, "lev": 10, "ts": "2027-01-01T01:17:40.514449+00:00"}
 {"type": "open", "id": "BNB/USDT-20270101011729", "symbol": "BNB/USDT", "action": "SELL", "qty": 0.18, "fill": 463.02333, "margin": 8.69, "lev": 10, "ts": "2027-01-01T01:17:41.717375+00:00"}
+{"type": "open", "id": "BANANA/USDT-20270101020841", "symbol": "BANANA/USDT", "action": "BUY", "qty": 58.1, "fill": 5.142, "margin": 33.18, "lev": 9, "ts": "2027-01-01T02:08:51.270692+00:00"}
