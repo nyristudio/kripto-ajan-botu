@@ -3418,3 +3418,6 @@
 {"type": "close", "id": "BANANA/USDT-20270101200609", "symbol": "BANANA/USDT", "action": "SELL", "fill": 5.379, "reason": "STOP", "pnl": -2.9021, "ts": "2027-01-01T20:12:44.199389+00:00"}
 {"type": "open", "id": "BANANA/USDT-20270101201244", "symbol": "BANANA/USDT", "action": "SELL", "qty": 24.2, "fill": 5.377, "margin": 14.51, "lev": 9, "ts": "2027-01-01T20:12:57.312171+00:00"}
 {"type": "open", "id": "HOME/USDT-20270101201244", "symbol": "HOME/USDT", "action": "SELL", "qty": 9849.0, "fill": 0.009426, "margin": 9.27, "lev": 10, "ts": "2027-01-01T20:12:58.497916+00:00"}
+{"type": "close", "id": "BTC/USDT-20270101161938", "symbol": "BTC/USDT", "action": "SELL", "fill": 48906.4, "reason": "SÜRE DOLDU (4s)", "pnl": 2.8357, "ts": "2027-01-01T20:31:17.381167+00:00"}
+{"type": "close", "id": "BANANA/USDT-20270101201244", "symbol": "BANANA/USDT", "action": "SELL", "fill": 5.367, "reason": "STOP", "pnl": 0.112, "ts": "2027-01-01T20:31:20.879511+00:00"}
+{"type": "open", "id": "STRK/USDT-20270101203121", "symbol": "STRK/USDT", "action": "SELL", "qty": 3584.1, "fill": 0.0788, "margin": 28.28, "lev": 10, "ts": "2027-01-01T20:31:38.255724+00:00"}
