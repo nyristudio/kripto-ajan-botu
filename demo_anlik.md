@@ -1,10 +1,10 @@
-# Kripto demo hesabı — 02.01.2027 12:28
+# Kripto demo hesabı — 02.01.2027 12:50
 
-## 💰 200$ → -45.08$ (-245.08$, %-122.5)
+## 💰 200$ → -41.09$ (-241.09$, %-120.5)
 
-- **Bugün: +44.04$**
+- **Bugün: +48.03$**
 - Kapanan işlemler (1699 adet; Binance'e göre 843 kârlı, 1339 zararlı kapanış): **-245.87$** (komisyon dahil)
-- Açık pozisyonlar (11 adet, şu an kapatılsa): **+0.79$**
+- Açık pozisyonlar (11 adet, şu an kapatılsa): **+4.78$**
 - Kasa: -45.87$ · pozisyonlarda: 152.15$ · boş: 0.00$
 - Binance demo hesabındaki gerçek bakiye: 4,596.78 USDT · açık pozisyon 9
 
@@ -14,17 +14,17 @@ _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a gö
 ## Açık (demo hesapta)
 | Coin | Yön | Yatırılan | İşlem büyüklüğü | Giriş | K/Z |
 |---|---|---|---|---|---|
-| UNI | LONG 10x | 2.64$ | 25$ | 4.2313 | +0.03$ |
+| UNI | LONG 10x | 2.64$ | 25$ | 4.2313 | +0.08$ |
 | STRK | SHORT 10x | 33.47$ | 334$ | 0.0759 | +0.00$ |
-| SOL | SHORT 10x | 6.16$ | 61$ | 57.5446 | -0.05$ |
-| NEAR | SHORT 10x | 6.50$ | 64$ | 2.469 | +0.62$ |
-| XRP | SHORT 10x | 11.68$ | 117$ | 0.71736 | -0.27$ |
-| TRX | SHORT 10x | 14.30$ | 143$ | 0.28218 | -0.03$ |
-| ADA | SHORT 10x | 6.76$ | 67$ | 0.1184 | +0.11$ |
-| ENA | SHORT 10x | 27.01$ | 270$ | 0.1133 | -0.24$ |
-| HYPE | SHORT 10x | 27.01$ | 269$ | 67.518 | +0.64$ |
-| UNI | SHORT 10x | 3.11$ | 27$ | 4.472 | +0.03$ |
-| TAO | SHORT 10x | 13.51$ | 135$ | 145.73 | -0.04$ |
+| SOL | SHORT 10x | 6.16$ | 61$ | 57.5446 | +0.08$ |
+| NEAR | SHORT 10x | 6.50$ | 64$ | 2.469 | +1.11$ |
+| XRP | SHORT 10x | 11.68$ | 117$ | 0.71736 | -0.08$ |
+| TRX | SHORT 10x | 14.30$ | 143$ | 0.28218 | +0.10$ |
+| ADA | SHORT 10x | 6.76$ | 67$ | 0.1184 | +0.34$ |
+| ENA | SHORT 10x | 27.01$ | 270$ | 0.1133 | +2.22$ |
+| HYPE | SHORT 10x | 27.01$ | 269$ | 67.518 | +0.41$ |
+| UNI | SHORT 10x | 3.11$ | 27$ | 4.472 | +0.08$ |
+| TAO | SHORT 10x | 13.51$ | 135$ | 145.73 | +0.52$ |
 
 ## Son kapananlar
 | Saat | Coin | Yön | Sebep | K/Z |
