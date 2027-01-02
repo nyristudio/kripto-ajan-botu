@@ -1,10 +1,10 @@
-# Kripto demo hesabı — 02.01.2027 14:09
+# Kripto demo hesabı — 02.01.2027 14:28
 
-## 💰 200$ → -51.18$ (-251.18$, %-125.6)
+## 💰 200$ → -53.92$ (-253.92$, %-127.0)
 
-- **Bugün: +37.94$**
+- **Bugün: +35.20$**
 - Kapanan işlemler (1704 adet; Binance'e göre 844 kârlı, 1348 zararlı kapanış): **-250.14$** (komisyon dahil)
-- Açık pozisyonlar (9 adet, şu an kapatılsa): **-1.04$**
+- Açık pozisyonlar (9 adet, şu an kapatılsa): **-3.78$**
 - Kasa: -50.14$ · pozisyonlarda: 149.63$ · boş: 0.00$
 - Binance demo hesabındaki gerçek bakiye: 4,592.52 USDT · açık pozisyon 7
 
@@ -14,15 +14,15 @@ _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a gö
 ## Açık (demo hesapta)
 | Coin | Yön | Yatırılan | İşlem büyüklüğü | Giriş | K/Z |
 |---|---|---|---|---|---|
-| UNI | LONG 10x | 2.64$ | 25$ | 4.2313 | -0.05$ |
+| UNI | LONG 10x | 2.64$ | 25$ | 4.2313 | +0.06$ |
 | STRK | SHORT 10x | 33.47$ | 334$ | 0.0759 | +0.00$ |
-| TRX | SHORT 10x | 14.30$ | 143$ | 0.28218 | -0.44$ |
-| ADA | SHORT 10x | 6.76$ | 67$ | 0.1184 | +0.34$ |
-| ENA | SHORT 10x | 27.01$ | 270$ | 0.1133 | -0.71$ |
-| UNI | SHORT 10x | 3.11$ | 27$ | 4.472 | -0.05$ |
-| TAO | SHORT 10x | 13.51$ | 135$ | 145.73 | +0.53$ |
-| NEAR | SHORT 10x | 23.39$ | 232$ | 2.437 | -0.67$ |
-| AVAX | SHORT 10x | 25.44$ | 254$ | 5.289 | -0.05$ |
+| TRX | SHORT 10x | 14.30$ | 143$ | 0.28218 | -0.42$ |
+| ADA | SHORT 10x | 6.76$ | 67$ | 0.1184 | +0.40$ |
+| ENA | SHORT 10x | 27.01$ | 270$ | 0.1133 | -1.90$ |
+| UNI | SHORT 10x | 3.11$ | 27$ | 4.472 | +0.06$ |
+| TAO | SHORT 10x | 13.51$ | 135$ | 145.73 | +0.64$ |
+| NEAR | SHORT 10x | 23.39$ | 232$ | 2.437 | -2.07$ |
+| AVAX | SHORT 10x | 25.44$ | 254$ | 5.289 | -0.48$ |
 
 ## Son kapananlar
 | Saat | Coin | Yön | Sebep | K/Z |
