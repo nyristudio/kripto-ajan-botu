@@ -3486,3 +3486,11 @@
 {"type": "close", "id": "ENA/USDT-20270102071454", "symbol": "ENA/USDT", "action": "SELL", "fill": 0.1114, "reason": "HEDEF", "pnl": 3.3877, "ts": "2027-01-02T08:32:05.192392+00:00"}
 {"type": "open", "id": "HYPE/USDT-20270102083206", "symbol": "HYPE/USDT", "action": "SELL", "qty": 1.96, "fill": 67.493, "margin": 13.28, "lev": 10, "ts": "2027-01-02T08:32:16.136770+00:00"}
 {"type": "open", "id": "SUI/USDT-20270102083206", "symbol": "SUI/USDT", "action": "SELL", "qty": 211.0, "fill": 0.5155, "margin": 10.92, "lev": 10, "ts": "2027-01-02T08:32:17.367502+00:00"}
+{"type": "close", "id": "BTC/USDT-20270102051511", "symbol": "BTC/USDT", "action": "SELL", "fill": 47002.8, "reason": "SÜRE DOLDU (4s)", "pnl": -0.1248, "ts": "2027-01-02T09:18:33.964123+00:00"}
+{"type": "close", "id": "BNB/USDT-20270102051511", "symbol": "BNB/USDT", "action": "SELL", "fill": 447.28, "reason": "SÜRE DOLDU (4s)", "pnl": -0.2604, "ts": "2027-01-02T09:18:35.920915+00:00"}
+{"type": "close", "id": "WLD/USDT-20270102051511", "symbol": "WLD/USDT", "action": "SELL", "fill": 0.2156, "reason": "SÜRE DOLDU (4s)", "pnl": -0.3505, "ts": "2027-01-02T09:18:37.829250+00:00"}
+{"type": "close", "id": "HYPE/USDT-20270102083206", "symbol": "HYPE/USDT", "action": "SELL", "fill": 67.78, "reason": "STOP", "pnl": -0.6951, "ts": "2027-01-02T09:18:44.653650+00:00"}
+{"type": "close", "id": "SUI/USDT-20270102083206", "symbol": "SUI/USDT", "action": "SELL", "fill": 0.5211, "reason": "STOP", "pnl": -1.28, "ts": "2027-01-02T09:18:46.539763+00:00"}
+{"type": "open", "id": "ENA/USDT-20270102091846", "symbol": "ENA/USDT", "action": "SELL", "qty": 2381.0, "fill": 0.1133, "margin": 27.01, "lev": 10, "ts": "2027-01-02T09:18:59.826697+00:00"}
+{"type": "open", "id": "HYPE/USDT-20270102091846", "symbol": "HYPE/USDT", "action": "SELL", "qty": 3.99, "fill": 67.518, "margin": 27.01, "lev": 10, "ts": "2027-01-02T09:19:00.974099+00:00"}
+{"type": "open", "id": "UNI/USDT-20270102091846", "symbol": "UNI/USDT", "action": "SELL", "qty": 6.0, "fill": 4.472, "margin": 3.11, "lev": 10, "ts": "2027-01-02T09:19:02.236104+00:00"}
