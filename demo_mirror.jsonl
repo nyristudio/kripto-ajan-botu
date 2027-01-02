@@ -3503,3 +3503,5 @@
 {"type": "close", "id": "NEAR/USDT-20270102064456", "symbol": "NEAR/USDT", "action": "SELL", "fill": 2.443, "reason": "SÜRE DOLDU (4s)", "pnl": 0.6185, "ts": "2027-01-02T11:05:03.005379+00:00"}
 {"type": "close", "id": "BANANA/USDT-20270102103400", "symbol": "BANANA/USDT", "action": "SELL", "fill": 4.847, "reason": "STOP", "pnl": -1.6978, "ts": "2027-01-02T11:05:08.918271+00:00"}
 {"type": "open", "id": "NEAR/USDT-20270102110508", "symbol": "NEAR/USDT", "action": "SELL", "qty": 95.0, "fill": 2.437, "margin": 23.39, "lev": 10, "ts": "2027-01-02T11:05:23.208166+00:00"}
+{"type": "close", "id": "HYPE/USDT-20270102091846", "symbol": "HYPE/USDT", "action": "SELL", "fill": 68.0528421, "reason": "STOP", "pnl": -2.4045, "ts": "2027-01-02T11:09:09.939586+00:00"}
+{"type": "open", "id": "AVAX/USDT-20270102110912", "symbol": "AVAX/USDT", "action": "SELL", "qty": 48.0, "fill": 5.289, "margin": 25.44, "lev": 10, "ts": "2027-01-02T11:09:25.629166+00:00"}
