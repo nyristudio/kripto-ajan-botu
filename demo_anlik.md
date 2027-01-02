@@ -1,10 +1,10 @@
-# Kripto demo hesabı — 02.01.2027 09:08
+# Kripto demo hesabı — 02.01.2027 09:11
 
-## 💰 200$ → -46.43$ (-246.43$, %-123.2)
+## 💰 200$ → -47.87$ (-247.87$, %-123.9)
 
-- **Bugün: +42.69$**
+- **Bugün: +41.24$**
 - Kapanan işlemler (1684 adet; Binance'e göre 833 kârlı, 1333 zararlı kapanış): **-254.19$** (komisyon dahil)
-- Açık pozisyonlar (12 adet, şu an kapatılsa): **+7.76$**
+- Açık pozisyonlar (12 adet, şu an kapatılsa): **+6.31$**
 - Kasa: -54.19$ · pozisyonlarda: 145.20$ · boş: 0.00$
 - Binance demo hesabındaki gerçek bakiye: 4,588.47 USDT · açık pozisyon 10
 
@@ -14,18 +14,18 @@ _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a gö
 ## Açık (demo hesapta)
 | Coin | Yön | Yatırılan | İşlem büyüklüğü | Giriş | K/Z |
 |---|---|---|---|---|---|
-| UNI | LONG 10x | 2.64$ | 25$ | 4.2313 | +0.68$ |
+| UNI | LONG 10x | 2.64$ | 25$ | 4.2313 | +0.57$ |
 | STRK | SHORT 10x | 33.47$ | 334$ | 0.0759 | +0.00$ |
-| SOL | SHORT 10x | 5.86$ | 58$ | 58.1 | +0.67$ |
-| XRP | SHORT 10x | 10.59$ | 106$ | 0.7214 | +0.36$ |
-| DOGE | SHORT 10x | 10.59$ | 106$ | 0.043774 | +0.01$ |
-| ADA | SHORT 10x | 10.59$ | 106$ | 0.1206 | +1.40$ |
-| SUI | SHORT 10x | 26.01$ | 260$ | 0.5278 | +2.64$ |
-| UNI | SHORT 10x | 5.45$ | 50$ | 4.568 | +0.68$ |
-| BANANA | SHORT 9x | 5.22$ | 47$ | 4.834 | +0.97$ |
-| BTC | SHORT 20x | 15.52$ | 310$ | 47026.2 | +0.72$ |
-| BNB | SHORT 10x | 14.53$ | 143$ | 446.869 | +0.14$ |
-| WLD | SHORT 10x | 4.73$ | 47$ | 0.2142 | +0.17$ |
+| SOL | SHORT 10x | 5.86$ | 58$ | 58.1 | +0.59$ |
+| XRP | SHORT 10x | 10.59$ | 106$ | 0.7214 | +0.21$ |
+| DOGE | SHORT 10x | 10.59$ | 106$ | 0.043774 | -0.13$ |
+| ADA | SHORT 10x | 10.59$ | 106$ | 0.1206 | +1.23$ |
+| SUI | SHORT 10x | 26.01$ | 260$ | 0.5278 | +2.31$ |
+| UNI | SHORT 10x | 5.45$ | 50$ | 4.568 | +0.57$ |
+| BANANA | SHORT 9x | 5.22$ | 47$ | 4.834 | +0.71$ |
+| BTC | SHORT 20x | 15.52$ | 310$ | 47026.2 | +0.65$ |
+| BNB | SHORT 10x | 14.53$ | 143$ | 446.869 | +0.05$ |
+| WLD | SHORT 10x | 4.73$ | 47$ | 0.2142 | +0.14$ |
 
 ## Son kapananlar
 | Saat | Coin | Yön | Sebep | K/Z |
