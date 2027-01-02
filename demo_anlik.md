@@ -1,10 +1,10 @@
-# Kripto demo hesabı — 02.01.2027 12:53
+# Kripto demo hesabı — 02.01.2027 13:12
 
-## 💰 200$ → -40.65$ (-240.65$, %-120.3)
+## 💰 200$ → -40.14$ (-240.14$, %-120.1)
 
-- **Bugün: +48.47$**
+- **Bugün: +48.98$**
 - Kapanan işlemler (1699 adet; Binance'e göre 843 kârlı, 1339 zararlı kapanış): **-245.87$** (komisyon dahil)
-- Açık pozisyonlar (11 adet, şu an kapatılsa): **+5.22$**
+- Açık pozisyonlar (11 adet, şu an kapatılsa): **+5.73$**
 - Kasa: -45.87$ · pozisyonlarda: 152.15$ · boş: 0.00$
 - Binance demo hesabındaki gerçek bakiye: 4,596.78 USDT · açık pozisyon 9
 
@@ -14,17 +14,17 @@ _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a gö
 ## Açık (demo hesapta)
 | Coin | Yön | Yatırılan | İşlem büyüklüğü | Giriş | K/Z |
 |---|---|---|---|---|---|
-| UNI | LONG 10x | 2.64$ | 25$ | 4.2313 | +0.08$ |
+| UNI | LONG 10x | 2.64$ | 25$ | 4.2313 | +0.01$ |
 | STRK | SHORT 10x | 33.47$ | 334$ | 0.0759 | +0.00$ |
-| SOL | SHORT 10x | 6.16$ | 61$ | 57.5446 | +0.08$ |
+| SOL | SHORT 10x | 6.16$ | 61$ | 57.5446 | +0.10$ |
 | NEAR | SHORT 10x | 6.50$ | 64$ | 2.469 | +1.27$ |
-| XRP | SHORT 10x | 11.68$ | 117$ | 0.71736 | -0.10$ |
-| TRX | SHORT 10x | 14.30$ | 143$ | 0.28218 | +0.04$ |
-| ADA | SHORT 10x | 6.76$ | 67$ | 0.1184 | +0.46$ |
-| ENA | SHORT 10x | 27.01$ | 270$ | 0.1133 | +2.42$ |
-| HYPE | SHORT 10x | 27.01$ | 269$ | 67.518 | +0.52$ |
-| UNI | SHORT 10x | 3.11$ | 27$ | 4.472 | +0.08$ |
-| TAO | SHORT 10x | 13.51$ | 135$ | 145.73 | +0.47$ |
+| XRP | SHORT 10x | 11.68$ | 117$ | 0.71736 | -0.09$ |
+| TRX | SHORT 10x | 14.30$ | 143$ | 0.28218 | -0.17$ |
+| ADA | SHORT 10x | 6.76$ | 67$ | 0.1184 | +0.56$ |
+| ENA | SHORT 10x | 27.01$ | 270$ | 0.1133 | +2.62$ |
+| HYPE | SHORT 10x | 27.01$ | 269$ | 67.518 | +0.47$ |
+| UNI | SHORT 10x | 3.11$ | 27$ | 4.472 | +0.01$ |
+| TAO | SHORT 10x | 13.51$ | 135$ | 145.73 | +0.96$ |
 
 ## Son kapananlar
 | Saat | Coin | Yön | Sebep | K/Z |
@@ -45,4 +45,4 @@ _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a gö
 | 02.01 09:44 | BANANA | SHORT | HEDEF | +2.13$ |
 | 02.01 09:30 | SOL | SHORT | SÜRE DOLDU (4s) | +0.43$ |
 
-Demo'da açılamayanlar (son 5): ETH (işlem çok küçük (en az 20$ işlem büyüklüğü gerekiyor)); ETH (işlem çok küçük (en az 20$ işlem büyüklüğü gerekiyor)); BTC (işlem çok küçük (en az 50$ işlem büyüklüğü gerekiyor)); PUMP (bu coin demo vadelide yok); ETH (işlem çok küçük (en az 20$ işlem büyüklüğü gerekiyor))
+Demo'da açılamayanlar (son 5): ETH (işlem çok küçük (en az 20$ işlem büyüklüğü gerekiyor)); BTC (işlem çok küçük (en az 50$ işlem büyüklüğü gerekiyor)); PUMP (bu coin demo vadelide yok); ETH (işlem çok küçük (en az 20$ işlem büyüklüğü gerekiyor)); ETH (işlem çok küçük (en az 20$ işlem büyüklüğü gerekiyor))
