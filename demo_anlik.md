@@ -1,10 +1,10 @@
-# Kripto demo hesabı — 02.01.2027 08:38
+# Kripto demo hesabı — 02.01.2027 08:40
 
-## 💰 200$ → -44.46$ (-244.46$, %-122.2)
+## 💰 200$ → -44.53$ (-244.53$, %-122.3)
 
-- **Bugün: +44.66$**
+- **Bugün: +44.59$**
 - Kapanan işlemler (1683 adet; Binance'e göre 832 kârlı, 1333 zararlı kapanış): **-254.79$** (komisyon dahil)
-- Açık pozisyonlar (13 adet, şu an kapatılsa): **+10.33$**
+- Açık pozisyonlar (13 adet, şu an kapatılsa): **+10.26$**
 - Kasa: -54.79$ · pozisyonlarda: 146.74$ · boş: 0.00$
 - Binance demo hesabındaki gerçek bakiye: 4,587.87 USDT · açık pozisyon 11
 
@@ -14,18 +14,18 @@ _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a gö
 ## Açık (demo hesapta)
 | Coin | Yön | Yatırılan | İşlem büyüklüğü | Giriş | K/Z |
 |---|---|---|---|---|---|
-| UNI | LONG 10x | 2.64$ | 25$ | 4.2313 | +0.66$ |
+| UNI | LONG 10x | 2.64$ | 25$ | 4.2313 | +0.63$ |
 | STRK | SHORT 10x | 33.47$ | 334$ | 0.0759 | +0.00$ |
-| SOL | SHORT 10x | 5.86$ | 58$ | 58.1 | +0.81$ |
-| NEAR | SHORT 10x | 1.54$ | 15$ | 2.564 | +0.47$ |
-| XRP | SHORT 10x | 10.59$ | 106$ | 0.7214 | +0.65$ |
-| DOGE | SHORT 10x | 10.59$ | 106$ | 0.043774 | +0.25$ |
-| ADA | SHORT 10x | 10.59$ | 106$ | 0.1206 | +1.70$ |
-| SUI | SHORT 10x | 26.01$ | 260$ | 0.5278 | +3.79$ |
-| UNI | SHORT 10x | 5.45$ | 50$ | 4.568 | +0.66$ |
-| BANANA | SHORT 9x | 5.22$ | 47$ | 4.834 | +0.10$ |
-| BTC | SHORT 20x | 15.52$ | 310$ | 47026.2 | +1.47$ |
-| BNB | SHORT 10x | 14.53$ | 143$ | 446.869 | +0.23$ |
+| SOL | SHORT 10x | 5.86$ | 58$ | 58.1 | +0.80$ |
+| NEAR | SHORT 10x | 1.54$ | 15$ | 2.564 | +0.49$ |
+| XRP | SHORT 10x | 10.59$ | 106$ | 0.7214 | +0.69$ |
+| DOGE | SHORT 10x | 10.59$ | 106$ | 0.043774 | +0.30$ |
+| ADA | SHORT 10x | 10.59$ | 106$ | 0.1206 | +1.67$ |
+| SUI | SHORT 10x | 26.01$ | 260$ | 0.5278 | +3.69$ |
+| UNI | SHORT 10x | 5.45$ | 50$ | 4.568 | +0.63$ |
+| BANANA | SHORT 9x | 5.22$ | 47$ | 4.834 | +0.15$ |
+| BTC | SHORT 20x | 15.52$ | 310$ | 47026.2 | +1.41$ |
+| BNB | SHORT 10x | 14.53$ | 143$ | 446.869 | +0.25$ |
 | WLD | SHORT 10x | 4.73$ | 47$ | 0.2142 | +0.20$ |
 
 ## Son kapananlar
