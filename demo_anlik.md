@@ -1,12 +1,12 @@
-# Kripto demo hesabı — 02.01.2027 07:55
+# Kripto demo hesabı — 02.01.2027 08:15
 
-## 💰 200$ → -50.25$ (-250.25$, %-125.1)
+## 💰 200$ → -51.92$ (-251.92$, %-126.0)
 
-- **Bugün: +38.87$**
-- Kapanan işlemler (1678 adet; Binance'e göre 829 kârlı, 1329 zararlı kapanış): **-257.01$** (komisyon dahil)
-- Açık pozisyonlar (15 adet, şu an kapatılsa): **+6.76$**
-- Kasa: -57.01$ · pozisyonlarda: 144.87$ · boş: 0.00$
-- Binance demo hesabındaki gerçek bakiye: 4,585.64 USDT · açık pozisyon 13
+- **Bugün: +37.20$**
+- Kapanan işlemler (1683 adet; Binance'e göre 832 kârlı, 1333 zararlı kapanış): **-254.79$** (komisyon dahil)
+- Açık pozisyonlar (13 adet, şu an kapatılsa): **+2.87$**
+- Kasa: -54.79$ · pozisyonlarda: 146.74$ · boş: 0.00$
+- Binance demo hesabındaki gerçek bakiye: 4,587.87 USDT · açık pozisyon 11
 
 _Rakamlar Binance demo hesabının kendi kayıtlarından (gerçekleşen kâr/zarar, komisyon, fonlama) alınır._
 _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a göre küçültülür (×0.0435). İşlemler Binance demo hesabında gerçek emirle açılıp kapanır._
@@ -14,25 +14,28 @@ _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a gö
 ## Açık (demo hesapta)
 | Coin | Yön | Yatırılan | İşlem büyüklüğü | Giriş | K/Z |
 |---|---|---|---|---|---|
-| UNI | LONG 10x | 2.64$ | 25$ | 4.2313 | +0.57$ |
+| UNI | LONG 10x | 2.64$ | 25$ | 4.2313 | +0.45$ |
 | STRK | SHORT 10x | 33.47$ | 334$ | 0.0759 | +0.00$ |
-| BTC | SHORT 17x | 6.94$ | 117$ | 46980.6 | -0.07$ |
-| ETH | SHORT 17x | 6.59$ | 111$ | 1541.36 | +0.50$ |
-| BNB | SHORT 18x | 6.59$ | 116$ | 446.63 | -0.19$ |
-| HYPE | SHORT 14x | 6.59$ | 92$ | 69.422 | +1.22$ |
-| ENA | SHORT 10x | 6.20$ | 62$ | 0.12 | +1.18$ |
-| SOL | SHORT 10x | 5.86$ | 58$ | 58.1 | +0.39$ |
-| NEAR | SHORT 10x | 1.54$ | 15$ | 2.564 | +0.28$ |
-| XRP | SHORT 10x | 10.59$ | 106$ | 0.7214 | +0.06$ |
-| DOGE | SHORT 10x | 10.59$ | 106$ | 0.043774 | +0.15$ |
-| ADA | SHORT 10x | 10.59$ | 106$ | 0.1206 | +0.66$ |
-| SUI | SHORT 10x | 26.01$ | 260$ | 0.5278 | +1.43$ |
-| UNI | SHORT 10x | 5.45$ | 50$ | 4.568 | +0.57$ |
-| BANANA | SHORT 9x | 5.22$ | 47$ | 4.834 | +0.58$ |
+| SOL | SHORT 10x | 5.86$ | 58$ | 58.1 | +0.41$ |
+| NEAR | SHORT 10x | 1.54$ | 15$ | 2.564 | +0.29$ |
+| XRP | SHORT 10x | 10.59$ | 106$ | 0.7214 | +0.10$ |
+| DOGE | SHORT 10x | 10.59$ | 106$ | 0.043774 | -0.09$ |
+| ADA | SHORT 10x | 10.59$ | 106$ | 0.1206 | +0.38$ |
+| SUI | SHORT 10x | 26.01$ | 260$ | 0.5278 | +1.33$ |
+| UNI | SHORT 10x | 5.45$ | 50$ | 4.568 | +0.45$ |
+| BANANA | SHORT 9x | 5.22$ | 47$ | 4.834 | +0.37$ |
+| BTC | SHORT 20x | 15.52$ | 310$ | 47026.2 | -0.24$ |
+| BNB | SHORT 10x | 14.53$ | 143$ | 446.869 | -0.11$ |
+| WLD | SHORT 10x | 4.73$ | 47$ | 0.2142 | -0.02$ |
 
 ## Son kapananlar
 | Saat | Coin | Yön | Sebep | K/Z |
 |---|---|---|---|---|
+| 02.01 08:15 | ENA | SHORT | SÜRE DOLDU (4s) | +1.13$ |
+| 02.01 08:15 | HYPE | SHORT | SÜRE DOLDU (4s) | +1.00$ |
+| 02.01 08:15 | BNB | SHORT | SÜRE DOLDU (4s) | -0.21$ |
+| 02.01 08:14 | ETH | SHORT | SÜRE DOLDU (4s) | +0.46$ |
+| 02.01 08:14 | BTC | SHORT | SÜRE DOLDU (4s) | -0.21$ |
 | 02.01 07:49 | TRX | SHORT | HEDEF | +0.20$ |
 | 02.01 06:34 | UNI | SHORT | SÜRE DOLDU (4s) | +3.47$ |
 | 02.01 06:03 | TRX | SHORT | HEDEF | +0.50$ |
@@ -43,10 +46,5 @@ _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a gö
 | 02.01 02:23 | BICO | SHORT | STOP | -2.95$ |
 | 02.01 01:35 | TRX | SHORT | SÜRE DOLDU (4s) | +0.23$ |
 | 02.01 01:05 | STRK | SHORT | HEDEF | +9.76$ |
-| 02.01 00:23 | BTC | SHORT | HEDEF | +2.37$ |
-| 02.01 00:23 | HOME | SHORT | HEDEF | +2.57$ |
-| 02.01 00:23 | WLD | SHORT | HEDEF | +5.55$ |
-| 01.01 23:31 | BANANA | SHORT | STOP | +0.11$ |
-| 01.01 23:31 | BTC | SHORT | SÜRE DOLDU (4s) | +2.84$ |
 
 Demo'da açılamayanlar (son 5): UNI (işlem çok küçük (en az 5$ işlem büyüklüğü gerekiyor)); ETH (işlem çok küçük (en az 20$ işlem büyüklüğü gerekiyor)); ETH (işlem çok küçük (en az 20$ işlem büyüklüğü gerekiyor)); BTC (işlem çok küçük (en az 50$ işlem büyüklüğü gerekiyor)); PUMP (bu coin demo vadelide yok)
