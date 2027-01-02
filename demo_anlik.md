@@ -1,10 +1,10 @@
-# Kripto demo hesabı — 02.01.2027 08:43
+# Kripto demo hesabı — 02.01.2027 08:45
 
-## 💰 200$ → -45.76$ (-245.76$, %-122.9)
+## 💰 200$ → -43.70$ (-243.70$, %-121.8)
 
-- **Bugün: +43.36$**
+- **Bugün: +45.42$**
 - Kapanan işlemler (1683 adet; Binance'e göre 832 kârlı, 1333 zararlı kapanış): **-254.79$** (komisyon dahil)
-- Açık pozisyonlar (13 adet, şu an kapatılsa): **+9.03$**
+- Açık pozisyonlar (13 adet, şu an kapatılsa): **+11.09$**
 - Kasa: -54.79$ · pozisyonlarda: 146.74$ · boş: 0.00$
 - Binance demo hesabındaki gerçek bakiye: 4,587.87 USDT · açık pozisyon 11
 
@@ -14,19 +14,19 @@ _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a gö
 ## Açık (demo hesapta)
 | Coin | Yön | Yatırılan | İşlem büyüklüğü | Giriş | K/Z |
 |---|---|---|---|---|---|
-| UNI | LONG 10x | 2.64$ | 25$ | 4.2313 | +0.59$ |
+| UNI | LONG 10x | 2.64$ | 25$ | 4.2313 | +0.71$ |
 | STRK | SHORT 10x | 33.47$ | 334$ | 0.0759 | +0.00$ |
-| SOL | SHORT 10x | 5.86$ | 58$ | 58.1 | +0.74$ |
-| NEAR | SHORT 10x | 1.54$ | 15$ | 2.564 | +0.48$ |
-| XRP | SHORT 10x | 10.59$ | 106$ | 0.7214 | +0.54$ |
-| DOGE | SHORT 10x | 10.59$ | 106$ | 0.043774 | +0.16$ |
-| ADA | SHORT 10x | 10.59$ | 106$ | 0.1206 | +1.49$ |
-| SUI | SHORT 10x | 26.01$ | 260$ | 0.5278 | +3.59$ |
-| UNI | SHORT 10x | 5.45$ | 50$ | 4.568 | +0.59$ |
-| BANANA | SHORT 9x | 5.22$ | 47$ | 4.834 | +0.45$ |
-| BTC | SHORT 20x | 15.52$ | 310$ | 47026.2 | +0.68$ |
-| BNB | SHORT 10x | 14.53$ | 143$ | 446.869 | +0.08$ |
-| WLD | SHORT 10x | 4.73$ | 47$ | 0.2142 | +0.22$ |
+| SOL | SHORT 10x | 5.86$ | 58$ | 58.1 | +0.86$ |
+| NEAR | SHORT 10x | 1.54$ | 15$ | 2.564 | +0.53$ |
+| XRP | SHORT 10x | 10.59$ | 106$ | 0.7214 | +0.69$ |
+| DOGE | SHORT 10x | 10.59$ | 106$ | 0.043774 | +0.42$ |
+| ADA | SHORT 10x | 10.59$ | 106$ | 0.1206 | +1.58$ |
+| SUI | SHORT 10x | 26.01$ | 260$ | 0.5278 | +4.04$ |
+| UNI | SHORT 10x | 5.45$ | 50$ | 4.568 | +0.71$ |
+| BANANA | SHORT 9x | 5.22$ | 47$ | 4.834 | +0.42$ |
+| BTC | SHORT 20x | 15.52$ | 310$ | 47026.2 | +1.14$ |
+| BNB | SHORT 10x | 14.53$ | 143$ | 446.869 | +0.40$ |
+| WLD | SHORT 10x | 4.73$ | 47$ | 0.2142 | +0.31$ |
 
 ## Son kapananlar
 | Saat | Coin | Yön | Sebep | K/Z |
