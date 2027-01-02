@@ -1,19 +1,19 @@
-# Anlık durum — 02.01.2027 03:43
+# Anlık durum — 02.01.2027 03:45
 
-## 💰 4,600$ → 3,736.15$ (-863.85$)
+## 💰 4,600$ → 3,723.94$ (-876.06$)
 
-- **Bugün: +1,134.49$** (hedef en az +200-300$, günlük zarar sınırı −0$)
+- **Bugün: +1,122.29$** (hedef en az +200-300$, günlük zarar sınırı −0$)
 - Kapanan işlemler (2133 adet): **-1055.19$**
-- Açık pozisyonlar (4 adet, şu an kapatılsa): **+191.34$**
+- Açık pozisyonlar (4 adet, şu an kapatılsa): **+179.13$**
 - Kasa: 3,544.81$ · pozisyonlarda teminat: 2,481.37$ · boş: 1,063.44$
 
 ## Açık pozisyonlar
 Yatırılan: kasadan ayrılan para. İşlem büyüklüğü: yatırılan × kaldıraç.
 | Coin | Yön | Yatırılan (teminat) | İşlem büyüklüğü | Giriş saati | Giriş | Şu an | Stop | İlk hedef | K/Z |
 |---|---|---|---|---|---|---|---|---|---|
-| ZEC | SHORT 13x | 133.98$ | 1,742$ | 01:35 | 996.7 | 981.9 | 1011.99 | 966.121 | +24.12$ |
+| ZEC | SHORT 13x | 133.98$ | 1,742$ | 01:35 | 996.7 | 982.6 | 1011.99 | 966.121 | +22.90$ |
 | TRX | SHORT 10x | 823.94$ | 8,239$ | 02:23 | 0.2857 | 0.2849 | 0.28645 | 0.2842 | +14.83$ |
-| UNI | SHORT 10x | 639.58$ | 6,396$ | 02:23 | 4.658 | 4.541 | 4.7261 | 4.5218 | +154.25$ |
+| UNI | SHORT 10x | 639.58$ | 6,396$ | 02:23 | 4.658 | 4.549 | 4.7261 | 4.5218 | +143.27$ |
 | NEAR | SHORT 10x | 883.87$ | 8,839$ | 03:40 | 2.537 | 2.535 | 2.5865 | 2.438 | -1.87$ |
 
 ## Son kapanan işlemler
