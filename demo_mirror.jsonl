@@ -3510,3 +3510,5 @@
 {"type": "close", "id": "NEAR/USDT-20270102110508", "symbol": "NEAR/USDT", "action": "SELL", "fill": 2.471, "reason": "STOP", "pnl": -3.4397, "ts": "2027-01-02T11:42:12.877326+00:00"}
 {"type": "open", "id": "TRX/USDT-20270102114213", "symbol": "TRX/USDT", "action": "SELL", "qty": 1119.0, "fill": 0.28263, "margin": 31.67, "lev": 10, "ts": "2027-01-02T11:42:23.465689+00:00"}
 {"type": "open", "id": "ADA/USDT-20270102114213", "symbol": "ADA/USDT", "action": "SELL", "qty": 930.0, "fill": 0.1174, "margin": 10.95, "lev": 10, "ts": "2027-01-02T11:42:24.435642+00:00"}
+{"type": "close", "id": "TRX/USDT-20270102114213", "symbol": "TRX/USDT", "action": "SELL", "fill": 0.28335, "reason": "STOP", "pnl": -1.0902, "ts": "2027-01-02T12:21:04.736382+00:00"}
+{"type": "open", "id": "NEAR/USDT-20270102122105", "symbol": "NEAR/USDT", "action": "SELL", "qty": 124.0, "fill": 2.473, "margin": 30.86, "lev": 10, "ts": "2027-01-02T12:21:14.188366+00:00"}
