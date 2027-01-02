@@ -3469,3 +3469,5 @@
 {"type": "skip", "id": "ETH/USDT-20270102060716", "symbol": "ETH/USDT", "why": "işlem çok küçük (en az 20$ işlem büyüklüğü gerekiyor)", "ts": "2027-01-02T06:07:25.242167+00:00"}
 {"type": "close", "id": "SOL/USDT-20270102022644", "symbol": "SOL/USDT", "action": "SELL", "fill": 57.62, "reason": "SÜRE DOLDU (4s)", "pnl": 0.4279, "ts": "2027-01-02T06:30:18.009374+00:00"}
 {"type": "open", "id": "SOL/USDT-20270102063023", "symbol": "SOL/USDT", "action": "SELL", "qty": 1.06, "fill": 57.544623, "margin": 6.16, "lev": 10, "ts": "2027-01-02T06:30:31.719385+00:00"}
+{"type": "close", "id": "BANANA/USDT-20270102044918", "symbol": "BANANA/USDT", "action": "SELL", "fill": 4.61, "reason": "HEDEF", "pnl": 2.127, "ts": "2027-01-02T06:44:54.089493+00:00"}
+{"type": "open", "id": "NEAR/USDT-20270102064456", "symbol": "NEAR/USDT", "action": "SELL", "qty": 26.0, "fill": 2.469, "margin": 6.5, "lev": 10, "ts": "2027-01-02T06:45:03.262910+00:00"}
