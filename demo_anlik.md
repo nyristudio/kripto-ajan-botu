@@ -1,10 +1,10 @@
-# Kripto demo hesabı — 02.01.2027 09:56
+# Kripto demo hesabı — 02.01.2027 09:58
 
-## 💰 200$ → -44.43$ (-244.43$, %-122.2)
+## 💰 200$ → -43.51$ (-243.51$, %-121.8)
 
-- **Bugün: +44.69$**
+- **Bugün: +45.61$**
 - Kapanan işlemler (1686 adet; Binance'e göre 835 kârlı, 1333 zararlı kapanış): **-251.63$** (komisyon dahil)
-- Açık pozisyonlar (12 adet, şu an kapatılsa): **+7.20$**
+- Açık pozisyonlar (12 adet, şu an kapatılsa): **+8.12$**
 - Kasa: -51.63$ · pozisyonlarda: 146.78$ · boş: 0.00$
 - Binance demo hesabındaki gerçek bakiye: 4,591.02 USDT · açık pozisyon 10
 
@@ -14,18 +14,18 @@ _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a gö
 ## Açık (demo hesapta)
 | Coin | Yön | Yatırılan | İşlem büyüklüğü | Giriş | K/Z |
 |---|---|---|---|---|---|
-| UNI | LONG 10x | 2.64$ | 25$ | 4.2313 | +0.80$ |
+| UNI | LONG 10x | 2.64$ | 25$ | 4.2313 | +0.81$ |
 | STRK | SHORT 10x | 33.47$ | 334$ | 0.0759 | +0.00$ |
-| XRP | SHORT 10x | 10.59$ | 106$ | 0.7214 | +0.54$ |
-| DOGE | SHORT 10x | 10.59$ | 106$ | 0.043774 | +0.11$ |
-| ADA | SHORT 10x | 10.59$ | 106$ | 0.1206 | +1.14$ |
-| SUI | SHORT 10x | 26.01$ | 260$ | 0.5278 | +3.51$ |
-| UNI | SHORT 10x | 5.45$ | 50$ | 4.568 | +0.80$ |
-| BTC | SHORT 20x | 15.52$ | 310$ | 47026.2 | +0.69$ |
-| BNB | SHORT 10x | 14.53$ | 143$ | 446.869 | +0.08$ |
-| WLD | SHORT 10x | 4.73$ | 47$ | 0.2142 | +0.33$ |
-| SOL | SHORT 10x | 6.16$ | 61$ | 57.5446 | +0.11$ |
-| NEAR | SHORT 10x | 6.50$ | 64$ | 2.469 | -0.10$ |
+| XRP | SHORT 10x | 10.59$ | 106$ | 0.7214 | +0.58$ |
+| DOGE | SHORT 10x | 10.59$ | 106$ | 0.043774 | +0.20$ |
+| ADA | SHORT 10x | 10.59$ | 106$ | 0.1206 | +1.38$ |
+| SUI | SHORT 10x | 26.01$ | 260$ | 0.5278 | +4.04$ |
+| UNI | SHORT 10x | 5.45$ | 50$ | 4.568 | +0.81$ |
+| BTC | SHORT 20x | 15.52$ | 310$ | 47026.2 | +0.58$ |
+| BNB | SHORT 10x | 14.53$ | 143$ | 446.869 | +0.12$ |
+| WLD | SHORT 10x | 4.73$ | 47$ | 0.2142 | +0.35$ |
+| SOL | SHORT 10x | 6.16$ | 61$ | 57.5446 | +0.13$ |
+| NEAR | SHORT 10x | 6.50$ | 64$ | 2.469 | -0.08$ |
 
 ## Son kapananlar
 | Saat | Coin | Yön | Sebep | K/Z |
