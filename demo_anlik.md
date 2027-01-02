@@ -1,10 +1,10 @@
-# Kripto demo hesabı — 02.01.2027 07:50
+# Kripto demo hesabı — 02.01.2027 07:53
 
-## 💰 200$ → -50.43$ (-250.43$, %-125.2)
+## 💰 200$ → -50.49$ (-250.49$, %-125.2)
 
-- **Bugün: +38.69$**
+- **Bugün: +38.63$**
 - Kapanan işlemler (1678 adet; Binance'e göre 829 kârlı, 1329 zararlı kapanış): **-257.01$** (komisyon dahil)
-- Açık pozisyonlar (15 adet, şu an kapatılsa): **+6.58$**
+- Açık pozisyonlar (15 adet, şu an kapatılsa): **+6.52$**
 - Kasa: -57.01$ · pozisyonlarda: 144.87$ · boş: 0.00$
 - Binance demo hesabındaki gerçek bakiye: 4,585.64 USDT · açık pozisyon 13
 
@@ -14,20 +14,20 @@ _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a gö
 ## Açık (demo hesapta)
 | Coin | Yön | Yatırılan | İşlem büyüklüğü | Giriş | K/Z |
 |---|---|---|---|---|---|
-| UNI | LONG 10x | 2.64$ | 25$ | 4.2313 | +0.51$ |
+| UNI | LONG 10x | 2.64$ | 25$ | 4.2313 | +0.55$ |
 | STRK | SHORT 10x | 33.47$ | 334$ | 0.0759 | +0.00$ |
-| BTC | SHORT 17x | 6.94$ | 117$ | 46980.6 | -0.14$ |
-| ETH | SHORT 17x | 6.59$ | 111$ | 1541.36 | +0.48$ |
-| BNB | SHORT 18x | 6.59$ | 116$ | 446.63 | -0.16$ |
-| HYPE | SHORT 14x | 6.59$ | 92$ | 69.422 | +1.18$ |
-| ENA | SHORT 10x | 6.20$ | 62$ | 0.12 | +1.13$ |
-| SOL | SHORT 10x | 5.86$ | 58$ | 58.1 | +0.40$ |
+| BTC | SHORT 17x | 6.94$ | 117$ | 46980.6 | -0.09$ |
+| ETH | SHORT 17x | 6.59$ | 111$ | 1541.36 | +0.47$ |
+| BNB | SHORT 18x | 6.59$ | 116$ | 446.63 | -0.21$ |
+| HYPE | SHORT 14x | 6.59$ | 92$ | 69.422 | +1.19$ |
+| ENA | SHORT 10x | 6.20$ | 62$ | 0.12 | +1.07$ |
+| SOL | SHORT 10x | 5.86$ | 58$ | 58.1 | +0.39$ |
 | NEAR | SHORT 10x | 1.54$ | 15$ | 2.564 | +0.29$ |
-| XRP | SHORT 10x | 10.59$ | 106$ | 0.7214 | +0.09$ |
-| DOGE | SHORT 10x | 10.59$ | 106$ | 0.043774 | +0.17$ |
-| ADA | SHORT 10x | 10.59$ | 106$ | 0.1206 | +0.61$ |
-| SUI | SHORT 10x | 26.01$ | 260$ | 0.5278 | +1.48$ |
-| UNI | SHORT 10x | 5.45$ | 50$ | 4.568 | +0.51$ |
+| XRP | SHORT 10x | 10.59$ | 106$ | 0.7214 | +0.06$ |
+| DOGE | SHORT 10x | 10.59$ | 106$ | 0.043774 | +0.18$ |
+| ADA | SHORT 10x | 10.59$ | 106$ | 0.1206 | +0.67$ |
+| SUI | SHORT 10x | 26.01$ | 260$ | 0.5278 | +1.43$ |
+| UNI | SHORT 10x | 5.45$ | 50$ | 4.568 | +0.55$ |
 | BANANA | SHORT 9x | 5.22$ | 47$ | 4.834 | +0.53$ |
 
 ## Son kapananlar
