@@ -1,10 +1,10 @@
-# Kripto demo hesabı — 02.01.2027 06:10
+# Kripto demo hesabı — 02.01.2027 06:12
 
-## 💰 200$ → -58.02$ (-258.02$, %-129.0)
+## 💰 200$ → -58.41$ (-258.41$, %-129.2)
 
-- **Bugün: +31.10$**
+- **Bugün: +30.70$**
 - Kapanan işlemler (1676 adet; Binance'e göre 827 kârlı, 1329 zararlı kapanış): **-260.69$** (komisyon dahil)
-- Açık pozisyonlar (14 adet, şu an kapatılsa): **+2.68$**
+- Açık pozisyonlar (14 adet, şu an kapatılsa): **+2.28$**
 - Kasa: -60.69$ · pozisyonlarda: 141.11$ · boş: 0.00$
 - Binance demo hesabındaki gerçek bakiye: 4,581.96 USDT · açık pozisyon 12
 
@@ -14,20 +14,20 @@ _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a gö
 ## Açık (demo hesapta)
 | Coin | Yön | Yatırılan | İşlem büyüklüğü | Giriş | K/Z |
 |---|---|---|---|---|---|
-| UNI | LONG 10x | 2.64$ | 25$ | 4.2313 | +3.40$ |
+| UNI | LONG 10x | 2.64$ | 25$ | 4.2313 | +3.19$ |
 | STRK | SHORT 10x | 33.47$ | 334$ | 0.0759 | +0.00$ |
-| UNI | SHORT 10x | 27.81$ | 273$ | 4.633 | +3.40$ |
-| BTC | SHORT 17x | 6.94$ | 117$ | 46980.6 | -0.75$ |
-| ETH | SHORT 17x | 6.59$ | 111$ | 1541.36 | -0.25$ |
-| BNB | SHORT 18x | 6.59$ | 116$ | 446.63 | -0.73$ |
-| HYPE | SHORT 14x | 6.59$ | 92$ | 69.422 | +0.88$ |
-| ENA | SHORT 10x | 6.20$ | 62$ | 0.12 | +0.91$ |
-| SOL | SHORT 10x | 5.86$ | 58$ | 58.1 | +0.13$ |
-| NEAR | SHORT 10x | 1.54$ | 15$ | 2.564 | +0.11$ |
-| XRP | SHORT 10x | 10.59$ | 106$ | 0.7214 | -0.27$ |
-| DOGE | SHORT 10x | 10.59$ | 106$ | 0.043774 | -0.49$ |
-| ADA | SHORT 10x | 10.59$ | 106$ | 0.1206 | -0.26$ |
-| TRX | SHORT 10x | 5.11$ | 51$ | 0.2843 | +0.00$ |
+| UNI | SHORT 10x | 27.81$ | 273$ | 4.633 | +3.19$ |
+| BTC | SHORT 17x | 6.94$ | 117$ | 46980.6 | -0.81$ |
+| ETH | SHORT 17x | 6.59$ | 111$ | 1541.36 | -0.38$ |
+| BNB | SHORT 18x | 6.59$ | 116$ | 446.63 | -0.66$ |
+| HYPE | SHORT 14x | 6.59$ | 92$ | 69.422 | +0.85$ |
+| ENA | SHORT 10x | 6.20$ | 62$ | 0.12 | +0.94$ |
+| SOL | SHORT 10x | 5.86$ | 58$ | 58.1 | +0.12$ |
+| NEAR | SHORT 10x | 1.54$ | 15$ | 2.564 | +0.12$ |
+| XRP | SHORT 10x | 10.59$ | 106$ | 0.7214 | -0.25$ |
+| DOGE | SHORT 10x | 10.59$ | 106$ | 0.043774 | -0.55$ |
+| ADA | SHORT 10x | 10.59$ | 106$ | 0.1206 | -0.35$ |
+| TRX | SHORT 10x | 5.11$ | 51$ | 0.2843 | +0.06$ |
 
 ## Son kapananlar
 | Saat | Coin | Yön | Sebep | K/Z |
