@@ -1,26 +1,26 @@
 # Sinyal Doğruluk Raporu
-Oluşturulma: 2027-01-02 03:48  |  Değerlendirme süresi: 4 saat
-Takip edilen coinler: BTC, ETH, SOL, ZEC, NEAR, XRP, BNB, STRK, HYPE, ENA, PEPE, BANANA, DOGE, ADA, TRX, SUI, WLD, UNI, PUMP, HOME
-Toplam sinyal: 4008  |  Puanlanan: 3970  |  Bekleyen/açık: 36
+Oluşturulma: 2027-01-02 04:32  |  Değerlendirme süresi: 4 saat
+Takip edilen coinler: BTC, ETH, SOL, ZEC, NEAR, XRP, BNB, STRK, HYPE, ENA, PEPE, DOGE, BANANA, ADA, TRX, SUI, UNI, WLD, PUMP, LINK
+Toplam sinyal: 4021  |  Puanlanan: 3975  |  Bekleyen/açık: 44
 
-**Genel isabet: 1556/3970 (%39)**
+**Genel isabet: 1556/3975 (%39)**
 
 ## Sinyal türüne göre
 | Tür | Doğru | Yanlış | İsabet |
 |---|---|---|---|
-| BUY | 814 | 1207 | %40 |
-| SELL | 742 | 1207 | %38 |
+| BUY | 814 | 1211 | %40 |
+| SELL | 742 | 1208 | %38 |
 
 ## Ekip filtresi işe yaradı mı?
 Trader'ın AL/SAT önerileri hangi aşamada kaldı ve sonradan doğru mu çıktı:
 | Aşama | Doğru | Yanlış | İsabet |
 |---|---|---|---|
-| ONAYLANDI | 837 | 1296 | %39 |
+| ONAYLANDI | 837 | 1297 | %39 |
 | risk reddetti | 331 | 486 | %41 |
 | kırmızı takım veto | 29 | 33 | %47 |
-| yönetici iptal | 359 | 599 | %37 |
+| yönetici iptal | 359 | 603 | %37 |
 
-Engellenen 1837 sinyalin 1118 tanesi gerçekten yanlış çıktı. Yani filtreler bu sinyallerin bu kadarında haklıydı.
+Engellenen 1841 sinyalin 1122 tanesi gerçekten yanlış çıktı. Yani filtreler bu sinyallerin bu kadarında haklıydı.
 
 ## Coin bazında
 | Coin | Doğru | Yanlış | İsabet |
@@ -30,7 +30,7 @@ Engellenen 1837 sinyalin 1118 tanesi gerçekten yanlış çıktı. Yani filtrele
 | ALGO/USDT | 2 | 2 | %50 |
 | ANTB/USDT | 21 | 35 | %38 |
 | AT/USDT | 3 | 14 | %18 |
-| BANANA/USDT | 19 | 58 | %25 |
+| BANANA/USDT | 19 | 59 | %24 |
 | BANK/USDT | 17 | 27 | %39 |
 | BICO/USDT | 0 | 3 | %0 |
 | BIGTIME/USDT | 5 | 9 | %36 |
@@ -50,7 +50,7 @@ Engellenen 1837 sinyalin 1118 tanesi gerçekten yanlış çıktı. Yani filtrele
 | FET/USDT | 12 | 9 | %57 |
 | FRAX/USDT | 7 | 17 | %29 |
 | HOME/USDT | 91 | 138 | %40 |
-| HYPE/USDT | 58 | 124 | %32 |
+| HYPE/USDT | 58 | 125 | %32 |
 | ID/USDT | 4 | 6 | %40 |
 | INIT/USDT | 46 | 93 | %33 |
 | LINK/USDT | 9 | 8 | %53 |
@@ -61,7 +61,7 @@ Engellenen 1837 sinyalin 1118 tanesi gerçekten yanlış çıktı. Yani filtrele
 | MIRA/USDT | 1 | 5 | %17 |
 | MMT/USDT | 26 | 39 | %40 |
 | MOVE/USDT | 1 | 2 | %33 |
-| NEAR/USDT | 65 | 110 | %37 |
+| NEAR/USDT | 65 | 112 | %37 |
 | ONDO/USDT | 18 | 20 | %47 |
 | ORCA/USDT | 1 | 3 | %25 |
 | PUMP/USDT | 5 | 12 | %29 |
@@ -77,18 +77,18 @@ Engellenen 1837 sinyalin 1118 tanesi gerçekten yanlış çıktı. Yani filtrele
 | UNI/USDT | 83 | 104 | %44 |
 | WLD/USDT | 54 | 53 | %50 |
 | XRP/USDT | 81 | 98 | %45 |
-| ZEC/USDT | 73 | 100 | %42 |
+| ZEC/USDT | 73 | 101 | %42 |
 
 ## Kaldıraçlı sanal sonuç (gerçek işlem yok)
 Her sinyal, sanal 4600$ hesabın `size_pct` kadarı teminat olarak kullanılıp önerilen kaldıraçla açılmış gibi hesaplanır. Komisyon dahil, fonlama ücreti hariç. Fiyatlar spot piyasadan alınır.
 | Aşama | İşlem | Kârlı | Toplam K/Z ($) |
 |---|---|---|---|
-| ONAYLANDI | 2133 | 811 | -1054.92 |
+| ONAYLANDI | 2134 | 811 | -1236.20 |
 | risk reddetti | 817 | 318 | +373.13 |
 | kırmızı takım veto | 62 | 28 | -306.10 |
-| yönetici iptal | 958 | 347 | -14679.67 |
+| yönetici iptal | 962 | 347 | -15011.14 |
 
-**Sadece onaylanan sinyaller uygulansaydı: 4600$ → 3545.08$ (-22.9%)**
+**Sadece onaylanan sinyaller uygulansaydı: 4600$ → 3363.80$ (-26.9%)**
 En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 10x → -319.43$
 
 ## Canlı işlem günlüğü (Binance'ten saatine bakarak kontrol et)
@@ -2230,7 +2230,12 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 02.01 01:35 | ZEC/USDT | SHORT (SAT) | 13x | 996.7 | 1011.99 | 966.121 | açık | - | - | - |
 | 02.01 02:23 | TRX/USDT | SHORT (SAT) | 10x | 0.2857 | 0.28645 | 0.2842 | açık | - | - | - |
 | 02.01 02:23 | UNI/USDT | SHORT (SAT) | 10x | 4.658 | 4.7261 | 4.5218 | açık | - | - | - |
-| 02.01 03:40 | NEAR/USDT | SHORT (SAT) | 10x | 2.537 | 2.5865 | 2.438 | açık | - | - | - |
+| 02.01 03:40 | NEAR/USDT | SHORT (SAT) | 10x | 2.537 | 2.5865 | 2.438 | 02.01 04:01 | 2.5865 | STOP | -20.5% |
+| 02.01 04:09 | BTC/USDT | SHORT (SAT) | 17x | 47000 | 47529.4 | 45941.2 | açık | - | - | - |
+| 02.01 04:09 | ETH/USDT | SHORT (SAT) | 17x | 1542.63 | 1560.17 | 1507.56 | açık | - | - | - |
+| 02.01 04:09 | BNB/USDT | SHORT (SAT) | 18x | 446.7 | 451.521 | 437.057 | açık | - | - | - |
+| 02.01 04:09 | HYPE/USDT | SHORT (SAT) | 14x | 69.45 | 70.3821 | 67.5858 | açık | - | - | - |
+| 02.01 04:09 | ENA/USDT | SHORT (SAT) | 10x | 0.12 | 0.1224 | 0.1152 | açık | - | - | - |
 
 ## Tüm sinyaller
 | Zaman | Coin | Sinyal | Kaldıraç | Fiyat | Aşama | Sonuç | Süre sonu hareket |
@@ -6203,10 +6208,10 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 01.01 23:31 | ADA/USDT | BUY | 10x | 0.1267 | yönetici iptal | YANLIŞ | -5.21% |
 | 01.01 23:31 | SUI/USDT | BUY | 10x | 0.5571 | yönetici iptal | YANLIŞ | -5.65% |
 | 01.01 23:52 | BTC/USDT | SELL | 10x | 48931.2 | ONAYLANDI | DOĞRU | +0.64% |
-| 01.01 23:52 | NEAR/USDT | BUY | 10x | 2.657 | yönetici iptal | BEKLİYOR | - |
-| 01.01 23:54 | HYPE/USDT | BUY | 10x | 72.32 | yönetici iptal | BEKLİYOR | - |
-| 02.01 00:02 | ZEC/USDT | BUY | 10x | 1020.5 | yönetici iptal | BEKLİYOR | - |
-| 02.01 00:23 | BANANA/USDT | BUY | 9x | 5.417 | yönetici iptal | BEKLİYOR | - |
+| 01.01 23:52 | NEAR/USDT | BUY | 10x | 2.657 | yönetici iptal | YANLIŞ | -3.12% |
+| 01.01 23:54 | HYPE/USDT | BUY | 10x | 72.32 | yönetici iptal | YANLIŞ | -4.44% |
+| 02.01 00:02 | ZEC/USDT | BUY | 10x | 1020.5 | yönetici iptal | YANLIŞ | -3.57% |
+| 02.01 00:23 | BANANA/USDT | BUY | 9x | 5.417 | yönetici iptal | YANLIŞ | -8.45% |
 | 02.01 00:23 | HOME/USDT | SELL | 9x | 0.00914 | ONAYLANDI | DOĞRU | +4.00% |
 | 02.01 00:23 | BICO/USDT | SELL | 9x | 0.00908 | ONAYLANDI | YANLIŞ | -2.00% |
 | 02.01 00:46 | ZEC/USDT | BUY | 10x | 1003.5 | yönetici iptal | BEKLİYOR | - |
@@ -6234,7 +6239,7 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 02.01 03:38 | NEAR/USDT | SELL | 10x | 2.544 | risk reddetti | BEKLİYOR | - |
 | 02.01 03:38 | DOGE/USDT | SELL | 10x | 0.04352 | risk reddetti | BEKLİYOR | - |
 | 02.01 03:38 | WLD/USDT | SELL | 9x | 0.2154 | risk reddetti | BEKLİYOR | - |
-| 02.01 03:40 | NEAR/USDT | SELL | 10x | 2.537 | ONAYLANDI | AÇIK | - |
+| 02.01 03:40 | NEAR/USDT | SELL | 10x | 2.537 | ONAYLANDI | YANLIŞ | -1.95% |
 | 02.01 03:42 | HOME/USDT | SELL | 10x | 0.00884 | risk reddetti | BEKLİYOR | - |
 | 02.01 03:45 | BTC/USDT | SELL | 10x | 46711.4 | risk reddetti | BEKLİYOR | - |
 | 02.01 03:45 | SUI/USDT | SELL | 10x | 0.5265 | risk reddetti | BEKLİYOR | - |
@@ -6243,5 +6248,18 @@ En iyi işlem: HOME/USDT BUY 9x → +496.54$ · En kötü işlem: HOME/USDT BUY 
 | 02.01 03:48 | ETH/USDT | SELL | 10x | 1535.64 | risk reddetti | BEKLİYOR | - |
 | 02.01 03:48 | SOL/USDT | SELL | 10x | 57.66 | risk reddetti | BEKLİYOR | - |
 | 02.01 03:48 | ENA/USDT | SELL | 10x | 0.1192 | risk reddetti | BEKLİYOR | - |
+| 02.01 04:09 | BTC/USDT | SELL | 17x | 47000 | ONAYLANDI | AÇIK | - |
+| 02.01 04:09 | ETH/USDT | SELL | 17x | 1542.63 | ONAYLANDI | AÇIK | - |
+| 02.01 04:09 | XRP/USDT | SELL | 10x | 0.7207 | risk reddetti | BEKLİYOR | - |
+| 02.01 04:09 | BNB/USDT | SELL | 18x | 446.7 | ONAYLANDI | AÇIK | - |
+| 02.01 04:09 | HYPE/USDT | SELL | 14x | 69.45 | ONAYLANDI | AÇIK | - |
+| 02.01 04:09 | ENA/USDT | SELL | 10x | 0.12 | ONAYLANDI | AÇIK | - |
+| 02.01 04:32 | SOL/USDT | SELL | 16x | 58.07 | risk reddetti | BEKLİYOR | - |
+| 02.01 04:32 | NEAR/USDT | SELL | 10x | 2.585 | risk reddetti | BEKLİYOR | - |
+| 02.01 04:32 | DOGE/USDT | SELL | 14x | 0.04377 | risk reddetti | BEKLİYOR | - |
+| 02.01 04:32 | ADA/USDT | SELL | 10x | 0.1208 | risk reddetti | BEKLİYOR | - |
+| 02.01 04:32 | SUI/USDT | SELL | 12x | 0.531 | risk reddetti | BEKLİYOR | - |
+| 02.01 04:32 | WLD/USDT | SELL | 11x | 0.215 | risk reddetti | BEKLİYOR | - |
+| 02.01 04:32 | LINK/USDT | SELL | 14x | 7.187 | risk reddetti | BEKLİYOR | - |
 
 _Not: Bir günlük sonuç istatistiksel olarak çok küçük bir örnektir; şansla da yüksek/düşük çıkabilir._
