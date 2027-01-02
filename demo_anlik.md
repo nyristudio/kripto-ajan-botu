@@ -1,10 +1,10 @@
-# Kripto demo hesabı — 02.01.2027 11:36
+# Kripto demo hesabı — 02.01.2027 11:38
 
-## 💰 200$ → -37.65$ (-237.65$, %-118.8)
+## 💰 200$ → -37.97$ (-237.97$, %-119.0)
 
-- **Bugün: +51.47$**
+- **Bugün: +51.15$**
 - Kapanan işlemler (1693 adet; Binance'e göre 842 kârlı, 1334 zararlı kapanış): **-242.01$** (komisyon dahil)
-- Açık pozisyonlar (13 adet, şu an kapatılsa): **+4.37$**
+- Açık pozisyonlar (13 adet, şu an kapatılsa): **+4.04$**
 - Kasa: -42.01$ · pozisyonlarda: 154.79$ · boş: 0.00$
 - Binance demo hesabındaki gerçek bakiye: 4,600.64 USDT · açık pozisyon 11
 
@@ -16,17 +16,17 @@ _Bu hesap 4.600$'lık ana botun işlemlerini aynen kopyalar; tutarlar 200$'a gö
 |---|---|---|---|---|---|
 | UNI | LONG 10x | 2.64$ | 25$ | 4.2313 | +0.00$ |
 | STRK | SHORT 10x | 33.47$ | 334$ | 0.0759 | +0.00$ |
-| BTC | SHORT 20x | 15.52$ | 310$ | 47026.2 | +1.08$ |
-| BNB | SHORT 10x | 14.53$ | 143$ | 446.869 | +0.33$ |
-| WLD | SHORT 10x | 4.73$ | 47$ | 0.2142 | +0.40$ |
-| SOL | SHORT 10x | 6.16$ | 61$ | 57.5446 | +0.16$ |
-| NEAR | SHORT 10x | 6.50$ | 64$ | 2.469 | +1.31$ |
-| XRP | SHORT 10x | 11.68$ | 117$ | 0.71736 | +0.37$ |
-| DOGE | SHORT 10x | 14.30$ | 143$ | 0.04359 | +0.16$ |
-| TRX | SHORT 10x | 14.30$ | 143$ | 0.28218 | +0.07$ |
-| ADA | SHORT 10x | 6.76$ | 67$ | 0.1184 | +0.63$ |
-| HYPE | SHORT 10x | 13.28$ | 132$ | 67.493 | +0.13$ |
-| SUI | SHORT 10x | 10.92$ | 109$ | 0.5155 | -0.25$ |
+| BTC | SHORT 20x | 15.52$ | 310$ | 47026.2 | +1.01$ |
+| BNB | SHORT 10x | 14.53$ | 143$ | 446.869 | +0.31$ |
+| WLD | SHORT 10x | 4.73$ | 47$ | 0.2142 | +0.46$ |
+| SOL | SHORT 10x | 6.16$ | 61$ | 57.5446 | +0.17$ |
+| NEAR | SHORT 10x | 6.50$ | 64$ | 2.469 | +1.22$ |
+| XRP | SHORT 10x | 11.68$ | 117$ | 0.71736 | +0.27$ |
+| DOGE | SHORT 10x | 14.30$ | 143$ | 0.04359 | +0.09$ |
+| TRX | SHORT 10x | 14.30$ | 143$ | 0.28218 | +0.09$ |
+| ADA | SHORT 10x | 6.76$ | 67$ | 0.1184 | +0.57$ |
+| HYPE | SHORT 10x | 13.28$ | 132$ | 67.493 | +0.16$ |
+| SUI | SHORT 10x | 10.92$ | 109$ | 0.5155 | -0.32$ |
 
 ## Son kapananlar
 | Saat | Coin | Yön | Sebep | K/Z |
